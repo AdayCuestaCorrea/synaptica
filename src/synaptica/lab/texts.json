@@ -82,6 +82,31 @@
           "id": "r5",
           "statement": "Arteries supplying non‑target tissues can be pinched off to reduce the amount of fixative required.",
           "kind": "limit"
+        },
+        {
+          "id": "p1",
+          "statement": "A fixative solution is introduced into the circulatory system, typically by inserting a needle into the left ventricle.",
+          "kind": "step"
+        },
+        {
+          "id": "p2",
+          "statement": "The volume of fixative injected into the heart is matched to the subject's typical cardiac output.",
+          "kind": "step"
+        },
+        {
+          "id": "p3",
+          "statement": "The fixative travels through the natural circulatory system to reach tissues throughout the entire body.",
+          "kind": "step"
+        },
+        {
+          "id": "p4",
+          "statement": "A drainage port is added to the circulatory system, usually in the right atrium, to allow for the exit of fluid as the fixative is added.",
+          "kind": "step"
+        },
+        {
+          "id": "p5",
+          "statement": "The pumping of the fixative continues until it has completely replaced the blood in the circulatory system.",
+          "kind": "step"
         }
       ],
       "rejected": [
@@ -151,7 +176,83 @@
       "rejected_again": [
         "statement copies the source wording",
         "quote not found verbatim in the source"
-      ]
+      ],
+      "rejected_protocol": [],
+      "protocol": {
+        "status": "drafted",
+        "en": [
+          {
+            "text": "First, a fixative solution is introduced into the circulatory system, typically by inserting a needle into the left ventricle.",
+            "fact_ids": [
+              "p1"
+            ]
+          },
+          {
+            "text": "Then, the volume of fixative injected into the heart is matched to the subject's typical cardiac output.",
+            "fact_ids": [
+              "p2"
+            ]
+          },
+          {
+            "text": "Next, the fixative travels through the natural circulatory system to reach tissues throughout the entire body.",
+            "fact_ids": [
+              "p3"
+            ]
+          },
+          {
+            "text": "A drainage port is added to the circulatory system, usually in the right atrium, to allow for the exit of fluid as the fixative is added.",
+            "fact_ids": [
+              "p4"
+            ]
+          },
+          {
+            "text": "Finally, the pumping of the fixative continues until it has completely replaced the blood in the circulatory system.",
+            "fact_ids": [
+              "p5"
+            ]
+          }
+        ],
+        "es": [
+          {
+            "text": "En primer lugar, se introduce una solución fijadora en el sistema circulatorio, generalmente insertando una aguja en el ventrículo izquierdo.",
+            "fact_ids": [
+              "p1"
+            ]
+          },
+          {
+            "text": "A continuación, el volumen de fijador inyectado en el corazón se ajusta al gasto cardíaco habitual del sujeto.",
+            "fact_ids": [
+              "p2"
+            ]
+          },
+          {
+            "text": "Después, el fijador recorre el sistema circulatorio natural hasta alcanzar los tejidos de todo el cuerpo.",
+            "fact_ids": [
+              "p3"
+            ]
+          },
+          {
+            "text": "Se añade un puerto de drenaje al sistema circulatorio, normalmente en la aurícula derecha, para permitir la salida del fluido a medida que se añade el fijador.",
+            "fact_ids": [
+              "p4"
+            ]
+          },
+          {
+            "text": "Por último, la inyección del fijador continúa hasta que ha sustituido por completo la sangre del sistema circulatorio.",
+            "fact_ids": [
+              "p5"
+            ]
+          }
+        ],
+        "section": "Perfusion",
+        "prompts": {
+          "lab_protocol_facts": "lab-protocol-facts-v1 (from lab-facts-v2 for the protocol of Neuro Lab's techniques, Sofía's sheet row 15, v253)",
+          "lab_protocol_write_en": "lab-protocol-write-en-v1 (from lab-write-en-v2 for the protocol of Neuro Lab's techniques, Sofía's sheet row 15, v253)",
+          "wiki_adapt_es": "wiki-adapt-es-v2 (from s5-adapt-es-v2 for the fixed texts drafted from Wikipedia, v232); v2: «helping» is «ayudando a», v239"
+        },
+        "generator": "groq/qwen/qwen3.8-27b",
+        "generated_at": "2026-11-28T20:05:43+00:00"
+      }
     },
     "western-blot": {
       "revid": 1384468270,
@@ -234,6 +335,46 @@
           "id": "l5",
           "statement": "Proteins smaller than 10 kDa may fail to stick to the membrane, while those larger than 140 kDa may not transfer onto it at all.",
           "kind": "limit"
+        },
+        {
+          "id": "p1",
+          "statement": "Protein samples are frequently heated to break down their structure before running the gel.",
+          "kind": "step"
+        },
+        {
+          "id": "p2",
+          "statement": "The prepared protein samples are placed into the wells of the gel.",
+          "kind": "step"
+        },
+        {
+          "id": "p3",
+          "statement": "An electric current is applied to move the proteins through the gel at rates based on their size.",
+          "kind": "step"
+        },
+        {
+          "id": "p4",
+          "statement": "An electric current is used to transfer the proteins from the gel onto a membrane.",
+          "kind": "step"
+        },
+        {
+          "id": "p5",
+          "statement": "The membrane is soaked in a solution containing a small amount of protein and detergent to block non-specific binding sites.",
+          "kind": "step"
+        },
+        {
+          "id": "p6",
+          "statement": "A primary antibody solution is incubated with the membrane for a specific duration to bind to the target protein.",
+          "kind": "step"
+        },
+        {
+          "id": "p7",
+          "statement": "The membrane is washed multiple times to remove any primary antibody that did not bind to the target.",
+          "kind": "step"
+        },
+        {
+          "id": "p8",
+          "statement": "A secondary antibody is applied to the membrane to bind to the primary antibody.",
+          "kind": "step"
         }
       ],
       "rejected": [],
@@ -346,7 +487,89 @@
         "es_generator": "groq/openai/gpt-oss-120b",
         "es_generated_at": "2026-11-25T21:47:00+00:00"
       },
-      "rejected_limits": []
+      "rejected_limits": [],
+      "rejected_protocol": [],
+      "protocol": {
+        "status": "drafted",
+        "en": [
+          {
+            "text": "First, protein samples are frequently heated to break down their structure before being placed into the wells of the gel.",
+            "fact_ids": [
+              "p1",
+              "p2"
+            ]
+          },
+          {
+            "text": "Then, an electric current is applied to move the proteins through the gel at rates based on their size.",
+            "fact_ids": [
+              "p3"
+            ]
+          },
+          {
+            "text": "Next, an electric current is used to transfer the proteins from the gel onto a membrane.",
+            "fact_ids": [
+              "p4"
+            ]
+          },
+          {
+            "text": "The membrane is then soaked in a solution containing a small amount of protein and detergent to block non-specific binding sites.",
+            "fact_ids": [
+              "p5"
+            ]
+          },
+          {
+            "text": "Finally, a primary antibody solution is incubated with the membrane for a specific duration to bind to the target protein, followed by multiple washes to remove unbound primary antibody and the application of a secondary antibody to bind to the primary antibody.",
+            "fact_ids": [
+              "p6",
+              "p7",
+              "p8"
+            ]
+          }
+        ],
+        "es": [
+          {
+            "text": "En primer lugar, las muestras de proteínas se calientan con frecuencia para desestructurarlas antes de depositarlas en los pocillos del gel.",
+            "fact_ids": [
+              "p1",
+              "p2"
+            ]
+          },
+          {
+            "text": "A continuación, se aplica una corriente eléctrica para hacer que las proteínas se desplacen a través del gel a velocidades que dependen de su tamaño.",
+            "fact_ids": [
+              "p3"
+            ]
+          },
+          {
+            "text": "Después, se utiliza una corriente eléctrica para transferir las proteínas desde el gel a una membrana.",
+            "fact_ids": [
+              "p4"
+            ]
+          },
+          {
+            "text": "La membrana se sumerge entonces en una solución que contiene una pequeña cantidad de proteína y detergente para bloquear los sitios de unión no específicos.",
+            "fact_ids": [
+              "p5"
+            ]
+          },
+          {
+            "text": "Por último, se incuba una solución de anticuerpo primario con la membrana durante un tiempo determinado para que se una a la proteína diana, seguido de varios lavados para eliminar el anticuerpo primario no unido y la aplicación de un anticuerpo secundario que se une al primario.",
+            "fact_ids": [
+              "p6",
+              "p7",
+              "p8"
+            ]
+          }
+        ],
+        "section": "Procedure",
+        "prompts": {
+          "lab_protocol_facts": "lab-protocol-facts-v1 (from lab-facts-v2 for the protocol of Neuro Lab's techniques, Sofía's sheet row 15, v253)",
+          "lab_protocol_write_en": "lab-protocol-write-en-v1 (from lab-write-en-v2 for the protocol of Neuro Lab's techniques, Sofía's sheet row 15, v253)",
+          "wiki_adapt_es": "wiki-adapt-es-v2 (from s5-adapt-es-v2 for the fixed texts drafted from Wikipedia, v232); v2: «helping» is «ayudando a», v239"
+        },
+        "generator": "groq/qwen/qwen3.8-27b",
+        "generated_at": "2026-11-28T20:05:43+00:00"
+      }
     },
     "immunofluorescence": {
       "revid": 1369640092,
@@ -747,6 +970,46 @@
           "id": "l10",
           "statement": "These multielectrode recordings are stable enough to track the activity of individual neurons continuously for days or even weeks.",
           "kind": "what"
+        },
+        {
+          "id": "p1",
+          "statement": "The recording tool is a micropipette that has a comparatively wide tip.",
+          "kind": "step"
+        },
+        {
+          "id": "p2",
+          "statement": "The pipette is positioned beside a cell, and mild suction pulls a section of the membrane into the tip to create a high-resistance seal.",
+          "kind": "step"
+        },
+        {
+          "id": "p3",
+          "statement": "In this initial cell-attached setup, the activity of ion channels within the sealed membrane patch can be investigated.",
+          "kind": "step"
+        },
+        {
+          "id": "p4",
+          "statement": "Applying additional suction ruptures the membrane patch, which leaves the electrode connected to the cell's interior.",
+          "kind": "step"
+        },
+        {
+          "id": "p5",
+          "statement": "This whole-cell configuration permits highly stable intracellular measurements.",
+          "kind": "step"
+        },
+        {
+          "id": "p6",
+          "statement": "In a perforated patch variant, pore-forming agents create small holes in the membrane, allowing ions to flow while keeping large molecules like proteins inside the cell.",
+          "kind": "step"
+        },
+        {
+          "id": "p7",
+          "statement": "The isolated membrane patch can be detached from the main body of the cell.",
+          "kind": "step"
+        },
+        {
+          "id": "p8",
+          "statement": "Detaching the patch allows its membrane properties to be examined using pharmacological methods.",
+          "kind": "step"
         }
       ],
       "rejected": [],
@@ -835,7 +1098,73 @@
           }
         ]
       },
-      "rejected_limits": []
+      "rejected_limits": [],
+      "rejected_protocol": [],
+      "protocol": {
+        "status": "drafted",
+        "en": [
+          {
+            "text": "First, researchers use a micropipette, a fine tube with a wide tip, as the recording tool.",
+            "fact_ids": [
+              "p1"
+            ]
+          },
+          {
+            "text": "Then, the pipette is placed beside a cell, and mild suction pulls a membrane section into the tip to form a high-resistance seal.",
+            "fact_ids": [
+              "p2"
+            ]
+          },
+          {
+            "text": "Next, in this cell-attached setup, the activity of ion channels within the sealed patch can be investigated.",
+            "fact_ids": [
+              "p3"
+            ]
+          },
+          {
+            "text": "Finally, applying more suction ruptures the patch to connect the electrode to the cell's interior, permitting stable intracellular measurements.",
+            "fact_ids": [
+              "p4",
+              "p5"
+            ]
+          }
+        ],
+        "es": [
+          {
+            "text": "En primer lugar, los investigadores utilizan una micropipeta, un tubo fino con una punta ancha, como herramienta de registro.",
+            "fact_ids": [
+              "p1"
+            ]
+          },
+          {
+            "text": "A continuación, se coloca la pipeta junto a una célula y una succión suave atrae una sección de membrana hacia la punta para formar un sello de alta resistencia.",
+            "fact_ids": [
+              "p2"
+            ]
+          },
+          {
+            "text": "Después, en esta configuración de célula adherida, se puede investigar la actividad de los canales iónicos dentro del parche sellado.",
+            "fact_ids": [
+              "p3"
+            ]
+          },
+          {
+            "text": "Por último, al aplicar más succión se rompe el parche para conectar el electrodo con el interior de la célula, lo que permite realizar mediciones intracelulares estables.",
+            "fact_ids": [
+              "p4",
+              "p5"
+            ]
+          }
+        ],
+        "section": "Patch-clamp recording",
+        "prompts": {
+          "lab_protocol_facts": "lab-protocol-facts-v1 (from lab-facts-v2 for the protocol of Neuro Lab's techniques, Sofía's sheet row 15, v253)",
+          "lab_protocol_write_en": "lab-protocol-write-en-v1 (from lab-write-en-v2 for the protocol of Neuro Lab's techniques, Sofía's sheet row 15, v253)",
+          "wiki_adapt_es": "wiki-adapt-es-v2 (from s5-adapt-es-v2 for the fixed texts drafted from Wikipedia, v232); v2: «helping» is «ayudando a», v239"
+        },
+        "generator": "groq/qwen/qwen3.8-27b",
+        "generated_at": "2026-11-28T20:05:43+00:00"
+      }
     },
     "eeg": {
       "revid": 1383932396,
@@ -903,6 +1232,41 @@
           "id": "f11",
           "statement": "EEG provides millisecond-level temporal resolution and is portable, advantages not shared by imaging methods like CT, PET, or MRI.",
           "kind": "what"
+        },
+        {
+          "id": "p1",
+          "statement": "The scalp is lightly abraded to lower impedance from dead skin cells before electrodes are attached using conductive gel or paste.",
+          "kind": "step"
+        },
+        {
+          "id": "p2",
+          "statement": "The amplifiers boost the voltage difference between the active electrode and the reference by a factor of 1,000 to 100,000.",
+          "kind": "step"
+        },
+        {
+          "id": "p3",
+          "statement": "In digital systems, the amplified signal passes through an anti-aliasing filter before being converted to a digital format.",
+          "kind": "step"
+        },
+        {
+          "id": "p4",
+          "statement": "Clinical scalp EEG typically samples the signal at 256 to 512 Hz, while some research applications use rates up to 20 kHz.",
+          "kind": "step"
+        },
+        {
+          "id": "p5",
+          "statement": "Activation procedures such as hyperventilation, photic stimulation, eye closure, mental activity, sleep, or sleep deprivation may be used during recording to induce specific EEG activity.",
+          "kind": "step"
+        },
+        {
+          "id": "p6",
+          "statement": "The stored digital signal is filtered for display, typically using a high-pass filter set between 0.5 and 1 Hz and a low-pass filter set between 35 and 70 Hz.",
+          "kind": "step"
+        },
+        {
+          "id": "p7",
+          "statement": "A notch filter is typically applied to remove artifacts caused by electrical power lines, which operate at 60 Hz in the United States and 50 Hz in many other countries.",
+          "kind": "step"
         }
       ],
       "rejected": [],
@@ -997,6 +1361,93 @@
             ]
           }
         ]
+      },
+      "rejected_protocol": [
+        "statement copies the source wording"
+      ],
+      "protocol": {
+        "status": "failed_es",
+        "problems": [
+          "sentence 1: 'causal' is not in the English sentence",
+          "sentence 4: the English sentence is cautious and this is not",
+          "sentence 3: words not in the Spanish dictionary ['muestreada']"
+        ],
+        "en": [
+          {
+            "text": "First, the scalp is lightly abraded to lower impedance from dead skin cells before electrodes are attached using conductive gel or paste.",
+            "fact_ids": [
+              "p1"
+            ]
+          },
+          {
+            "text": "Then, amplifiers boost the voltage difference between the active electrode and the reference by a factor of 1,000 to 100,000.",
+            "fact_ids": [
+              "p2"
+            ]
+          },
+          {
+            "text": "Next, the amplified signal passes through an anti-aliasing filter before being converted to a digital format, typically sampled at 256 to 512 Hz for clinical scalp EEG.",
+            "fact_ids": [
+              "p3",
+              "p4"
+            ]
+          },
+          {
+            "text": "During recording, activation procedures such as hyperventilation or photic stimulation may be used to induce specific EEG activity.",
+            "fact_ids": [
+              "p5"
+            ]
+          },
+          {
+            "text": "Finally, the stored digital signal is filtered for display, typically using a high-pass filter set between 0.5 and 1 Hz and a low-pass filter set between 35 and 70 Hz, while a notch filter removes artifacts from electrical power lines.",
+            "fact_ids": [
+              "p6",
+              "p7"
+            ]
+          }
+        ],
+        "es": [
+          {
+            "text": "Primero, se lija ligeramente el cuero cabelludo para reducir la impedancia causada por las células muertas de la piel antes de colocar los electrodos con gel o pasta conductora.",
+            "fact_ids": [
+              "p1"
+            ]
+          },
+          {
+            "text": "A continuación, los amplificadores aumentan la diferencia de voltaje entre el electrodo activo y el de referencia en un factor de 1000 a 100 000.",
+            "fact_ids": [
+              "p2"
+            ]
+          },
+          {
+            "text": "Después, la señal amplificada pasa por un filtro antialiasing antes de convertirse a formato digital, generalmente muestreada a 256 o 512 Hz para el EEG clínico de cuero cabelludo.",
+            "fact_ids": [
+              "p3",
+              "p4"
+            ]
+          },
+          {
+            "text": "Durante la grabación, se pueden utilizar procedimientos de activación, como la hiperventilación o la estimulación fotica, para inducir actividad EEG específica.",
+            "fact_ids": [
+              "p5"
+            ]
+          },
+          {
+            "text": "Por último, la señal digital almacenada se filtra para su visualización, típicamente usando un filtro de paso alto configurado entre 0,5 y 1 Hz y un filtro de paso bajo configurado entre 35 y 70 Hz, mientras que un filtro notch elimina los artefactos de las líneas eléctricas.",
+            "fact_ids": [
+              "p6",
+              "p7"
+            ]
+          }
+        ],
+        "section": "Method",
+        "prompts": {
+          "lab_protocol_facts": "lab-protocol-facts-v1 (from lab-facts-v2 for the protocol of Neuro Lab's techniques, Sofía's sheet row 15, v253)",
+          "lab_protocol_write_en": "lab-protocol-write-en-v1 (from lab-write-en-v2 for the protocol of Neuro Lab's techniques, Sofía's sheet row 15, v253)",
+          "wiki_adapt_es": "wiki-adapt-es-v2 (from s5-adapt-es-v2 for the fixed texts drafted from Wikipedia, v232); v2: «helping» is «ayudando a», v239"
+        },
+        "generator": "groq/qwen/qwen3.8-27b",
+        "generated_at": "2026-11-28T20:05:43+00:00"
       }
     },
     "fmri": {
@@ -1186,6 +1637,46 @@
           "id": "f8",
           "statement": "Researchers have applied this viral approach to examine various circuits throughout the nervous system.",
           "kind": "other"
+        },
+        {
+          "id": "p1",
+          "statement": "The tracer is delivered into the cell in liquid form using pressure injection.",
+          "kind": "step"
+        },
+        {
+          "id": "p2",
+          "statement": "In iontophoresis, an electric current is applied to the tracer solution held inside an electrode.",
+          "kind": "step"
+        },
+        {
+          "id": "p3",
+          "statement": "The tracer molecules acquire a charge and are pushed into the cell by the electric field.",
+          "kind": "step"
+        },
+        {
+          "id": "p4",
+          "statement": "The virus integrates its genetic material into the genome of the cells it infects.",
+          "kind": "step"
+        },
+        {
+          "id": "p5",
+          "statement": "The infected host cell produces the proteins specified by the viral gene.",
+          "kind": "step"
+        },
+        {
+          "id": "p6",
+          "statement": "After the virus has spread sufficiently, the brain is cut into slices and placed on slides.",
+          "kind": "step"
+        },
+        {
+          "id": "p7",
+          "statement": "Fluorescent antibodies targeting the virus or fluorescent DNA probes for viral DNA are applied to the slices.",
+          "kind": "step"
+        },
+        {
+          "id": "p8",
+          "statement": "The slices are then viewed using a fluorescence microscope.",
+          "kind": "step"
         }
       ],
       "rejected": [],
@@ -1244,6 +1735,98 @@
             ]
           }
         ]
+      },
+      "rejected_protocol": [],
+      "protocol": {
+        "status": "drafted",
+        "en": [
+          {
+            "text": "First, the tracer is delivered into the cell in liquid form using pressure injection.",
+            "fact_ids": [
+              "p1"
+            ]
+          },
+          {
+            "text": "Then, in iontophoresis, an electric current is applied to the tracer solution held inside an electrode, causing the tracer molecules to acquire a charge and be pushed into the cell by the electric field.",
+            "fact_ids": [
+              "p2",
+              "p3"
+            ]
+          },
+          {
+            "text": "Next, the virus integrates its genetic material into the genome of the cells it infects.",
+            "fact_ids": [
+              "p4"
+            ]
+          },
+          {
+            "text": "The infected host cell then produces the proteins specified by the viral gene.",
+            "fact_ids": [
+              "p5"
+            ]
+          },
+          {
+            "text": "After the virus has spread sufficiently, the brain is cut into slices and placed on slides.",
+            "fact_ids": [
+              "p6"
+            ]
+          },
+          {
+            "text": "Finally, fluorescent antibodies targeting the virus or fluorescent DNA probes for viral DNA are applied to the slices, which are then viewed using a fluorescence microscope.",
+            "fact_ids": [
+              "p7",
+              "p8"
+            ]
+          }
+        ],
+        "es": [
+          {
+            "text": "En primer lugar, el trazador se introduce en la célula en forma líquida mediante inyección por presión.",
+            "fact_ids": [
+              "p1"
+            ]
+          },
+          {
+            "text": "A continuación, en la iontoforesis, se aplica una corriente eléctrica a la solución del trazador contenida en un electrodo, lo que hace que las moléculas del trazador adquieran una carga y sean empujadas hacia el interior de la célula por el campo eléctrico.",
+            "fact_ids": [
+              "p2",
+              "p3"
+            ]
+          },
+          {
+            "text": "Después, el virus integra su material genético en el genoma de las células que infecta.",
+            "fact_ids": [
+              "p4"
+            ]
+          },
+          {
+            "text": "La célula huésped infectada produce entonces las proteínas especificadas por el gen viral.",
+            "fact_ids": [
+              "p5"
+            ]
+          },
+          {
+            "text": "Una vez que el virus se ha propagado lo suficiente, el cerebro se corta en secciones y se coloca en portaobjetos.",
+            "fact_ids": [
+              "p6"
+            ]
+          },
+          {
+            "text": "Por último, se aplican a las secciones anticuerpos fluorescentes dirigidos contra el virus o sondas de ADN fluorescente para el ADN viral, que luego se observan con un microscopio de fluorescencia.",
+            "fact_ids": [
+              "p7",
+              "p8"
+            ]
+          }
+        ],
+        "section": "Methods",
+        "prompts": {
+          "lab_protocol_facts": "lab-protocol-facts-v1 (from lab-facts-v2 for the protocol of Neuro Lab's techniques, Sofía's sheet row 15, v253)",
+          "lab_protocol_write_en": "lab-protocol-write-en-v1 (from lab-write-en-v2 for the protocol of Neuro Lab's techniques, Sofía's sheet row 15, v253)",
+          "wiki_adapt_es": "wiki-adapt-es-v2 (from s5-adapt-es-v2 for the fixed texts drafted from Wikipedia, v232); v2: «helping» is «ayudando a», v239"
+        },
+        "generator": "groq/qwen/qwen3.8-27b",
+        "generated_at": "2026-11-28T20:05:43+00:00"
       }
     },
     "optogenetics": {
@@ -1337,6 +1920,41 @@
           "id": "l8",
           "statement": "Light scattering causes a focused beam to affect a much larger area of brain tissue than intended, potentially activating or inhibiting unintended neurons.",
           "kind": "limit"
+        },
+        {
+          "id": "p1",
+          "statement": "Cation-selective channelrhodopsins are applied to stimulate neurons, while anion-conducting channelrhodopsins are used to suppress their activity.",
+          "kind": "step"
+        },
+        {
+          "id": "p2",
+          "statement": "An engineered viral vector carrying the opsin gene linked to a specific promoter like CAMKIIα is introduced to target a particular cell subset.",
+          "kind": "step"
+        },
+        {
+          "id": "p3",
+          "statement": "In transgenic mice expressing Cre recombinase, a viral vector with the opsin gene flanked by lox-P sites ensures that only Cre-producing cells express the microbial opsin.",
+          "kind": "step"
+        },
+        {
+          "id": "p4",
+          "statement": "Once the opsin is expressed, a computer-controlled light source is optically connected to the target brain area.",
+          "kind": "step"
+        },
+        {
+          "id": "p5",
+          "statement": "Light-emitting diodes or fiber-coupled diode-pumped solid-state lasers are commonly employed as the light source.",
+          "kind": "step"
+        },
+        {
+          "id": "p6",
+          "statement": "Wireless head-mounted devices equipped with LEDs can be used to illuminate target areas, allowing animals greater freedom of movement.",
+          "kind": "step"
+        },
+        {
+          "id": "p7",
+          "statement": "GRIN lenses connected by optical fiber to external photodetectors and photostimulators enable simultaneous recording from multiple deep brain regions.",
+          "kind": "step"
         }
       ],
       "rejected": [],
@@ -1441,7 +2059,97 @@
         "generator": "groq/qwen/qwen3.8-27b",
         "generated_at": "2026-11-18T16:38:30+00:00"
       },
-      "rejected_limits": []
+      "rejected_limits": [],
+      "rejected_protocol": [],
+      "protocol": {
+        "section": "Technique",
+        "prompts": {
+          "lab_protocol_facts": "lab-protocol-facts-v1 (from lab-facts-v2 for the protocol of Neuro Lab's techniques, Sofía's sheet row 15, v253)",
+          "lab_protocol_write_en": "lab-protocol-write-en-v1 (from lab-write-en-v2 for the protocol of Neuro Lab's techniques, Sofía's sheet row 15, v253)",
+          "wiki_adapt_es": "wiki-adapt-es-v2 (from s5-adapt-es-v2 for the fixed texts drafted from Wikipedia, v232); v2: «helping» is «ayudando a», v239"
+        },
+        "generator": "groq/qwen/qwen3.8-27b",
+        "generated_at": "2026-11-28T20:05:43+00:00",
+        "status": "drafted",
+        "en": [
+          {
+            "text": "First, an engineered viral vector carrying the opsin gene linked to a specific promoter is introduced to target a particular cell subset.",
+            "fact_ids": [
+              "p2"
+            ]
+          },
+          {
+            "text": "In transgenic mice expressing Cre recombinase, a viral vector with the opsin gene flanked by lox-P sites ensures that only Cre-producing cells express the microbial opsin.",
+            "fact_ids": [
+              "p3"
+            ]
+          },
+          {
+            "text": "Next, cation-selective channelrhodopsins are applied to stimulate neurons, while anion-conducting channelrhodopsins are used to suppress their activity.",
+            "fact_ids": [
+              "p1"
+            ]
+          },
+          {
+            "text": "Once the opsin is expressed, a computer-controlled light source is optically connected to the target brain area.",
+            "fact_ids": [
+              "p4"
+            ]
+          },
+          {
+            "text": "Light-emitting diodes or fiber-coupled diode-pumped solid-state lasers are commonly employed as the light source.",
+            "fact_ids": [
+              "p5"
+            ]
+          },
+          {
+            "text": "Finally, wireless head-mounted devices equipped with LEDs can be used to illuminate target areas, allowing animals greater freedom of movement.",
+            "fact_ids": [
+              "p6"
+            ]
+          }
+        ],
+        "es": [
+          {
+            "text": "Primero se introduce un vector viral diseñado que lleva el gen de la opsina unido a un promotor específico para dirigirse a un subconjunto particular de células.",
+            "fact_ids": [
+              "p2"
+            ]
+          },
+          {
+            "text": "En ratones transgénicos que expresan la recombinasa Cre, un vector viral con el gen de la opsina flanqueado por sitios lox‑P garantiza que solo las células productoras de Cre expresen la opsina microbiana.",
+            "fact_ids": [
+              "p3"
+            ]
+          },
+          {
+            "text": "A continuación se emplean channelrhodopsinas selectivas para cationes para estimular neuronas, mientras que las channelrhodopsinas conductoras de aniones se usan para suprimir su actividad.",
+            "fact_ids": [
+              "p1"
+            ]
+          },
+          {
+            "text": "Una vez expresada la opsina, una fuente de luz controlada por ordenador se conecta ópticamente al área cerebral objetivo.",
+            "fact_ids": [
+              "p4"
+            ]
+          },
+          {
+            "text": "Los diodos emisores de luz o los láseres de estado sólido bombeados por diodos acoplados a fibra son los fuentes de luz más habituales.",
+            "fact_ids": [
+              "p5"
+            ]
+          },
+          {
+            "text": "Por último, pueden emplearse dispositivos inalámbricos montados en la cabeza con LEDs para iluminar las zonas objetivo, permitiendo a los animales mayor libertad de movimiento.",
+            "fact_ids": [
+              "p6"
+            ]
+          }
+        ],
+        "es_generator": "groq/openai/gpt-oss-120b",
+        "es_generated_at": "2026-11-28T22:01:08+00:00"
+      }
     },
     "chemogenetics": {
       "revid": 1386026431,
