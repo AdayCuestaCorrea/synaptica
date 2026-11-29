@@ -1,0 +1,57 @@
+{
+ "study_id": "10.7150/thno.134479",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "91fdf18706ed28d9",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-11-29T16:05:27+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study tested a long-acting microsphere version of the drug naltrexone in a mouse model of multiple sclerosis.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Mice were given one injection of the drug under the skin three days after being triggered to develop the disease.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Researchers measured disease symptoms, movement ability, damage to nerve insulation, and signs of immune cell activity in the spinal cord.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "The treatment improved the mice's physical condition, movement, and reduced damage to the spinal cord.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "The best results came from a middle dose of 1 milligram per mouse, while larger doses did not work better.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "The drug lowered the number of immune cells and the activity of support cells in the spinal cord.",
+   "subject": "animals"
+  },
+  {
+   "id": "f7",
+   "statement": "The treatment stopped certain harmful immune cells from multiplying and entering the brain and spinal cord without shutting down the whole immune system.",
+   "subject": "animals"
+  },
+  {
+   "id": "f8",
+   "statement": "The drug blocked a specific chain of chemical signals inside cells that leads to inflammation.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f9",
+   "statement": "In lab dishes, the drug stopped inflammatory signals in brain support cells and blood vessel lining cells.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": []
+}

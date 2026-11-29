@@ -1,0 +1,52 @@
+{
+ "study_id": "10.7150/thno.133941",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "6e24474a8b2e3053",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-11-29T16:04:23+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study analyzed single-cell and bulk transcriptomic data along with clinical glioblastoma samples to look at the expression of SHMT1 and SHMT2.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "Researchers used genetic removal and drug-based blocking of SHMT1 and SHMT2 to measure redox balance, oxidative stress, and signs of ferroptosis in cells and animals.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "When serine and glycine were restricted, the cells experienced oxidative stress and ferroptosis-like death, which was accompanied by a strong increase in SHMT1 and SHMT2 levels.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "High levels of SHMT1 and SHMT2 in glioblastoma were linked to aggressive tumor characteristics and worse patient outcomes.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The lack of serine and glycine triggered a reactive oxygen species-dependent activation of HIF-1α, which directly bound to the promoters to increase the transcription of SHMT1 and SHMT2.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "The HIF-1α-SHMT1/2 pathway helped break down serine to produce glycine and one-carbon units, which maintained the NADPH and glutathione balance and reduced ferroptosis damage when serine and glycine were scarce.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f7",
+   "statement": "Blocking SHMT1 or SHMT2 disrupted redox balance, increased lipid damage linked to ferroptosis, and lowered cell survival in the lab, while also slowing tumor growth and extending survival in living animals.",
+   "subject": "animals"
+  },
+  {
+   "id": "f8",
+   "statement": "In single-cell and bulk glioblastoma samples, the expression of SHMT1 and SHMT2 was positively correlated with HIF-1α levels.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": []
+}

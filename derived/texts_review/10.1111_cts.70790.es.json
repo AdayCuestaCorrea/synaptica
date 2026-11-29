@@ -1,0 +1,48 @@
+{
+ "study_id": "10.1111/cts.70790",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "49d12fd291bfa02f",
+ "generated_at": "2026-11-29T16:19:56+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 2: words not in the Spanish dictionary ['muestrales']",
+  "sentence 3: words not in the Spanish dictionary ['reobase']"
+ ],
+ "sentences": [
+  {
+   "text": "En un estudio de prueba-repetición con 30 personas sanas, los investigadores compararon las mediciones de excitabilidad nerviosa entre quienes siguieron un procedimiento estandarizado de calentamiento y quienes no lo hicieron.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Al medir la variabilidad de los marcadores de excitabilidad nerviosa dentro y entre los participantes, el equipo estimó los tamaños muestrales necesarios para futuros ensayos clínicos.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "El procedimiento de calentamiento redujo la variabilidad en marcadores como la refractoriedad y la superexcitabilidad, aunque la aumentó para la pendiente mínima de la curva I/V y la reobase, sin alterar significativamente las diferencias entre participantes en la mayoría de las métricas, excepto en el período refractario relativo.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "En consecuencia, el uso de este procedimiento podría reducir el número de participantes necesarios para los ensayos en una mediana de 344 para el período refractario relativo y 118 para la superexcitabilidad.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "Los autores concluyen que son posibles grupos de ensayo más pequeños al utilizar el procedimiento de calentamiento, especialmente para marcadores sensibles a los cambios rápidos de la membrana nerviosa.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-11-29T16:28:09+00:00"
+}

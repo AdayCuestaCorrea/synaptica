@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1080/19490976.2026.2770281",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "6608ea32fd098ce8",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-11-29T15:58:03+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "In 7- to 8-month-old mice carrying the APOE4 gene, the brain used less acetate and showed lower oxidative metabolism in astrocytes than in mice with the APOE3 gene, a difference that was statistically significant in females.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "The study tested a specific probiotic made of the acetate-producing bacterium Bifidobacterium animalis subsp. lactis ATCC 27536.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "The probiotic was given to APOE4 mice starting at 3 months of age, before major brain metabolic problems appeared, to see how it affected brain metabolism and inflammation.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Giving the probiotic increased the number of B. animalis and other bacteria that break down carbohydrates, and changed the levels of brain chemicals involved in energy use, with these energy-related changes being most noticeable in female mice.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "The treatment lowered the activity of microglia, the brain's immune cells, and was linked to changes in gene activity in both excitatory and inhibitory neurons in the hippocampus and prefrontal cortex.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "The results show that early problems in astrocyte metabolism are a key feature of the APOE4 gene and that targeted probiotics can change the body's metabolism and immune balance, suggesting this approach should be studied further in people with the APOE4 gene.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

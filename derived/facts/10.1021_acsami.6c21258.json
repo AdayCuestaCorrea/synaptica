@@ -1,0 +1,39 @@
+{
+ "study_id": "10.1021/acsami.6c21258",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "e5f72e46d3462e53",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-11-29T15:56:59+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study describes a new electronic device made from layered materials that uses a thin layer of perovskite quantum dots to store electrical charge.",
+   "subject": "other"
+  },
+  {
+   "id": "f2",
+   "statement": "The device can strengthen its electrical response and weaken its response to light at a specific wavelength, allowing it to adjust its behavior over short and long periods.",
+   "subject": "other"
+  },
+  {
+   "id": "f3",
+   "statement": "Microscopy and energy analysis confirmed that the stored charge controls the flow of electricity through the device.",
+   "subject": "other"
+  },
+  {
+   "id": "f4",
+   "statement": "The device's ability to strengthen and weaken signals was used to build a computer vision system that highlights important image details while ignoring background noise.",
+   "subject": "computational"
+  },
+  {
+   "id": "f5",
+   "statement": "The system performed better than a similar computer model that did not have the feature to focus on specific details, under all tested conditions.",
+   "subject": "computational"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote"
+ ]
+}

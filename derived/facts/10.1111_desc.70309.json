@@ -1,0 +1,37 @@
+{
+ "study_id": "10.1111/desc.70309",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "83e02de0cfa8d9d0",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-11-29T16:00:10+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study measured brain activity in 145 typically developing children aged 3 to 5 years while they looked at pictures of emotional faces.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Researchers used statistical models to link the children's brain signals to their scores on two different tests of understanding others' mental states.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Higher brain activity related to attention when viewing negative or subtle negative faces was linked to better performance on the mental state reasoning test.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "No connection was found between the measured brain activity and the children's scores on the mental state decoding test.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The results suggest that how a child's brain reacts to emotional faces may play a role in the development of theory of mind during preschool.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

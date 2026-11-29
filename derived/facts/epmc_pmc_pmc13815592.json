@@ -1,0 +1,54 @@
+{
+ "study_id": "epmc:PMC:PMC13815592",
+ "status": "ok",
+ "abstract_from": "europepmc",
+ "abstract_hash": "1f27ea9451aa4a1c",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-11-29T16:07:37+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study was a cross-sectional observational study that included 90 consecutive patients of any age who had been clinically diagnosed with a seizure disorder and referred for a brain MRI.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Brain scans were taken on a 1.5-Tesla machine using a specific epilepsy protocol that included standard views, high-resolution images of the hippocampus, and contrast dye when needed.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Two neuroradiologists reviewed the scan images independently of each other.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "MRI scans showed some kind of structural or signal abnormality in 64 of the 90 patients, and findings that were likely related to the cause of the seizures were present in 56 of the 90 patients.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The most common specific findings on the scans were mesial temporal sclerosis, tumours, and changes related to the seizure itself, with eight patients having each of these, followed by vascular and congenital lesions in seven patients each.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "Mesial temporal sclerosis was only found in patients who had focal seizures that then spread to the whole body, occurring in 8 of the 11 patients with that seizure type.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "The parietal lobe of the brain was the most common location where abnormalities were found, appearing in 22 of the 64 patients who had any abnormality.",
+   "subject": "humans"
+  },
+  {
+   "id": "f8",
+   "statement": "The MRI results led to a change in the overall management plan for 48 of the 90 patients, including starting specific medication for 37 patients and recommending surgery for 5 patients.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote"
+ ]
+}

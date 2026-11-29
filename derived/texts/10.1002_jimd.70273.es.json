@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1002/jimd.70273",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "f8461ecc79e31ba2",
+ "generated_at": "2026-11-29T16:08:40+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "En un estudio con gatos, la inyección de un compuesto específico en el líquido que rodea la médula espinal cada dos semanas mejoró el equilibrio, redujo el daño cerebral y prolongó la vida de los animales hasta superar los tres años.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Aunque añadir inyecciones subcutáneas a este tratamiento espinal ayudó con los problemas de deglución y hepáticos, no corrigió las dificultades en los movimientos oculares ni redujo aún más el daño cerebral.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Por el contrario, administrar el fármaco por vía intravenosa cada semana no mejoró el equilibrio ni la salud cerebral de los gatos.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "La falta de éxito con las inyecciones intravenosas sugiere que el fármaco abandona el torrente sanguíneo demasiado rápido para resultar eficaz en los gatos.",
+   "fact_ids": [
+    "f4"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-11-29T16:28:10+00:00"
+ }
+}

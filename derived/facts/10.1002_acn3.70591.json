@@ -1,0 +1,37 @@
+{
+ "study_id": "10.1002/acn3.70591",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "cee9f630bf49511d",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-11-29T16:08:40+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study analyzed 183 people with MOGAD, of whom 86 experienced a second attack within a median follow-up period of 2.6 years.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "For patients whose first attack affected the optic nerve, 89% had optic nerve involvement again at their second attack, compared to 54% of those whose first attack did not involve the optic nerve.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Brain involvement at the second attack occurred in 57% of patients who had brain involvement at their first attack, but only in 3% of those who did not.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The median time between the first and second attack was 199 days, though the interval was much longer for some, with 10 patients waiting more than 5 years.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The authors suggest that MOGAD relapses often return to the same body location and that the long wait between attacks means the condition might be mistaken for a one-time event in studies with short follow-up periods.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

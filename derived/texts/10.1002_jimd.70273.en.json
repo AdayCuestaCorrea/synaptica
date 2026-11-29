@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1002/jimd.70273",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "f8461ecc79e31ba2",
+ "generated_at": "2026-11-29T16:08:40+00:00",
+ "word_count": 99,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "In a study of cats, injecting a specific compound into the fluid around the spine every two weeks improved balance, reduced brain damage, and extended the animals' lives to more than three years.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "While adding under-the-skin injections to this spinal treatment helped with swallowing and liver issues, it did not fix eye movement problems or further reduce brain damage.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Conversely, administering the drug through a vein every week did not improve the cats' balance or brain health.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "The lack of success with the vein injections suggests that the drug leaves the bloodstream too quickly to be effective in cats.",
+   "fact_ids": [
+    "f4"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-11-29T16:28:10+00:00"
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "study_id": "10.1080/19490976.2026.2770281",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "1cb2531e614ca3ae",
+ "generated_at": "2026-11-29T16:16:51+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "En un modelo de ratón, los investigadores administraron un probiótico específico que contiene la bacteria productora de acetato Bifidobacterium animalis subsp. lactis ATCC 27536 a ratones APOE4 a partir de los tres meses de edad.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "Esta intervención se dirigió a animales que previamente mostraban un menor metabolismo oxidativo en los astrocitos y un uso reducido de acetato en comparación con los ratones APOE3, una diferencia que fue estadísticamente significativa en las hembras.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "El tratamiento aumentó la abundancia de B. animalis y otras bacterias que descomponen los carbohidratos, al tiempo que alteraba los niveles de sustancias químicas cerebrales implicadas en el uso de energía, cambios que fueron más notables en las ratonas hembra.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "Además, el probiótico redujo la actividad de la microglía, las células inmunitarias del cerebro, y se asoció con cambios en la actividad génica tanto en neuronas excitadoras como inhibitorias dentro del hipocampo y la corteza prefrontal.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "Los autores concluyen que los problemas metabólicos tempranos de los astrocitos son una característica clave del gen APOE4 y que los probióticos dirigidos pueden alterar el metabolismo y el equilibrio inmunitario, lo que sugiere que este enfoque debería estudiarse más a fondo en personas.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-11-29T16:29:11+00:00"
+ }
+}

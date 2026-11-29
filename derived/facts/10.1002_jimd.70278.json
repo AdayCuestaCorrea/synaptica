@@ -1,0 +1,37 @@
+{
+ "study_id": "10.1002/jimd.70278",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "7a7094889ceb693f",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-11-29T15:54:53+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The ABCD1 protein is a transporter that moves specific fatty acids into peroxisomes for breakdown, and a lack of this protein leads to a condition called X-linked adrenoleukodystrophy.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "The study used a gene-editing tool to remove the ABCD1 gene from a specific line of human cancer cells to study how this loss affects lipid storage.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "Cells without the ABCD1 protein showed higher levels of cholesteryl esters and more lipid droplets compared to normal cells.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "The modified cells also had problems with their internal recycling system and lysosomes, along with a slight rise in the process that turns cholesterol into storage form.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "The results suggest that a failure in the cell's ability to break down lipid droplets helps explain the buildup of cholesteryl esters seen in this disease.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": []
+}

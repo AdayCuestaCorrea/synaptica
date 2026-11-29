@@ -1,0 +1,55 @@
+{
+ "study_id": "10.1111/desc.70309",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "f43ef3621ca4d26d",
+ "generated_at": "2026-11-29T16:23:01+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores midieron la actividad cerebral de 145 niños con desarrollo típico, de entre 3 y 5 años, mientras observaban imágenes de rostros con expresiones emocionales.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Se emplearon modelos estadísticos para vincular estas señales neuronales con las puntuaciones de los niños en dos pruebas distintas de comprensión de los estados mentales ajenos.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Una mayor actividad cerebral asociada a la atención durante la visualización de rostros negativos o sutilmente negativos se vinculó con un mejor rendimiento en la prueba de razonamiento sobre estados mentales.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "En cambio, no se encontró ninguna conexión entre la actividad cerebral medida y las puntuaciones de los niños en la prueba de decodificación de estados mentales.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "Los autores sugieren que la forma en que el cerebro de un niño reacciona a los rostros emocionales podría desempeñar un papel en el desarrollo de la teoría de la mente durante la etapa preescolar.",
+   "fact_ids": [
+    "f5"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-11-29T16:29:12+00:00"
+ }
+}

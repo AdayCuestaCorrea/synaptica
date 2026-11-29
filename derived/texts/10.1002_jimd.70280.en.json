@@ -1,0 +1,56 @@
+{
+ "study_id": "10.1002/jimd.70280",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "83852b997310fcee",
+ "generated_at": "2026-11-29T16:12:46+00:00",
+ "word_count": 133,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "This exploratory study analyzed blood samples from 23 patients with infantile- or late-onset Pompe disease to identify protein levels associated with muscle health and movement ability.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Researchers found that lower levels of a specific energy balance marker and higher levels of inflammation markers were linked to poorer physical and motor performance.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "A statistical model indicated that high levels of NAD+/NADH, IL33, and NTF3, along with low levels of TLR1, IL6, and TNFSF10, were associated with better upper-body muscle integrity.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "A second model for hand dexterity performance had moderate accuracy and identified similar metabolic and nerve-support factors as those found in the muscle integrity analysis.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "The preliminary findings suggest that energy imbalance, immune activation, and low nerve-support factors may contribute to the physical decline seen in Pompe disease.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-11-29T16:28:11+00:00"
+ }
+}

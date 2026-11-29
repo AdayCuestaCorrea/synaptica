@@ -1,0 +1,56 @@
+{
+ "study_id": "10.1111/cts.70790",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "49d12fd291bfa02f",
+ "generated_at": "2026-11-29T16:19:56+00:00",
+ "word_count": 136,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "In a test-retest study involving 30 healthy people, researchers compared nerve excitability measurements between those who underwent a standardized warming procedure and those who did not.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "By measuring the variability of nerve excitability markers within and between participants, the team estimated the sample sizes required for future clinical trials.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "The warming procedure reduced variability in markers such as refractoriness and superexcitability, while increasing it for minimal I/V slope and rheobase, though it did not significantly alter between-participant differences for most metrics except the relative refractory period.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Consequently, using this procedure could reduce the number of participants needed for trials by a median of 344 for relative refractory period and 118 for superexcitability.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "The authors conclude that smaller trial groups are possible when using the warming procedure, particularly for markers sensitive to fast nerve membrane changes.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-11-29T16:29:12+00:00"
+ }
+}

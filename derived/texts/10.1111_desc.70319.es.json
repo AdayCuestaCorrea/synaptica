@@ -1,0 +1,46 @@
+{
+ "study_id": "10.1111/desc.70319",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "96b18dfc1af6da46",
+ "generated_at": "2026-11-29T16:25:04+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores analizaron diez puntos de datos que incluían precisión conductual, tiempos de reacción y actividad cerebral de tres regiones para predecir el logro y la fluidez matemática, teniendo en cuenta la capacidad visuoespacial, el razonamiento, la memoria de trabajo y la lectura.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Aunque la actividad cerebral por sí sola no mejoró las predicciones respecto a las medidas conductuales, la combinación de ambos tipos de datos arrojó pronósticos significativamente mejores de la fluidez matemática que los datos neuronales por sí solos.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "El estudio encontró que, cuando los datos conductuales coincidían estrechamente con el resultado matemático, los modelos de aprendizaje automático no superaban a la regresión lineal estándar, lo que sugiere que los modelos simples son eficaces con entradas conductuales sólidas y grupos de participantes pequeños.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-11-29T16:29:13+00:00"
+ }
+}

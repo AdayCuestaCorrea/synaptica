@@ -1,0 +1,56 @@
+{
+ "study_id": "10.1080/19490976.2026.2770281",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "1cb2531e614ca3ae",
+ "generated_at": "2026-11-29T16:16:51+00:00",
+ "word_count": 157,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "In a mouse model, researchers administered a specific probiotic containing the acetate-producing bacterium Bifidobacterium animalis subsp. lactis ATCC 27536 to APOE4 mice starting at three months of age.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "This intervention targeted animals that previously showed lower oxidative metabolism in astrocytes and reduced acetate usage compared to APOE3 mice, a difference that was statistically significant in females.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "The treatment increased the abundance of B. animalis and other carbohydrate-breaking bacteria, while altering levels of brain chemicals involved in energy use, with these changes being most noticeable in female mice.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "Additionally, the probiotic lowered the activity of microglia, the brain's immune cells, and was linked to changes in gene activity in both excitatory and inhibitory neurons within the hippocampus and prefrontal cortex.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "The authors conclude that early astrocyte metabolic issues are a key feature of the APOE4 gene and that targeted probiotics can alter metabolism and immune balance, suggesting this approach should be studied further in people.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-11-29T16:29:11+00:00"
+ }
+}

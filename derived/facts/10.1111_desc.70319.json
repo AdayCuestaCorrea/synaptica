@@ -1,0 +1,44 @@
+{
+ "study_id": "10.1111/desc.70319",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "fde824a48b5fcc3b",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-11-29T16:01:14+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Researchers measured behavioral accuracy and reaction times, along with brain activity in three specific regions, to create a set of ten data points for analysis.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The goal was to predict math achievement and fluency, while accounting for other skills like visual-spatial ability, reasoning, working memory, and reading.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Using only brain activity measures did not result in better predictions of math skills compared to using only behavioral measures.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Combining behavioral and neural data led to significantly better predictions of math fluency than using neural data by itself.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "When the behavioral data was very similar to the math outcome being predicted, machine learning models did not perform better than standard linear regression.",
+   "subject": "computational"
+  },
+  {
+   "id": "f6",
+   "statement": "The results suggest that simple linear models work just as well as complex machine learning methods when strong behavioral data is available, especially with small groups of participants.",
+   "subject": "computational"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote"
+ ]
+}

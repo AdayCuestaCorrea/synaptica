@@ -1,0 +1,54 @@
+{
+ "study_id": "10.7150/thno.139734",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "9316d35d0e51eed9",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-11-29T16:06:31+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study was a multicenter diagnostic trial that prospectively enrolled 174 patients with suspected primary central nervous system lymphoma at two Chinese hospitals.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Researchers sequenced tumor tissue, cerebrospinal fluid, and plasma samples from the participants.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The study used publicly available sequencing data from 29 patients with lymphoma and 28 with grade 4 gliomas from a US center to validate the results.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "A machine-learning framework was used to develop molecular panels based on tumor tissue data.",
+   "subject": "computational"
+  },
+  {
+   "id": "f5",
+   "statement": "Analysis of mutation matches between tissue and fluid samples showed that cerebrospinal fluid was the most reliable source for molecular diagnosis.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "An eight-gene panel allowed for the diagnosis of lymphoma using circulating tumor DNA in cerebrospinal fluid with a sensitivity of at least 79% and 100% specificity.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "The diagnostic performance of the panel was limited when tested on the US validation set.",
+   "subject": "humans"
+  },
+  {
+   "id": "f8",
+   "statement": "Combining the eight-gene panel with a test for interleukin-10 in cerebrospinal fluid increased sensitivity to 86%-93% while keeping specificity at 100%.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "statement copies the source wording"
+ ]
+}

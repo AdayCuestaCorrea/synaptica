@@ -1,0 +1,34 @@
+{
+ "study_id": "10.1002/jimd.70273",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "e6c09a819a55f644",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-11-29T15:53:50+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Injecting a specific compound into the fluid around the spine every two weeks improved balance, reduced brain damage, and extended the cats' lives to more than three years.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Adding under-the-skin injections to the spinal treatment helped with swallowing and liver issues, but did not fix eye movement problems or further reduce brain damage.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Giving the drug through a vein every week did not improve the cats' balance or brain health.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "The lack of success with the vein injections suggests that the drug leaves the bloodstream too quickly to be effective in cats.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote"
+ ]
+}

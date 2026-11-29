@@ -1,0 +1,46 @@
+{
+ "study_id": "10.1111/desc.70319",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "96b18dfc1af6da46",
+ "generated_at": "2026-11-29T16:25:04+00:00",
+ "word_count": 93,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers analyzed ten data points comprising behavioral accuracy, reaction times, and brain activity from three regions to predict math achievement and fluency while accounting for visual-spatial ability, reasoning, working memory, and reading.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Although brain activity alone did not improve predictions over behavioral measures, combining both data types yielded significantly better forecasts of math fluency than neural data by itself.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "The study found that when behavioral data closely matched the math outcome, machine learning models did not outperform standard linear regression, suggesting simple models are effective with strong behavioral inputs and small participant groups.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-11-29T16:29:13+00:00"
+ }
+}

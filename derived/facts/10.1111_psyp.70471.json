@@ -1,0 +1,39 @@
+{
+ "study_id": "10.1111/psyp.70471",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "ad41049a2015e436",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-11-29T16:02:16+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "In the experiment, the social group of the person in pain was indicated only by words, not by visual features like appearance.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Researchers measured the participants' reaction times, accuracy, and brain activity using electroencephalography, focusing on specific electrical signals called N2 and P3.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The brain's response to the pain of outgroup members differed from the response to ingroup members at a later stage of processing, specifically in the P3 signal.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Preliminary analysis suggested that the difference in brain response between groups was smaller for people who naturally feel high levels of concern for others.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The results suggest that knowing someone's social group can influence how the brain reacts to their pain, even when visual cues are absent, and that this effect happens later in the neural process.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote"
+ ]
+}

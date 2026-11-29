@@ -1,0 +1,56 @@
+{
+ "study_id": "10.1002/jimd.70280",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "83852b997310fcee",
+ "generated_at": "2026-11-29T16:12:46+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Este estudio exploratorio analizó muestras de sangre de 23 pacientes con enfermedad de Pompe de inicio infantil o tardío para identificar los niveles de proteínas asociados con la salud muscular y la capacidad de movimiento.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Los investigadores observaron que niveles más bajos de un marcador específico del equilibrio energético y niveles más altos de marcadores de inflamación se vinculaban con un peor rendimiento físico y motor.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Un modelo estadístico indicó que niveles elevados de NAD+/NADH, IL33 y NTF3, junto con niveles bajos de TLR1, IL6 y TNFSF10, se asociaban con una mejor integridad muscular del tren superior.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "Un segundo modelo para el rendimiento de la destreza manual mostró una precisión moderada e identificó factores metabólicos y de soporte nervioso similares a los hallados en el análisis de integridad muscular.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "Los resultados preliminares sugieren que el desequilibrio energético, la activación inmunitaria y los bajos niveles de factores de soporte nervioso podrían contribuir al deterioro físico observado en la enfermedad de Pompe.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-11-29T16:28:11+00:00"
+ }
+}
