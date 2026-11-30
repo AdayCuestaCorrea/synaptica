@@ -25,7 +25,7 @@ Lo que pesa en la decisión:
 | Lo que se pierde | 36 de los 56 ensayos del REec no tienen número UE en CT.gov (8 de 9 en párkinson) | Dispositivos, cirugía, ejercicio, observacionales de CT.gov | Nada de lo medido |
 | Idioma | El título en español habría que generarlo (`syn titles`, con LLM) | Original de la AEMPS | Los de CT.gov, como en A |
 | Coste | 1 fuente, 1 consulta por enfermedad | 1 fuente, más la tabla de términos | 2 fuentes y la unión; más tests |
-| Condiciones | Citar la fuente y la fecha de proceso, con los datos al día. **Leerlas en el navegador antes de implementar** | Citar el origen y la fecha de la última actualización | Las dos |
+| Condiciones | Citar la fuente, mostrar la fecha de proceso, tener los datos al día y **declarar cada modificación** (un título traducido lo es) | Citar el origen y la fecha de la última actualización | Las dos |
 
 **Recomendación: C.** Es la única que no pierde un tercio de los ensayos con medicamentos en España (B) ni todos los que no son de medicamentos (A), y la que pone en español lo que la AEMPS ya tiene traducido. La unión por número UE es determinista y se prueba con fixtures. Si al principio pesa demasiado, se puede empezar por la mitad de C que sea más barata, CT.gov con el filtro estricto, y añadir el REec después.
 
@@ -51,7 +51,8 @@ No hace falta decidir nada ahora. Hay una semilla abierta: Wikipedia ES «Neurom
 - Nueva tabla por enfermedad (MeSH de CT.gov y términos de indicación del REec), **revisada por Sofía en su cola**. Es trabajo para ella; no entra en la cola hasta que se ponga al día (ver la decisión pendiente sobre su cola).
 - Ningún dato personal: del REec nunca se guardan el contacto del promotor ni el investigador de cada centro. Se muestran el hospital y la ciudad.
 - Cada lista de ensayos lleva un aviso: es informativa, no una recomendación, y la decisión de participar se habla con el médico. Los ensayos solo se muestran en fichas que Sofía haya aprobado.
-- Abierto: el enlace público a una ficha del REec (la ruta probada lleva a una página JS genérica) y las condiciones de CT.gov leídas en su página.
+- Las condiciones de CT.gov obligan a declarar las modificaciones. Si su título se muestra traducido (con `syn titles`), la ficha tiene que decir que es una traducción propia y enlazar al original.
+- El REec no tiene enlace directo a cada ficha (se abre con JavaScript). Cada ensayo del REec enlaza a CT.gov si está allí con su número UE. Si no, enlaza al buscador del REec y muestra el número UE para buscarlo. Es peor para el lector y es otro motivo para preferir C a B.
 
 ## Pruebas
 
