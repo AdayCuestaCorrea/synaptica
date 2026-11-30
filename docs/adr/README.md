@@ -20,7 +20,7 @@ Nombre de archivo: `000N-titulo-corto.md`, donde N es el número de la decisión
 | [D4](0004-llm.md) | LLM: carga inicial en local; después, Groq gratis con redactor y juez de familias distintas | Aceptada |
 | [D5](0005-revision.md) | Revisión de Sofía: página generada y envío como Issue de GitHub | Aceptada |
 | [D10](0010-pipeline-diario.md) | Pipeline diario: caché privada en Actions, parada con el 429 de cupo diario, clave de Groq comprobada antes y espejo de BigQuery | Aceptada |
-| [D11](0011-fuentes-fase-3.md) | Fuentes de la Fase 3: ensayos en España (REec + ClinicalTrials.gov), línea del tiempo de estudios y neuromitos | Propuesta |
+| [D11](0011-fuentes-fase-3.md) | Fuentes de la Fase 3: ensayos en España (REec + ClinicalTrials.gov), línea del tiempo de estudios y neuromitos | Aceptada |
 
 Restricciones comunes a todas:
 - **0 €** al mes;

@@ -1,6 +1,6 @@
 # D11 — Fuentes de la Fase 3: ensayos en España, línea del tiempo y neuromitos
 
-- **Estado:** propuesta (2026-11-30, spike S6). **Sin decidir:** la decide Aday.
+- **Estado:** aceptada (2026-11-30, para la Fase 3; spike S6). Aday eligió las opciones recomendadas: **C** para los ensayos y **B** para la línea del tiempo (SCOPE v259).
 - **Relacionadas:** [D1](0001-almacen.md) (almacén reconstruido cada día) · [D5](0005-revision.md) (cola de Sofía) · [SCOPE §4, §5 y §7](../../SCOPE.md#7-fases-y-entregables) · [S6](../../spikes/s6/README.md)
 
 ## Contexto
@@ -45,7 +45,7 @@ Lo que pesa en la decisión:
 
 No hace falta decidir nada ahora. Hay una semilla abierta: Wikipedia ES «Neuromito» (CC BY-SA 4.0, una sección por mito) y su equivalente en inglés, más tres artículos CC BY (Dekker 2012, Macdonald 2017, Torrijos-Muelas 2021) para contrastar. Encaja con la regla de los textos fijos (borrador desde Wikipedia que Sofía corrige). El artículo de IBRO de 2023 es CC BY-NC-ND y solo se puede citar.
 
-## Consecuencias si se acepta C + B
+## Consecuencias
 
 - Nuevas fuentes en §5 y en `docs/fuentes.md`: REec y PubMed `esearch` por año. Cada una con su cita y su fecha en la web.
 - Nueva tabla por enfermedad (MeSH de CT.gov y términos de indicación del REec), **revisada por Sofía en su cola**. Es trabajo para ella; no entra en la cola hasta que se ponga al día (ver la decisión pendiente sobre su cola).

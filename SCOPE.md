@@ -2,7 +2,7 @@
 
 > **Fuente de verdad** de qué se hace, en qué orden y por qué. Si otro documento lo contradice, manda este. Los cambios se registran en §11.
 >
-> **Versión 258** · 2026-11-30 · creada a partir de la propuesta aprobada por Sofía (`docs/propuesta.md`).
+> **Versión 259** · 2026-11-30 · creada a partir de la propuesta aprobada por Sofía (`docs/propuesta.md`).
 
 ## Índice
 
@@ -80,7 +80,7 @@ En la Fase 0 se verifica el acceso, los límites, si hace falta clave y la licen
 
 | Fuente | Para qué | Fase |
 |---|---|---|
-| PubMed (E-utilities) | Estudios nuevos de neuro; estudios por región, técnica y enfermedad | 1 |
+| PubMed (E-utilities) | Estudios nuevos de neuro; estudios por región, técnica y enfermedad; recuentos por año y enfermedad para la línea del tiempo de Neuro Diseases (D11, Fase 3) | 1 |
 | Europe PMC | Texto completo en acceso abierto, para resúmenes más ricos | 1 |
 | bioRxiv / medRxiv | Preprints, marcados como «sin revisar» | 1 |
 | Nature, Science, Cell y revistas hermanas (Nature Neuroscience, Neuron…) | Bloque propio en Neuro News; solo metadatos y enlaces | 1 |
@@ -91,7 +91,8 @@ En la Fase 0 se verifica el acceso, los límites, si hace falta clave y la licen
 | Julich-Brain · siibra-explorer (EBRAINS) | Atlas humano (CC BY-NC-SA 4.0) y visor (Apache-2.0) | 2 |
 | Waxholm Space, rata v4.01 | Atlas de rata (delineaciones CC BY 4.0; la RM de plantilla, CC BY-SA 4.0) | 2 |
 | Allen Institute · BrainGlobe Atlas API | Alternativas y mallas 3D (licencias por confirmar) | 2 |
-| ClinicalTrials.gov | Ensayos abiertos en España | 3 |
+| ClinicalTrials.gov | Ensayos abiertos en España: todos los tipos, filtrados por MeSH, estado global y centro español que recluta (D11) | 3 |
+| REec (AEMPS) | Ensayos con medicamentos abiertos en España, con título e indicación en español; unidos a ClinicalTrials.gov por número UE (D11) | 3 |
 | nobelprize.org | Verificación de los Nobel y altas nuevas (ver si tiene API o se usa Wikidata) | 4 |
 | Wikimedia Commons | Imágenes con licencia y autor | 1–4 |
 
@@ -228,6 +229,7 @@ Cada fase se cierra con el **visto bueno de Sofía** y con `docs/fases/fase-N.md
 | La Fase 2 empieza en paralelo a la Fase 1, en la rama `fase-2` (desde `main`), y se fusiona en `main` cuando esté lista, sin esperar al cierre de la Fase 1 | Decisión de Aday (v154, cambiada en la v159): esperar a los 14 días de autonomía de la Fase 1 retrasaba demasiado la web. El reloj solo se reinicia con una ejecución programada en rojo en GitHub o con el arreglo de un pipeline que estaba en rojo (precisado en la v187: no lo reinician un `failed` del informe por un paso tolerado ni el arreglo de un paso tolerado), así que cada fusión pasa antes `syn site --check` y la CI |
 | Siguiente trabajo de la Fase 2 tras Neuro Atlas: Neuro Glossary | Decisión de Aday (v177, opción A), frente al esqueleto de Neuro Lab o a llevar a la cola de Sofía los datos de las regiones: ya hay maqueta (v80), 17 términos de ejemplo y 7 propuestos por Sofía, y cierra la petición P6 de S3 en el visor. Ninguna definición se publica sin su aprobación registrada en `review/decisions.jsonl` ni sin su versión en inglés |
 | Siguiente trabajo de la Fase 2 tras el glosario: los estudios de cada pareja de Neuro Atlas | Decisión de Aday (v187–v190, opción A), frente al esqueleto de Neuro Lab o a la segunda vuelta del glosario: datos reales que ya están en el almacén y sin LLM. Por pareja, no por ficha; todos los estudios de neuro, hasta 10 por grupo de especie; la tabla pareja → MeSH no se publica y Sofía la revisa en su cola desde el 2026-11-18 (opción 1: sus correcciones las pasa Aday a la tabla) |
+| D11 · Fuentes de la Fase 3: ensayos abiertos en España del REec (AEMPS) y de ClinicalTrials.gov, unidos por número UE; línea del tiempo de estudios con el almacén, recuentos de PubMed por año (`esearch`) e hitos elegidos por Sofía ([ADR](docs/adr/0011-fuentes-fase-3.md)) | S6 (2026-11-30): solo 20 de los 56 ensayos del REec están en ClinicalTrials.gov con su número UE, y ClinicalTrials.gov tiene los que no son de medicamentos; el REec trae el texto en español. El almacén empieza el 2026-11-13, y la historia sale de `esearch` con 37 peticiones por enfermedad. CTIS queda fuera (sin API pública). Decisión de Aday (v259): las opciones recomendadas |
 
 ### Abiertas
 
@@ -235,7 +237,6 @@ Cada fase se cierra con el **visto bueno de Sofía** y con `docs/fases/fase-N.md
 |---|---|---|---|
 | D6 | Procesamiento a escala | Databricks Free Edition para una carga histórica de PubMed · solo APIs | Solo si el volumen lo justifica y se mide, como en el ADR D5 de Paleo. Si no, basta OpenAlex |
 | D7 | Dominio | Dominio propio · `adaycuestacorrea.github.io/synaptica` | Empezar en GitHub Pages y comprobar el nombre antes de registrar nada (ya existe Synaptica B.V., una empresa neerlandesa de neurociencia computacional) |
-| D11 | Fuentes de la Fase 3: ensayos en España y línea del tiempo de estudios | Ensayos: A solo ClinicalTrials.gov · B solo REec (AEMPS) · C REec + ClinicalTrials.gov unidos por número UE. Línea del tiempo: A solo el almacén · B almacén + recuentos de PubMed por año + hitos de Sofía · C carga histórica (D6) | C + B, según S6 ([ADR en propuesta](docs/adr/0011-fuentes-fase-3.md)). CTIS queda fuera: no tiene API pública |
 
 ## 9. Riesgos y mitigaciones
 
@@ -534,3 +535,4 @@ Ideas sin aprobar; entran en una fase solo con una línea en §11.
 | 256 | 2026-11-30 | **Spike S6, fuentes de la Fase 3** (lo pidió Aday adelantando la fase: solo investigación, sin `src/` ni LLM, con 57 peticiones reales cacheadas; [README](spikes/s6/README.md)). (1) **Ensayos en España:** ClinicalTrials.gov API v2 y el REec de la AEMPS tienen API sin clave. CTIS no tiene API documentada y para España repite al REec en inglés y sin centros. Con el filtro estricto de CT.gov (MeSH exacto, estado global y centro español reclutando) salen 27, 29, 15 y 6 ensayos de alzhéimer, párkinson, EM y epilepsia. Sin él aparecen cáncer de pulmón en «Parkinson» y 12 registros abandonados (`UNKNOWN`) en alzhéimer. El REec tiene título e indicación en español y en inglés, pero solo medicamentos y sin MeSH, y su búsqueda libre mete ruido (3 de 10 en EM). **Solo 20 de sus 56 ensayos están en CT.gov con su número UE.** Fixtures sin datos personales en `spikes/s6/fixtures/`. (2) **Línea del tiempo:** el almacén solo tiene estudios desde el 2026-11-13 y al 46 % le falta todavía el MeSH. La historia sale de `esearch` (solo recuento), con 37 peticiones por enfermedad. (3) **Neuromitos:** Wikipedia ES «Neuromito» (CC BY-SA, una sección por mito), su equivalente en inglés y tres artículos CC BY; el de IBRO de 2023 es ND. **Nueva decisión abierta D11** ([ADR en propuesta](docs/adr/0011-fuentes-fase-3.md); recomendación: REec + CT.gov y recuentos de PubMed + hitos de Sofía). **Por revisar:** §5 solo nombra ClinicalTrials.gov para los ensayos; no se cambia hasta que Aday decida D11. Pendientes: leer en el navegador las condiciones de CT.gov y confirmar el enlace público a una ficha del REec |
 | 257 | 2026-11-30 | S6, los dos pendientes de la v256, comprobados en el navegador. (1) **Condiciones de ClinicalTrials.gov** (2023-01-31): sin restricción comercial; al publicar hay que citar la fuente, tener los datos al día, mostrar la fecha de proceso y **declarar cada modificación**, de modo que un título traducido tiene que decir que es traducción propia. La documentación de la API no publica ningún límite de peticiones (el «50 por minuto» de terceros no tiene fuente oficial). (2) **El REec no tiene enlace directo a cada ficha**: su web la abre con JavaScript y un id interno, y `detail.html?id=` da 404. Tampoco se confirmó un enlace del CTIS por número UE. Se enlaza a CT.gov cuando el ensayo está allí; si no, al buscador del REec con el número UE a la vista. README de S6 y [ADR D11](docs/adr/0011-fuentes-fase-3.md) al día; D11 sigue abierta |
 | 258 | 2026-11-30 | CI, **la semilla de `ci_local` y de la CI ejercita la regla de OpenAlex del filtro de neurociencia** (Aday: opción A). Antes daba `OpenAlex: 226 asked, 0 found` porque el OpenAlex falso solo tenía los Clásicos de 2016, que nunca coinciden con los DOI de 2026 de la fixture de RSS, y las 238 piezas quedaban sin decidir. Nueva fixture `tests/fixtures/openalex/works_by_doi_general.json` con los registros **reales** de 3 DOI de esa fixture (una petición a OpenAlex con el User-Agent genérico de S1 y los mismos campos de `SELECT`; sin abstracts): Nature y Science Advances salen de Neurociencia y Cell de Biología Molecular. Ahora da `found=3` y `openalex:neuro 2, openalex:not 1`. Revisado de paso: en producción, los 0 encontrados del 29-11 y el 30-11 son el retraso de OpenAlex con DOI recién publicados (días con pocos DOI), y se recuperan solos porque cada día se vuelven a pedir los que faltan (p. ej. el 22-11 dio 0 de 4 y el 26-11, 98 de 104). No es un fallo |
+| 259 | 2026-11-30 | **D11 cerrada** (Aday: las opciones recomendadas). Ensayos: **C**, REec + ClinicalTrials.gov unidos por número UE. Línea del tiempo: **B**, almacén + recuentos de PubMed por año + hitos de Sofía. §5 suma el REec y el uso de `esearch`; el [ADR](docs/adr/0011-fuentes-fase-3.md) queda aceptado. Sin código hasta la Fase 3. La tabla de términos por enfermedad para el REec y los hitos son trabajo de Sofía, y no entran en su cola mientras siga pendiente la decisión sobre su carga |
