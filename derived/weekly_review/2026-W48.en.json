@@ -1,0 +1,110 @@
+{
+ "week": "2026-W48",
+ "studies": [
+  "10.1111/desc.70309",
+  "10.1002/jimd.70273",
+  "10.1007/s00520-026-11166-z",
+  "10.1021/acsami.6c21258",
+  "10.1111/desc.70319",
+  "10.1002/jimd.70278",
+  "10.1111/cts.70790",
+  "10.1126/sciadv.aeg4662"
+ ],
+ "input_hash": "96ca4d3cc6bfd70f",
+ "prompt_version": "weekly-en-v1 (from s5-write-en-v2, for the weekly summary of plan step 25)+s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)+s5-judge-v2 (v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-11-30T20:13:08+00:00",
+ "lang": "en",
+ "status": "failed",
+ "problems": [
+  "too long: 294 words (max 250)"
+ ],
+ "sentences": [
+  {
+   "text": "In a peer-reviewed study, researchers measured brain activity in 145 children aged 3 to 5 years while they viewed emotional faces.",
+   "fact_ids": [
+    "s1-f1",
+    "s1-f3",
+    "s1-f5"
+   ]
+  },
+  {
+   "text": "Higher activity linked to attention on negative faces was associated with better mental state reasoning, though no such link appeared for decoding scores.",
+   "fact_ids": [
+    "s1-f3",
+    "s1-f4"
+   ]
+  },
+  {
+   "text": "Separately, injecting a compound into the fluid around the spine every two weeks improved balance and extended the lives of cats to more than three years.",
+   "fact_ids": [
+    "s2-f1",
+    "s2-f3"
+   ]
+  },
+  {
+   "text": "However, giving the drug through a vein every week did not improve balance or brain health, suggesting it leaves the bloodstream too quickly.",
+   "fact_ids": [
+    "s2-f3",
+    "s2-f4"
+   ]
+  },
+  {
+   "text": "A feasibility trial in a French clinic offered 217 virtual reality sessions to 60 women with breast cancer, with about 63% using the headset for at least three visits.",
+   "fact_ids": [
+    "s3-f1",
+    "s3-f4",
+    "s3-f5"
+   ]
+  },
+  {
+   "text": "While women reported high satisfaction and low simulator sickness, nurses expressed less desire to use the technology regularly due to increased workload.",
+   "fact_ids": [
+    "s3-f6",
+    "s3-f7"
+   ]
+  },
+  {
+   "text": "In materials science, a new electronic device using perovskite quantum dots to store charge was built to highlight important image details while ignoring background noise.",
+   "fact_ids": [
+    "s4-f1",
+    "s4-f4"
+   ]
+  },
+  {
+   "text": "This system performed better than a similar model without the focusing feature, allowing it to adjust its electrical response over short and long periods.",
+   "fact_ids": [
+    "s4-f5",
+    "s4-f2"
+   ]
+  },
+  {
+   "text": "For math prediction, combining behavioral and neural data led to significantly better predictions of fluency than neural data alone, though simple linear models often sufficed.",
+   "fact_ids": [
+    "s5-f4",
+    "s5-f6"
+   ]
+  },
+  {
+   "text": "In cell studies, removing the ABCD1 gene from human cancer cells resulted in higher levels of cholesteryl esters and more lipid droplets compared to normal cells.",
+   "fact_ids": [
+    "s6-f1",
+    "s6-f3"
+   ]
+  },
+  {
+   "text": "A test-retest design with 30 healthy people showed that a standardized warming procedure could reduce the number of participants needed for trials by a median of 344.",
+   "fact_ids": [
+    "s7-f1",
+    "s7-f5"
+   ]
+  },
+  {
+   "text": "Finally, computer simulations of synapsid movement indicate that the need for whole-body coordination forced front and back limbs to change posture simultaneously.",
+   "fact_ids": [
+    "s8-f3",
+    "s8-f5"
+   ]
+  }
+ ]
+}

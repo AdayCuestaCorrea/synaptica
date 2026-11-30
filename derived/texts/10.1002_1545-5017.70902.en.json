@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1002/1545-5017.70902",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "ee9060bb2d8cbed1",
+ "generated_at": "2026-11-30T19:48:33+00:00",
+ "word_count": 133,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "A retrospective case-control study at one medical center analyzed demographic, clinical, and treatment data from 98 children aged 16 or younger who received treatment for primary malignant brain tumors between 2016 and 2021 to identify links with communication disorders.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Outpatient speech pathology services identified communication disorders in 55 of the participants, representing 56 percent of the cohort.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "The presence of a tumor in the posterior fossa, receipt of radiotherapy, and dysphagia, a difficulty swallowing, were all significantly associated with these communication disorders.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "In contrast, the specific tumor type, the presence of metastases, and tumor size were not significantly associated with the development of communication disorders.",
+   "fact_ids": [
+    "f6"
+   ]
+  },
+  {
+   "text": "The authors suggest these findings support early and routine involvement of speech pathologists while noting the need for future prospective studies to examine treatment intensity and long-term outcomes.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-11-30T20:11:06+00:00"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1002/biot.70347",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "2b3710a344e68f35",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-11-30T19:38:05+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The researchers created a full-thickness artificial skin model that includes the main cell types found in each layer of natural skin.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "The new model features a lower layer containing fat cells, blood vessels, nerves, and immune cells situated beneath a silk-collagen gel that forms the upper skin layers.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "The addition of the lower layer influenced the activity of genes involved in nerve function, inflammation, skin growth, and communication between cells.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "The model was able to detect irritating substances by releasing inflammatory proteins, offering more information about irritation effects than simpler skin models.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "Data from gene and protein analysis were used to evaluate how the model works and how it reacts to different treatments.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "The authors state that this model is more biologically accurate and reliable for testing irritation than standard models, with potential uses in research, disease simulation, and drug development.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": []
+}

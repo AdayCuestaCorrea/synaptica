@@ -1,0 +1,51 @@
+{
+ "study_id": "10.1002/adhm.72048",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "80417ec62d16b63b",
+ "generated_at": "2026-11-30T19:51:45+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores emplearon un chip de microfluídica que conecta tejidos de barrera pulmonar, sanguínea y cerebral humana para simular el movimiento de sustancias desde los pulmones hasta el cerebro.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "La exposición de la barrera pulmonar al virus de la influenza A antes de añadir materia particulada fina (PM2.5) debilitó la barrera, lo que resultó en un transporte de partículas significativamente mayor que cuando el virus y las partículas se introdujeron simultáneamente.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "El fluido que atraviesa esta barrera pulmonar expuesta al virus dañó la barrera hematoencefálica, aumentando la entrada de PM2.5 en el lado cerebral, donde aparecieron inflamación y células inmunitarias activadas, aunque la escasa presencia de material genético viral sugiere que el daño se debió a las partículas y a las señales inflamatorias, más que a una infección viral directa.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Los autores concluyen que este sistema basado en células humanas puede modelar los efectos combinados de la infección y la contaminación para ayudar a desarrollar medidas preventivas en poblaciones en riesgo.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-11-30T20:11:07+00:00"
+ }
+}

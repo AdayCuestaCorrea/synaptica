@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1002/adma.75902",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "fe759f1c84d1983a",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-11-30T19:37:02+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study presents a single-chip neuromorphic device that uses electrical signals to set its state and light to read it out.",
+   "subject": "other"
+  },
+  {
+   "id": "f2",
+   "statement": "The device stores information in a ferroelectric layer and reads it using emitted light, which does not disturb the stored data.",
+   "subject": "other"
+  },
+  {
+   "id": "f3",
+   "statement": "Small electrical pulses create temporary changes in the device, while larger or longer pulses create lasting changes, mimicking different types of memory.",
+   "subject": "other"
+  },
+  {
+   "id": "f4",
+   "statement": "The device can be set to 16 different light-emitting levels and can be reprogrammed 104 times before failing.",
+   "subject": "other"
+  },
+  {
+   "id": "f5",
+   "statement": "Swapping the light-emitting material for a different type of quantum dot film kept the device's memory and learning abilities intact.",
+   "subject": "other"
+  },
+  {
+   "id": "f6",
+   "statement": "The researchers used a small 3x3 array to classify motion in eight directions and a larger 256x256 array to predict paths in noisy conditions.",
+   "subject": "other"
+  }
+ ],
+ "rejected": []
+}

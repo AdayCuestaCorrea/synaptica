@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1002/brb3.71961",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "cdb7c8788f104241",
+ "generated_at": "2026-11-30T19:59:50+00:00",
+ "word_count": 144,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers analyzed an online questionnaire completed by 484 individuals to examine how various health factors relate to the severity of functional neurological disorder symptoms in women.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Among the 223 participants with regular periods, symptoms were reported as best during the follicular phase, worsened in the luteal phase, and were worst just before and during menstruation.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Women taking combined oral contraceptives or progesterone-based contraception were more likely to report symptom improvement, with those on combined oral contraceptives experiencing less worsening during the luteal, pre-menstrual, and menstrual phases compared to menstruating participants not on the medication.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "In contrast, 76% of the 99 women who had gone through menopause after developing the disorder said their symptoms got worse after menopause.",
+   "fact_ids": [
+    "f6"
+   ]
+  },
+  {
+   "text": "The authors suggest that this pattern of symptoms changing with hormonal states indicates that estrogen may play a modulating role, a hypothesis that requires more specific research.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-11-30T20:12:07+00:00"
+ }
+}

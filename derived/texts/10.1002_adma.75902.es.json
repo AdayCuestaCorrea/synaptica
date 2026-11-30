@@ -1,0 +1,51 @@
+{
+ "study_id": "10.1002/adma.75902",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "1fd5d8d7d15e2ab9",
+ "generated_at": "2026-11-30T19:53:46+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores desarrollaron un dispositivo neuromórfico de chip único que almacena información en una capa ferroeléctrica, un material que conserva la polarización eléctrica, y la lee mediante la luz emitida sin alterar los datos almacenados.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "El sistema imita distintos tipos de memoria al emplear pulsos eléctricos pequeños para generar cambios temporales y pulsos más grandes o prolongados para establecer modificaciones duraderas.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Con capacidad para 16 niveles distintos de emisión de luz y 104 ciclos de reprogramación, el dispositivo mantuvo sus funciones de memoria y aprendizaje incluso cuando el material emisor se sustituyó por un tipo diferente de película de puntos cuánticos.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "En aplicaciones prácticas, una pequeña matriz de 3x3 clasificó el movimiento en ocho direcciones, mientras que una matriz más grande de 256x256 predijo trayectorias en condiciones ruidosas.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-11-30T20:11:07+00:00"
+ }
+}

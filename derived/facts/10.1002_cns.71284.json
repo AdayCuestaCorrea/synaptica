@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1002/cns.71284",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "b4052ea63a4e6bbf",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-11-30T19:48:32+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study analyzed 36 adults with a specific autoimmune brain disorder who had nerve function tests.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Participants were grouped based on whether they had signs of peripheral nerve involvement.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "About half of the patients had test results showing damage to the motor nerves in their peripheral nervous system.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Having peripheral nerve issues was linked to higher protein in spinal fluid, needing more immune-suppressing treatment, and poorer physical function.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "Antibodies from patients with nerve involvement attached to nerve roots and ganglia in areas where the target protein was not present.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "The target protein was barely found in mouse nerve ganglia but was present in macaque nerve ganglia.",
+   "subject": "animals"
+  },
+  {
+   "id": "f7",
+   "statement": "Injecting patient antibodies into rodents caused lasting sensitivity to touch and reduced a nerve marker in mouse ganglia after 21 days.",
+   "subject": "animals"
+  },
+  {
+   "id": "f8",
+   "statement": "The findings suggest that peripheral nerve involvement could mark a more severe form of the disease that needs different care.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

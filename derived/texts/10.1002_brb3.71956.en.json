@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1002/brb3.71956",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "842ce0722386c3fc",
+ "generated_at": "2026-11-30T19:57:49+00:00",
+ "word_count": 120,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "A cross-sectional study of 358 people with migraine used questionnaires to assess headache impact, pain, cognitive issues during attacks, mood, and sleep problems.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Participants with chronic migraine reported more severe cognitive impairment during attacks than those with episodic migraine, and this impairment was more pronounced in individuals experiencing aura, allodynia, autonomic symptoms, or menstrual migraine.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Higher cognitive impairment scores were associated with more frequent attacks, greater medication use, higher pain, increased disability, worse mood, and poorer sleep, while aura, allodynia, pain intensity, disability, and psychological distress remained independently associated with cognitive impairment in the full group.",
+   "fact_ids": [
+    "f5",
+    "f7"
+   ]
+  },
+  {
+   "text": "The authors noted that links between attack frequency, autonomic symptoms, and insomnia severity with cognitive impairment disappeared when other factors were taken into account.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-11-30T20:12:07+00:00"
+ }
+}

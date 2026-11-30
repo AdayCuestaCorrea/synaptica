@@ -1,0 +1,50 @@
+{
+ "study_id": "10.1002/brb3.71971",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "c9071f603ba1bc0c",
+ "generated_at": "2026-11-30T20:05:57+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Un análisis transversal de 507 personas con enfermedad de pequeños vasos cerebrales, confirmada mediante resonancias magnéticas, identificó problemas de sueño a través de una puntuación superior a 7 en el Índice de Calidad del Sueño de Pittsburgh.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Además, las puntuaciones más altas en un cuestionario de depresión se asociaron con estos problemas de sueño, incluso tras tener en cuenta otros factores.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "La asociación entre depresión y dificultades para dormir persistió al eliminar las preguntas relacionadas con el sueño de la evaluación, aunque la precisión resultó menor.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "El estudio observó que los síntomas de depresión más severos estaban fuertemente asociados con los problemas de sueño en pacientes con esta afección cerebral.",
+   "fact_ids": [
+    "f5"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-11-30T20:13:07+00:00"
+ }
+}

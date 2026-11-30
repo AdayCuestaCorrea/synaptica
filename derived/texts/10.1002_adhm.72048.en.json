@@ -1,0 +1,51 @@
+{
+ "study_id": "10.1002/adhm.72048",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "80417ec62d16b63b",
+ "generated_at": "2026-11-30T19:51:45+00:00",
+ "word_count": 128,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers employed a microfluidic chip connecting human lung, blood, and brain barrier tissues to simulate the movement of substances from the lungs to the brain.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Exposing the lung barrier to influenza A virus before adding fine particulate matter (PM2.5) weakened the barrier, resulting in significantly higher particle transport than when the virus and particles were introduced simultaneously.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "Fluid passing through this virus-exposed lung barrier damaged the blood-brain barrier, increasing PM2.5 entry into the brain side where inflammation and activated immune cells appeared, though minimal viral genetic material suggested the damage stemmed from particles and inflammatory signals rather than direct viral infection.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "The authors conclude that this human cell-based system can model the combined effects of infection and pollution to help develop preventive measures for at-risk populations.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-11-30T20:11:07+00:00"
+ }
+}

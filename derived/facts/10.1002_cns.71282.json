@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1002/cns.71282",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "692a0961c3028bb7",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-11-30T19:47:30+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used SH-SY5Y cells in a lab setting where BAP31 was reduced and the cells were exposed to a toxic chemical called MPP+ to measure cell death and stress markers.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "In live animals, the researchers created mice where the BAP31 gene was removed only from dopamine-producing neurons, then gave them a drug to mimic Parkinson's disease.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Removing BAP31 from the cells made the damage from the toxic chemical worse, including increased cell death and iron buildup, which points to a specific type of cell death called ferroptosis.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "When BAP31 was lowered, the levels of a protein called DJ-1 dropped, and the activity of another protein called Nrf2 was disrupted, leading to lower levels of GPX4, an enzyme that helps prevent ferroptosis.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "In the mice, removing BAP31 from dopamine neurons made the movement and thinking problems caused by the drug worse, and led to more loss of nerve cells and connections in two key brain areas.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "The findings suggest that BAP31 helps protect against a specific type of cell death in Parkinson's disease by supporting a chain of molecular signals involving DJ-1, Nrf2, and GPX4.",
+   "subject": "other"
+  }
+ ],
+ "rejected": []
+}

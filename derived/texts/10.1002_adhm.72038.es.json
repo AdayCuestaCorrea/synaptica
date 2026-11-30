@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1002/adhm.72038",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "d7c1aa7bfeae385d",
+ "generated_at": "2026-11-30T19:49:44+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores desarrollaron una formulación oral de nanovesículas que administra levodopa mientras interactúa con la biología del huésped, conservando su forma y liberando el fármaco de manera constante en condiciones simuladas del intestino.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "En un modelo de pez cebra con enfermedad de Parkinson, este tratamiento mejoró los comportamientos motores y sociales, al tiempo que restauraba los niveles de marcadores relacionados con la dopamina, la serotonina y la acetilcolina.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "La intervención se asoció con una reducción de los marcadores de acumulación de proteínas, estrés oxidativo e inflamación, junto con una disminución de las anomalías estructurales en el intestino y el cerebro.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "El análisis del microbioma intestinal y de la actividad génica indicó que el tratamiento se asociaba con cambios en el equilibrio microbiano y en las vías relacionadas con la salud de los tejidos y la respuesta al estrés.",
+   "fact_ids": [
+    "f5"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-11-30T20:11:06+00:00"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1002/adhm.72038",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "5d4464bebc145fb0",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-11-30T19:35:00+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "In a zebrafish model of Parkinson's disease, the oral treatment improved movement and social behaviors.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "The treatment restored levels of markers related to the neurotransmitters dopamine, serotonin, and acetylcholine.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "The study found that the treatment lowered markers of protein buildup, oxidative stress, and inflammation.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "The treatment reduced structural abnormalities in the intestines and the brain.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "Analysis of the gut microbiome and gene activity showed that the treatment was associated with changes in microbial balance and pathways for tissue health and stress response.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "The researchers created an oral nanovesicle formulation that delivers the drug levodopa while also interacting with the host's biology.",
+   "subject": "other"
+  },
+  {
+   "id": "f7",
+   "statement": "The nanovesicles kept their shape, attached to intestinal cells, released the drug steadily in simulated gut conditions, and were well-tolerated.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": []
+}

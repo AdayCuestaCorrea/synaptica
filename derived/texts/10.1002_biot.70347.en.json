@@ -1,0 +1,51 @@
+{
+ "study_id": "10.1002/biot.70347",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "8d2a1afc4cce6aee",
+ "generated_at": "2026-11-30T19:55:47+00:00",
+ "word_count": 113,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers developed a full-thickness artificial skin model that incorporates the primary cell types of natural skin, featuring a lower layer with fat cells, blood vessels, nerves, and immune cells situated beneath a silk-collagen gel.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "The inclusion of this lower layer influenced the activity of genes involved in nerve function, inflammation, skin growth, and intercellular communication.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "By releasing inflammatory proteins in response to irritating substances, the model provided more detailed information about irritation effects than simpler alternatives, a response evaluated using gene and protein analysis data.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "The authors conclude that this model is more biologically accurate and reliable for testing irritation than standard models, with potential applications in research, disease simulation, and drug development.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-11-30T20:12:06+00:00"
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "study_id": "10.1002/brb3.71984",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "f5733e0549a34528",
+ "generated_at": "2026-11-30T20:07:59+00:00",
+ "word_count": 127,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "In a study of humans, researchers measured the ratio of corticospinal tract lesion load to infarct volume using diffusion-weighted MRI scans taken during the acute phase of the stroke.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "A higher ratio of corticospinal tract lesion load to infarct volume was independently associated with a worse long-term functional outcome.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "The link between the tract damage ratio and poor outcomes appeared stronger for lesions in the basal ganglia than for those in the brainstem, though the difference was not statistically significant.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "There were no significant differences in long-term functional outcomes among the four different antithrombotic treatment regimens compared in the study.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "The authors suggest that once acute clot growth is controlled, the long-term prognosis for this condition depends mainly on the extent of the initial structural brain injury.",
+   "fact_ids": [
+    "f5"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-11-30T20:13:08+00:00"
+ }
+}

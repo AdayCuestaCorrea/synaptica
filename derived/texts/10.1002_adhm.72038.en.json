@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1002/adhm.72038",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "d7c1aa7bfeae385d",
+ "generated_at": "2026-11-30T19:49:44+00:00",
+ "word_count": 103,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers developed an oral nanovesicle formulation that delivers the drug levodopa while interacting with host biology, maintaining its shape and releasing the drug steadily in simulated gut conditions.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "In a zebrafish model of Parkinson's disease, this treatment improved movement and social behaviors while restoring levels of markers related to dopamine, serotonin, and acetylcholine.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "The intervention was associated with lowered markers of protein buildup, oxidative stress, and inflammation, alongside reduced structural abnormalities in the intestines and brain.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Analysis of the gut microbiome and gene activity indicated that the treatment was associated with changes in microbial balance and pathways for tissue health and stress response.",
+   "fact_ids": [
+    "f5"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-11-30T20:11:06+00:00"
+ }
+}

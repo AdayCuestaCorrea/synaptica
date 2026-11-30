@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1002/adhm.72048",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "a911e8c6bb50ae74",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-11-30T19:36:01+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study uses a microfluidic chip that connects human lung, blood, and brain barrier tissues to simulate how substances move from the lungs to the brain.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "Exposing the lung barrier to influenza A virus before adding fine particulate matter (PM2.5) weakened the barrier and allowed more particles to pass through.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "Moving particles through the barrier after the virus had already been present resulted in significantly higher particle transport compared to exposing the barrier to both the virus and particles at the same time.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "Fluid that had passed through the virus-exposed lung barrier damaged the blood-brain barrier and increased the amount of PM2.5 that reached the brain side of the chip.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "The brain side showed signs of inflammation and activated immune cells, but because very little viral genetic material was found there, the damage was attributed to the particles and inflammatory signals rather than the virus directly entering the brain.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "The authors state that this human cell-based system can be used to model the combined effects of infection and pollution to help develop preventive measures for at-risk populations.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": []
+}
