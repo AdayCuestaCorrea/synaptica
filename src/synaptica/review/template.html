@@ -42,6 +42,7 @@ h2 { font-family: var(--serif); font-weight: 600; font-size: 1.25rem; line-heigh
 h3.group { font: 600 0.8rem var(--mono); letter-spacing: 0.08em; text-transform: uppercase; margin: 0.5rem 0 -0.75rem; color: var(--accent); }
 .group-hint { margin-top: -0.75rem; max-width: 65ch; }
 p { margin: 0; max-width: 65ch; }
+.now { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 8px; padding: 1rem 1.25rem; display: grid; gap: 0.5rem; }
 .intro ul { margin: 0; padding-left: 1.2rem; display: grid; gap: 0.35rem; max-width: 65ch; }
 .bar { position: sticky; top: 0; z-index: 5; background: var(--surface); border-bottom: 1px solid var(--line); }
 .bar .wrap { display: flex; align-items: center; gap: 1rem; padding-block: 0.6rem; flex-wrap: wrap; }
@@ -110,6 +111,10 @@ footer { color: var(--muted); font-size: 0.85rem; padding-block: 0 3rem; }
   <div class="eyebrow" id="eyebrow">SYNAPTICA · revisión</div>
   <h1>Revisión para Sofía</h1>
   <p id="lead"></p>
+  <section class="now" id="now" hidden>
+    <h2>Lo más importante ahora</h2>
+    <p id="now-text"></p>
+  </section>
   <ul>
     <li>Cada tarjeta es una cosa que revisar. Las marcadas como <strong>obligatorias</strong> no se publican sin tu aprobación.</li>
     <li>En los textos puedes <strong>aprobar</strong>, <strong>corregir</strong> (cambias el texto tú misma) o <strong>rechazar</strong> (no se publica). Si solo quieres cambiar una frase, pulsa <strong>«Proponer otra frase»</strong> debajo de ella: tu frase sustituye a la nuestra y pasa las mismas comprobaciones. Revisas el contenido: de cómo se busca o se publica se encarga el programa.</li>
@@ -641,6 +646,22 @@ document.getElementById("lead").textContent = PAGE.variant === "private"
   ? `Hola, Sofía. Este archivo es privado: tiene las fichas de Neuro Diseases (${count}), que no se publican hasta que las apruebes. No lo reenvíes.`
   : PAGE.items.length === 1 ? `Hola, Sofía. Hoy espera tu revisión ${count}.`
   : `Hola, Sofía. Hoy esperan tu revisión ${count}, ordenados por prioridad.`;
+// v255: the headline labels (step 14b) are the only thing of hers that blocks the close
+// of Phase 1, so the page says so above everything else while they are not done.
+if (PAGE.labels && PAGE.labels.done < PAGE.labels.target) {
+  const { done, target, per_day } = PAGE.labels;
+  const left = target - done;
+  const today = PAGE.items.filter((i) => i.item_type === "news_label").length;
+  const days = Math.ceil(left / per_day);
+  document.getElementById("now-text").textContent =
+    `Las etiquetas de titulares: llevas ${done} de ${target}. Son lo único tuyo que falta para ` +
+    `cerrar la primera fase de la web, así que van las primeras de la página. ` +
+    (today
+      ? `Hoy tienes ${today}; cada una es elegir un tipo, sin escribir nada. `
+      : `Hoy no hay (el fin de semana la cola es más corta); vuelven el próximo día laborable. `) +
+    `Con ${per_day} cada día laborable, son ${days} ${days === 1 ? "día" : "días"}.`;
+  document.getElementById("now").hidden = false;
+}
 render();
 refresh();
 </script>

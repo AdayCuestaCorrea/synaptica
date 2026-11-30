@@ -1337,17 +1337,20 @@ def review_page(
     label: Annotated[str, typer.Option(help="Round label, in the file names.")] = "",
 ) -> None:
     """Her two review pages (public, and private for Neuro Diseases) from a queue."""
+    from synaptica.news.labels import labelled
+    from synaptica.review.apply import read_log
     from synaptica.review.models import Queue
     from synaptica.review.page import OUT, page_items, render
 
     q = Queue.model_validate_json(queue.read_text("utf-8"))
+    done = len(labelled(read_log(_review_dir())))  # her headline labels so far (v255)
     out.mkdir(parents=True, exist_ok=True)
     for variant, default in OUT.items():
         items = page_items(q, variant)
         if not items:
             continue  # no empty page to send her
         name = f"{default.stem}-{label}{default.suffix}" if label else default.name
-        (out / name).write_text(render(q, variant, label), encoding="utf-8")
+        (out / name).write_text(render(q, variant, label, done), encoding="utf-8")
         typer.echo(f"{variant}: {len(items)} items -> {out / name}")
 
 

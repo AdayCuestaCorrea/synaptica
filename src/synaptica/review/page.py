@@ -49,13 +49,15 @@ def glossary_terms(queue: Queue) -> list[str]:
     return sorted(terms, key=str.lower)
 
 
-# Her queue, in order of priority: what blocks publication, what expires (the week's
-# Classics), what unlocks a feature (rat-human grades), the texts, and last the optional
-# spot-check of summaries that are already published.
+# Her queue, in order of priority: what blocks publication, then the headlines to label
+# (step 14b: the only thing of hers that blocks the close of Phase 1; first since v255,
+# when she had 0 of 100 after ten days of them sitting below 30 other cards), what expires
+# (the week's Classics), what unlocks a feature (rat-human grades), the texts, and last
+# the optional spot-check of summaries that are already published.
 ORDER = [
-    ItemType.DISEASE, ItemType.CLASSICS, ItemType.EQUIVALENCE, ItemType.ATLAS,
-    ItemType.SEARCH_TERMS, ItemType.LAB, ItemType.GLOSSARY, ItemType.LEARN,
-    ItemType.NEWS_LABEL, ItemType.NEWS_TOPIC, ItemType.NEWS, ItemType.TITLE,
+    ItemType.DISEASE, ItemType.NEWS_LABEL, ItemType.CLASSICS, ItemType.EQUIVALENCE,
+    ItemType.ATLAS, ItemType.SEARCH_TERMS, ItemType.LAB, ItemType.GLOSSARY, ItemType.LEARN,
+    ItemType.NEWS_TOPIC, ItemType.NEWS, ItemType.TITLE,
 ]  # fmt: skip
 
 
@@ -67,7 +69,15 @@ def page_items(queue: Queue, variant: str) -> list[ReviewItem]:
     return sorted(chosen, key=lambda i: (ORDER.index(i.item_type), i.item_id))
 
 
-def page_data(queue: Queue, variant: str, label: str = "") -> dict:
+def page_data(queue: Queue, variant: str, label: str = "",
+              labelled: int | None = None) -> dict:  # fmt: skip
+    """``labelled``: how many headlines she has labelled (step 14b), for the note at the
+    top of her page (v255); None leaves the note out."""
+    from synaptica.news.labels import PER_WEEKDAY, TARGET
+
+    labels = None
+    if labelled is not None and variant == "public":
+        labels = {"done": min(labelled, TARGET), "target": TARGET, "per_day": PER_WEEKDAY}
     return {
         "variant": variant,
         "label": label,  # the round («ronda-3»): in the header, the file name and the store
@@ -76,6 +86,7 @@ def page_data(queue: Queue, variant: str, label: str = "") -> dict:
         "glossary_terms": glossary_terms(queue) if variant == "public" else [],
         "issue_new_url": ISSUE_NEW_URL,
         "max_url": MAX_URL,
+        "labels": labels,
         "items": [
             i.model_dump(mode="json") | {"content_sha256": i.content_sha256, "blocking": i.blocking}
             for i in page_items(queue, variant)
@@ -89,8 +100,8 @@ def embed(data: dict) -> str:
     return text.replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026")
 
 
-def render(queue: Queue, variant: str, label: str = "") -> str:
+def render(queue: Queue, variant: str, label: str = "", labelled: int | None = None) -> str:
     template = TEMPLATE.read_text("utf-8")
     if template.count(MARKER) != 1:
         raise ValueError("the template must have exactly one data marker")
-    return template.replace(MARKER, embed(page_data(queue, variant, label)))
+    return template.replace(MARKER, embed(page_data(queue, variant, label, labelled)))

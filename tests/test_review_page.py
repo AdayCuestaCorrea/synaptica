@@ -50,7 +50,7 @@ def test_every_item_is_in_exactly_one_variant(queue):
 def test_items_follow_the_priority_order(queue):
     types = [i.item_type for i in page_items(queue, "public")]
     assert types == sorted(types, key=ORDER.index)
-    assert types[0] is ItemType.CLASSICS and types[-1] is ItemType.NEWS
+    assert types[0] is ItemType.NEWS_LABEL and types[-1] is ItemType.NEWS  # v255: labels first
 
 
 def test_embedded_items_round_trip_with_their_hash(queue):
@@ -113,3 +113,14 @@ def test_text_cards_can_propose_one_sentence(queue):
     page = render(queue, "public")
     assert "Proponer otra frase" in page and "La nota no cambia el texto." in page
     assert 'action: "edit", payload: { es: es.join("\\n") }' in page
+
+
+def test_the_headline_labels_go_first_and_the_page_counts_them(queue):
+    """v255: step 14b is the only thing of hers that blocks the close of Phase 1."""
+    assert ORDER.index(ItemType.NEWS_LABEL) == 1  # right after Neuro Diseases (private)
+    data = page_data(queue, "public", labelled=37)
+    assert data["labels"] == {"done": 37, "target": 100, "per_day": 10}
+    assert page_data(queue, "public")["labels"] is None  # without her log, no note
+    assert page_data(queue, "private", labelled=37)["labels"] is None
+    html = render(queue, "public", labelled=0)
+    assert _embedded(html)["labels"]["done"] == 0 and 'id="now"' in html
