@@ -82,7 +82,10 @@ def answer(request: httpx.Request) -> httpx.Response:
         return httpx.Response(200, json=body)
     if request.url.host == "api.openalex.org":
         asked = set(params["filter"].removeprefix("doi:").split("|"))
-        works = _json(FIXTURES / "openalex" / "works_most_cited_2016.json")["results"]
+        works = [  # S1's most cited, plus real records for three seeded journal DOIs (v258)
+            *_json(FIXTURES / "openalex" / "works_most_cited_2016.json")["results"],
+            *_json(FIXTURES / "openalex" / "works_by_doi_general.json")["results"],
+        ]
         found = [w for w in works if w["doi"].removeprefix("https://doi.org/") in asked]
         return httpx.Response(200, json={"results": found})
     if request.url.host == "www.ebi.ac.uk":
