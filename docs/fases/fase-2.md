@@ -11,7 +11,7 @@ Todo lo construible está en `main`. Lo que falta es de Sofía, y no todo pasa p
 | Neuro Atlas: visor, 14 parejas (zona incerta v237, sustancia negra v240), estudios por pareja, su orden de regiones (v237), «ir a la pareja», corte 2D a la vista (v247) | hecho en `main` | — |
 | Neuro Atlas: «qué es y qué hace» de las 14 parejas, la introducción y «Más diferencias» (v251) | redactados; *pendiente (Sofía)*: 16 tarjetas | su página |
 | Neuro Atlas: búsquedas por región | *pendiente (Sofía)*: tarjetas de búsquedas (25 junto con las de Lab) | su página |
-| Neuro Atlas: **grados de equivalencia y nota** de cada pareja | *pendiente (Sofía)*: filas 11 y 12. **No hay tarjetas** de este tipo en su cola (el tipo existe en `models.py`, pero nada las genera) | su hoja |
+| Neuro Atlas: **grados de equivalencia y nota** de cada pareja | *pendiente (Sofía)*: 14 tarjetas «Rata ↔ humano» desde la v265 (antes solo en su hoja, filas 11 y 12); la web enseña su grado y, en español, su nota | su página |
 | Neuro Atlas: enfermedades de cada región (Wikidata, sin publicar) | *pendiente (Sofía)*: quiere revisarlas antes (fila 16). **Sin tarjetas** en su cola | su hoja |
 | Neuro Lab: tres partes por técnica (v252), imágenes (v252), protocolos (v254), «límites» desde PMC (v246), estudios por MeSH, texto y métodos (v261–v262) | hecho; *pendiente (Sofía)*: 26 tarjetas de textos y las de términos | su página |
 | Neuro Lab: huecos que solo puede llenar ella | protocolo de EEG (describe un procedimiento en personas, v254); «límites» de perfusión (v241); protocolos de inmunofluorescencia, confocal, fMRI, quimiogenética y fotometría de fibra, sin sección de procedimiento en Wikipedia (v253) | fuera de la página: una fuente o su texto |
@@ -116,6 +116,7 @@ Su reloj de 14 días mide si el pipeline corre solo. Por eso los comandos nuevos
 Actualizado el 2026-12-02 (v264). El plan del 25-11 para lo que pidió en su hoja está hecho entero (v240–v254): «límites» desde sus revisiones de PMC, zona incerta y sustancia negra, «Más diferencias», corte 2D a la vista, Neuro Lab en tres partes con protocolo e imágenes, y fotometría de fibra con otro modelo.
 
 - *Pendiente (Sofía), en su página:* las tarjetas de textos de Lab y Atlas, del glosario y de las búsquedas por región y por técnica. Desde la v260 las ve todas y lo que rellena se guarda entre días.
-- *Pendiente (Sofía), fuera de su página:* los grados de equivalencia y la nota de cada pareja (filas 11 y 12), las enfermedades de cada región (fila 16), `regions.csv` del glosario y los huecos de Lab que solo puede llenar ella (ver «Estado del cierre»).
+- *Pendiente (Sofía), en su página desde la v265:* el grado y la nota de cada pareja.
+- *Pendiente (Sofía), fuera de su página:* las enfermedades de cada región (fila 16), `regions.csv` del glosario y los huecos de Lab que solo puede llenar ella (ver «Estado del cierre»).
 - *Pendiente (Sofía):* probar el corte 2D en el móvil (Aday, en el S23) y su visto bueno.
 - *Pendiente:* lo que salga de su revisión en «Cifras» y «Qué salió mal», y la casilla de cada requisito en SCOPE a medida que lleguen sus respuestas.

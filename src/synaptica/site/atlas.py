@@ -131,10 +131,12 @@ def _rat_family(rows: list[dict[str, Any]], node: int) -> str:
     return max(counts, key=lambda f: counts[f]) if counts else "other"
 
 
-def region_pages(atlas_dir: Path) -> list[dict[str, Any]]:
+def region_pages(atlas_dir: Path, grades: dict[str, dict[str, Any]] | None = None,
+                 ) -> list[dict[str, Any]]:  # fmt: skip
     """One entry per region of the pairs, both sides: its page key, names, family, atlas and
     counterparts. Page keys carry the atlas (``waxholm-…``, ``julich-…``) so a rat and a human
-    region of the same name never share one; a clash is refused."""
+    region of the same name never share one; a clash is refused. ``grades``: pair kind → her
+    grade (``atlas.equivalence.graded``, v265); a pair without one shows as pending."""
     pairs = _load(atlas_dir / "pairs.json")["pairs"]
     rat_rows = _load(atlas_dir / "waxholm" / "labels.json")["rows"]
     human_rows = {a: _load(atlas_dir / a / "labels.json")["rows"] for a in BRAINS["human"]}
@@ -164,7 +166,14 @@ def region_pages(atlas_dir: Path) -> list[dict[str, Any]]:
                 "page": f"{hr['atlas']}-{slug(hr['name'])}", "name": hr["name"],
                 "acronym": None, "family": row.get("group") or "other",
             }))  # fmt: skip
-        pair = {"index": n, "kind": p["kind"], "grade": p.get("grade"), "note": p.get("note")}
+        mine = (grades or {}).get(p["kind"]) or {}
+        note = mine.get("note_es")
+        pair = {
+            "index": n,
+            "kind": p["kind"],
+            "grade": mine.get("grade"),
+            "note": {"es": note, "en": None} if note else None,
+        }
         rat["pairs"].append(pair | {"counterparts": [h["page"] for h in humans]})
         for h in humans:
             h["pairs"].append(pair | {"counterparts": [rat["page"]]})

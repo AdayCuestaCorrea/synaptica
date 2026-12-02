@@ -212,6 +212,7 @@ def collect(
     labels: list[ReviewItem] | None = None,
     lab_texts: list[ReviewItem] | None = None,
     atlas_texts: list[ReviewItem] | None = None,
+    pairs: list[ReviewItem] | None = None,
 ) -> Queue:
     """Today's queue: every source, minus what she decided, her held edits first; all of
     it but the optional spot-checks (v260).
@@ -220,7 +221,8 @@ def collect(
     ``region_terms``, the Neuro Atlas pairs' search terms (default: from the warehouse);
     ``labels``, the headlines to label for step 14b (default: ``news.labels``);
     ``lab_texts``, Neuro Lab's drafted texts (default: ``lab.texts.review_items``);
-    ``atlas_texts``, Neuro Atlas's region texts (default: ``atlas.texts.review_items``)."""
+    ``atlas_texts``, Neuro Atlas's region texts (default: ``atlas.texts.review_items``);
+    ``pairs``, her grade of each rat ↔ human pair (default: ``atlas.equivalence``, v265)."""
     from synaptica.news.classics import proposal  # the Clásicos of the week (step 24a)
 
     classics = proposal(derived_root.parent / "raw", review_dir, today, warehouse)
@@ -244,6 +246,10 @@ def collect(
         atlas_texts = [*intro.review_items(), *atlas_review_items()]
     if today < ATLAS_TEXTS_FROM:
         atlas_texts = []
+    if pairs is None:
+        from synaptica.atlas import equivalence
+
+        pairs = equivalence.review_items()
     if region_terms is None:
         region_terms = []
         if today >= REGION_TERMS_FROM and warehouse.exists():
@@ -280,7 +286,8 @@ def collect(
     # The topic switches go last: a quick yes or no that never takes a text's place; the
     # titles just before them, short and optional.
     items = [*(extra or []), *([classics] if classics else []), *glossary, *lab_texts,
-             *atlas_texts, *region_terms, *labels, *news_spot_checks(warehouse, derived_root),
+             *pairs, *atlas_texts, *region_terms, *labels,
+             *news_spot_checks(warehouse, derived_root),
              *title_spot_checks(warehouse, review_dir, today), *queue_items()]  # fmt: skip
     # Midnight UTC of the day: the same inputs give the same file (``syn`` is idempotent).
     queue = Queue(generated_at=dt.datetime.combine(today, dt.time(), dt.UTC), items=items)

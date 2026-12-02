@@ -32,7 +32,7 @@
     {% endfor %}
   </ul>
   <p>{{ t.grade }}: {% if p.grade %}<strong>{{ t["grade_" ~ p.grade] }}</strong>{% else %}{{ t.grade_pending }} {{ m.gap("pair_grade") }}{% endif %}</p>
-  {% if p.note %}<p>{{ p.note }}</p>{% endif %}
+  {% if p.note %}{% if p.note[lang] %}<p class="pair-note">{{ p.note[lang] }}</p>{% else %}<p class="muted">{{ m.gap("pair_note_en") }}</p>{% endif %}{% endif %}
   {% endfor %}
 
   <h2>{{ t.region_studies_h }}{% if groups is not none %} {{ m.gap_if("region_match") }}{% endif %}</h2>

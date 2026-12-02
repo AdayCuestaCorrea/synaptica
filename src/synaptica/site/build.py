@@ -435,7 +435,10 @@ class SiteBuilder:
         """Region lists, credits and region pages, read once from site/static/atlas/."""
         src = self.site_dir / "static" / "atlas"
         credits = {b: atlas_page.credits(src, b) for b in atlas_page.BRAINS}
-        pages = atlas_page.region_pages(src)
+        pages = atlas_page.region_pages(src, self.pair_grades)
+        pairs = json.loads((src / "pairs.json").read_text("utf-8"))["pairs"]
+        for p in pairs:  # her grade (v265), never the seed's
+            p["grade"] = (self.pair_grades.get(p["kind"]) or {}).get("grade")
         return {
             "brains": [{"key": b, "credits": credits[b],
                         "families": atlas_page.regions(src, b, {r["key"] for r in pages})}
@@ -443,12 +446,22 @@ class SiteBuilder:
             "credit": {c["atlas"]: c for cs in credits.values() for c in cs},
             "pages": pages,
             "by_page": {r["page"]: r for r in pages},
-            "pairs": json.loads((src / "pairs.json").read_text("utf-8"))["pairs"],
+            "pairs": pairs,
         }  # fmt: skip
+
+    @functools.cached_property
+    def pair_grades(self) -> dict[str, dict[str, Any]]:
+        """Pair kind -> Sofía's grade of the pair as it is today (v265)."""
+        from synaptica.atlas.equivalence import graded
+
+        return graded(self.data_dir / "review" if self.data_dir is not None else None,
+                      self.site_dir / "static" / "atlas" / "pairs.json")  # fmt: skip
 
     def atlas(self, lang: str) -> None:
         t, d = self.i18n[lang], self.atlas_data
         gaps = {k: ("gap", t[f"gap_{k}"]) for k in ("atlas_names", "pair_grade")}
+        if all(p.get("grade") for p in d["pairs"]):
+            del gaps["pair_grade"]
         # Pair n: the rat page and the human pages (step 5), for the «Parejas» section.
         pair_pages = [
             {"rat": next(r for r in d["pages"] if r["brain"] == "rat"
@@ -508,6 +521,10 @@ class SiteBuilder:
             k: ("gap", t[f"gap_{k}"])
             for k in ("region_text", "region_diseases", "pair_grade", "atlas_names")
         }
+        if r["pairs"] and all(p["grade"] for p in r["pairs"]):
+            del gaps["pair_grade"]
+        if lang == "en" and any(p["note"] and not p["note"]["en"] for p in r["pairs"]):
+            gaps["pair_note_en"] = ("gap", t["gap_pair_note_en"])
         # No techniques on a region page, nor regions on a technique page: Sofía does not want
         # a region tied to a method (sheet row 15, 2026-11-24; v237, Aday's OK).
         # Only what Sofía approved (v212); a page of a pair with several pages in its brain

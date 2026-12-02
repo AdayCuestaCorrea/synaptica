@@ -114,7 +114,7 @@
 
   <section class="pairs" aria-labelledby="pairs-h">
     <h2 id="pairs-h">{{ t.pairs_h }}</h2>
-    <p>{{ t.pairs_intro }} {{ m.gap("pair_grade") }}</p>
+    <p>{{ t.pairs_intro }} {{ m.gap_if("pair_grade") }}</p>
     <ul class="pairs-list">
       {% for p in pair_pages %}
       <li><a href="{{ url('region', p.rat.page) }}" lang="en">{{ p.rat.name }}</a>{% if p.rat.acronym %} <span class="acr">{{ p.rat.acronym }}</span>{% endif %}

@@ -124,7 +124,7 @@ uv run syn build                          # dbt build: modelos + tests (desde la
 uv run syn figures                        # Figura 1 de Última hora desde el bucket abierto de PMC (WebP a data/cache/)
 uv run syn mirror export --out DIR        # marts a Parquet para el espejo semanal en BigQuery (tope 1 GiB)
 uv run syn mirror record --dir DIR [--stored S]   # anota filas y bytes en mirror/bigquery.jsonl
-uv run syn review queue --out Q                 # cola del día: todo lo pendiente, sin tope (v260); opcional solo 5 resúmenes (peor español primero) y 5 títulos
+uv run syn review queue --out Q                 # cola del día: todo lo pendiente, sin tope (v260), con el grado de cada pareja rata ↔ humano (v265); opcional solo 5 resúmenes (peor español primero) y 5 títulos
 uv run syn review queue --out Q --run DIR       # … más los textos de una ejecución pasada (p. ej. runs/18/qwen9b)
 uv run syn review page --queue Q --out DIR      # páginas de revisión de Sofía (pública y privada)
 uv run syn review round --queue Q --out DIR     # siguiente ronda: aplica su registro y deja lo pendiente
