@@ -2,7 +2,7 @@
 
 > **Fuente de verdad** de qué se hace, en qué orden y por qué. Si otro documento lo contradice, manda este. Los cambios se registran en §11.
 >
-> **Versión 265** · 2026-12-02 · creada a partir de la propuesta aprobada por Sofía (`docs/propuesta.md`).
+> **Versión 266** · 2026-12-02 · creada a partir de la propuesta aprobada por Sofía (`docs/propuesta.md`).
 
 ## Índice
 
@@ -168,7 +168,8 @@ Cada fase se cierra con el **visto bueno de Sofía** y con `docs/fases/fase-N.md
   - [ ] **Introducción:** diferencias generales entre el cerebro humano y el de rata (girencéfalo frente a lisencéfalo, proporciones, etc.), con la cadena de textos y revisada por Sofía
   - [ ] Orden de las regiones: primero las estructuras de la superficie y después las internas (hipocampo, amígdala…), según propone Sofía
     *Su orden (fila 10, v237): sus cinco regiones primero, bajo «Para empezar»; el resto de la superficie hacia dentro. Queda su visto bueno al verlo.*
-  - [ ] Cada región con nombre y código oficial; al tocarla, descripción, enfermedades relacionadas (Wikidata) y últimos estudios
+  - [ ] Cada región con nombre y código oficial; al tocarla, descripción, enfermedades relacionadas y últimos estudios
+    *Enfermedades (v266, Aday: opción A): no salen de Wikidata, cuya lista no sirve. Serán los enlaces a las fichas de Neuro Diseases aprobadas que nombren la región (Fase 3); hasta entonces, un hueco a la vista. No bloquea el cierre de la Fase 2.*
   - [ ] Tabla región → términos de búsqueda y sinónimos para PubMed, revisada por Sofía
   - [ ] **Rata ↔ humano:** tabla de correspondencias entre regiones de Waxholm y de Julich-Brain con grado de equivalencia (clara, parcial o discutida) y una nota breve, puesta por Sofía; vista lado a lado de la misma región en los dos atlas, sin mezclar sus datos (licencias distintas)
     *Vista lado a lado: en el ordenador, los dos cerebros con la pareja marcada (v163–v168); en el móvil, el botón «Ver lado a lado» y el interruptor «Lado a lado» (v224). Grados y notas: en su página de revisión como tarjetas «Rata ↔ humano» desde la v265 (antes solo en su hoja, filas 11 y 12); la web enseña el grado que ponga. Falta su respuesta.*
@@ -185,7 +186,7 @@ Cada fase se cierra con el **visto bueno de Sofía** y con `docs/fases/fase-N.md
 ### Fase 3 — Aprender
 
 - [ ] **Neuro Learn:** temas elegidos por Sofía y el apartado de neuromitos
-- [ ] **Neuro Diseases:** fichas (lista de Sofía), línea del tiempo de estudios y ensayos abiertos en España; publicación bloqueada sin aprobación registrada
+- [ ] **Neuro Diseases:** fichas (lista de Sofía), línea del tiempo de estudios y ensayos abiertos en España; publicación bloqueada sin aprobación registrada. Cada ficha aprobada enlaza a las regiones de Neuro Atlas que nombra, y la región a ella (v266)
 - [ ] Enlaces cruzados Atlas ↔ Diseases ↔ Glossary ↔ News
 
 **Cierre:** visto bueno de Sofía y `fase-3.md`.
@@ -542,3 +543,4 @@ Ideas sin aprobar; entran en una fase solo con una línea en §11.
 | 263 | 2026-12-02 | **D11 actualizada: la Fase 3 no añade trabajo a la cola de Sofía** (Aday: opción A). Los hitos de la línea del tiempo pasan a ser «los más citados» de OpenAlex por MeSH, con ese rótulo. La tabla de términos del REec sale de DeCS (el MeSH en español) y, antes de usarla, se mide contra los ensayos que están en el REec y en ClinicalTrials.gov con número UE (20 en S6), cuyo MeSH da la respuesta correcta. Si falla, vuelve a Aday con las cifras. Sigue en pie que cada ficha necesita su aprobación. Sin código hasta la Fase 3; por comprobar al arrancar, el acceso a DeCS y su licencia ([ADR](docs/adr/0011-fuentes-fase-3.md)) |
 | 264 | 2026-12-02 | Documentación al día, sin código: [`fase-2.md`](docs/fases/fase-2.md) pasa del borrador del 18-11 (v213) al estado de la v263. Estado del cierre con dónde contesta Sofía cada cosa, cifras de Lab y Atlas y lo que queda. El plan del 25-11 está hecho entero. **Por revisar:** no todo lo que falta de la Fase 2 está en su página `/revision/`. Los grados de equivalencia y la nota de cada pareja (filas 11 y 12) y las enfermedades de cada región (fila 16) no tienen tarjetas: el tipo `equivalence` existe en `models.py`, pero nada lo genera. Los huecos de Lab (protocolo de EEG, «límites» de perfusión y 5 protocolos sin fuente) esperan una fuente o su texto. Se le plantea a Aday |
 | 265 | 2026-12-02 | Fase 2, Neuro Atlas, **el grado de cada pareja rata ↔ humano, en su página de revisión** (Aday: opción A, que todo lo de la Fase 2 esté en `/revision/`). La tarjeta, sus controles (clara, parcial o discutida, y una nota opcional) y el registro de su respuesta con la historia de cada grado existían desde el spike S4, pero nada generaba las tarjetas. Por eso se le preguntaba en su hoja (filas 11 y 12), que no entendió. `atlas/equivalence.py` crea una tarjeta por pareja de `pairs.json`, en su orden (14). Solo guarda IDs y nombres, así que si cambia un área, la pareja vuelve a su cola. La web lee el grado que dio a la pareja tal como está hoy y quita el hueco cuando están todas. Su nota sale en la página en español; en la inglesa, un hueco hasta que tenga su versión, sin rellenarla a ciegas. Tests sin red (4 nuevos). Las enfermedades de cada región (fila 16) y los huecos de Lab siguen fuera de su página: se le plantean a Aday |
+| 266 | 2026-12-02 | Fase 2, **lo que no entra en su página de revisión** (Aday: opción A en los dos). (1) **Enfermedades de cada región:** la lista de Wikidata (P927, v243) no sirve para revisarla. Tiene 13 enfermedades, 9 de las 14 regiones no tienen ninguna, la sustancia negra no tiene el párkinson y 11 no tienen nombre en español. Pasan a la Fase 3, al revés: cada ficha de Neuro Diseases, que ella ya tiene que aprobar, nombra las regiones afectadas, y la región enlaza a esas fichas. No le añade trabajo ni duplica contenido de salud. El hueco de la web lo dice así, en los dos idiomas. `diseases.json` no se publica ni se borra. (2) **Huecos de Neuro Lab** (protocolo de EEG, «límites» de perfusión y 5 protocolos sin fuente): se quedan como hueco a la vista y no bloquean el cierre. Si ella da una fuente, se redactan como los demás. Con esto, todo lo suyo de la Fase 2 está en `/revision/`, salvo `regions.csv` del glosario y su visto bueno ([`fase-2.md`](docs/fases/fase-2.md)) |

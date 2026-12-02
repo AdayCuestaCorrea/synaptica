@@ -12,9 +12,9 @@ Todo lo construible está en `main`. Lo que falta es de Sofía, y no todo pasa p
 | Neuro Atlas: «qué es y qué hace» de las 14 parejas, la introducción y «Más diferencias» (v251) | redactados; *pendiente (Sofía)*: 16 tarjetas | su página |
 | Neuro Atlas: búsquedas por región | *pendiente (Sofía)*: tarjetas de búsquedas (25 junto con las de Lab) | su página |
 | Neuro Atlas: **grados de equivalencia y nota** de cada pareja | *pendiente (Sofía)*: 14 tarjetas «Rata ↔ humano» desde la v265 (antes solo en su hoja, filas 11 y 12); la web enseña su grado y, en español, su nota | su página |
-| Neuro Atlas: enfermedades de cada región (Wikidata, sin publicar) | *pendiente (Sofía)*: quiere revisarlas antes (fila 16). **Sin tarjetas** en su cola | su hoja |
+| Neuro Atlas: enfermedades de cada región | **pasa a la Fase 3** (v266): la lista de Wikidata no sirve (13 enfermedades, 9 de 14 regiones sin ninguna, la sustancia negra sin párkinson, 11 sin nombre en español). La región enlazará a las fichas aprobadas de Neuro Diseases que la nombren; hasta entonces, hueco a la vista | — |
 | Neuro Lab: tres partes por técnica (v252), imágenes (v252), protocolos (v254), «límites» desde PMC (v246), estudios por MeSH, texto y métodos (v261–v262) | hecho; *pendiente (Sofía)*: 26 tarjetas de textos y las de términos | su página |
-| Neuro Lab: huecos que solo puede llenar ella | protocolo de EEG (describe un procedimiento en personas, v254); «límites» de perfusión (v241); protocolos de inmunofluorescencia, confocal, fMRI, quimiogenética y fotometría de fibra, sin sección de procedimiento en Wikipedia (v253) | fuera de la página: una fuente o su texto |
+| Neuro Lab: huecos que se quedan como hueco a la vista (v266: no bloquean el cierre; si ella da una fuente, se redactan como los demás) | protocolo de EEG (describe un procedimiento en personas, v254); «límites» de perfusión (v241); protocolos de inmunofluorescencia, confocal, fMRI, quimiogenética y fotometría de fibra, sin sección de procedimiento en Wikipedia (v253) | fuera de la página: una fuente o su texto |
 | Neuro Glossary | en la web con sus 7 términos; *pendiente (Sofía)*: 24 tarjetas y `regions.csv` | su página (`regions.csv`, su hoja) |
 | Visto bueno de Sofía | *pendiente (Sofía)* | — |
 
@@ -117,6 +117,7 @@ Actualizado el 2026-12-02 (v264). El plan del 25-11 para lo que pidió en su hoj
 
 - *Pendiente (Sofía), en su página:* las tarjetas de textos de Lab y Atlas, del glosario y de las búsquedas por región y por técnica. Desde la v260 las ve todas y lo que rellena se guarda entre días.
 - *Pendiente (Sofía), en su página desde la v265:* el grado y la nota de cada pareja.
-- *Pendiente (Sofía), fuera de su página:* las enfermedades de cada región (fila 16), `regions.csv` del glosario y los huecos de Lab que solo puede llenar ella (ver «Estado del cierre»).
+- *Pendiente (Sofía), fuera de su página:* `regions.csv` del glosario.
+- *No bloquean el cierre (v266):* las enfermedades de cada región, que pasan a la Fase 3, y los huecos de Lab, que se quedan a la vista.
 - *Pendiente (Sofía):* probar el corte 2D en el móvil (Aday, en el S23) y su visto bueno.
 - *Pendiente:* lo que salga de su revisión en «Cifras» y «Qué salió mal», y la casilla de cada requisito en SCOPE a medida que lleguen sus respuestas.
