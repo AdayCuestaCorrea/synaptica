@@ -1,18 +1,22 @@
 # Fase 2 — Prioridades de Sofía
 
-> **Borrador del 2026-11-18 (SCOPE v213): la fase sigue abierta.** Se cierra con el visto bueno de Sofía y este documento terminado (SCOPE §7). Lo que depende de ella aparece como *pendiente (Sofía)*. Las cifras que aún no existen aparecen como *pendiente*, y ninguna se ha estimado para rellenar el hueco. El estudio previo de Neuro Atlas está aparte, en [`fase-2-atlas-ux.md`](fase-2-atlas-ux.md), y la medida de Neuro Lab en [`fase-2-neuro-lab.md`](fase-2-neuro-lab.md).
+> **Borrador al día el 2026-12-02 (SCOPE v264); la fase sigue abierta.** Se cierra con el visto bueno de Sofía y este documento terminado (SCOPE §7). Lo que depende de ella aparece como *pendiente (Sofía)*. Las cifras que aún no existen aparecen como *pendiente*, y ninguna se ha estimado para rellenar el hueco. El estudio previo de Neuro Atlas está aparte, en [`fase-2-atlas-ux.md`](fase-2-atlas-ux.md), y la medida de Neuro Lab en [`fase-2-neuro-lab.md`](fase-2-neuro-lab.md).
 
 ## Estado del cierre
 
-| Requisito | Estado |
-|---|---|
-| Neuro Atlas: visor, fichas de las 12 parejas, estudios por pareja, técnica ↔ región, orden provisional | hecho en `main` (v160–v207) |
-| Neuro Atlas: textos «qué es y qué hace» de cada pareja | código hecho (v212); borradores en Groq: 10 de 12 (v216, v220, v222); revisión: *pendiente (Sofía)*, en su cola desde el 2026-11-25 |
-| Neuro Atlas: introducción humano–rata | código y fuentes hechos (v221; tres secciones de Wikipedia, porque ningún artículo compara los dos cerebros); borrador en Groq: hecho (v222); revisión: *pendiente (Sofía)*, la primera de los textos de Atlas desde el 2026-11-25; filas 11 y 15 de su hoja |
-| Neuro Atlas: tabla de búsquedas por región, grados de equivalencia y enfermedades | *pendiente (Sofía)*: filas 10, 13, 16 y 18 |
-| Neuro Lab: fichas con estudios y textos | hecho (v201–v228); 16 tarjetas en su cola desde el 2026-11-19; 4 «Límites» sin fuente (fila 40) y 2 que suspendieron (fiber photometry y perfusión, v232) |
-| Neuro Glossary | en la web con sus 7 términos (v183); *pendiente (Sofía)*: los 24 términos de su cola y `regions.csv` |
-| Visto bueno de Sofía | *pendiente (Sofía)* |
+Todo lo construible está en `main`. Lo que falta es de Sofía, y no todo pasa por su página de revisión (`/revision/`).
+
+| Requisito | Estado | Dónde lo contesta |
+|---|---|---|
+| Neuro Atlas: visor, 14 parejas (zona incerta v237, sustancia negra v240), estudios por pareja, su orden de regiones (v237), «ir a la pareja», corte 2D a la vista (v247) | hecho en `main` | — |
+| Neuro Atlas: «qué es y qué hace» de las 14 parejas, la introducción y «Más diferencias» (v251) | redactados; *pendiente (Sofía)*: 16 tarjetas | su página |
+| Neuro Atlas: búsquedas por región | *pendiente (Sofía)*: tarjetas de búsquedas (25 junto con las de Lab) | su página |
+| Neuro Atlas: **grados de equivalencia y nota** de cada pareja | *pendiente (Sofía)*: filas 11 y 12. **No hay tarjetas** de este tipo en su cola (el tipo existe en `models.py`, pero nada las genera) | su hoja |
+| Neuro Atlas: enfermedades de cada región (Wikidata, sin publicar) | *pendiente (Sofía)*: quiere revisarlas antes (fila 16). **Sin tarjetas** en su cola | su hoja |
+| Neuro Lab: tres partes por técnica (v252), imágenes (v252), protocolos (v254), «límites» desde PMC (v246), estudios por MeSH, texto y métodos (v261–v262) | hecho; *pendiente (Sofía)*: 26 tarjetas de textos y las de términos | su página |
+| Neuro Lab: huecos que solo puede llenar ella | protocolo de EEG (describe un procedimiento en personas, v254); «límites» de perfusión (v241); protocolos de inmunofluorescencia, confocal, fMRI, quimiogenética y fotometría de fibra, sin sección de procedimiento en Wikipedia (v253) | fuera de la página: una fuente o su texto |
+| Neuro Glossary | en la web con sus 7 términos; *pendiente (Sofía)*: 24 tarjetas y `regions.csv` | su página (`regions.csv`, su hoja) |
+| Visto bueno de Sofía | *pendiente (Sofía)* | — |
 
 ## Para qué servía esta fase
 
@@ -65,10 +69,11 @@ Su reloj de 14 días mide si el pipeline corre solo. Por eso los comandos nuevos
 | Regla del resumen por pareja (2 menciones) frente a MeSH | precisión 0,66 y recall 0,55 | v194–v195 |
 | Neuro Lab: estudios con MeSH entre los de neurociencia | 2081 de 5059 | v201 |
 | Fuentes de Wikipedia | Lab: 10 en inglés y 8 en español; Atlas: las 12 parejas en los dos idiomas | v205 |
-| Borradores de Lab (Groq) | «qué permite ver» en 11 de 11 (trazado viral, v226, y perfusión desde una sección, v228); «límites» en 5 de 11 (con optogenética, v217); 16 tarjetas en su cola | v209, v217, v226, v228 |
-| Borradores de las regiones (Groq) | 10 de 12 parejas; 2 huecos (hipocampo y quiasma óptico), que suspenden el español | v216, v220, v222 |
+| Borradores de Lab (Groq) | «qué permite ver» en 11 de 11; «límites» en 10 de 11 (4 desde PMC, v246; fotometría con gpt-oss-120b, v241; perfusión, de Sofía); protocolo en 5 de 6 técnicas con sección (EEG, a Sofía); 26 tarjetas en su cola | v209–v254 |
+| Borradores de las regiones (Groq) | 14 de 14 parejas (hipocampo y quiasma óptico tras el reintento, v239; zona incerta y sustancia negra, v244) | v216–v244 |
 | Introducción humano–rata (Groq) | 17 hechos verificados de 3 secciones, ninguno clínico; 4 frases | v222 |
 | Medida B de Neuro Lab (run del 18-11, con resúmenes) | western blot 2 → 20, inmunofluorescencia 0 → 15; confocal, trazado viral y perfusión siguen casi vacías | v217, [`fase-2-neuro-lab.md`](fase-2-neuro-lab.md) |
+| Estudios de Neuro Lab por los métodos de Europe PMC | perfusión 0 → 163; trazado viral 1 → 8; fotometría de fibra 8 → 25 (copia real del 2026-12-02) | v261, v262 |
 | Textos aprobados por Sofía (Lab, Atlas y glosario) | *pendiente (Sofía)* | `review/decisions.jsonl` |
 
 ## Conceptos, desde cero
@@ -107,14 +112,10 @@ Su reloj de 14 días mide si el pipeline corre solo. Por eso los comandos nuevos
 - «Generalicé la cadena cuando apareció el tercer uso, no antes. Probé el refactor con algo comprobable: la misma cola, con el mismo hash.»
 
 ## Lo que queda
-- *Pendiente (Sofía):* su revisión de los textos de Lab y de Atlas, del glosario, de las búsquedas por región y por técnica, de los grados de equivalencia y de las enfermedades.
-- Los «Límites» de confocal, electrofisiología, western blot y quimiogenética: Sofía dio una revisión de PMC para cada una (24-11); falta comprobar su licencia y redactarlos (LLM, con OK de Aday). Los de optogenética salieron de su sección (v217).
-- Reintento de los 4 textos (v239): el hipocampo y el quiasma óptico pasan y entran en su cola. Siguen con su hueco los «Límites» de fiber photometry (español: «puede» por «may») y de perfusión (inglés: pierde el «can»); otro intento con el mismo modelo tiene pocas opciones, así que queda para que Aday decida (otro modelo o que los escriba Sofía).
-- La revisión de la introducción humano–rata, *pendiente (Sofía)*.
-- **Plan para lo que pidió en su hoja y necesita fuentes o LLM** (Aday, 25-11: a criterio de la sesión; se hace por pasos, cada ejecución con LLM con su OK):
-  1. **«Límites» con sus 4 revisiones de PMC** (hecho, v245–v246: las 4 en su cola; quimiogenética con *Front Genet* 2016, CC BY, porque Wiley no permite descargar la suya, y Sofía añade lo de la clozapina en roedores). Licencias en Europe PMC (25-11): solo la de electrofisiología es abierta (STAR Protocols 2021, PMC8056272, CC BY-NC-ND; NC se acepta, y un resumen propio con enlace no es una obra derivada). Las de confocal (PMC6961134), western blot (PMC4791038) y quimiogenética (PMC5843707) son manuscritos de autor gratuitos pero sin licencia. Los hechos no tienen derechos, pero hasta ahora los textos fijos solo salen de fuentes con licencia abierta citadas en su revisión. Aday (25-11): buscar otra abierta y, si no iguala en calidad, quedarse con las suyas. Ninguna iguala (v242), así que se usan las suyas: hechos con texto propio y enlace, sin copiar frases. Después: `lab sources` lee una sección de PMC por su id y se redacta con la cadena de siempre.
-  2. **Zona incerta y sustancia negra:** su entradilla de Wikipedia (`atlas sources`) y su «Qué es y qué hace» (LLM).
-  3. **(Hecho, v248–v251: «Más diferencias» desde Herculano-Houzel 2009 y DeFelipe 2011, en su cola.)** **Introducción de Atlas más amplia sin tapar el cerebro:** la entradilla corta queda encima; debajo del visor, un desplegable «Más diferencias» con 4–5 de sus 17 temas, cada uno con su sección de Wikipedia fijada (tamaño, organización cortical, surcos y circunvoluciones, composición celular, modelos animales). LLM con OK.
-  4. **Corte 2D a la vista** (fila 12; hecho en la v247: 13,3 s en el móvil simulado). Falta probarlo en el S23.
-  5. **Neuro Lab en tres partes** (descripción, protocolo con imágenes y artículos recientes; fila 15): «qué permite ver» y «límites» pasan a ser la descripción; el protocolo necesita fuente e imágenes con licencia (Wikimedia Commons). Es la pieza más grande: se diseña con Aday antes de escribir código.
-  6. **Los dos «Límites» que suspendían** (v241): fiber photometry pasa con gpt-oss-120b; los de perfusión los escribe Sofía (Aday se lo pide).
+
+Actualizado el 2026-12-02 (v264). El plan del 25-11 para lo que pidió en su hoja está hecho entero (v240–v254): «límites» desde sus revisiones de PMC, zona incerta y sustancia negra, «Más diferencias», corte 2D a la vista, Neuro Lab en tres partes con protocolo e imágenes, y fotometría de fibra con otro modelo.
+
+- *Pendiente (Sofía), en su página:* las tarjetas de textos de Lab y Atlas, del glosario y de las búsquedas por región y por técnica. Desde la v260 las ve todas y lo que rellena se guarda entre días.
+- *Pendiente (Sofía), fuera de su página:* los grados de equivalencia y la nota de cada pareja (filas 11 y 12), las enfermedades de cada región (fila 16), `regions.csv` del glosario y los huecos de Lab que solo puede llenar ella (ver «Estado del cierre»).
+- *Pendiente (Sofía):* probar el corte 2D en el móvil (Aday, en el S23) y su visto bueno.
+- *Pendiente:* lo que salga de su revisión en «Cifras» y «Qué salió mal», y la casilla de cada requisito en SCOPE a medida que lleguen sus respuestas.
