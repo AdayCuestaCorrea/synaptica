@@ -1,6 +1,6 @@
 # D11 — Fuentes de la Fase 3: ensayos en España, línea del tiempo y neuromitos
 
-- **Estado:** aceptada (2026-11-30, para la Fase 3; spike S6). Aday eligió las opciones recomendadas: **C** para los ensayos y **B** para la línea del tiempo (SCOPE v259).
+- **Estado:** aceptada (2026-11-30, para la Fase 3; spike S6). Aday eligió las opciones recomendadas: **C** para los ensayos y **B** para la línea del tiempo (SCOPE v259). Actualizada el 2026-12-02 (v263): nada de esto añade trabajo a la cola de Sofía (ver al final).
 - **Relacionadas:** [D1](0001-almacen.md) (almacén reconstruido cada día) · [D5](0005-revision.md) (cola de Sofía) · [SCOPE §4, §5 y §7](../../SCOPE.md#7-fases-y-entregables) · [S6](../../spikes/s6/README.md)
 
 ## Contexto
@@ -48,7 +48,7 @@ No hace falta decidir nada ahora. Hay una semilla abierta: Wikipedia ES «Neurom
 ## Consecuencias
 
 - Nuevas fuentes en §5 y en `docs/fuentes.md`: REec y PubMed `esearch` por año. Cada una con su cita y su fecha en la web.
-- Nueva tabla por enfermedad (MeSH de CT.gov y términos de indicación del REec), **revisada por Sofía en su cola**. Es trabajo para ella; no entra en la cola hasta que se ponga al día (ver la decisión pendiente sobre su cola).
+- Nueva tabla por enfermedad (MeSH de CT.gov y términos de indicación del REec). ~~Revisada por Sofía en su cola~~: desde la v263, términos sacados de DeCS y validados contra los ensayos que están en los dos registros (ver al final).
 - Ningún dato personal: del REec nunca se guardan el contacto del promotor ni el investigador de cada centro. Se muestran el hospital y la ciudad.
 - Cada lista de ensayos lleva un aviso: es informativa, no una recomendación, y la decisión de participar se habla con el médico. Los ensayos solo se muestran en fichas que Sofía haya aprobado.
 - Las condiciones de CT.gov obligan a declarar las modificaciones. Si su título se muestra traducido (con `syn titles`), la ficha tiene que decir que es una traducción propia y enlazar al original.
@@ -57,3 +57,14 @@ No hace falta decidir nada ahora. Hay una semilla abierta: Wikipedia ES «Neurom
 ## Pruebas
 
 Las fixtures están en `spikes/s6/fixtures/`, sin datos personales. Al implementar, se copian a `tests/fixtures/` y cubren: el recuento con `countTotal`, la unión por número UE (un estudio de CT.gov con `secondaryIdInfos` y uno sin), el detalle del REec con fases y centros, y el recuento de `esearch`.
+
+## Actualización 2026-12-02 (v263): sin trabajo nuevo para Sofía
+
+Aday preguntó si la tabla del REec y los hitos tenían que pasar por Sofía. Eligió la **opción A**: ninguno de los dos entra en su cola. En la Fase 3 su trabajo se queda en lo imprescindible, que es **aprobar cada ficha** de Neuro Diseases. Esa regla no cambia, y los ensayos siguen saliendo solo en fichas aprobadas.
+
+**Por qué.** Elegir hitos es criterio editorial, no corregir un error. Para la tabla del REec hay una forma de comprobar los términos sin ella. Además, su cola tiene 196 tarjetas (v260) y lo que puede comprobarse con datos no debe hacerla crecer.
+
+- **Hitos → «los más citados».** Cada ficha muestra los estudios más citados de la enfermedad según OpenAlex, filtrados por su MeSH (como los candidatos de los Clásicos) y rotulados exactamente así, nunca como «hitos». Se pierde su mirada experta: lo más citado no siempre es lo más importante.
+- **Términos del REec → DeCS, con medición previa.** Los términos de indicación en español salen de DeCS, la traducción del MeSH al español que mantiene BIREME. Al arrancar la Fase 3, antes de usarlos, se miden contra los ensayos que están en el REec y en ClinicalTrials.gov con su número UE (20 en S6). En ellos el MeSH de CT.gov da la enfermedad correcta, así que no hace falta su respuesta. Si los términos fallan en esos ensayos, la decisión vuelve a Aday con las cifras: sus opciones eran que Sofía revise la tabla una vez por enfermedad (B) o volver a lo cerrado en la v259 (C).
+- **Por comprobar al arrancar:** el acceso a DeCS y su licencia, que se anotan en `docs/fuentes.md` antes de usarlo.
+
