@@ -1,0 +1,53 @@
+{
+ "study_id": "10.1212/wnl.0000000000218824",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "418ad9e45518866a",
+ "generated_at": "2026-12-02T03:13:51+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Una revisión retrospectiva de historias clínicas describió las características neurológicas de la pérdida sensorial genital en pacientes atendidos en una clínica especializada en uro-neurología entre 2018 y 2023, quienes no presentaban una causa neurológica establecida.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "La cohorte, con una edad mediana de 37,5 años, se sometió a exámenes neurológicos pélvicos y pruebas para medir la función de los nervios pélvicos.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Once personas, que representaban el 26,2% de la cohorte, tuvieron tanto un examen físico normal como resultados normales en las pruebas de nervios, mientras que 26 pacientes (61,9%) informaron de disfunción sexual sin vínculo con resultados anormales en las pruebas de nervios.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Los autores sugieren que las pruebas adicionales podrían no ser necesarias para los pacientes con un examen físico normal, señalando que se necesita más investigación para comprender la causa de la lesión nerviosa, especialmente cuando parecen estar afectadas únicamente las fibras nerviosas grandes.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-02T03:23:05+00:00"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1080/0886022x.2026.2766678",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "a71debe04338c473",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-02T02:59:24+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used a genome-wide association design to compare 1,089 stroke survivors with chronic kidney disease against 2,230 stroke survivors without it, all of whom had type 2 diabetes.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Chronic kidney disease was identified by a kidney filtration rate below 60 or a urine protein level of 30 mg/g or higher.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Researchers found three genetic regions linked to kidney function, with the strongest signal located in the BICD1 gene.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Computer simulations suggest the genetic variant might change how certain proteins bind to DNA, but these predictions need to be confirmed in the lab.",
+   "subject": "computational"
+  },
+  {
+   "id": "f5",
+   "statement": "A higher genetic risk score for kidney disease was associated with a greater chance of disability one year after a stroke, though the authors note this result needs to be checked in other groups.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "The results offer early signs that kidney disease and poor stroke recovery share genetic roots, but the exact biological mechanisms are not yet known.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

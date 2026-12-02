@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1073/pnas.2626023123",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "b2fd35c2874af555",
+ "generated_at": "2026-12-02T03:04:44+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores utilizaron escaneos de rayos X y algoritmos informáticos para medir la forma interna de los cerebros de ratones salvajes, ratones nacidos por primera vez en cautividad y ratones de una cepa mantenida en cautividad durante casi 50 años.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "El tamaño del cerebro en relación con el cuerpo aumentó a medida que los ratones pasaron de ser salvajes a nacer en cautividad y a pertenecer a la línea de cautividad a largo plazo, aunque solo se encontró una diferencia clara en el tamaño físico real al comparar a los ratones salvajes con el grupo cautivo de 50 años.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Específicamente, los ratones del grupo cautivo de 50 años tenían cerebros que eran un 8 % más grandes en tamaño real, un 7 % más grandes en relación con su cuerpo y un 13 % superiores en una medida de tamaño cerebral en comparación con los ratones salvajes.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "Los autores concluyen que este aumento gradual sugiere que los cambios probablemente se deben a una combinación de adaptación del desarrollo y cambios genéticos, lo que proporciona una evidencia directa y poco frecuente de que vivir en cautividad puede llevar a cerebros más grandes, posiblemente debido a diferencias en la disponibilidad de recursos.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-02T03:22:04+00:00"
+ }
+}

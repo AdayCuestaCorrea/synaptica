@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1093/jnci/djag436",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "3baba3bc9acf6c69",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-02T03:01:28+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used data from California cancer and birth records to find people diagnosed with early-onset brain or spinal cord tumors or other cancers between 1989 and 2020.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "In 6,311 families where at least one member had a brain or spinal cord tumor, siblings had a higher chance of developing early-onset cancer than the general public.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The increased family risk was most noticeable for specific tumor types, including pituitary adenomas, certain brain tumors, and astrocytomas.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Among 51,344 people with a primary cancer, those whose first cancer was a brain or spinal cord tumor had a higher risk of developing a second, different cancer.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "People who had any type of first cancer also had a higher risk of later developing a brain or spinal cord tumor.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "The types of brain tumors differed depending on whether they were the first cancer or a later one, with some types like medulloblastoma appearing more often as first cancers and others like meningioma appearing more often as later cancers.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "The results suggest that genetic testing and long-term health monitoring should be tailored to the specific type of brain tumor for affected families and cancer survivors.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

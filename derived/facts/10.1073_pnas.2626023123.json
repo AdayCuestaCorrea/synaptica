@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1073/pnas.2626023123",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "6ca73d03f1724060",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-02T02:48:05+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study examined a mouse strain that had been kept in captivity for almost 50 years.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Researchers used X-ray scanning and computer algorithms to measure the inner shape of the brains of wild mice, mice born in captivity for the first time, and mice from the long-term captive group.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "The size of the brain relative to the body grew larger as the mice moved from being wild to being born in captivity to being from the 50-year captive line.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "A clear difference in the actual physical size of the brain was found only when comparing the wild mice to the mice from the 50-year captive group.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "Mice from the 50-year captive group had brains that were 8% larger in actual size, 7% larger relative to their body, and 13% higher in a measure of brain size compared to wild mice.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "The gradual increase in brain size suggests that the changes are likely due to a mix of the mice adapting during their development and genetic changes passed down through generations.",
+   "subject": "animals"
+  },
+  {
+   "id": "f7",
+   "statement": "The findings provide rare direct evidence that living in captivity can lead to larger brains, possibly because of differences in how much food or other resources are available.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

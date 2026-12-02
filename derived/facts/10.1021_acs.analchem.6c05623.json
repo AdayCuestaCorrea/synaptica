@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1021/acs.analchem.6c05623",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "62a1f933f0e704fc",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-02T02:54:15+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The researchers created a new fluorescent tool called GXC-T that targets mitochondria to visualize hydrogen peroxide linked to oxidative stress.",
+   "subject": "other"
+  },
+  {
+   "id": "f2",
+   "statement": "When microglial cells were exposed to inflammatory triggers or amyloid-beta peptides, the probe showed higher levels of mitochondrial hydrogen peroxide, more reactive oxygen species, and signs of cellular aging.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "Treating the cells with antioxidants reduced the observed changes, which supports a link between oxidative stress and aging-related cellular effects.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "In APP/PS1 mice, the probe allowed non-invasive imaging of brain hydrogen peroxide changes that increased with age and were correlated with the buildup of amyloid-beta and damage in the hippocampus.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "Staining for specific markers showed that microglia in the mice expressed more proteins associated with cellular senescence as the disease progressed.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "The study presents a new imaging method for tracking oxidative stress and exploring how it relates to the pathological changes seen in Alzheimer's disease.",
+   "subject": "other"
+  }
+ ],
+ "rejected": []
+}

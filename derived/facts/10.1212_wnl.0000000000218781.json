@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1212/wnl.0000000000218781",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "6527b2c88d67fec2",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-02T02:49:07+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study analyzed patients who were clinically diagnosed with atypical parkinsonism while alive and later underwent a postmortem examination to confirm the underlying brain pathology.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The confirmed diagnoses included 58 cases of progressive supranuclear palsy, 19 of multiple system atrophy, 8 of corticobasal degeneration, 6 of Alzheimer disease, 5 of Parkinson disease, and 4 of other conditions.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Among the conditions studied, progressive supranuclear palsy had the highest positive predictive value at the final clinical diagnosis, at 83%.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The diagnostic sensitivity for progressive supranuclear palsy was the highest of the group, reaching 86%.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "Patients with confirmed progressive supranuclear palsy were older at the start of symptoms and at death than those with multiple system atrophy.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "A machine learning model identified older age at onset, lack of tremor at the start, and restlessness or agitation as the key clinical signs for distinguishing progressive supranuclear palsy from other pathologies.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "The authors note that the study is limited by the small sample size and the low number of participants with Parkinson disease.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote"
+ ]
+}

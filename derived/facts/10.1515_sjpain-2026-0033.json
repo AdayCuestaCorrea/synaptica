@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1515/sjpain-2026-0033",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "d0dc8f56139200a6",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-02T02:52:13+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The electrode was positioned to touch the nerve fibers in the L5 to S3 region of the spine.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Pain levels and quality of life were measured before surgery and up to six months after using several standard questionnaires.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The patients in the study had a median age of 32.8 years.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Scores for pain, quality of life, depression, and pain-related distress all improved significantly compared to before the surgery.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "Bladder function was partially restored in patients who had previously experienced impairment.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "A satisfaction survey showed that the patients were pleased with the treatment.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "The authors describe the procedure as a new and highly effective option for chronic pelvic pain that does not respond to other treatments.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote"
+ ]
+}

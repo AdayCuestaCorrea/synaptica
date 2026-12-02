@@ -1,0 +1,37 @@
+{
+ "study_id": "10.1039/d6bm00409a",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "0bd0af6c7acfe330",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-02T02:57:19+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Manganese is a natural metal in the body that can make images brighter on a specific type of MRI scan and is generally safe for the body.",
+   "subject": "other"
+  },
+  {
+   "id": "f2",
+   "statement": "Unbound manganese tends to stay in nerve cells for a long time, which can be toxic, and it builds up in the wrong places, making it hard to use in medicine.",
+   "subject": "other"
+  },
+  {
+   "id": "f3",
+   "statement": "The researchers created a gel made of protein that holds manganese inside to release it slowly and steadily at a specific spot.",
+   "subject": "other"
+  },
+  {
+   "id": "f4",
+   "statement": "When injected into a joint in a living animal, the gel kept the manganese in place longer and made the MRI signal last longer than the unbound metal did.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "The study suggests this gel could be used for both diagnosis and treatment, and the manganese can show when the gel is breaking down.",
+   "subject": "other"
+  }
+ ],
+ "rejected": []
+}

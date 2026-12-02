@@ -1,0 +1,54 @@
+{
+ "study_id": "10.1212/wnl.0000000000218781",
+ "lang": "en",
+ "status": "rejected_by_judge",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "fdc5a3a52c89abcf",
+ "generated_at": "2026-12-02T03:06:47+00:00",
+ "word_count": 114,
+ "problems": [
+  "judge: Misrepresents methods by stating researchers analyzed postmortem brain tissue, which the abstract does not claim."
+ ],
+ "sentences": [
+  {
+   "text": "Researchers analyzed postmortem brain tissue from patients clinically diagnosed with atypical parkinsonism to confirm underlying pathologies, including 58 cases of progressive supranuclear palsy, 19 of multiple system atrophy, and 8 of corticobasal degeneration.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Among these conditions, progressive supranuclear palsy demonstrated the highest positive predictive value at 83% and the highest diagnostic sensitivity at 86%.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Patients with confirmed progressive supranuclear palsy were older at symptom onset and death than those with multiple system atrophy, and a machine learning model identified older age at onset, lack of tremor, and restlessness as key distinguishing signs.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "The authors note that the study is limited by the small sample size and the low number of participants with Parkinson disease.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": false,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": false,
+  "reason": "Misrepresents methods by stating researchers analyzed postmortem brain tissue, which the abstract does not claim.",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-02T03:22:05+00:00"
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "study_id": "10.1021/acs.analchem.6c05592",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "e81e985abc3f2661",
+ "generated_at": "2026-12-02T03:17:57+00:00",
+ "word_count": 110,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers developed a near-infrared fluorescent probe named BDB-FD that remains in the endoplasmic reticulum to monitor peroxynitrite levels while crossing the blood-brain barrier.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Using this tool in rat models, the team created the first map of peroxynitrite accumulation in living cells and brains, revealing a rapid rise in local nitration when blood flow returned to injured tissue.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Mass spectrometry analysis identified protein disulfide isomerase (PDI) as a key target, showing that the sudden peroxynitrite surge nitrated and oxidized this protein, thereby halting its function.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "This PDI inactivation was linked to endoplasmic reticulum damage and neurological deficits in the animals, suggesting the probe could help evaluate treatments for cerebral ischemia-reperfusion injury.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-02T03:23:07+00:00"
+ }
+}

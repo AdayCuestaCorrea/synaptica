@@ -1,0 +1,37 @@
+{
+ "study_id": "10.1038/s41593-026-02508-5",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "4b733f7593a9841c",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-02T02:46:03+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used a mouse model of mouse cytomegalovirus to investigate how a persistent brain infection affects microglia.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Latent infection in the central nervous system was linked to long-term activation of microglia and the growth of a specific microglia group.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "The activated microglia helped control the dormant virus and improved the immune recall response, a process that relied on interferon-gamma.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "The activated microglia caused the loss of dendritic spines in the hippocampus, which led to problems with spatial learning in the infected mice.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "The results suggest that microglia play a major role in the brain damage that occurs during dormant viral infections.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

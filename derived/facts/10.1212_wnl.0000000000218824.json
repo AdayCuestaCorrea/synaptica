@@ -1,0 +1,55 @@
+{
+ "study_id": "10.1212/wnl.0000000000218824",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "4d85da324b6cbb04",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-02T02:51:10+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study is a retrospective chart review designed to describe the neurological features of genital sensory loss that occurs without a known neurological disease.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The study included patients seen at a specialized uro-neurology clinic from 2018 to 2023 who had genital sensory issues but no established neurological cause.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The median age of the participants was 37.5 years.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Each patient received a pelvic neurological exam and underwent tests to measure the function of pelvic nerves.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "Eleven individuals, representing 26.2% of the cohort, had both a normal physical exam and normal nerve test results.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "Sexual dysfunction was reported by 26 patients (61.9%), but this symptom was not linked to abnormal nerve test results.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "Among this small group with unexplained genital sensory loss, patients with a normal physical exam also had normal nerve tests, suggesting additional testing may not be necessary for them.",
+   "subject": "humans"
+  },
+  {
+   "id": "f8",
+   "statement": "The authors state that more research is needed to understand the cause of nerve injury in these cases, especially when large nerve fibers seem to be the only ones affected.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote",
+  "numbers not in the quote"
+ ]
+}

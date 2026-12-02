@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1080/21691401.2026.2760735",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "d95aa460af4d2256",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-02T03:00:26+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study combined gene expression data from two public datasets with known metabolite targets to find links between gut bacteria and stroke.",
+   "subject": "computational"
+  },
+  {
+   "id": "f2",
+   "statement": "The analysis found 299 genes changed in stroke and 755 targets linked to metabolites, with 24 genes appearing in both lists.",
+   "subject": "computational"
+  },
+  {
+   "id": "f3",
+   "statement": "Four specific genes were selected as top candidates and their expression levels matched in a separate validation dataset.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "Three of the candidate genes were linked to changes in the types of immune cells present.",
+   "subject": "computational"
+  },
+  {
+   "id": "f5",
+   "statement": "The constructed network included 93 types of gut microbes and 27 metabolites.",
+   "subject": "computational"
+  },
+  {
+   "id": "f6",
+   "statement": "Computer simulations suggested that specific metabolites could physically interact with the candidate proteins.",
+   "subject": "computational"
+  },
+  {
+   "id": "f7",
+   "statement": "The authors state the results are a starting point for future experiments rather than a final proof.",
+   "subject": "computational"
+  }
+ ],
+ "rejected": []
+}

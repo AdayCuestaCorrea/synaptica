@@ -1,0 +1,54 @@
+{
+ "study_id": "10.1212/wnl.0000000000218781",
+ "lang": "es",
+ "status": "rejected_by_judge",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "fdc5a3a52c89abcf",
+ "generated_at": "2026-12-02T03:06:47+00:00",
+ "word_count": null,
+ "problems": [
+  "judge: Misrepresents methods by stating researchers analyzed postmortem brain tissue, which the abstract does not claim."
+ ],
+ "sentences": [
+  {
+   "text": "Los investigadores analizaron tejido cerebral postmortem de pacientes con diagnóstico clínico de parkinsonismo atípico para confirmar las patologías subyacentes, que incluyeron 58 casos de parálisis supranuclear progresiva, 19 de atrofia multisistémica y 8 de degeneración corticobasal.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Entre estas afecciones, la parálisis supranuclear progresiva mostró el mayor valor predictivo positivo, con un 83 %, y la mayor sensibilidad diagnóstica, con un 86 %.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Los pacientes con parálisis supranuclear progresiva confirmada eran mayores tanto en el inicio de los síntomas como en el momento del fallecimiento en comparación con los que padecían atrofia multisistémica, y un modelo de aprendizaje automático identificó la edad avanzada al inicio, la ausencia de temblor y la inquietud como signos distintivos clave.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Los autores señalan que el estudio se ve limitado por el pequeño tamaño de la muestra y el bajo número de participantes con enfermedad de Parkinson.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": false,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": false,
+  "reason": "Misrepresents methods by stating researchers analyzed postmortem brain tissue, which the abstract does not claim.",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-02T03:22:05+00:00"
+ }
+}

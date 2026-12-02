@@ -1,0 +1,44 @@
+{
+ "study_id": "10.1021/acs.analchem.6c05592",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "e81e985abc3f2661",
+ "generated_at": "2026-12-02T03:17:57+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 3: words not in the Spanish dictionary ['espectrometría']"
+ ],
+ "sentences": [
+  {
+   "text": "Los investigadores desarrollaron una sonda fluorescente de infrarrojo cercano denominada BDB-FD que permanece en el retículo endoplásmico para monitorizar los niveles de peroxinitrito mientras atraviesa la barrera hematoencefálica.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Utilizando esta herramienta en modelos de rata, el equipo creó el primer mapa de acumulación de peroxinitrito en células y cerebros vivos, revelando un aumento rápido de la nitración local cuando el flujo sanguíneo regresó al tejido lesionado.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "El análisis por espectrometría de masas identificó a la isomerasa de disulfuros de proteínas (PDI) como un objetivo clave, mostrando que el repentino aumento de peroxinitrito nitró y oxidó esta proteína, deteniendo así su función.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Esta inactivación de la PDI se asoció con daños en el retículo endoplásmico y déficits neurológicos en los animales, lo que sugiere que la sonda podría ayudar a evaluar tratamientos para la lesión por isquemia-reperfusión cerebral.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-02T03:22:02+00:00"
+}

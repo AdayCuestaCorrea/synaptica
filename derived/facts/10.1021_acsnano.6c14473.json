@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1021/acsnano.6c14473",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "6bdbb91a910c8fae",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-02T02:56:18+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study analyzed infrared recordings of pupil size from 108 people to extract features related to individual and pair interactions.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The researchers developed a system that uses a type of artificial neural network and hardware simulation to interpret emotional states based on pupil movements.",
+   "subject": "computational"
+  },
+  {
+   "id": "f3",
+   "statement": "The system was tested on four separate tasks that required distinguishing between two specific conditions each.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "The specific conditions tested included differences in familiarity, empathy, competition versus cooperation, and levels of attentional demand.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The neural network achieved an accuracy of 95.4% when using both individual and interaction-based pupil data, matching the best standard machine learning methods.",
+   "subject": "computational"
+  },
+  {
+   "id": "f6",
+   "statement": "The team created specific electronic components called memristors and used their measured properties to adjust a computer model of memory hardware.",
+   "subject": "computational"
+  },
+  {
+   "id": "f7",
+   "statement": "Adding noise to the training process that mimics real hardware imperfections improved the simulated accuracy by up to about 9 percentage points.",
+   "subject": "computational"
+  },
+  {
+   "id": "f8",
+   "statement": "Calculations estimated that each synaptic operation in the hardware would consume between 11.28 and 11.30 femtojoules of energy.",
+   "subject": "computational"
+  }
+ ],
+ "rejected": []
+}

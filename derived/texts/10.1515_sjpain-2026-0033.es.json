@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1515/sjpain-2026-0033",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "ee3eb3dcd3913446",
+ "generated_at": "2026-12-02T03:15:55+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "En un estudio con pacientes de una edad mediana de 32,8 años, los investigadores colocaron un electrodo para estimular las fibras nerviosas de la región L5 a S3 de la columna vertebral.",
+   "fact_ids": [
+    "f1",
+    "f3"
+   ]
+  },
+  {
+   "text": "Los niveles de dolor y la calidad de vida se midieron antes de la cirugía y hasta seis meses después, utilizando varios cuestionarios estándar.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Las puntuaciones de dolor, calidad de vida, depresión y angustia relacionada con el dolor mejoraron significativamente en comparación con el periodo preoperatorio, mientras que la función vesical se restauró parcialmente en los pacientes que previamente habían experimentado alteraciones.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Una encuesta de satisfacción reveló que los pacientes estaban satisfechos con el tratamiento, el cual los autores describen como una nueva y altamente eficaz opción para el dolor pélvico crónico que no responde a otros tratamientos.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-02T03:23:06+00:00"
+ }
+}

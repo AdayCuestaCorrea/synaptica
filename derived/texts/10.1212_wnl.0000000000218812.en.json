@@ -1,0 +1,50 @@
+{
+ "study_id": "10.1212/wnl.0000000000218812",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "c7ea28f7bb38d490",
+ "generated_at": "2026-12-02T03:09:49+00:00",
+ "word_count": 81,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "A study of matched groups of 35,585 people each investigated whether transgender and gender-diverse individuals have a higher risk of cerebrovascular disease than cisgender people.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "The researchers found that these individuals had higher risks of overall cerebrovascular disease, ischemic stroke, hemorrhagic stroke, transient ischemic attack, and carotid artery stenosis.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "However, gender-affirming hormone therapy did not change the risk of any of the measured cerebrovascular outcomes.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "The authors state that more long-term studies are needed to further evaluate these differences in risk.",
+   "fact_ids": [
+    "f4"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-02T03:23:04+00:00"
+ }
+}

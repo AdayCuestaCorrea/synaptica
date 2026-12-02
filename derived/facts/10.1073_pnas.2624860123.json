@@ -1,0 +1,37 @@
+{
+ "study_id": "10.1073/pnas.2624860123",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "145bd1b4cc2f0751",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-02T02:47:04+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study recorded activity from individual neurons in the prefrontal cortex of two male rhesus monkeys as they switched between a task requiring attention to numbers and a task where they simply viewed numbers.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Neurons that responded to the number of items showed more precise responses to small quantities than to large ones when the animals were paying attention.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Analysis of the neural data found a limit for precise number perception near four items when attention was focused, but this limit dropped when the animals were not attending.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "The group of neurons formed two distinct patterns of activity for small and large numbers during attention, but these patterns blended into one continuous pattern when the animals were just looking at the numbers.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "The findings suggest that the ability to quickly count small numbers is not a separate brain mechanism but is created by attention and has the same limits as working memory.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

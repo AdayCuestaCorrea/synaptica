@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1515/sjpain-2026-0033",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "ee3eb3dcd3913446",
+ "generated_at": "2026-12-02T03:15:55+00:00",
+ "word_count": 116,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "In a study of patients with a median age of 32.8 years, researchers positioned an electrode to touch nerve fibers in the L5 to S3 region of the spine.",
+   "fact_ids": [
+    "f1",
+    "f3"
+   ]
+  },
+  {
+   "text": "Pain levels and quality of life were measured before surgery and up to six months after using several standard questionnaires.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Scores for pain, quality of life, depression, and pain-related distress all improved significantly compared to before the surgery, while bladder function was partially restored in patients who had previously experienced impairment.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "A satisfaction survey showed that the patients were pleased with the treatment, which the authors describe as a new and highly effective option for chronic pelvic pain that does not respond to other treatments.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-02T03:23:06+00:00"
+ }
+}

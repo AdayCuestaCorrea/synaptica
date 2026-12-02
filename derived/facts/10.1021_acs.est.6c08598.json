@@ -1,0 +1,39 @@
+{
+ "study_id": "10.1021/acs.est.6c08598",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "5f6fc82e7b0a6686",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-02T02:55:16+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The researchers created a stable sensor in human stem cells by inserting a specific gene for detecting hydrogen peroxide into a safe spot in the DNA.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "The team tested 76 industrial chemicals known to be relevant to human health to find which ones cause oxidative stress in different stages of brain cell development.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "The early brain cells that divide to make neurons were the most sensitive to the chemicals, suggesting that the period when these cells are forming is a key time for vulnerability.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "A chemical called bisphenol G, which is used in plastics, was found to be more harmful across different development stages than the well-known chemical bisphenol A.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "The damage was partly caused by the chemical wrongly turning on a thyroid hormone signal, and blocking this signal with a drug reduced the harm.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote"
+ ]
+}

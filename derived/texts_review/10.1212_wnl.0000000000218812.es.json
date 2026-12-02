@@ -1,0 +1,41 @@
+{
+ "study_id": "10.1212/wnl.0000000000218812",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "c7ea28f7bb38d490",
+ "generated_at": "2026-12-02T03:09:49+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 2: words not in the Spanish dictionary ['hemorrágico']"
+ ],
+ "sentences": [
+  {
+   "text": "Un estudio de grupos emparejados de 35585 personas cada uno investigó si las personas transgénero y de género diverso tienen un mayor riesgo de enfermedad cerebrovascular que las personas cisgénero.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Los investigadores observaron que estas personas presentaban un mayor riesgo de enfermedad cerebrovascular global, ictus isquémico, ictus hemorrágico, ataque isquémico transitorio y estenosis de la arteria carótida.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Sin embargo, la terapia hormonal de afirmación de género no modificó el riesgo de ninguno de los resultados cerebrovasculares medidos.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Los autores señalan que se necesitan más estudios a largo plazo para evaluar con mayor profundidad estas diferencias en el riesgo.",
+   "fact_ids": [
+    "f4"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-02T03:22:02+00:00"
+}

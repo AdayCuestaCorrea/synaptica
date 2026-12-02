@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1021/acs.analchem.6c05592",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "db0c73793bdf7692",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-02T02:53:14+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Researchers created a near-infrared fluorescent probe called BDB-FD that stays in the endoplasmic reticulum to track peroxynitrite levels during brain injury.",
+   "subject": "other"
+  },
+  {
+   "id": "f2",
+   "statement": "The probe reacts specifically to peroxynitrite and can cross the blood-brain barrier.",
+   "subject": "other"
+  },
+  {
+   "id": "f3",
+   "statement": "The study used the probe to create the first map showing how peroxynitrite builds up in the endoplasmic reticulum of living cells and rat brains at various stages of injury.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "The imaging revealed a rapid increase in local nitration when blood flow was restored to the injured brain tissue.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "Proteomics and mass spectrometry identified the protein disulfide isomerase (PDI) as a key target in the oxidative damage process.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "The sudden rise in peroxynitrite caused the PDI protein to be nitrated and oxidized, which stopped it from working properly.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f7",
+   "statement": "The inactivation of PDI was linked to endoplasmic reticulum damage and the resulting neurological deficits in the animals.",
+   "subject": "animals"
+  },
+  {
+   "id": "f8",
+   "statement": "The study presents the new probe as a tool for evaluating how well treatments work for cerebral ischemia-reperfusion injury.",
+   "subject": "other"
+  }
+ ],
+ "rejected": []
+}
