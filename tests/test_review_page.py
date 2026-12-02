@@ -119,8 +119,18 @@ def test_the_headline_labels_go_first_and_the_page_counts_them(queue):
     """v255: step 14b is the only thing of hers that blocks the close of Phase 1."""
     assert ORDER.index(ItemType.NEWS_LABEL) == 1  # right after Neuro Diseases (private)
     data = page_data(queue, "public", labelled=37)
-    assert data["labels"] == {"done": 37, "target": 100, "per_day": 10}
+    assert data["labels"] == {"done": 37, "target": 100}
     assert page_data(queue, "public")["labels"] is None  # without her log, no note
     assert page_data(queue, "private", labelled=37)["labels"] is None
     html = render(queue, "public", labelled=0)
     assert _embedded(html)["labels"]["done"] == 0 and 'id="now"' in html
+
+
+def test_her_answers_wait_across_days_until_she_sends_them(queue):
+    """v260: the store has no date (her answers wait from one day's page to the next), the
+    dated stores of before are carried over once, and each group folds with its count."""
+    page = render(queue, "public")
+    store = next(line for line in page.splitlines() if line.startswith("const STORE ="))
+    assert "generated_at" not in store and "PAGE.variant" in store and "PAGE.label" in store
+    assert "OLD_STORE.test(k)" in page and 'key.includes("@")' in page
+    assert 'class: "grp"' in page and "hechas ${n} de ${of}" in page

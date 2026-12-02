@@ -102,12 +102,13 @@ def test_unjudged_or_one_language_summaries_are_not_queued(tmp_path: Path) -> No
     assert [i.item_id for i in queue_of(data).items] == ["doi_10.1_a"]
 
 
-def test_worst_spanish_first_then_newest_and_capped_at_the_weekend(tmp_path: Path) -> None:
+def test_worst_spanish_first_then_newest_and_only_a_sample(tmp_path: Path) -> None:
+    """The spot-check is optional and never ends: a few a day, any day (v260)."""
     natural = {f"s{n:02d}": 5 for n in range(12)} | {"s11": 2}
     data = data_dir(tmp_path, **natural)
     ids = [i.item_id for i in queue_of(data).items]
     assert ids[:3] == ["doi_10.1_s11", "doi_10.1_s00", "doi_10.1_s01"]  # s00 entered last
-    assert len(ids) == 12 and len(queue_of(data, SATURDAY).items) == collect.CAP_WEEKEND
+    assert len(ids) == collect.SPOT_CHECKS == len(queue_of(data, SATURDAY).items)
 
 
 def test_decided_items_leave_the_queue_and_held_edits_come_first(tmp_path: Path) -> None:
@@ -199,7 +200,7 @@ def test_a_past_runs_texts_join_the_queue_as_items_of_their_own(tmp_path: Path) 
     assert q.items[0].content.sources[0].id == "pubmed-77"
 
 
-def test_a_past_runs_texts_come_a_few_a_day_after_her_held_edits(tmp_path: Path) -> None:
+def test_a_past_runs_texts_come_all_after_her_held_edits(tmp_path: Path) -> None:
     data = data_dir(tmp_path, today=4)
     run = tmp_path / "runs" / "qwen27b"
     pmids = [str(n) for n in range(70, 75)]
@@ -214,8 +215,8 @@ def test_a_past_runs_texts_come_a_few_a_day_after_her_held_edits(tmp_path: Path)
                             today, extra, glossary=[])  # fmt: skip
         return [(i.item_id, bool(i.warnings)) for i in q.items if "-qwen" in i.item_id]
 
-    assert past(MONDAY) == [("pmid_70-qwen27b", False), ("pmid_71-qwen27b", False)]
-    assert past(SATURDAY) == [("pmid_70-qwen27b", False)]
+    every = [(f"pmid_{p}-qwen27b", False) for p in pmids]
+    assert past(MONDAY) == every == past(SATURDAY)  # v260: hers to rate, never cut
     first = extra[3]
     held = Decision(item_type=first.item_type, item_id=first.item_id,
                     content_sha256=first.content_sha256, action=Action.EDIT,
@@ -225,12 +226,12 @@ def test_a_past_runs_texts_come_a_few_a_day_after_her_held_edits(tmp_path: Path)
     (data / "review").mkdir(exist_ok=True)
     with (data / "review" / "held.jsonl").open("a") as f:
         f.write(json.dumps({"decision": held.model_dump(mode="json"), "warnings": ["9"]}) + "\n")
-    # Her held edit first and outside the cap; then the day's two.
-    assert past(MONDAY) == [("pmid_73-qwen27b", True), ("pmid_70-qwen27b", False),
-                            ("pmid_71-qwen27b", False)]  # fmt: skip
+    # Her held edit first; then the rest.
+    assert past(MONDAY) == [("pmid_73-qwen27b", True),
+                            *[x for x in every if x[0] != "pmid_73-qwen27b"]]  # fmt: skip
 
 
-def test_neuro_lab_texts_join_from_the_19th_a_few_a_day(tmp_path: Path) -> None:
+def test_neuro_lab_texts_join_from_the_19th_all_of_them(tmp_path: Path) -> None:
     from synaptica.lab.texts import review_items
 
     data = data_dir(tmp_path)
@@ -242,13 +243,13 @@ def test_neuro_lab_texts_join_from_the_19th_a_few_a_day(tmp_path: Path) -> None:
         return [i.item_id for i in q.items if i.item_type is ItemType.LAB]
 
     assert lab_ids(dt.date(2026, 11, 18)) == []
-    assert lab_ids(dt.date(2026, 11, 19)) == [i.item_id for i in labs[:3]]  # a Thursday
-    assert len(lab_ids(dt.date(2026, 11, 21))) == 1  # a Saturday
+    assert lab_ids(dt.date(2026, 11, 19)) == [i.item_id for i in labs]  # v260: no daily cap
+    assert lab_ids(dt.date(2026, 11, 21)) == [i.item_id for i in labs]  # a Saturday too
     decide(data, labs[0], Action.APPROVE)
-    assert lab_ids(dt.date(2026, 11, 19)) == [i.item_id for i in labs[1:4]]
+    assert lab_ids(dt.date(2026, 11, 19)) == [i.item_id for i in labs[1:]]
 
 
-def test_neuro_atlas_texts_join_from_the_25th_a_few_a_day(tmp_path: Path) -> None:
+def test_neuro_atlas_texts_join_from_the_25th_all_of_them(tmp_path: Path) -> None:
     from synaptica.narrative.wikidraft import section_item, wiki_source
 
     data = data_dir(tmp_path)
@@ -269,7 +270,7 @@ def test_neuro_atlas_texts_join_from_the_25th_a_few_a_day(tmp_path: Path) -> Non
         return [i.item_id for i in q.items if i.item_type is ItemType.ATLAS]
 
     assert atlas_ids(dt.date(2026, 11, 24)) == []
-    assert atlas_ids(dt.date(2026, 11, 25)) == [i.item_id for i in regions[:3]]  # a Wednesday
-    assert len(atlas_ids(dt.date(2026, 11, 28))) == 1  # a Saturday
+    every = [i.item_id for i in regions]
+    assert atlas_ids(dt.date(2026, 11, 25)) == every == atlas_ids(dt.date(2026, 11, 28))
     decide(data, regions[0], Action.APPROVE)
-    assert atlas_ids(dt.date(2026, 11, 25)) == [i.item_id for i in regions[1:4]]
+    assert atlas_ids(dt.date(2026, 11, 25)) == every[1:]

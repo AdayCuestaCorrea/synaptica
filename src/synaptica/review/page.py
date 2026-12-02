@@ -73,11 +73,11 @@ def page_data(queue: Queue, variant: str, label: str = "",
               labelled: int | None = None) -> dict:  # fmt: skip
     """``labelled``: how many headlines she has labelled (step 14b), for the note at the
     top of her page (v255); None leaves the note out."""
-    from synaptica.news.labels import PER_WEEKDAY, TARGET
+    from synaptica.news.labels import TARGET
 
     labels = None
     if labelled is not None and variant == "public":
-        labels = {"done": min(labelled, TARGET), "target": TARGET, "per_day": PER_WEEKDAY}
+        labels = {"done": min(labelled, TARGET), "target": TARGET}
     return {
         "variant": variant,
         "label": label,  # the round («ronda-3»): in the header, the file name and the store

@@ -39,8 +39,15 @@ header.intro { padding-block: 2.5rem 1.5rem; display: grid; gap: 0.9rem; }
 .eyebrow { font-family: var(--mono); font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); }
 h1 { font-family: var(--serif); font-weight: 600; font-size: 2rem; line-height: 1.2; margin: 0; text-wrap: balance; }
 h2 { font-family: var(--serif); font-weight: 600; font-size: 1.25rem; line-height: 1.3; margin: 0; text-wrap: balance; }
-h3.group { font: 600 0.8rem var(--mono); letter-spacing: 0.08em; text-transform: uppercase; margin: 0.5rem 0 -0.75rem; color: var(--accent); }
-.group-hint { margin-top: -0.75rem; max-width: 65ch; }
+details.grp { display: grid; gap: 1.5rem; }
+details.grp > summary { cursor: pointer; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.25rem 0.75rem; }
+details.grp > summary h3.group { display: inline; }
+details.grp > summary::before { content: "▸"; color: var(--accent); }
+details.grp[open] > summary::before { content: "▾"; }
+details.grp[open] > summary { margin-bottom: 0.25rem; }
+details.grp .group-count { color: var(--muted); font: 0.8rem var(--mono); font-variant-numeric: tabular-nums; }
+h3.group { font: 600 0.8rem var(--mono); letter-spacing: 0.08em; text-transform: uppercase; margin: 0.5rem 0; color: var(--accent); }
+.group-hint { max-width: 65ch; }
 p { margin: 0; max-width: 65ch; }
 .now { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 8px; padding: 1rem 1.25rem; display: grid; gap: 0.5rem; }
 .intro ul { margin: 0; padding-left: 1.2rem; display: grid; gap: 0.35rem; max-width: 65ch; }
@@ -119,10 +126,10 @@ footer { color: var(--muted); font-size: 0.85rem; padding-block: 0 3rem; }
     <li>Cada tarjeta es una cosa que revisar. Las marcadas como <strong>obligatorias</strong> no se publican sin tu aprobación.</li>
     <li>En los textos puedes <strong>aprobar</strong>, <strong>corregir</strong> (cambias el texto tú misma) o <strong>rechazar</strong> (no se publica). Si solo quieres cambiar una frase, pulsa <strong>«Proponer otra frase»</strong> debajo de ella: tu frase sustituye a la nuestra y pasa las mismas comprobaciones. Revisas el contenido: de cómo se busca o se publica se encarga el programa.</li>
     <li>Cada grupo empieza con una línea que explica qué es y dónde sale en la web.</li>
-    <li>Lo que dejes sin contestar se queda en la cola para otro día. No pasa nada por no terminar.</li>
+    <li>Aquí tienes todo lo que está pendiente, sin límite por día. Ve a tu ritmo: no hace falta terminar, ni hacerlo en orden dentro de cada grupo.</li>
     <li>Las notas <strong>se verán en público</strong> junto a tu decisión. Si es un comentario para Aday, mándaselo por WhatsApp.</li>
   </ul>
-  <p>Tus respuestas se guardan en este navegador: puedes dejarlo a medias y seguir otro día en el mismo dispositivo.</p>
+  <p>Lo que rellenas se guarda en este navegador hasta que lo envíes, también de un día para otro: puedes abrir la página, contestar unas cuantas, cerrarla y seguir otro día en el mismo dispositivo. Envía cuando quieras; lo enviado desaparece de la página cuando se procesa.</p>
 </header>
 
 <div class="bar">
@@ -163,9 +170,15 @@ footer { color: var(--muted); font-size: 0.85rem; padding-block: 0 3rem; }
 
 <script>
 const PAGE = /*DATA*/{};
-// One store per page: a page of another round never shares (or resends) its answers. Seen in
-// round 2 of the test: she opened the round-1 file, whose answers were still saved.
-const STORE = `synaptica-revision-s4-${PAGE.variant}-${PAGE.generated_at}-${PAGE.label || ""}`;
+// One store per variant and round, the same every day (v260): what she fills in waits here
+// until she sends it, so she can do a few cards a day. An answer is keyed by the item and
+// its version (keyOf): a card whose text changed starts empty, and one that left her queue
+// (decided) is never shown or sent again. A decision sent twice is harmless: the intake
+// skips one identical to a recorded one (intake._recorded; round 2 of the S4 test, when
+// she opened the round-1 file and sent its answers again). Until v260 the store had the
+// page's date in its key, so the next day's page started empty.
+const STORE = `synaptica-revision-${PAGE.variant}${PAGE.label ? `-${PAGE.label}` : ""}`;
+const OLD_STORE = new RegExp(`^synaptica-revision-s4-${PAGE.variant}-\\d{4}-\\d\\d-\\d\\dT[^-]*-${PAGE.label || ""}$`);
 // The definitions are SYNAPTICA's proposal (2026-11-12): Sofía can change them, and hers go to
 // the web.
 const GRADES = [
@@ -194,7 +207,7 @@ const GROUP_HINTS = {
   lab: "Qué permite ver cada técnica de Neuro Lab y sus límites, escrito por la IA a partir de la entradilla de Wikipedia (enlace debajo). Cada frase pasó las comprobaciones de cifras, nombres y copia. Comprueba que es correcto, que no afirma más que la fuente y que el español suena natural. No se publica hasta que lo apruebes.",
   glossary: "Definiciones cortas del glosario (una sigla o término y lo que significa), pensadas para alguien sin formación en neurociencia. Qué haces: lee la definición; si es correcta y se entiende, «Aprobar», y desde ese momento sale en la web en español y en inglés; si algo falla, «Corregir» y escribe tu versión; si el término no debería estar, «Rechazar». Basta con el español: el inglés lo preparamos nosotros a partir del tuyo.",
   news_topic: "Las noticias se agrupan por temas, que el lector usa como filtro. Si ocultas un tema, sus noticias no salen en la web.",
-  news_label: "Esto sirve para medir si el programa clasifica bien las noticias, y sin estas etiquetas no se puede cerrar la Fase 1. Qué haces: lee el titular y marca su tipo, uno de cinco: cerebro sano, enfermedad, ensayo clínico, técnica o ruido. No son los temas (neurodegeneración, cognición…): tus 11 temas los guardamos para más adelante. Por ejemplo, «Un fármaco reduce los síntomas del párkinson en un ensayo con 200 pacientes» es «Ensayo clínico». Si el titular no basta, «abrir». Son 100 en total, unos pocos al día; tu respuesta no cambia la web.",
+  news_label: "Esto sirve para medir si el programa clasifica bien las noticias, y sin estas etiquetas no se puede cerrar la Fase 1. Qué haces: lee el titular y marca su tipo, uno de cinco: cerebro sano, enfermedad, ensayo clínico, técnica o ruido. No son los temas (neurodegeneración, cognición…): tus 11 temas los guardamos para más adelante. Por ejemplo, «Un fármaco reduce los síntomas del párkinson en un ensayo con 200 pacientes» es «Ensayo clínico». Si el titular no basta, «abrir». Son 100 en total; tu respuesta no cambia la web.",
   news: "Resúmenes que escribió la IA a partir de un estudio (enlace debajo de cada uno) y que ya se pueden publicar. Comprueba que dicen lo mismo que el estudio, sin exagerar, y que el español suena natural. Revisarlos es opcional; si rechazas uno, no se publica.",
   title: "Unos pocos títulos al día, elegidos al azar, que la IA tradujo del inglés y ya se ven en la web. Pasaron comprobaciones automáticas (cifras, nombres, organismos, sin afirmar más que el original), pero no las lee ningún juez. Comprueba que dicen lo mismo que el original en inglés y que suenan naturales. Es opcional; si rechazas uno, la web vuelve a mostrar el original en inglés.",
 };
@@ -207,9 +220,36 @@ const GROUPS = {
   news: "Resúmenes publicados (opcional)", title: "Títulos traducidos (opcional)",
 };
 
-let answers = {};
-try { answers = JSON.parse(localStorage.getItem(STORE) || "{}"); } catch (e) { answers = {}; }
+// The first time: the item answers of the dated stores before v260, oldest first (the
+// newer win). Not their proposals or sent parts: which of them she sent is not known.
+function loadAnswers() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(STORE) || "null");
+    if (saved) return saved;
+    const out = {};
+    const old = Object.keys(localStorage).filter((k) => OLD_STORE.test(k)).sort();
+    for (const k of old) {
+      for (const [key, v] of Object.entries(JSON.parse(localStorage.getItem(k) || "{}"))) {
+        if (key.includes("@")) out[key] = v;
+      }
+    }
+    return out;
+  } catch (e) { return {}; }
+}
+
+let answers = loadAnswers();
 answers.proposals = answers.proposals || [];
+// A new day's page: the parts sent before are other parts now, and a proposal she already
+// sent leaves the list. Her other answers stay until the item leaves her queue.
+if (answers.day !== PAGE.generated_at) {
+  const sent = new Set(answers.proposals_sent || []);
+  answers.proposals = answers.proposals.filter((p) => !sent.has(JSON.stringify(p)));
+  answers.sent = {};
+  answers.proposals_sent = [];
+  answers.day = PAGE.generated_at;
+}
+answers.open = answers.open || {};
+persist();
 
 function persist() {
   try { localStorage.setItem(STORE, JSON.stringify(answers)); } catch (e) { /* not available */ }
@@ -415,14 +455,23 @@ function textItem(item) {
 const CONTROLS = { text: textItem, terms: termsControls, pair: pairControls,
   candidates: candidatesControls, toggle: toggleControls, label: labelControls };
 
+// Each group folds (v260: with everything pending the page has some 200 cards). The first
+// one starts open; after that, each stays as she left it.
 function render() {
   const list = document.getElementById("list");
-  let group = null;
+  let group = null, box = null;
   for (const item of PAGE.items) {
     if (groupOf(item) !== group) {
       group = groupOf(item);
-      list.append(el("h3", { class: "group", text: GROUPS[group] || group }));
-      if (GROUP_HINTS[group]) list.append(el("p", { class: "hint group-hint", text: GROUP_HINTS[group] }));
+      const g = group;
+      const open = g in answers.open ? answers.open[g] : box === null;
+      const d = el("details", { class: "grp", id: `grp-${g}`, ...(open ? { open: "" } : {}) },
+        el("summary", {}, el("h3", { class: "group", text: GROUPS[g] || g }),
+          el("span", { class: "group-count", id: `count-${g}` })));
+      d.addEventListener("toggle", () => { answers.open[g] = d.open; persist(); });
+      box = d;
+      if (GROUP_HINTS[g]) box.append(el("p", { class: "hint group-hint", text: GROUP_HINTS[g] }));
+      list.append(box);
     }
     const chip = el("span", { class: "chip", id: `chip-${keyOf(item)}`, text: "pendiente" });
     const meta = el("div", { class: "meta" }, chip);
@@ -439,7 +488,7 @@ function render() {
         card.append(el("p", { class: "hint", text: "La nota no cambia el texto. Para cambiar una frase, usa «Proponer otra frase»." }));
       }
     }
-    list.append(card);
+    box.append(card);
   }
   if (PAGE.propose) setupProposals();
 }
@@ -594,6 +643,8 @@ function renderParts(ds) {
     // No redraw here: the link must stay in the page while the browser follows it.
     a.addEventListener("click", async () => {
       answers.sent[block] = true;
+      answers.proposals_sent = [...(answers.proposals_sent || []),
+        ...p.group.filter((d) => d.action === "propose").map((d) => JSON.stringify(d.payload))];
       persist();
       a.classList.add("sent");
       a.textContent = `${label} (abierta)`;
@@ -620,11 +671,17 @@ function refresh() {
   const answered = PAGE.items.filter((i) => done.has(`${i.item_type}/${i.item_id}`)).length;
   document.getElementById("progress-text").textContent = `${answered} de ${total} revisadas`;
   document.getElementById("progress-fill").style.width = `${total ? (100 * answered) / total : 0}%`;
+  const groups = {};
   for (const item of PAGE.items) {
     const chip = document.getElementById(`chip-${keyOf(item)}`);
     const ok = done.has(`${item.item_type}/${item.item_id}`);
     chip.textContent = ok ? "lista" : "pendiente";
     chip.classList.toggle("is-done", ok);
+    const g = (groups[groupOf(item)] = groups[groupOf(item)] || [0, 0]);
+    g[0] += ok; g[1] += 1;
+  }
+  for (const [g, [n, of]] of Object.entries(groups)) {
+    document.getElementById(`count-${g}`).textContent = `hechas ${n} de ${of}`;
   }
   document.getElementById("send-count").textContent = ds.length
     ? `Vas a enviar ${ds.length} ${ds.length === 1 ? "decisión" : "decisiones"}:`
@@ -644,22 +701,16 @@ document.title = `Revisión SYNAPTICA${round}`;
 const count = `${PAGE.items.length} ${PAGE.items.length === 1 ? "elemento" : "elementos"}`;
 document.getElementById("lead").textContent = PAGE.variant === "private"
   ? `Hola, Sofía. Este archivo es privado: tiene las fichas de Neuro Diseases (${count}), que no se publican hasta que las apruebes. No lo reenvíes.`
-  : PAGE.items.length === 1 ? `Hola, Sofía. Hoy espera tu revisión ${count}.`
-  : `Hola, Sofía. Hoy esperan tu revisión ${count}, ordenados por prioridad.`;
+  : PAGE.items.length === 1 ? `Hola, Sofía. Tienes pendiente ${count}.`
+  : `Hola, Sofía. Tienes pendientes ${count}, por grupos y en orden de prioridad. Sin prisa: abre un grupo, haz unas cuantas y sigue otro día.`;
 // v255: the headline labels (step 14b) are the only thing of hers that blocks the close
 // of Phase 1, so the page says so above everything else while they are not done.
 if (PAGE.labels && PAGE.labels.done < PAGE.labels.target) {
-  const { done, target, per_day } = PAGE.labels;
-  const left = target - done;
-  const today = PAGE.items.filter((i) => i.item_type === "news_label").length;
-  const days = Math.ceil(left / per_day);
+  const { done, target } = PAGE.labels;
   document.getElementById("now-text").textContent =
     `Las etiquetas de titulares: llevas ${done} de ${target}. Son lo único tuyo que falta para ` +
-    `cerrar la primera fase de la web, así que van las primeras de la página. ` +
-    (today
-      ? `Hoy tienes ${today}; cada una es elegir un tipo, sin escribir nada. `
-      : `Hoy no hay (el fin de semana la cola es más corta); vuelven el próximo día laborable. `) +
-    `Con ${per_day} cada día laborable, son ${days} ${days === 1 ? "día" : "días"}.`;
+    `cerrar la primera fase de la web, así que van las primeras de la página. Cada una es ` +
+    `elegir un tipo, sin escribir nada; las que marques se guardan aunque no las envíes hoy.`;
   document.getElementById("now").hidden = false;
 }
 render();

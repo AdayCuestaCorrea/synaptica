@@ -91,14 +91,16 @@ def test_a_label_decision_carries_only_the_type():
 def test_none_before_the_19th(tmp_path: Path):
     data = data_dir(tmp_path)
     assert to_label(queue(data, dt.date(2026, 11, 18))) == []
-    assert len(to_label(queue(data, dt.date(2026, 11, 19)))) == labels.PER_WEEKDAY
+    assert len(to_label(queue(data, dt.date(2026, 11, 19)))) == len(LLM)
 
 
-def test_ten_a_weekday_with_every_type_three_at_the_weekend(tmp_path: Path):
+def test_all_of_them_any_day_the_types_in_turns(tmp_path: Path):
+    """v260: no daily share; under the target of 100, every one of the pool."""
     data = data_dir(tmp_path)
     items = to_label(queue(data))
-    assert Counter(LLM[i.content.key] for i in items) == {t: 2 for t in classify.TYPES}
-    assert len(to_label(queue(data, SATURDAY))) == labels.PER_WEEKEND
+    assert Counter(LLM[i.content.key] for i in items) == {t: 10 for t in classify.TYPES}
+    assert [LLM[i.content.key] for i in items[:5]] == list(classify.TYPES)
+    assert [i.key for i in to_label(queue(data, SATURDAY))] == [i.key for i in items]
     news = next(i for i in items if i.content.key.startswith("news:"))
     assert news.item_id == news.content.key.replace(":", "_")
     assert (news.content.lang, news.content.source) == ("es", "SINC")
@@ -114,11 +116,26 @@ def test_labelled_ones_leave_and_the_target_stops_them(tmp_path: Path, monkeypat
     for n, item in enumerate(first[:3], 1):
         decide(data, item, Action.LABEL, {"type": "disease"}, n=n)
     keys = {i.key for i in to_label(queue(data))}
-    assert len(keys) == labels.PER_WEEKDAY and not keys & {i.key for i in first[:3]}
+    assert keys == {i.key for i in first[3:]}
     monkeypatch.setattr(collect, "LABELS_TARGET", 5)  # two left: only two today
     assert len(to_label(queue(data))) == 2
     monkeypatch.setattr(labels, "TARGET", 3)  # reached: none at all
     assert to_label(queue(data)) == []
+
+
+def test_the_pool_is_fixed_so_new_items_never_push_hers_out(tmp_path: Path):
+    """v260: her unsent answers wait in her browser; the list only loses what she labels."""
+    data = data_dir(tmp_path)
+    before = [i.key for i in to_label(queue(data))]
+    path = classify.types_path(data / "derived")
+    rows = json.loads(path.read_text())
+    late = {"classified_at": labels.POOL_UNTIL.isoformat()}  # the first instant left out
+    rows = [r | ({"classified_at": "2026-11-20T09:00:00+00:00"} if n else late)
+            for n, r in enumerate(rows)]  # fmt: skip
+    path.write_text(json.dumps(rows))
+    after = [i.key for i in to_label(queue(data))]
+    gone = ("news_label", labels.item_id(rows[0]["key"]))
+    assert gone in before and set(after) == set(before) - {gone}
 
 
 def test_her_label_settles_the_item(tmp_path: Path):

@@ -51,17 +51,17 @@ def test_none_before_the_18th_then_from_the_warehouse(tmp_path: Path) -> None:
 
     assert pairs(default(dt.date(2026, 11, 17))) == []
     q = default(dt.date(2026, 11, 18))
-    assert len(pairs(q)) == collect.REGION_TERMS_WEEKDAY
+    assert len(pairs(q)) == len(ITEMS)
     sn = next(i for i in q.items if i.item_id == "waxholm-1098")  # 4th in her order (v240)
     assert sn.content.examples == ["Dopamine cells of the substantia nigra in rats"]
 
 
-def test_four_a_weekday_two_at_the_weekend_and_decided_ones_leave(tmp_path: Path) -> None:
+def test_every_pair_any_day_in_her_order_and_decided_ones_leave(tmp_path: Path) -> None:
     data = data_dir(tmp_path, a=4)
     first = pairs(queue(data))
     # Sofía's order (v237): basal ganglia, zona incerta, substantia nigra, hippocampus, …
-    assert first == ["waxholm-197", "waxholm-1028", "waxholm-1082", "waxholm-1098"]
-    assert len(pairs(queue(data, SATURDAY))) == collect.REGION_TERMS_WEEKEND
+    assert first[:4] == ["waxholm-197", "waxholm-1028", "waxholm-1082", "waxholm-1098"]
+    assert len(first) == len(ITEMS) and pairs(queue(data, SATURDAY)) == first
     item = next(i for i in ITEMS if i.item_id == first[0])
     decide(data, item, Action.APPROVE)
-    assert pairs(queue(data)) == [*first[1:], "waxholm-1021"]
+    assert pairs(queue(data)) == first[1:]

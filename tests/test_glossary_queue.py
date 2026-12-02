@@ -34,25 +34,25 @@ def test_no_terms_in_her_queue_before_the_18th(tmp_path: Path) -> None:
         return kinds(q).count("glossary")
 
     assert default(dt.date(2026, 11, 16)) == default(dt.date(2026, 11, 17)) == 0
-    assert default(dt.date(2026, 11, 18)) == collect.GLOSSARY_WEEKDAY
+    assert default(dt.date(2026, 11, 18)) == len(GLOSSARY)
 
 
 def test_all_24_terms_become_items():
     assert len(GLOSSARY) == 24 and all(i.item_type is ItemType.GLOSSARY for i in GLOSSARY)
 
 
-def test_eight_new_terms_a_weekday_before_the_spot_check(tmp_path: Path) -> None:
+def test_every_term_before_the_spot_check(tmp_path: Path) -> None:
     data = data_dir(tmp_path, a=4)
     q = queue(data)
-    assert kinds(q) == ["glossary"] * collect.GLOSSARY_WEEKDAY + ["news"]
+    assert kinds(q) == ["glossary"] * len(GLOSSARY) + ["news"]
     assert [i.item_id for i in q.items[:3]] == ["5-ht", "aav", "ad"]  # terms.csv order
 
 
-def test_three_at_the_weekend_within_its_cap(tmp_path: Path) -> None:
+def test_no_daily_cap_at_the_weekend_either(tmp_path: Path) -> None:
+    """v260: everything that waits for her, any day; the spot-check stays a sample."""
     data = data_dir(tmp_path, **{f"s{n:02d}": 5 for n in range(12)})
     q = queue(data, SATURDAY)
-    assert kinds(q).count("glossary") == collect.GLOSSARY_WEEKEND
-    assert len(q.items) == collect.CAP_WEEKEND
+    assert kinds(q) == ["glossary"] * len(GLOSSARY) + ["news"] * collect.SPOT_CHECKS
 
 
 def test_decided_terms_leave_and_the_next_ones_come_in(tmp_path: Path) -> None:
@@ -61,7 +61,7 @@ def test_decided_terms_leave_and_the_next_ones_come_in(tmp_path: Path) -> None:
     for n, item in enumerate(first[:2], 1):
         decide(data, item, Action.APPROVE, n=n)
     ids = [i.item_id for i in queue(data).items if i.item_type is ItemType.GLOSSARY]
-    assert ids[:2] == [i.item_id for i in first[2:4]] and len(ids) == collect.GLOSSARY_WEEKDAY
+    assert ids == [i.item_id for i in first[2:] if i.item_type is ItemType.GLOSSARY]
     assert {first[0].item_id, first[1].item_id}.isdisjoint(ids)
 
 

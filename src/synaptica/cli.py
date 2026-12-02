@@ -1307,8 +1307,8 @@ def review_queue(
         typer.Option(help="Also a past run's texts (its derived/ and summary.json); repeatable."),
     ] = None,
 ) -> None:
-    """Today's queue: every source of items, minus what she decided, capped (40 on a
-    weekday, 10 at the weekend). Then ``syn review page --queue`` on the same file."""
+    """Today's queue: every source of items, minus what she decided, all of it but the
+    optional spot-checks (v260). Then ``syn review page --queue`` on the same file."""
     import datetime as dt
 
     from synaptica.review.collect import collect, run_spot_checks

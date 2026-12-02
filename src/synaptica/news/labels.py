@@ -16,9 +16,14 @@ in turns. Each day of her queue holds every type, and the order is the same ever
 the same items. Stratifying by the LLM's answer does not favour it: the gold is her type,
 not the LLM's, and the baseline is scored on the same items (cross-validated).
 
-**How many.** :data:`TARGET` labels in all, :data:`PER_WEEKDAY` a day (:data:`PER_WEEKEND`
-at the weekend), from :data:`LABELS_FROM` (her page of 2026-11-18 was announced without
-them). Once she has given :data:`TARGET`, no more come.
+**How many.** :data:`TARGET` labels in all, from :data:`LABELS_FROM` (her page of
+2026-11-18 was announced without them), all of them on her page at once since v260 (it was
+10 a weekday and 3 at the weekend). Once she has given :data:`TARGET`, no more come.
+
+**A fixed pool** (v260): only the items classified before :data:`POOL_UNTIL`. The order
+interleaves the types, so each day's new items would slip into the first 100 and push a
+few out, with an answer of hers waiting unsent in her browser; with a fixed pool the list
+only loses what she has labelled. 8525 items (of 8885 classified on 2026-12-02).
 
 **The gold file.** ``syn eval labels-gold`` writes ``eval/news/labels.csv`` with the
 columns ``key,type`` only, from her log.
@@ -39,7 +44,7 @@ from synaptica.news.classify import TYPES, model_input
 from synaptica.review.models import Action, ItemType, LabelContent, ReviewItem
 
 TARGET = 100
-PER_WEEKDAY, PER_WEEKEND = 10, 3
+POOL_UNTIL = dt.datetime(2026, 12, 2, tzinfo=dt.UTC)
 LABELS_FROM = dt.date(2026, 11, 19)
 SEED = "labels-v1"
 GOLD_COLUMNS = ("key", "type")
@@ -117,7 +122,7 @@ def review_items(
     llm_types: dict[str, str], warehouse: Path, events: Iterable[Any]
 ) -> list[ReviewItem]:
     """The headlines still to label, in order, as items of her queue (none once she has
-    given :data:`TARGET` labels). ``collect`` takes a few a day."""
+    given :data:`TARGET` labels). ``collect`` takes what is left of the 100."""
     done = labelled(events)
     if len(done) >= TARGET:
         return []

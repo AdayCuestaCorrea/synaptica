@@ -1,6 +1,6 @@
 # D5: Flujo de revisión de Sofía
 
-- **Estado:** aceptada (2026-11-12, Fase 0, spike S4): opción C, decidida por Aday tras la prueba con Sofía
+- **Estado:** aceptada (2026-11-12, Fase 0, spike S4): opción C, decidida por Aday tras la prueba con Sofía. Actualizada el 2026-12-02 (v260): toda su cola de una vez, con lo rellenado guardado de un día para otro (ver [Actualización](#actualización-2026-12-02-v260-toda-la-cola-a-su-ritmo))
 - **Relacionadas:** [SCOPE §8 D5](../../SCOPE.md#8-decisiones) · [plan de S4](../../spikes/s4/PLAN.md) · [resultados](../../spikes/s4/results/README.md) · [guion de la prueba](../../spikes/s4/prueba/GUION.md) · [D4](0004-llm.md) (los textos que revisa)
 
 ## Contexto
@@ -117,3 +117,19 @@ Sus respuestas a las preguntas finales:
 - **Tests:** `uv run --group spike-s4 pytest spikes/s4/tests` (111, sin red), con el Issue real #1 como fixture.
 - **Datos de la prueba:** `spikes/s4/prueba/datos/`, el registro de sus 3 rondas, que no está en la rama `data`. Sus grados, sus definiciones del glosario y sus siglas se reutilizarán solo si ella los confirma.
 - **Resultados y registro:** [`spikes/s4/results/README.md`](../../spikes/s4/results/README.md) y SCOPE v26–v33, v52 y v84–v88.
+
+## Actualización 2026-12-02 (v260): toda la cola, a su ritmo
+
+**Contexto.** Su cola tenía un tope de 40 tarjetas entre semana y 10 el fin de semana (lo que dijo en S4), con un cupo diario por tipo. Lo que rellenaba solo se guardaba en la página de ese día: el navegador lo guardaba con la fecha de la página, así que la del día siguiente empezaba vacía y lo no enviado se perdía. El 2 de diciembre tenía 196 tarjetas pendientes, y con los cupos veía 40.
+
+**Decisión de Aday (opción A).** La página muestra todo lo pendiente y lo rellenado se queda en su navegador hasta que lo envíe, también entre días.
+
+- El navegador guarda con una clave sin fecha, una por variante y ronda. La primera vez recoge las respuestas que ya hubiera en los almacenes con fecha de antes. No recoge sus propuestas de siglas, porque no se sabe cuáles envió.
+- Cada respuesta va ligada al elemento y a su versión. Si el texto de una tarjeta cambia, la tarjeta empieza vacía; si ya decidió sobre ella, no vuelve a salir.
+- Si reenvía algo que el workflow aún no ha procesado, no pasa nada: la recepción ya ignoraba una decisión idéntica a otra registrada (fallo 4 de la prueba).
+- Sin cupos por día ni por tipo. Solo siguen siendo una muestra pequeña los dos muestreos opcionales, que no se acaban nunca: 5 resúmenes publicados y 5 títulos al día. Las etiquetas de titulares paran en lo que falte para 100, y salen de un conjunto fijo (los clasificados antes del 2026-12-02) para que los titulares nuevos no desplacen los que ella ya haya marcado sin enviar.
+- Cada grupo se pliega y dice «hechas X de Y». El primero empieza abierto, y luego cada uno queda como ella lo dejó.
+
+**Alternativas descartadas.** (B) Quitar los cupos sin guardar entre días: tendría que enviar antes de cerrar o perdería lo hecho. (C) Dejarlo igual.
+
+**Límite.** Lo rellenado vive en un navegador y un dispositivo. Si cambia de móvil a ordenador sin enviar, no lo ve en el otro.

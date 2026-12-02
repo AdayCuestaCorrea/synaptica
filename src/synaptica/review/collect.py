@@ -4,15 +4,16 @@ step R; decision of Aday, 2026-11-13).
 One function per source of items, and ``collect`` joins them in a single queue, so she
 has one page to open. Each step adds its own source: for now only the optional
 spot-check of published summaries (``ItemType.NEWS``), the ~100 headline labels of step
-14b (``news.labels``, a few a day) and the weekly Classics of step 24a.
+14b (``news.labels``) and the weekly Classics of step 24a.
 
 **Spot-check.** The summaries that passed their checks and the judge in both languages,
 worst Spanish first (the judge's ``spanish_natural``, 1-5, which does not block: ADR D4),
 then the newest. Each sentence cites the abstract its facts were read from, so her edits
 are checked against it (``intake.STUDY_SOURCES``). Her held edits go first: they are her
 own work waiting for her. What she already decided on the current version is left out
-(``apply.next_queue``). At most 40 items on a weekday and 10 at the weekend, as she asked
-in S4.
+(``apply.next_queue``). Only :data:`SPOT_CHECKS` a day: it is optional. Everything else
+that waits for her goes in, with no daily cap (v260; it was 40 a weekday and 10 at the
+weekend, as she asked in S4, until her answers could wait in her browser across days).
 
 **On the site** (``reviewed``): a summary she rejected, or whose English is still to be
 rewritten from her Spanish, shows the fallback text instead; one she corrected in both
@@ -40,43 +41,25 @@ import duckdb
 from synaptica.narrative.facts import facts_path, load, slug
 from synaptica.narrative.fallback import fallback_text, verified_record
 from synaptica.news.labels import LABELS_FROM, labelled
-from synaptica.news.labels import PER_WEEKDAY as LABELS_WEEKDAY
-from synaptica.news.labels import PER_WEEKEND as LABELS_WEEKEND
 from synaptica.news.labels import TARGET as LABELS_TARGET
 from synaptica.review.apply import Event, next_queue, publishable, read_log, state, states
 from synaptica.review.models import ItemType, Queue, ReviewItem, Sentence, Source, TextContent
 
-CAP_WEEKDAY, CAP_WEEKEND = 40, 10
-# Texts of a past run (``extra``: the 20 v2 texts of step 18, v109), a few a day (v231):
-# they went first with no cap, and the 10 she had not decided took 10 of the 40 places a
-# day and all 10 at the weekend, so the headlines to label (14b) were cut by the cap.
-# Her held edits of them still come first, with no cap: they are hers (ADR D5).
-EXTRA_WEEKDAY, EXTRA_WEEKEND = 2, 1
-# New glossary terms a day (Phase 2, v180): her held edits of terms do not count. Before
-# the optional spot-check, as in her page's ORDER; 3 at the weekend leave room in the 10.
-GLOSSARY_WEEKDAY, GLOSSARY_WEEKEND = 8, 3
-# Not before her grant interview on 2026-11-17: her page does not change before (v183).
-GLOSSARY_FROM = dt.date(2026, 11, 18)
-# Neuro Atlas: the pair -> MeSH table (v190), a few pairs a day from the same day, after
-# the glossary terms.
-REGION_TERMS_FROM = dt.date(2026, 11, 18)
-REGION_TERMS_WEEKDAY, REGION_TERMS_WEEKEND = 4, 2
-# Neuro Lab: the technique -> MeSH + words table (B2-3, v204), as many a day, once her 12
-# pairs are done (4 a day from 2026-11-18 end on the 20th): not two sets of terms at once.
-LAB_TERMS_FROM = dt.date(2026, 11, 23)
-LAB_TERMS_WEEKDAY, LAB_TERMS_WEEKEND = 4, 2
-# Neuro Lab texts (B2-4, v210): the 13 drafted sections of `lab/texts.json`, a few a day
-# so they do not crowd her hour (8 terms, 4 pairs and 10 labels already).
-LAB_TEXTS_FROM = dt.date(2026, 11, 19)
-LAB_TEXTS_WEEKDAY, LAB_TEXTS_WEEKEND = 3, 1
-# Neuro Atlas region texts (v212): one per pair, the day after Neuro Lab's 13 run out (3 a
-# day from 2026-11-19 end on the 24th), as many a day, so her hour stays the same.
-ATLAS_TEXTS_FROM = dt.date(2026, 11, 25)
-ATLAS_TEXTS_WEEKDAY, ATLAS_TEXTS_WEEKEND = 3, 1
-# Step 14b: headlines to label (``news.labels``), after the pairs and before the optional
-# spot-check, from 2026-11-19 (her page of 2026-11-18 was announced without them).
-# Spanish titles (step 23c): a few a day at random, after the summaries' spot-check.
-TITLES_PER_DAY = 5
+# Since v260 (Aday, 2026-12-02) her page shows everything that waits for her, with no
+# daily share and no cap: she goes at her own pace, and what she fills in stays in her
+# browser across days until she sends it (``template.html``, ``STORE``). Before, 40 cards
+# a weekday and 10 at the weekend, with a share per kind, and her unsent answers were
+# lost the next day. The headline labels stop at what is left of the 100 (step 14b).
+# Only the two optional spot-checks stay a sample: new summaries come every day, so «all»
+# would never end and would bury what is hers to do.
+SPOT_CHECKS = 5  # published summaries, worst Spanish first
+TITLES_PER_DAY = 5  # Spanish titles, drawn at random with the day as seed (step 23c)
+# Each kind enters her page from a day (they were announced to her one by one).
+GLOSSARY_FROM = dt.date(2026, 11, 18)  # not before her grant interview on the 17th (v183)
+REGION_TERMS_FROM = dt.date(2026, 11, 18)  # Neuro Atlas: pair -> MeSH table (v190)
+LAB_TERMS_FROM = dt.date(2026, 11, 23)  # Neuro Lab: technique -> MeSH + words (B2-3, v204)
+LAB_TEXTS_FROM = dt.date(2026, 11, 19)  # Neuro Lab texts (B2-4, v210)
+ATLAS_TEXTS_FROM = dt.date(2026, 11, 25)  # Neuro Atlas region texts (v212)
 LANGS = ("es", "en")
 
 
@@ -230,9 +213,10 @@ def collect(
     lab_texts: list[ReviewItem] | None = None,
     atlas_texts: list[ReviewItem] | None = None,
 ) -> Queue:
-    """Today's queue: every source, minus what she decided, her held edits first, capped.
+    """Today's queue: every source, minus what she decided, her held edits first; all of
+    it but the optional spot-checks (v260).
     ``extra`` (``run_spot_checks``) goes before the day's spot-check. ``glossary``: the
-    Neuro Glossary terms (default: ``glossary.texts.review_items``), a few new ones a day;
+    Neuro Glossary terms (default: ``glossary.texts.review_items``);
     ``region_terms``, the Neuro Atlas pairs' search terms (default: from the warehouse);
     ``labels``, the headlines to label for step 14b (default: ``news.labels``);
     ``lab_texts``, Neuro Lab's drafted texts (default: ``lab.texts.review_items``);
@@ -288,7 +272,9 @@ def collect(
             from synaptica.news import labels as news_labels
 
             stored = classify.load_types(classify.types_path(derived_root))
-            llm_types = {k: r["type"] for k, r in stored.items()}
+            until = news_labels.POOL_UNTIL.isoformat()  # same format as classified_at
+            llm_types = {k: r["type"] for k, r in stored.items()
+                         if r.get("classified_at", "") < until}  # fmt: skip
             labels = news_labels.review_items(llm_types, warehouse, events)
     # The topic switches go last: a quick yes or no that never takes a text's place; the
     # titles just before them, short and optional.
@@ -300,29 +286,16 @@ def collect(
     waiting = next_queue(queue, states(queue, events))
     held = [i for i in waiting.items if i.warnings]
     rest = [i for i in waiting.items if not i.warnings]
-    weekend = today.weekday() >= 5
-    new_terms = [i for i in rest if i.item_type is ItemType.GLOSSARY]
-    later = {i.key for i in new_terms[GLOSSARY_WEEKEND if weekend else GLOSSARY_WEEKDAY :]}
-    from_runs = {i.key for i in extra or []}
-    past = [i for i in rest if i.key in from_runs]
-    later |= {i.key for i in past[EXTRA_WEEKEND if weekend else EXTRA_WEEKDAY :]}
-    lab_texts = [i for i in rest if i.item_type is ItemType.LAB]
-    later |= {i.key for i in lab_texts[LAB_TEXTS_WEEKEND if weekend else LAB_TEXTS_WEEKDAY :]}
-    region_texts = [i for i in rest if i.item_type is ItemType.ATLAS]
-    per_day = ATLAS_TEXTS_WEEKEND if weekend else ATLAS_TEXTS_WEEKDAY
-    later |= {i.key for i in region_texts[per_day:]}
-    terms = [i for i in rest if i.item_type is ItemType.SEARCH_TERMS]
-    pairs = [i for i in terms if not i.item_id.startswith("lab-")]
-    later |= {i.key for i in pairs[REGION_TERMS_WEEKEND if weekend else REGION_TERMS_WEEKDAY :]}
-    techs = [i for i in terms if i.item_id.startswith("lab-")]
-    later |= {i.key for i in techs[LAB_TERMS_WEEKEND if weekend else LAB_TERMS_WEEKDAY :]}
-    # Never past the target: the day's share, or what is left of the 100 if less.
+    # Never past the target: what is left of the 100.
     to_label = [i for i in rest if i.item_type is ItemType.NEWS_LABEL]
     left = max(0, LABELS_TARGET - len(labelled(events)))
-    later |= {i.key for i in to_label[min(LABELS_WEEKEND if weekend else LABELS_WEEKDAY, left) :]}
+    later = {i.key for i in to_label[left:]}
+    # The past run's texts (``extra``) are hers to rate, not a sample: never cut.
+    from_runs = {i.key for i in extra or []}
+    spot = [i for i in rest if i.item_type is ItemType.NEWS and i.key not in from_runs]
+    later |= {i.key for i in spot[SPOT_CHECKS:]}
     rest = [i for i in rest if i.key not in later]
-    cap = CAP_WEEKEND if weekend else CAP_WEEKDAY
-    return waiting.model_copy(update={"items": (held + rest)[:cap]})
+    return waiting.model_copy(update={"items": held + rest})
 
 
 def reviewed(

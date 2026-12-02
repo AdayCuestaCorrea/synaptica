@@ -166,7 +166,7 @@ def test_one_card_per_technique_with_its_words_once_each() -> None:
     assert [i.content_sha256 for i in items] == [i.content_sha256 for i in studies.review_items({})]
 
 
-def test_lab_cards_from_the_23rd_four_a_weekday_after_the_pairs(tmp_path: Path) -> None:
+def test_lab_cards_from_the_23rd_after_the_pairs(tmp_path: Path) -> None:
     from synaptica.review import collect
     from test_review_collect import data_dir
 
@@ -179,9 +179,9 @@ def test_lab_cards_from_the_23rd_four_a_weekday_after_the_pairs(tmp_path: Path) 
 
     assert techs(dt.date(2026, 11, 22)) == []
     monday = techs(dt.date(2026, 11, 23))
-    assert monday == ["lab-perfusion", "lab-western-blot", "lab-immunofluorescence",
-                      "lab-confocal"]  # fmt: skip
-    assert len(techs(dt.date(2026, 11, 28))) == collect.LAB_TERMS_WEEKEND
+    assert monday[:4] == ["lab-perfusion", "lab-western-blot", "lab-immunofluorescence",
+                          "lab-confocal"]  # fmt: skip
+    assert techs(dt.date(2026, 11, 28)) == monday  # v260: all of them, any day
 
 
 def test_her_approval_takes_the_proposal_tag_off_the_technique(tmp_path: Path) -> None:
