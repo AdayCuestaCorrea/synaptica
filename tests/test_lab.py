@@ -267,7 +267,8 @@ def test_a_technique_found_only_in_the_methods_by_any_identifier(tmp_path: Path)
     raw/europepmc/methods/), and the study is the warehouse's, matched by PMID or DOI."""
     from synaptica.ingest.europepmc import methods_path
 
-    assert studies.methods_techniques() == {"perfusion": studies.text_terms()["perfusion"]}
+    flagged = ("perfusion", "viral-tracing", "fiber-photometry")  # v261, v262
+    assert studies.methods_techniques() == {t: studies.text_terms()[t] for t in flagged}
     raw = tmp_path / "raw"
     path = methods_path(raw, "perfusion")
     path.parent.mkdir(parents=True)

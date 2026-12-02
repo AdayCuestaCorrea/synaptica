@@ -13,7 +13,8 @@
 # `methods_search = true`: the `text` words are also looked for in the methods section of
 # open-access articles in Europe PMC (`syn ingest europepmc`, v261), for a technique that is
 # a step of the methods and almost never named in a title or abstract (perfusion: 0 studies
-# by title, keywords and abstract; 197 articles by methods in its first 19 days).
+# by title, keywords and abstract; 197 articles by methods in its first 19 days). Viral
+# tracing and fiber photometry too since v262 (+7 and +17 studies, mostly right).
 #
 # `text`: literal words, matched whole and without case (an ending -s or -es also counts) in
 # the title or keywords, or twice in title and abstract together. Unlike the regions, a
@@ -137,6 +138,7 @@ mesh = []
 text = ["viral tracing", "viral neuronal tracing", "viral tract tracing", "viral tract-tracing", "viral tracer",
         "transsynaptic tracing", "trans-synaptic tracing", "monosynaptic tracing",
         "rabies tracing", "rabies virus tracing", "rabies-mediated tracing"]
+methods_search = true # +7 studies by methods, 1 by title (measured 2026-12-02, v262)
 
 [[technique]]
 id = "optogenetics"
@@ -168,3 +170,4 @@ name_es = "Fotometría de fibra"
 name_en = "Fiber photometry"
 mesh = []
 text = ["fiber photometry", "fibre photometry", "fiber-photometry", "fibre-photometry"]
+methods_search = true # +17 studies by methods, 8 by title (measured 2026-12-02, v262)
