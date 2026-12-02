@@ -10,6 +10,11 @@
 # (Functional Neuroimaging takes PET in; Tract-Tracing takes any tracer), perfusion and fiber
 # photometry none.
 #
+# `methods_search = true`: the `text` words are also looked for in the methods section of
+# open-access articles in Europe PMC (`syn ingest europepmc`, v261), for a technique that is
+# a step of the methods and almost never named in a title or abstract (perfusion: 0 studies
+# by title, keywords and abstract; 197 articles by methods in its first 19 days).
+#
 # `text`: literal words, matched whole and without case (an ending -s or -es also counts) in
 # the title or keywords, or twice in title and abstract together. Unlike the regions, a
 # technique is looked for in the text of every study, with or without MeSH: B1 measured that
@@ -48,6 +53,7 @@ mesh = []
 text = ["transcardial perfusion", "transcardially perfused", "transcardiac perfusion",
         "intracardial perfusion", "intracardially perfused", "perfusion fixation",
         "perfusion-fixed", "perfusion fixed"]
+methods_search = true # also its `text` in the methods of open-access articles (v261)
 
 [[technique]]
 id = "western-blot"

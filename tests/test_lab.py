@@ -108,8 +108,8 @@ def test_studies_by_mesh_or_by_text_even_with_mesh(tmp_path: Path) -> None:
     assert sorted(asked) == ["1", "10.1/x", "2"]  # never the noise
     c = studies.counts(found)
     assert list(c) == [t["id"] for t in studies.techniques()]
-    assert c["eeg"] == {"studies": 1, "mesh": 1, "text": 0}
-    assert c["perfusion"] == {"studies": 0, "mesh": 0, "text": 0}
+    assert c["eeg"] == {"studies": 1, "mesh": 1, "text": 0, "methods": 0}
+    assert c["perfusion"] == {"studies": 0, "mesh": 0, "text": 0, "methods": 0}
 
 
 def test_lab_pages_without_a_warehouse_are_gaps_and_linked(tmp_path: Path) -> None:
@@ -260,3 +260,28 @@ def test_a_technique_shows_the_texts_she_approved_with_their_source(tmp_path: Pa
     assert 'data-lab-text="what"' in fmri and "gap-lab_texts" in fmri  # limits: not yet
     assert items["fmri-what"].content.es[0].text in fmri
     assert "data-lab-text" not in (out / "es" / "lab" / "optogenetics.html").read_text()
+
+
+def test_a_technique_found_only_in_the_methods_by_any_identifier(tmp_path: Path) -> None:
+    """v261: perfusion is a step of the methods; Europe PMC finds it there (identifiers in
+    raw/europepmc/methods/), and the study is the warehouse's, matched by PMID or DOI."""
+    from synaptica.ingest.europepmc import methods_path
+
+    assert studies.methods_techniques() == {"perfusion": studies.text_terms()["perfusion"]}
+    raw = tmp_path / "raw"
+    path = methods_path(raw, "perfusion")
+    path.parent.mkdir(parents=True)
+    path.write_text(json.dumps([
+        {"source": "MED", "id": "2", "pmid": "2", "pmcid": None, "doi": None},
+        {"source": "PPR", "id": "P9", "pmid": None, "pmcid": None, "doi": "10.1/x"},
+        {"source": "MED", "id": "4", "pmid": "4", "pmcid": None, "doi": None},  # noise
+    ]))  # fmt: skip
+    found = studies.technique_studies(warehouse(tmp_path / "w.duckdb"),
+                                      ("study_id", "title", "species", "pmid", "doi", "pmcid",
+                                       "sources"), abstract=lambda *a, **k: None,
+                                      raw_root=raw)  # fmt: skip
+    assert [(s["study_id"], s["basis"]) for s in found["perfusion"]] == [
+        ("s2", "methods"), ("s3", "methods")]  # fmt: skip
+    assert found["optogenetics"][0]["basis"] == "text"  # its own match is kept
+    c = studies.counts(found)
+    assert c["perfusion"] == {"studies": 2, "mesh": 0, "text": 0, "methods": 2}

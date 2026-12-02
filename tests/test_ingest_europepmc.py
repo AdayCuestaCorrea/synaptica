@@ -99,3 +99,64 @@ def test_has_new_records(tmp_path):
         assert europepmc.has_new_records(client, today=DAY, raw_root=tmp_path)
         europepmc.store(tmp_path).save({"MED:1": {"id": "1"}}, DAY)
         assert not europepmc.has_new_records(client, today=DAY, raw_root=tmp_path)
+
+
+# ---- Methods search (v261) ------------------------------------------------------------
+
+METHODS_HIT = {"source": "MED", "id": "41000001", "pmid": "41000001", "pmcid": "PMC13000001",
+               "doi": "10.1/PERF", "title": "Astrocytes after stroke",
+               "abstractText": "never stored"}  # fmt: skip
+
+
+class FakeMethods:
+    """One article for any methods query, or a 503 when ``down``."""
+
+    def __init__(self, down=False):
+        self.queries, self.down = [], down
+
+    def __call__(self, request):
+        params = {k: v[0] for k, v in parse_qs(request.url.query.decode()).items()}
+        self.queries.append(params)
+        if self.down:
+            return httpx.Response(503, text="busy")
+        return httpx.Response(200, json={"hitCount": 1, "resultList": {"result": [METHODS_HIT]}})
+
+
+def run_methods(tmp_path, fake, today=dt.date(2026, 12, 2)):
+    with make_client(transport=httpx.MockTransport(fake)) as client:
+        return europepmc.ingest_methods(
+            client,
+            {"perfusion": ["transcardially perfused", "perfusion fixation"]},
+            today=today,
+            raw_root=tmp_path,
+            throttle=NO_WAIT,
+        )
+
+
+def test_methods_search_backfills_then_keeps_only_identifiers(tmp_path):
+    fake = FakeMethods()
+    assert run_methods(tmp_path, fake) == {"perfusion": 1}
+    q = fake.queries[0]["query"]
+    assert q == (
+        '(METHODS:"transcardially perfused" OR METHODS:"perfusion fixation") '
+        "AND OPEN_ACCESS:y AND FIRST_IDATE:[2026-11-13 TO 2026-12-02]"
+    )  # backfill
+    assert fake.queries[0]["resultType"] == "lite"
+    assert europepmc.load_methods(tmp_path, "perfusion") == [
+        {"source": "MED", "id": "41000001", "pmid": "41000001", "pmcid": "PMC13000001",
+         "doi": "10.1/perf"}]  # fmt: skip
+    text = europepmc.methods_path(tmp_path, "perfusion").read_text()
+    assert "never stored" not in text and "Astrocytes" not in text
+    # Next day: only the recent window, and the article is not stored twice.
+    assert run_methods(tmp_path, fake, today=dt.date(2026, 12, 3)) == {"perfusion": 1}
+    assert "FIRST_IDATE:[2026-11-28 TO 2026-12-03]" in fake.queries[1]["query"]
+
+
+def test_a_failed_methods_query_never_fails_the_ingest_nor_loses_the_file(tmp_path, monkeypatch):
+    monkeypatch.setattr("time.sleep", lambda _: None)  # the retry's backoff
+    run_methods(tmp_path, FakeMethods())
+    before = europepmc.methods_path(tmp_path, "perfusion").read_text()
+    down = FakeMethods(down=True)
+    assert run_methods(tmp_path, down) == {"perfusion": None}
+    assert len(down.queries) == 1 + europepmc.METHODS_RETRIES
+    assert europepmc.methods_path(tmp_path, "perfusion").read_text() == before

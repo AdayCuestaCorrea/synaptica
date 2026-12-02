@@ -28,6 +28,7 @@ Limits: 10 requests/s or 500/min per IP (Europe PMC team, ``docs/fuentes.md``); 
 from __future__ import annotations
 
 import datetime as dt
+import json
 from collections.abc import Iterator
 from dataclasses import dataclass
 from pathlib import Path
@@ -175,3 +176,98 @@ def has_new_records(
         f"{i.get('source')}:{i.get('id')}" not in stored
         for i in _items(body, "resultList", "result")
     )
+
+
+# ---- Methods search (v261): techniques described only in the methods ------------------
+#
+# Some Neuro Lab techniques have no MeSH descriptor and are almost never named in a title,
+# keywords or abstract: they are a step of the methods. Transcardial perfusion found 0
+# studies in the warehouse and in production (three runs, abstracts cached), while Europe
+# PMC's METHODS: field, which searches the methods section of open-access full texts,
+# found 197 in 2026-11-13..12-01 (2026-12-02). So, for the techniques whose row of
+# ``lab/technique_terms.toml`` asks for it (``methods_search``), one query a run with the
+# table's words, open access only. Only identifiers are kept, never a word of the methods
+# (CLAUDE.md, "Licencias"); the studies shown are those of the warehouse (``lab.studies``).
+# A failure here never fails the ingest: the previous file stays and the next run catches
+# up (Europe PMC answered 503 and timed out on these queries while they were measured).
+
+METHODS_FROM = dt.date(2026, 11, 13)  # the warehouse's first day: the first run backfills
+METHODS_TIMEOUT = 120.0  # seconds: a full-text field is slower than TITLE_ABS
+METHODS_RETRIES = 1  # not the default 5 with backoff: it is a side query
+
+
+def methods_query(words: list[str], since: dt.date, until: dt.date) -> str:
+    terms = " OR ".join(f'METHODS:"{w}"' for w in words)
+    return f"({terms}) AND OPEN_ACCESS:y AND FIRST_IDATE:[{since} TO {until}]"
+
+
+def methods_path(raw_root: Path, technique: str) -> Path:
+    return raw_root / "europepmc" / "methods" / f"{technique}.json"
+
+
+def methods_ids(item: dict[str, Any]) -> dict[str, Any]:
+    """What identifies the article, and nothing else (DOI in lower case, as dbt joins)."""
+    return {"source": item.get("source"), "id": item.get("id"), "pmid": item.get("pmid"),
+            "pmcid": item.get("pmcid"), "doi": (item.get("doi") or "").lower() or None}  # fmt: skip
+
+
+def load_methods(raw_root: Path, technique: str) -> list[dict[str, Any]]:
+    path = methods_path(raw_root, technique)
+    return json.loads(path.read_text("utf-8")) if path.exists() else []
+
+
+def _methods_search(
+    client: httpx.Client, query_text: str, throttle: Throttle
+) -> Iterator[dict[str, Any]]:
+    cursor, seen = "*", 0
+    while seen < MAX_RECORDS:
+        throttle.wait()
+        body = get_json(client, f"{BASE}/search", params={
+            "query": query_text, "format": "json", "resultType": "lite",
+            "pageSize": PAGE, "cursorMark": cursor, "email": CONTACT_EMAIL,
+        }, timeout=METHODS_TIMEOUT, retries=METHODS_RETRIES)  # fmt: skip
+        items = _items(body, "resultList", "result")
+        yield from items
+        seen += len(items)
+        next_cursor = body.get("nextCursorMark")
+        if len(items) < PAGE or not next_cursor or next_cursor == cursor:
+            return
+        cursor = next_cursor
+
+
+def ingest_methods(
+    client: httpx.Client,
+    techniques: dict[str, list[str]],
+    *,
+    days: int = 3,
+    today: dt.date | None = None,
+    raw_root: Path | None = None,
+    throttle: Throttle | None = None,
+) -> dict[str, int | None]:
+    """Technique id -> articles kept so far (None: the query failed today, nothing
+    changed). The last ``days`` days, plus the margin; from :data:`METHODS_FROM` when the
+    technique has no file yet. Idempotent: what is found is added, never removed."""
+    today = today or utc_today()
+    raw_root = raw_root if raw_root is not None else get_paths().raw
+    throttle = throttle or Throttle(5)
+    out: dict[str, int | None] = {}
+    for tid, words in techniques.items():
+        path = methods_path(raw_root, tid)
+        since = (today - dt.timedelta(days=days + LOOKBACK_MARGIN) if path.exists()
+                 else METHODS_FROM)  # fmt: skip
+        try:
+            found = list(_methods_search(client, methods_query(words, since, today), throttle))
+        except HttpError, httpx.HTTPError:
+            out[tid] = None
+            continue
+        kept = {f"{r['source']}:{r['id']}": r for r in load_methods(raw_root, tid)}
+        for item in found:
+            if item.get("source") and item.get("id"):
+                kept[f"{item['source']}:{item['id']}"] = methods_ids(item)
+        rows = [kept[k] for k in sorted(kept)]
+        text = json.dumps(rows, ensure_ascii=False, indent=0) + "\n"
+        if not path.exists() or path.read_text("utf-8") != text:
+            path.parent.mkdir(parents=True, exist_ok=True)
+            _atomic_write(path, text)
+        out[tid] = len(rows)
+    return out

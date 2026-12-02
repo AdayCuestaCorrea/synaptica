@@ -287,6 +287,14 @@ def ingest_europepmc(
         f"Europe PMC: {result.found} open-access records in {days} day(s); "
         f"{result.new_versions} new or changed stored"
     )
+    # v261: the Neuro Lab techniques found only in the methods. Never fails the step.
+    from synaptica.lab.studies import methods_techniques
+
+    with make_client() as client:
+        kept = europepmc.ingest_methods(client, methods_techniques(), days=days)
+    for tid, n in kept.items():
+        typer.echo(f"Europe PMC methods, {tid}: " + ("query failed, file unchanged" if n is None
+                                                     else f"{n} articles kept"))  # fmt: skip
 
 
 @ingest_app.command("biorxiv")
@@ -1245,9 +1253,10 @@ def site(
     typer.echo(f"Site: {built['pages']} pages ({', '.join(built['kinds'])}) → {out_dir}")
     if built.get("lab"):  # B2's measure in the run log: counts only, never text
         typer.echo(
-            "Neuro Lab studies (MeSH + text only): "
+            "Neuro Lab studies (MeSH + text only + methods only): "
             + ", ".join(
-                f"{k} {c['studies']} ({c['mesh']} + {c['text']})" for k, c in built["lab"].items()
+                f"{k} {c['studies']} ({c['mesh']} + {c['text']} + {c['methods']})"
+                for k, c in built["lab"].items()
             )
         )
 

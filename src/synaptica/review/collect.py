@@ -262,6 +262,7 @@ def collect(
                 warehouse,
                 ("study_id", "title", "pmid", "doi", "pmcid", "sources", "species"),
                 cache_root=cache_root,
+                raw_root=derived_root.parent / "raw",  # the methods search (v261)
             )
             region_terms += lab.review_items(found)
     events = read_log(review_dir)

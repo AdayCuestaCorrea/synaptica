@@ -95,6 +95,34 @@ def kept(rows: list[dict[str, str]]) -> list[dict[str, str]]:
 
 
 @functools.cache
+def methods_techniques() -> dict[str, list[str]]:
+    """Technique id -> its words, for the rows that ask for the Europe PMC methods search
+    (``methods_search``, v261; run by ``syn ingest europepmc``)."""
+    return {t["id"]: list(t["text"]) for t in techniques() if t.get("methods_search")}
+
+
+def methods_hits(raw_root: Path | None) -> dict[str, set[str]]:
+    """Technique id -> the identifiers (``pmid:``, ``pmcid:``, ``doi:``) of the articles
+    whose methods name it, from ``raw/europepmc/methods/`` (empty without the folder)."""
+    if raw_root is None:
+        return {}
+    from synaptica.ingest.europepmc import load_methods
+
+    out = {}
+    for tid in methods_techniques():
+        ids = set()
+        for r in load_methods(raw_root, tid):
+            ids |= {f"{k}:{r[k]}" for k in ("pmid", "pmcid", "doi") if r.get(k)}
+        out[tid] = ids
+    return out
+
+
+def _ids(row: dict[str, Any]) -> set[str]:
+    doi = (row.get("doi") or "").lower()
+    return {f"{k}:{v}" for k, v in (("pmid", row.get("pmid")), ("pmcid", row.get("pmcid")),
+                                    ("doi", doi)) if v}  # fmt: skip
+
+
 def matcher() -> atlas_studies.Matcher:
     return atlas_studies.Matcher(kept(vocabulary()), terms(), text_terms())
 
@@ -106,30 +134,38 @@ def technique_studies(
     cache_root: Path | None = None,
     abstract: Callable[..., Any] = abstract_for,
     match: atlas_studies.Matcher | None = None,
+    raw_root: Path | None = None,
 ) -> dict[str, list[dict[str, Any]]]:
     """Technique id → its neuroscience studies that are not noise (``columns`` of
-    ``dim_study`` plus ``basis``: ``mesh`` when MeSH gives it, else ``text``), newest
-    first. Abstracts only from the cache: no client, so never the network."""
+    ``dim_study`` plus ``basis``: ``mesh`` when MeSH gives it, else ``text``, else
+    ``methods`` when Europe PMC found the technique in its methods, v261: ``raw_root``),
+    newest first. Abstracts only from the cache: no client, so never the network. The
+    methods match needs ``pmid``, ``pmcid`` or ``doi`` among ``columns``."""
     match = match or matcher()
+    methods = methods_hits(raw_root)
     out: dict[str, list[dict[str, Any]]] = {}
     for row, uis, kw, mesh_names in atlas_studies._rows(warehouse, columns):
         by_mesh = match.mesh(uis, mesh_names)
         text = abstract({k: row.get(k) for k in ("pmid", "doi", "pmcid", "sources")},
                         cache_root=cache_root)  # fmt: skip
         by_text = match.text(" ".join([row["title"] or "", *kw]), text[0] if text else "")
-        for tid in sorted(by_mesh | by_text):
-            out.setdefault(tid, []).append(row | {"basis": "mesh" if tid in by_mesh else "text"})
+        ids = _ids(row)
+        by_methods = {tid for tid, hits in methods.items() if ids & hits}
+        for tid in sorted(by_mesh | by_text | by_methods):
+            basis = "mesh" if tid in by_mesh else "text" if tid in by_text else "methods"
+            out.setdefault(tid, []).append(row | {"basis": basis})
     return out
 
 
 def counts(found: dict[str, list[dict[str, Any]]]) -> dict[str, dict[str, int]]:
-    """Per technique, in the table's order: studies found, and how many by MeSH and by text
-    only (the measure of B2 option A, printed by ``syn site``; counts only)."""
+    """Per technique, in the table's order: studies found, and how many by MeSH, by text
+    only and by the methods only (the measure of B2 option A and of v261, printed by
+    ``syn site``; counts only)."""
     out = {}
     for t in techniques():
         mine = found.get(t["id"], [])
-        mesh = sum(s["basis"] == "mesh" for s in mine)
-        out[t["id"]] = {"studies": len(mine), "mesh": mesh, "text": len(mine) - mesh}
+        n = {b: sum(s["basis"] == b for s in mine) for b in ("mesh", "text", "methods")}
+        out[t["id"]] = {"studies": len(mine), **n}
     return out
 
 

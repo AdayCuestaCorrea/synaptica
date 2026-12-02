@@ -552,7 +552,8 @@ class SiteBuilder:
 
         found = studies.technique_studies(self.data_dir / "warehouse.duckdb",
                                           news_mod.STUDY_COLUMNS,
-                                          cache_root=self.data_dir / "cache")  # fmt: skip
+                                          cache_root=self.data_dir / "cache",
+                                          raw_root=self.data_dir / "raw")  # fmt: skip
         self.lab_counts = studies.counts(found)
         return {k: [news_mod.list_record(s) for s in v] for k, v in found.items()}
 

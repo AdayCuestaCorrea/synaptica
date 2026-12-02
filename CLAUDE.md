@@ -100,7 +100,7 @@ uv run syn ingest retractionwatch         # base de Retraction Watch (CSV de Cro
 uv run pytest
 DATA_DIR=RUTA scripts/ci_local.sh         # lo mismo que la CI antes de cada push (+ site --check sobre datos reales con DATA_DIR); no se espera a Actions (v195)
 uv run ruff check . && uv run ruff format --check .
-uv run syn ingest europepmc --days 3      # acceso abierto de Europe PMC (el texto completo, bajo demanda)
+uv run syn ingest europepmc --days 3      # acceso abierto de Europe PMC (el texto completo, bajo demanda) + técnicas de Neuro Lab en los métodos (`methods_search`, solo identificadores → raw/europepmc/methods/)
 uv run syn ingest biorxiv --days 7        # preprints de bioRxiv y medRxiv + enlaces a su versión publicada
 uv run syn ingest journals                # RSS de Nature, Science y Cell (Crossref por ISSN de respaldo)
 uv run syn ingest news                    # SINC, The Conversation y ScienceDaily
