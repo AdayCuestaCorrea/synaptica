@@ -1,0 +1,39 @@
+{
+ "study_id": "10.1111/jpi.70195",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "285feb2be9f6a36c",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-03T07:51:54+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The protein MEF2D is found in high amounts in the pineal glands of adult rats.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "The level of MEF2D in the pineal gland follows a daily cycle that reaches its highest point during the dark phase.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Reducing the activity of two specific genes in lab-grown pineal cells caused the amount of MEF2D to go up.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "Lowering the amount of MEF2D in the cells resulted in higher levels of the genes needed to make melatonin.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "The results suggest that MEF2D acts as a daily regulator that helps control how melatonin is produced.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote"
+ ]
+}

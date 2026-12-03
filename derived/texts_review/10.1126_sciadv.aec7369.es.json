@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1126/sciadv.aec7369",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "b82d844821af6449",
+ "generated_at": "2026-12-03T07:57:01+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 2: words not in the Spanish dictionary ['subagudo']"
+ ],
+ "sentences": [
+  {
+   "text": "En un estudio longitudinal de 892 personas de la población general, los investigadores identificaron tres patrones distintos de actividad cerebral en reposo que parecen actuar como puntos estables entre los que el cerebro se desplaza para mantener un estado equilibrado.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "A continuación, el equipo analizó los datos de 76 personas con dolor lumbar subagudo, 30 con dolor lumbar crónico y 24 con depresión resistente al tratamiento para examinar estas firmas neuronales.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Los patrones cerebrales observados en los grupos de dolor se asemejaban a un perfil vinculado al aprendizaje por castigo, un hallazgo que se confirmó mediante comprobaciones independientes dentro del mismo conjunto de datos.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Estos resultados sugieren que el dolor persistente podría estar relacionado con una capacidad reducida para cambiar entre estados cerebrales, lo que lleva a una tendencia a evitar el daño.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-03T08:18:23+00:00"
+}

@@ -1,0 +1,46 @@
+{
+ "study_id": "10.1073/pnas.2606283123",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "8eec42b2ec67ec58",
+ "generated_at": "2026-12-03T08:06:09+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 3: words not in the Spanish dictionary ['proinflamatorias']"
+ ],
+ "sentences": [
+  {
+   "text": "Este estudio en ratones examinó cómo la eliminación de las bacterias intestinales mediante antibióticos afecta a la estructura y la función del sistema linfático meníngeo, una red de vasos que drena el líquido del cerebro.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Los ratones que recibieron antibióticos mostraron una menor cobertura de estos vasos linfáticos meníngeos y un drenaje deficiente hacia los ganglios linfáticos cervicales profundos.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Estos cambios estructurales se asociaron con variaciones en los linfocitos T, los linfocitos B y los macrófagos de las meninges, con menores recuentos de células inmunitarias en los ganglios linfáticos y el bazo, y con niveles reducidos de citoquinas proinflamatorias en el cerebro.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "En cuanto al comportamiento, los ratones con bacterias intestinales depletadas mostraron más conductas similares a la ansiedad y un retraso temporal en la preferencia por la sacarosa, aunque no se observaron déficits cognitivos.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "Entre los metabolitos analizados, el propionato tuvo el impacto más consistente, ya que restauró la cobertura del sistema linfático meníngeo y corrigió parcialmente los cambios en las células inmunitarias y las conductas relacionadas con la ansiedad durante el tratamiento con antibióticos.",
+   "fact_ids": [
+    "f5"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-03T08:18:23+00:00"
+}

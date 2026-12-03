@@ -1,0 +1,51 @@
+{
+ "study_id": "10.1126/sciadv.aeg6821",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "57e80b4c531959a8",
+ "generated_at": "2026-12-03T07:59:03+00:00",
+ "word_count": 110,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Sequencing data from humans and mice indicated that CXCL14 levels in astrocytes generally decrease as Alzheimer's disease progresses, although some astrocytes producing this protein persist near amyloid plaques.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "In a mouse model where astrocytes were engineered to produce extra CXCL14 and bred with 5xFAD mice, increased protein levels were associated with fewer early amyloid plaques and damaged nerve fibers.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "Gene expression analysis and laboratory cultures showed that boosting CXCL14 strengthened microglia's ability to clear waste and move faster, while reducing type I interferon signaling.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "When the CXCR4 receptor was removed from microglia in Alzheimer's mice, the microglia's response to plaques weakened and brain damage worsened.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-03T08:18:25+00:00"
+ }
+}

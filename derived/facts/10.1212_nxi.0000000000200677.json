@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1212/nxi.0000000000200677",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "0d71f64c1e01b9f9",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-03T07:52:55+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study was a case-control design involving 109 children with pediatric multiple sclerosis and 64 matched healthy controls from Italy.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Researchers analyzed stool samples using a DNA sequencing method to identify the types of bacteria present in the gut.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Children with pediatric multiple sclerosis had lower diversity of gut bacteria than the healthy control group.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Gut bacteria diversity was higher in children who were receiving treatment for the disease compared to those who were not.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "Five specific groups of bacteria were found in different amounts: three were more common in children with the disease, while two were more common in healthy children and treated patients.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "The presence of two bacterial groups in treated patients suggests that the therapy may help restore a healthier gut bacteria profile.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "Because the study only looked at participants at one point in time, it cannot prove that the treatment caused the changes in gut bacteria.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

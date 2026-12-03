@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1126/sciadv.aek3272",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "0471507cf4d8a55c",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-03T07:45:43+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used mouse models to investigate how two processes in meiosis are linked.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "The researchers found that a protein called SIX6OS1 is a main factor connecting chromosome pairing and crossover formation.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Removing two specific parts of the SIX6OS1 protein led to incomplete chromosome pairing and a halt in cell division.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Removing only the second part of the protein did not affect chromosome pairing but resulted in cells with mostly unpaired chromosomes.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "Cells lacking the second part of the protein showed a significant drop in RNF212 markers and a loss of a specific type of crossover.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "The first part of the protein helps the protein build structures that extend chromosome pairing.",
+   "subject": "animals"
+  },
+  {
+   "id": "f7",
+   "statement": "The second part of the protein brings in RNF212 by directly interacting with a specific region.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

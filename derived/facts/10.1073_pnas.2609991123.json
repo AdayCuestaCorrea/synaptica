@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1073/pnas.2609991123",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "f152c741cfbb47ec",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-03T07:47:46+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used a lab-made system of actin and myosin proteins to show that the amount of mechanical information it can carry is limited by the ratio of its sensitivity to its internal noise.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "When the network was stimulated with light, applying the same signal multiple times resulted in significant differences in how much the network stretched and how its structure organized.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "The natural variation within a single state was as large as the difference between different states, which makes it hard to tell the states apart reliably.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "Simply making the network more active does not automatically make it better at distinguishing mechanical signals.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "The clarity of the mechanical signal depends on the size of the response compared to the accompanying fluctuations.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "Using patterned light activation showed that different mechanical states can be processed simultaneously up to a certain limit, and that connections between areas create shared information through the grouping of filaments.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f7",
+   "statement": "The findings suggest a hierarchy where internal noise limits local detail, the spread of force limits parallel processing, and overall organization determines how states are statistically linked.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": []
+}

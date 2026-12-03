@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1016/j.pnpbp.2026.112034",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "a338501db5316987",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-03T07:57:01+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study analyzed brain scans from 107 people with internet gaming disorder, 93 with the disorder plus anxiety, and 79 casual gamers.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Researchers measured individual differences in how brain regions connect by using a standard map of brain areas.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Patterns of brain connectivity linked to anxiety helped tell apart those with gaming disorder alone from those with gaming disorder and anxiety.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The brain changes found were located in areas that overlap with maps of serotonin and other chemical receptors.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "Genes related to how cells make energy were more common in the brain regions showing these connectivity changes.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "The brain patterns were linked to how severe the addiction was and how much the participants craved gaming or felt anxious.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "These unusual brain connection patterns could act as a biological sign of anxiety in people with internet gaming disorder.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

@@ -1,0 +1,37 @@
+{
+ "study_id": "10.1126/sciadv.aeh8250",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "8b16413b03bdb3da",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-03T07:44:42+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used mice with specific genetic changes that reduced the number of dopamine D2 receptors in either dopamine-producing cells or medium spiny neurons.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Reducing D2 receptors on dopamine neurons led to weaker control over dopamine release and longer-lasting spikes in dopamine after cocaine use.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Mice with fewer D2 receptors on dopamine neurons displayed stronger cocaine-seeking behavior, while their reactions to sugar rewards and punishments remained normal.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "All groups of mice had lower levels of D2/3 receptors in the striatum, but the balance between D1 and D2/3 receptors varied depending on which cells were affected.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "The authors suggest that measuring the density of D1 receptors and their ratio to D2/3 receptors in the striatum could serve as a biomarker for addiction risk.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

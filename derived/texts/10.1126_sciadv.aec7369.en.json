@@ -1,0 +1,51 @@
+{
+ "study_id": "10.1126/sciadv.aec7369",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "b82d844821af6449",
+ "generated_at": "2026-12-03T07:57:01+00:00",
+ "word_count": 117,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "In a longitudinal study of 892 people from the general population, researchers identified three distinct patterns of brain activity at rest that appear to act as stable points the brain moves between to maintain a balanced state.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "The team then analyzed data from 76 individuals with subacute back pain, 30 with chronic back pain, and 24 with treatment-resistant depression to examine these neural signatures.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "The brain patterns observed in the pain groups resembled a profile linked to learning from punishment, a finding that was confirmed in separate checks within the same dataset.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "These results suggest that long-lasting pain might be connected to a reduced ability to switch between brain states, leading to a tendency to avoid harm.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-03T08:18:24+00:00"
+ }
+}

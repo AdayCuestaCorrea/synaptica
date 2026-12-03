@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1126/sciadv.aek3272",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "7e7393b5d4eae5e1",
+ "generated_at": "2026-12-03T08:03:06+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores utilizaron modelos de ratón para investigar cómo se vinculan dos procesos de la meiosis.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Observaron que la proteína SIX6OS1 es un factor clave que conecta el apareamiento de cromosomas y la formación de cruces.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "La eliminación de dos partes específicas de la proteína provocó un apareamiento cromosómico incompleto y una detención de la división celular, mientras que la supresión de solo la segunda parte no afectó al apareamiento, pero resultó en células con cromosomas mayoritariamente sin apareamiento.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Las células que carecían de la segunda parte mostraron una disminución significativa de los marcadores de RNF212 y la pérdida de un tipo específico de cruce, mientras que la primera parte ayuda a construir estructuras que extienden el apareamiento y la segunda parte introduce RNF212 mediante una interacción directa con una región específica.",
+   "fact_ids": [
+    "f5",
+    "f6",
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-03T08:18:26+00:00"
+ }
+}

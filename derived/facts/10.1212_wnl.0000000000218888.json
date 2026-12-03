@@ -1,0 +1,44 @@
+{
+ "study_id": "10.1212/wnl.0000000000218888",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "e338ecddd45c0250",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-03T07:53:57+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The analysis included 153,415 stroke survivors, whose average age was 69.3 years and 45.1% of whom were female, along with their matched control participants.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "People who had a stroke had a higher risk of developing dementia than the control group, with the relative risk being 2.29 times higher one year after the stroke and 1.37 times higher five years after.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Among stroke survivors, the rate of new dementia diagnoses over a five-year period dropped from 4.04 to 3.17 cases per 100 person-years over the study period.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The control group also saw a decline in dementia rates, and the difference in how fast dementia rates fell between the stroke group and the control group was not statistically significant.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "While the overall number of dementia cases after stroke has gone down slightly over two decades, the extra risk of dementia caused by having a stroke has stayed the same.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "The authors note that the results may be affected by unmeasured factors and by changes in how dementia is diagnosed over time.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "statement copies the source wording"
+ ]
+}

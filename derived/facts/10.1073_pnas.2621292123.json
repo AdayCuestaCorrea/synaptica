@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1073/pnas.2621292123",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "f75b726fca7a3122",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-03T07:48:49+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Chelicerates create about 100 different shortened Dscam protein versions by choosing which gene promoter to use.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "The researchers used genome comparisons and mutation tests to find a shared DNA segment near the variable parts of the gene.",
+   "subject": "computational"
+  },
+  {
+   "id": "f3",
+   "statement": "This DNA segment acts as a switch that both stops gene transcription and controls how the RNA is spliced.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "The DNA segment binds the Brinker protein to turn off the use of alternative promoters.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "Chelicerates have less DNA methylation than mammals, so they use the Brinker protein instead of methylation to suppress promoters.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "At the RNA stage, the same segment pairs with a downstream site to determine which parts of the RNA are kept.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f7",
+   "statement": "The study found that DNA loops connect enhancers to specific promoters, helping to randomly activate the sDscam gene.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f8",
+   "statement": "The authors propose a model where one DNA element links promoter choice and RNA splicing to drive random sDscam expression.",
+   "subject": "computational"
+  }
+ ],
+ "rejected": []
+}

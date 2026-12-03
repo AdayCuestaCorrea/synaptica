@@ -1,0 +1,42 @@
+{
+ "study_id": "10.7150/ijbs.132239",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "bd7a1f2667687163",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-03T07:54:58+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used a high-sensitivity, quantitative mass spectrometry method to systematically map the protein networks associated with GABA-A receptors.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "The method identified tens to hundreds of significantly enriched proteins in each sample, allowing the researchers to build detailed maps of the receptor's protein partners for specific subunits.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "By comparing the protein partners of specific receptor subunits and adhesion molecules, the researchers identified six new proteins that interact with the receptor complex.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "The physical connection between two of the newly found proteins, Camkv and Gpc1, and the receptor was confirmed using cell-based assays.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "Reducing the levels of the Camkv protein in cultured brain cells led to a significant drop in the number of GABA-A receptors found on the cell surface.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "The results suggest that Camkv plays a specific part in either moving the receptors to the cell surface or keeping them stable there.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": []
+}

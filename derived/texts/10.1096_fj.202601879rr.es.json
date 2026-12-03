@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1096/fj.202601879rr",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "0c325abf1b5c27e7",
+ "generated_at": "2026-12-03T08:16:19+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores emplearon un diseño longitudinal en un modelo específico de ratón con ELA para examinar la disfunción temprana de los músculos respiratorios, comparando a los animales afectados con controles de la misma edad que no padecían la enfermedad.",
+   "fact_ids": [
+    "f1",
+    "f3"
+   ]
+  },
+  {
+   "text": "A las doce semanas de edad, las mitocondrias, las organelas productoras de energía dentro de las células musculares respiratorias, mostraron una función deteriorada bajo estrés elevado, y su cantidad total disminuyó progresivamente con el tiempo.",
+   "fact_ids": [
+    "f2",
+    "f4"
+   ]
+  },
+  {
+   "text": "Esta reducción en la producción de energía ocurrió antes de que el músculo perdiera su capacidad de contracción, mientras que un músculo diferente, típicamente resistente a la enfermedad, solo perdió fuerza cerca del final de la patología.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Los autores concluyen que estos déficits mitocondriales actúan como un indicador temprano del daño muscular respiratorio en este modelo específico de ratón con ELA.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-03T08:20:25+00:00"
+ }
+}

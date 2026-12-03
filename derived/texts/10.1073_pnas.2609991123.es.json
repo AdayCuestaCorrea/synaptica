@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1073/pnas.2609991123",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "b347e3bae9c5fabb",
+ "generated_at": "2026-12-03T08:09:13+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores emplearon un sistema de laboratorio compuesto por proteínas de actina y miosina para demostrar que la cantidad de información mecánica que puede transmitir está limitada por la relación entre su sensibilidad y su ruido interno.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Al estimular la red con luz, la aplicación repetida de la misma señal produjo diferencias significativas en la magnitud del estiramiento y en la organización de su estructura, de modo que la variación natural dentro de un mismo estado era tan grande como la diferencia entre estados distintos.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "Aumentar simplemente la actividad de la red no la hace automáticamente más capaz de distinguir señales mecánicas, ya que la nitidez de la señal mecánica depende del tamaño de la respuesta en comparación con las fluctuaciones que la acompañan.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "El uso de activación lumínica con patrones reveló que distintos estados mecánicos pueden procesarse simultáneamente hasta cierto límite, lo que sugiere una jerarquía en la que el ruido interno limita el detalle local, la propagación de la fuerza limita el procesamiento paralelo y la organización general determina cómo se vinculan estadísticamente los estados.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-03T08:19:26+00:00"
+ }
+}

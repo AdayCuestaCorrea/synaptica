@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1096/fj.202601879rr",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "0c325abf1b5c27e7",
+ "generated_at": "2026-12-03T08:16:19+00:00",
+ "word_count": 111,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers employed a longitudinal design in a specific mouse model of ALS to examine early respiratory muscle dysfunction, comparing affected animals against age-matched controls without the disease.",
+   "fact_ids": [
+    "f1",
+    "f3"
+   ]
+  },
+  {
+   "text": "At twelve weeks of age, the mitochondria, the energy-producing organelles within the breathing muscle cells, exhibited impaired function under high stress, and their total quantity declined progressively over time.",
+   "fact_ids": [
+    "f2",
+    "f4"
+   ]
+  },
+  {
+   "text": "This reduction in energy production occurred before the muscle lost its ability to contract, whereas a different muscle typically resistant to the disease only lost strength near the end of the illness.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "The authors conclude that these mitochondrial deficits serve as an early indicator of respiratory muscle damage in this specific mouse model of ALS.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-03T08:20:25+00:00"
+ }
+}

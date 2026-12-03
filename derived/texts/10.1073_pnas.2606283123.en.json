@@ -1,0 +1,55 @@
+{
+ "study_id": "10.1073/pnas.2606283123",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "8eec42b2ec67ec58",
+ "generated_at": "2026-12-03T08:06:09+00:00",
+ "word_count": 139,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "This study in mice examined how removing gut bacteria with antibiotics affects the structure and function of the meningeal lymphatic system, a network of vessels that drains fluid from the brain.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Mice that received antibiotics showed less coverage of these meningeal lymphatic vessels and poorer drainage to the deep cervical lymph nodes.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "These structural changes were associated with shifts in T cells, B cells, and macrophages in the meninges, lower counts of immune cells in lymph nodes and the spleen, and reduced levels of pro-inflammatory cytokines in the brain.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Behaviorally, the mice with depleted gut bacteria displayed more anxiety-like behavior and a temporary delay in preferring sucrose, though no cognitive deficits were observed.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "Among the metabolites tested, propionate had the most consistent impact, restoring meningeal lymphatic coverage and partially correcting immune cell and anxiety-related behavioral changes during antibiotic treatment.",
+   "fact_ids": [
+    "f5"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-03T08:19:25+00:00"
+ }
+}

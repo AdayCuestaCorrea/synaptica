@@ -1,0 +1,27 @@
+{
+ "study_id": "10.1073/pnas.2622485123",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "155e152f1f819293",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-03T07:49:50+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study was a preregistered investigation involving 84 healthy young adults that used 7 Tesla magnetic resonance spectroscopy and electroencephalography to look at links between brain chemistry and memory performance.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Levels of the neurochemical GABA+ in the right intraparietal sulcus were able to forecast how well participants performed on memory tasks when they were close to their limit, a link that was not explained by a specific EEG signal.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The results suggest that inhibitory activity in the parietal region of the brain is connected to the capacity of visual working memory in people.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1096/fj.202601879rr",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "af1f305b4edf58b5",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-03T07:50:51+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The research used a longitudinal design in a specific mouse model of ALS to look for early problems in the breathing muscle.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "In the mice with the disease, the energy-producing parts of the breathing muscle cells did not work well under high stress when the animals were 12 weeks old.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "The results were compared against mice of the same age that did not have the disease.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "The amount of energy-producing structures inside the breathing muscle cells dropped over time.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "The drop in energy production happened before the breathing muscle actually lost its ability to contract.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "A different muscle that is usually resistant to the disease also lost strength, but this happened only near the end of the illness.",
+   "subject": "animals"
+  },
+  {
+   "id": "f7",
+   "statement": "The study shows that problems with energy production are an early sign of damage to the breathing muscle in this disease.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

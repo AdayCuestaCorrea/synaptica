@@ -1,0 +1,51 @@
+{
+ "study_id": "10.1126/sciadv.aeg6821",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "57e80b4c531959a8",
+ "generated_at": "2026-12-03T07:59:03+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los datos de secuenciación en humanos y ratones indicaron que los niveles de CXCL14 en los astrocitos generalmente disminuyen a medida que avanza la enfermedad de Alzheimer, aunque persisten algunos astrocitos que producen esta proteína cerca de las placas amiloides.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "En un modelo de ratón en el que los astrocitos fueron modificados para producir CXCL14 adicional y se cruzaron con ratones 5xFAD, los niveles elevados de la proteína se asociaron con menos placas amiloides tempranas y fibras nerviosas dañadas.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "El análisis de expresión génica y los cultivos de laboratorio mostraron que aumentar la CXCL14 fortaleció la capacidad de las microglías para eliminar desechos y moverse más rápido, al tiempo que reducía la señalización del interferón de tipo I.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Cuando se eliminó el receptor CXCR4 de las microglías en ratones con Alzheimer, la respuesta de estas células a las placas se debilitó y el daño cerebral empeoró.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-03T08:18:25+00:00"
+ }
+}

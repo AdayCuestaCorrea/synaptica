@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1126/sciadv.aek3272",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "7e7393b5d4eae5e1",
+ "generated_at": "2026-12-03T08:03:06+00:00",
+ "word_count": 115,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers used mouse models to investigate how two processes in meiosis are linked.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "They found that the protein SIX6OS1 is a main factor connecting chromosome pairing and crossover formation.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Removing two specific parts of the protein led to incomplete chromosome pairing and a halt in cell division, whereas removing only the second part did not affect pairing but resulted in cells with mostly unpaired chromosomes.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Cells lacking the second part showed a significant drop in RNF212 markers and a loss of a specific type of crossover, while the first part helps build structures that extend pairing and the second part brings in RNF212 by directly interacting with a specific region.",
+   "fact_ids": [
+    "f5",
+    "f6",
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-03T08:18:26+00:00"
+ }
+}

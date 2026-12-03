@@ -1,0 +1,53 @@
+{
+ "study_id": "10.1073/pnas.2621292123",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "1639e14fb1a8d930",
+ "generated_at": "2026-12-03T08:11:15+00:00",
+ "word_count": 104,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Using genome comparisons and mutation tests, researchers investigated how chelicerates generate about 100 different shortened Dscam protein versions by selecting specific gene promoters.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "They identified a shared DNA segment that acts as a switch, binding the Brinker protein to stop gene transcription and suppress alternative promoters.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Because chelicerates have less DNA methylation than mammals, this segment instead pairs with a downstream site at the RNA stage to determine which parts of the RNA are kept.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "The study found that DNA loops connect enhancers to specific promoters, supporting a model where one DNA element links promoter choice and RNA splicing to drive random sDscam expression.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-03T08:19:26+00:00"
+ }
+}

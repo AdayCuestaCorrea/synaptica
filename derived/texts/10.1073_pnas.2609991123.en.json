@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1073/pnas.2609991123",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "b347e3bae9c5fabb",
+ "generated_at": "2026-12-03T08:09:13+00:00",
+ "word_count": 155,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers used a lab-made system of actin and myosin proteins to demonstrate that the amount of mechanical information it can carry is limited by the ratio of its sensitivity to its internal noise.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "When the network was stimulated with light, applying the same signal multiple times resulted in significant differences in how much the network stretched and how its structure organized, with natural variation within a single state being as large as the difference between different states.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "Simply making the network more active does not automatically make it better at distinguishing mechanical signals, as the clarity of the mechanical signal depends on the size of the response compared to the accompanying fluctuations.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Using patterned light activation showed that different mechanical states can be processed simultaneously up to a certain limit, suggesting a hierarchy where internal noise limits local detail, the spread of force limits parallel processing, and overall organization determines how states are statistically linked.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-03T08:19:26+00:00"
+ }
+}

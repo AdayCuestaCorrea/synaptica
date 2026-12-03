@@ -1,0 +1,44 @@
+{
+ "study_id": "10.1126/sciadv.aeg6821",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "defbfe6e1526e113",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-03T07:43:41+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Sequencing data from humans and mice showed that the level of CXCL14 in astrocytes generally drops as Alzheimer's disease progresses, though some astrocytes producing this protein remain and gather near amyloid plaques.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The researchers created a mouse model where astrocytes were engineered to produce extra CXCL14 and bred these animals with 5xFAD mice, a strain that develops Alzheimer's-like symptoms.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "In the mice, increasing CXCL14 in astrocytes led to fewer early amyloid plaques and damaged nerve fibers, while also causing microglia to interact more with the plaques.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Gene expression analysis showed that boosting CXCL14 strengthened the microglia's ability to clear waste and reduced a harmful immune response known as type I interferon signaling.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "In laboratory cultures, CXCL14 directly helped microglia move faster and consume cellular debris, while also lowering chronic interferon signals.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "When the CXCR4 receptor was removed from microglia in Alzheimer's mice, the microglia's response to plaques weakened, and the damage to the brain worsened.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote"
+ ]
+}

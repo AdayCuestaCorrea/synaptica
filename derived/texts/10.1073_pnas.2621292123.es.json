@@ -1,0 +1,53 @@
+{
+ "study_id": "10.1073/pnas.2621292123",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "1639e14fb1a8d930",
+ "generated_at": "2026-12-03T08:11:15+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Mediante comparaciones genómicas y pruebas de mutación, los investigadores examinaron cómo los quelicerados generan unas 100 versiones acortadas distintas de la proteína Dscam seleccionando promotores génicos específicos.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Identificaron un segmento de ADN compartido que actúa como interruptor, al unirse a la proteína Brinker para detener la transcripción génica y suprimir los promotores alternativos.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Dado que los quelicerados presentan una metilación del ADN menor que los mamíferos, este segmento se asocia en cambio con un sitio aguas abajo en la etapa del ARN para determinar qué partes del ARN se conservan.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "El estudio reveló que bucles de ADN conectan a los potenciadores con promotores específicos, lo que respalda un modelo en el que un elemento de ADN vincula la selección del promotor y el splicing del ARN para impulsar la expresión aleatoria de sDscam.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-03T08:19:26+00:00"
+ }
+}

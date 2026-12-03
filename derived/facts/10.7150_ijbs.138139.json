@@ -1,0 +1,42 @@
+{
+ "study_id": "10.7150/ijbs.138139",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "4b67de7f336d57c3",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-03T07:55:59+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used mice with injected amyloid beta and a genetic model of Alzheimer's disease to test the drug's effects.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "The researchers found a compound called YE-06 that directly activates a specific energy-sensing enzyme in cells.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "Laboratory tests showed the compound keeps the enzyme active for a long time by relying on a specific protein pathway.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "The drug reduced the production of harmful amyloid proteins and lowered inflammation and oxidative stress in the brain.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "Mice treated with the compound showed better memory and learning abilities without changes in their movement.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "The compound can be taken by mouth and appears to be safe based on the tests performed.",
+   "subject": "other"
+  }
+ ],
+ "rejected": []
+}
