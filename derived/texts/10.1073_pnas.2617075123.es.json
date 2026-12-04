@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1073/pnas.2617075123",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "887f95f9aeb67479",
+ "generated_at": "2026-12-04T15:42:23+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores emplearon un modelo de ratón en el que el gen Hnrnpk se desactivaba únicamente en las células espermáticas en desarrollo para examinar su papel en el splicing génico durante una etapa específica del desarrollo.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Al eliminar el gen, las células murieron en gran número en la etapa de paquiteno, y esta pérdida también provocó graves problemas en el apareamiento de cromosomas y en el intercambio de material genético.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "El análisis de las células afectadas reveló que los errores de splicing afectaban principalmente a genes necesarios para la reparación del ADN, la construcción de la estructura que mantiene unidos los cromosomas y la organización del ADN.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "Se observó que la proteína hnRNPK se une físicamente a hnRNPA2B1 para controlar el procesamiento de genes específicos, mientras que SRRM1 fue identificado como un posible factor que contribuye a los problemas de splicing cuando falta hnRNPK.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Los resultados sugieren que hnRNPK actúa en conjunto con hnRNPA2B1 para ayudar a las células espermáticas a superar la etapa tardía de paquiteno del desarrollo.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-04T15:49:40+00:00"
+ }
+}

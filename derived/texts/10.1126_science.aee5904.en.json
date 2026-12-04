@@ -1,0 +1,50 @@
+{
+ "study_id": "10.1126/science.aee5904",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "10db23b848497553",
+ "generated_at": "2026-12-04T15:27:01+00:00",
+ "word_count": 93,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "This animal study investigated how the brain regulates the distinct physical and emotional components of pain by identifying separate neural routes that process these sensations differently.",
+   "fact_ids": [
+    "f1",
+    "f5"
+   ]
+  },
+  {
+   "text": "The research found that the hormone oxytocin exerts opposite effects on these two types of pain within a specific brain region called the insular cortex.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Specifically, oxytocin increased the intensity of emotional pain by strengthening the communication between the medial prefrontal cortex and the insular cortex.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Conversely, the hormone reduced the sensation of physical pain by blocking signals sent from the parabrachial area to the insular cortex.",
+   "fact_ids": [
+    "f4"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-04T15:48:38+00:00"
+ }
+}

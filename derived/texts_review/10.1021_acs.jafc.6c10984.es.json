@@ -1,0 +1,46 @@
+{
+ "study_id": "10.1021/acs.jafc.6c10984",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "7ab65f687e945c42",
+ "generated_at": "2026-12-04T15:33:09+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 1: words not in the Spanish dictionary ['escopolamina']"
+ ],
+ "sentences": [
+  {
+   "text": "En modelos animales de deterioro cognitivo inducido por escopolamina, el péptido de nuez AFVHWY mejoró el comportamiento, redujo el daño oxidativo y la actividad de la acetilcolinesterasa, y ayudó a mantener la estructura de las neuronas hipocampales.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Los análisis de expresión de proteínas y genes indicaron que AFVHWY restauró las funciones sinápticas relacionadas con el glutamato y redujo las vías neuroinflamatorias y de estrés, de manera similar a los efectos del hidrolizado proteico de nuez más amplio.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "El péptido redujo el estrés oxidativo mitocondrial y se asoció con el movimiento de la proteína Nrf2 hacia el núcleo de las células hipocampales, mientras que las simulaciones por ordenador sugirieron que podría interactuar con la proteína Keap1.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Las pruebas, que incluyeron digestión simulada, análisis de sangre e imagen de tejidos, proporcionaron evidencia preliminar de que el péptido puede sobrevivir en el intestino, entrar en el torrente sanguíneo y llegar al cerebro.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "El estudio concluye que AFVHWY es un péptido derivado de la nuez que fortalece la resiliencia de las sinapsis hipocampales frente al deterioro cognitivo.",
+   "fact_ids": [
+    "f5"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-04T15:48:37+00:00"
+}

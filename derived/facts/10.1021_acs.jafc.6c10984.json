@@ -1,0 +1,37 @@
+{
+ "study_id": "10.1021/acs.jafc.6c10984",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "3beae1b843ce6ead",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-04T15:15:32+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "In animal models of cognitive impairment caused by scopolamine, the walnut peptide AFVHWY improved behavior, lowered oxidative damage and acetylcholinesterase activity, and helped maintain the structure of hippocampal neurons.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Protein and gene expression analyses indicated that AFVHWY restored glutamate-related synaptic functions and reduced neuroinflammatory and stress-related pathways, similar to the effects of the broader walnut protein hydrolysate.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "The peptide reduced mitochondrial oxidative stress and was linked to the movement of the Nrf2 protein into the nucleus of hippocampal cells, while computer simulations suggested it might interact with the Keap1 protein.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Tests including simulated digestion, blood analysis, and imaging of tissue provided preliminary evidence that the peptide can survive in the gut, enter the bloodstream, and reach the brain.",
+   "subject": "other"
+  },
+  {
+   "id": "f5",
+   "statement": "The study concludes that AFVHWY is a walnut-derived peptide that strengthens the resilience of hippocampal synapses against cognitive impairment.",
+   "subject": "other"
+  }
+ ],
+ "rejected": []
+}

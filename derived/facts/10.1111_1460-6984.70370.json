@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1111/1460-6984.70370",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "ea12771450d7c84e",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-04T15:20:44+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Participants used the online speech therapy platform for at least eight weeks, choosing their own schedule while a therapist selected the specific exercises.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Eleven of the recruited participants finished the full intervention period.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Two participants dropped out of the study because they faced problems accessing the technology.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "After an initial learning period, most participants could use the platform on their own, while four needed some help from family members.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "Participants generally found the platform easy to use and learn, though opinions varied more on how complex it was and how well it supported independent use.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "Scores on the Frenchay Dysarthria Assessment-2 rose by 10.9 points, self-rated communication scores rose by 5 points, and clinician-rated therapy outcome measures improved across several domains.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "The early signs of improvement suggest the platform may be beneficial, but the authors state that larger studies are needed to confirm these results.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote"
+ ]
+}

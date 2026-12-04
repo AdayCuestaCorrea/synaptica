@@ -1,0 +1,57 @@
+{
+ "study_id": "epmc:PMC:PMC13830278",
+ "status": "ok",
+ "abstract_from": "europepmc",
+ "abstract_hash": "b301471fb62e32f6",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-04T15:22:49+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used BALB/c mice that were kept under specific light settings to create different levels of cell movement in the space behind the retina.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Retinal tissue taken from newborn mice was placed into the subretinal space to act as a source of foreign or matching antigens.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "The health of the transplanted tissue was measured using detailed shape measurements and a combined scoring method.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "The body's overall immune reaction was checked using a test that measures delayed hypersensitivity.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "Keeping the mice in dim light helped keep the transplanted tissue structurally intact and reduced local immune activity.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "Exposure to bright light led to the breakdown of the graft and the loss of tissue from a different genetic source.",
+   "subject": "animals"
+  },
+  {
+   "id": "f7",
+   "statement": "Bright light damaged the tissue structure even in eyes that had previously been kept in a low-stress dim light environment.",
+   "subject": "animals"
+  },
+  {
+   "id": "f8",
+   "statement": "Tissue from the same genetic source stayed intact at first but showed structural decline over time.",
+   "subject": "animals"
+  },
+  {
+   "id": "f9",
+   "statement": "The systemic immune response was stronger in mice exposed to bright light, suggesting a link between the local environment and whole-body immune sensitization.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

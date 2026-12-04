@@ -1,0 +1,32 @@
+{
+ "study_id": "10.1126/science.aeh1762",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "21f594dfd31be8cb",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-04T15:14:28+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used rats that performed a task involving hidden reward states while researchers recorded and perturbed specific neurons.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Neurons connecting the orbitofrontal cortex to the caudate putamen were found to represent the animal's belief about reward states during decision-making and evidence for updating those beliefs when a reward was received.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Disrupting these specific neural connections during the belief-updating phase changed the rats' behavior and how their orbitofrontal cortex represented hidden states in later trials.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "The results identify a specific neural circuit in rats that is involved in updating beliefs about hidden aspects of a task.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

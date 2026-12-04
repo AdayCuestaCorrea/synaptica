@@ -1,0 +1,52 @@
+{
+ "study_id": "epmc:PMC:PMC13830589",
+ "status": "ok",
+ "abstract_from": "europepmc",
+ "abstract_hash": "a4bf0b43d25b2cef",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-04T15:23:51+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The research introduces a new computer model called SFX-SwinUNETR that combines three specific technical parts to improve brain tumor segmentation.",
+   "subject": "computational"
+  },
+  {
+   "id": "f2",
+   "statement": "The model was tested on a small group of 125 brain scan cases from the BraTS 2021 dataset, using five separate scans for validation.",
+   "subject": "computational"
+  },
+  {
+   "id": "f3",
+   "statement": "The researchers did not use the official validation or test sets from the BraTS competition and did not seek a ranking on the leaderboard.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "Without using pre-trained data, the new model achieved a segmentation accuracy score of 0.902, which is higher than the baseline model's score of 0.651.",
+   "subject": "computational"
+  },
+  {
+   "id": "f5",
+   "statement": "The results come from a single run on a small number of cases, so they show the method works but do not provide a reliable statistical estimate for a larger population.",
+   "subject": "computational"
+  },
+  {
+   "id": "f6",
+   "statement": "The performance numbers were generated using a simplified version of the model that lacked two of its main features, so the results do not prove those specific features improved the outcome.",
+   "subject": "computational"
+  },
+  {
+   "id": "f7",
+   "statement": "The authors did not claim that any individual part of the model caused the improvement because they did not train separate versions to test each part in isolation.",
+   "subject": "computational"
+  },
+  {
+   "id": "f8",
+   "statement": "The study did not evaluate whether the model's explanations were accurate, consistent, or useful for doctors.",
+   "subject": "computational"
+  }
+ ],
+ "rejected": []
+}

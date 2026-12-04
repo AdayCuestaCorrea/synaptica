@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1126/science.aeh1762",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "ee4a9fe4315bb230",
+ "generated_at": "2026-12-04T15:31:07+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores registraron y perturbaron neuronas específicas en ratas que realizaban una tarea que implicaba estados de recompensa ocultos.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Se observó que las neuronas que conectan la corteza orbitofrontal con el putamen caudado representan la creencia del animal sobre los estados de recompensa durante la toma de decisiones y proporcionan evidencia para actualizar esas creencias cuando se recibe una recompensa.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Alterar estas conexiones neuronales específicas durante la fase de actualización de creencias modificó el comportamiento de las ratas y la forma en que su corteza orbitofrontal representaba los estados ocultos en ensayos posteriores.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Los resultados identifican un circuito neuronal específico en las ratas que participa en la actualización de creencias sobre aspectos ocultos de una tarea.",
+   "fact_ids": [
+    "f4"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-04T15:48:39+00:00"
+ }
+}

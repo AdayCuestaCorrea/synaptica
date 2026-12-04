@@ -1,0 +1,39 @@
+{
+ "study_id": "epmc:PMC:PMC13830937",
+ "status": "ok",
+ "abstract_from": "europepmc",
+ "abstract_hash": "8b5cd5826127f1da",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-04T15:27:01+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study was a case-control design that examined the link between bipolar disorder diagnosis and the expression of specific neural and inflammatory genes.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Gene expression levels were measured in white blood cells taken from blood samples collected during the symptom assessment.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "No significant differences in gene expression were found between the two groups, except for higher IL-6 levels in the bipolar group when body mass index and age were accounted for.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "In the bipolar group, lower expression of certain genes was associated with more severe depressive and manic symptoms.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The observed correlations did not remain statistically significant after adjusting for multiple comparisons, a limitation the authors attribute to the small sample size.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote"
+ ]
+}

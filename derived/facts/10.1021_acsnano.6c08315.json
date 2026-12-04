@@ -1,0 +1,32 @@
+{
+ "study_id": "10.1021/acsnano.6c08315",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "069f4eb4a9d8525c",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-04T15:17:36+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "In animal models exposed to loud noise, the nanoengine treatment was given into the middle ear and showed better retention in the inner ear, lower levels of oxidative stress, preserved nerve connections, and improved hearing sensitivity.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "The nanoengine works by using a cerium-based cycle to break down harmful reactive oxygen species and by releasing stored ATP to boost the cell's energy supply.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "Exposure to excessive noise causes the mitochondria in the ear to lose their electrical charge, run out of energy, and produce too much oxidative stress.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "Hearing loss caused by noise is a widespread public health issue that is mostly permanent and is associated with higher risks of depression, social isolation, and faster cognitive decline.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

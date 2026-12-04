@@ -1,0 +1,47 @@
+{
+ "study_id": "epmc:PMC:PMC13830809",
+ "status": "ok",
+ "abstract_from": "europepmc",
+ "abstract_hash": "23573c371e3ae21c",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-04T15:25:56+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The researchers developed a device called an asymmetric multi-gate photoresponsive organic electrochemical transistor, which is built by connecting two transistors in a series arrangement.",
+   "subject": "other"
+  },
+  {
+   "id": "f2",
+   "statement": "The device uses two different types of ion-gel materials: one that is volatile and one that is nonvolatile.",
+   "subject": "other"
+  },
+  {
+   "id": "f3",
+   "statement": "Shining light on specific parts of the device changes its electrical resistance, allowing the current to be adjusted in both directions with different short-term and long-term effects.",
+   "subject": "other"
+  },
+  {
+   "id": "f4",
+   "statement": "The device uses a spatial coding system where four different light positions trigger four specific functions: short-term and long-term strengthening, and short-term and long-term weakening of the signal.",
+   "subject": "other"
+  },
+  {
+   "id": "f5",
+   "statement": "The device can hold 60 different memory states that are programmed in sequence, and it can keep these states for at least 20 minutes.",
+   "subject": "other"
+  },
+  {
+   "id": "f6",
+   "statement": "A robotic platform built with this device was used to simulate the rehabilitation of damaged neural pathways.",
+   "subject": "other"
+  },
+  {
+   "id": "f7",
+   "statement": "The robotic system showed it could adaptively adjust its motor output in a closed loop to fix errors in movement.",
+   "subject": "other"
+  }
+ ],
+ "rejected": []
+}

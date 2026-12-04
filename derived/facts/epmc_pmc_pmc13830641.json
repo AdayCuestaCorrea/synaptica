@@ -1,0 +1,44 @@
+{
+ "study_id": "epmc:PMC:PMC13830641",
+ "status": "ok",
+ "abstract_from": "europepmc",
+ "abstract_hash": "1fb58b80a411eee1",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-04T15:24:52+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Rats were subjected to a chronic jet lag protocol involving weekly six-hour shifts in their light-dark schedule over a six-month period.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Out of 21 gene expression patterns that showed regular daily cycles in control rats, only three maintained detectable rhythmicity in the jet-lagged group.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Of the few remaining rhythmic patterns, only the Per2 gene in the hippocampus kept its original cycle strength and timing.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "The chronic jet lag condition led to greater variability in the timing of clock gene expression profiles.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "The average level of gene expression was lower in 22 out of 30 specific gene and brain region combinations for the jet-lagged rats, though only two of these differences reached statistical significance.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "Expression levels for the genes Kynu and Kmo were reduced across all brain areas, while Aadat expression was relatively preserved, suggesting a shift in the balance of kynurenine metabolism pathways.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": [
+  "statement copies the source wording"
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "study_id": "10.1021/acsnano.6c08315",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "ee10471b83eb06b9",
+ "generated_at": "2026-12-04T15:39:19+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 1: words not in the Spanish dictionary ['nanodispositivos']",
+  "sentence 3: words not in the Spanish dictionary ['nanodispositivo']"
+ ],
+ "sentences": [
+  {
+   "text": "En modelos animales expuestos a ruido intenso, un tratamiento con nanodispositivos administrado en el oído medio demostró una mejor retención en el oído interno, menores niveles de estrés oxidativo, conexiones nerviosas preservadas y una mayor sensibilidad auditiva.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Esta intervención aborda el mecanismo por el cual el ruido excesivo provoca que las mitocondrias del oído pierdan su carga eléctrica, agoten su energía y generen un estrés oxidativo excesivo.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "El nanodispositivo funciona mediante un ciclo basado en cerio para descomponer las especies reactivas de oxígeno dañinas y liberando ATP almacenado para aumentar el suministro de energía celular.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Estos hallazgos son relevantes porque la pérdida de audición inducida por ruido es un problema de salud pública extendido, en su mayoría permanente, y se asocia con un mayor riesgo de depresión, aislamiento social y un deterioro cognitivo más rápido.",
+   "fact_ids": [
+    "f4"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-04T15:48:37+00:00"
+}

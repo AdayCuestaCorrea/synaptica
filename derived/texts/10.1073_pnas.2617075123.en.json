@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1073/pnas.2617075123",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "887f95f9aeb67479",
+ "generated_at": "2026-12-04T15:42:23+00:00",
+ "word_count": 151,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers used a mouse model where the Hnrnpk gene was turned off only in developing sperm cells to examine its role in gene splicing during a specific stage of development.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "When the gene was removed, the cells died in large numbers at the pachytene stage, and the loss also caused serious problems with how chromosomes pair up and exchange genetic material.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "Analysis of the affected cells showed that the splicing errors mostly hit genes needed for fixing DNA, building the structure that holds chromosomes together, and organizing DNA.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "The protein hnRNPK was found to physically bind with hnRNPA2B1 to control how specific genes are processed, while SRRM1 was identified as a possible factor that helps cause splicing problems when hnRNPK is missing.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "The results suggest that hnRNPK works together with hnRNPA2B1 to help the sperm cells move through the late pachytene stage of development.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-04T15:49:40+00:00"
+ }
+}

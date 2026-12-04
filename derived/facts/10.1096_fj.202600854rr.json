@@ -1,0 +1,39 @@
+{
+ "study_id": "10.1096/fj.202600854rr",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "155e52fe55377df4",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-04T15:19:42+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study analyzed blood samples from 16 patients with glioma before and after surgery to find long non-coding RNAs linked to the tumor.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The level of the RNA molecule MSTRG.25280 was higher in blood samples taken before surgery and was loosely connected to patient outcomes in the data.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Laboratory tests suggested that MSTRG.25280, a microRNA called miR-124, and a protein called CLEC1A may interact to regulate each other.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "Lowering the amount of MSTRG.25280 in lab-grown glioma cells was linked to slower growth, less movement, and reduced ability to invade surrounding tissue.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "The results suggest MSTRG.25280 is connected to glioma cell behavior and indicate that its link with miR-124 and CLEC1A needs more study.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote"
+ ]
+}

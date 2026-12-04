@@ -1,0 +1,55 @@
+{
+ "study_id": "10.1021/acsami.6c20677",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "50714b05ca336d11",
+ "generated_at": "2026-12-04T15:36:14+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores desarrollaron un sensor novedoso construido a partir de un cristal único de un polímero de coordinación unidimensional basado en cobre.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "La respuesta eléctrica del dispositivo a la luz varía según la intensidad y la duración de la iluminación.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Exhibe facilitación de doble pulso y plasticidad dependiente de la tasa de disparo, comportamientos en los que la intensidad de la señal cambia según la frecuencia de los pulsos de luz.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Tras exposiciones repetidas a la luz, el sensor pasa de una retención breve de la información a un almacenamiento a más largo plazo, un proceso que los autores caracterizan como comportamiento de aprendizaje.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "Los resultados sugieren que este material cristalino es un candidato prometedor para crear dispositivos que integren la detección con el procesamiento de información.",
+   "fact_ids": [
+    "f5"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-04T15:49:39+00:00"
+ }
+}

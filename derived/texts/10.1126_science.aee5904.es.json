@@ -1,0 +1,50 @@
+{
+ "study_id": "10.1126/science.aee5904",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "10db23b848497553",
+ "generated_at": "2026-12-04T15:27:01+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Este estudio en animales investigó cómo el cerebro regula los componentes físicos y emocionales del dolor al identificar rutas neuronales separadas que procesan estas sensaciones de manera distinta.",
+   "fact_ids": [
+    "f1",
+    "f5"
+   ]
+  },
+  {
+   "text": "La investigación reveló que la hormona oxitocina ejerce efectos opuestos sobre estos dos tipos de dolor dentro de una región cerebral específica conocida como corteza insular.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "En concreto, la oxitocina intensificó el dolor emocional al fortalecer la comunicación entre la corteza prefrontal medial y la corteza insular.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Por el contrario, la hormona redujo la sensación de dolor físico al bloquear las señales enviadas desde el área parabrancial hasta la corteza insular.",
+   "fact_ids": [
+    "f4"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-04T15:48:38+00:00"
+ }
+}

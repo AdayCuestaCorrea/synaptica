@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1126/science.aeh1762",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "ee4a9fe4315bb230",
+ "generated_at": "2026-12-04T15:31:07+00:00",
+ "word_count": 92,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers recorded and perturbed specific neurons in rats performing a task involving hidden reward states.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Neurons connecting the orbitofrontal cortex to the caudate putamen were found to represent the animal's belief about reward states during decision-making and evidence for updating those beliefs when a reward was received.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Disrupting these specific neural connections during the belief-updating phase changed the rats' behavior and how their orbitofrontal cortex represented hidden states in later trials.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "The results identify a specific neural circuit in rats that is involved in updating beliefs about hidden aspects of a task.",
+   "fact_ids": [
+    "f4"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-04T15:48:39+00:00"
+ }
+}

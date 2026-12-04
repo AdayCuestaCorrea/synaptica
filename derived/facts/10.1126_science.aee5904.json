@@ -1,0 +1,37 @@
+{
+ "study_id": "10.1126/science.aee5904",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "794f34d69a5150dc",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-04T15:12:25+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study investigated how the brain regulates the different aspects of pain, specifically the physical and emotional components.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "The research found that the hormone oxytocin has opposite effects on the two types of pain within a specific brain region called the insular cortex.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Oxytocin increased the intensity of emotional pain by strengthening the communication between the medial prefrontal cortex and the insular cortex.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Oxytocin reduced the sensation of physical pain by blocking signals sent from the parabrachial area to the insular cortex.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "The study identified separate neural routes that handle emotional and physical pain differently.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

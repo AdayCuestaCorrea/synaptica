@@ -1,0 +1,54 @@
+{
+ "study_id": "10.1212/wnl.0000000000218866",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "4b253b27d204f005",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-04T15:21:47+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The research was a retrospective cohort study conducted at a single hospital in China from 2019 to 2025.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The study included 207 patients diagnosed with late-onset epilepsy.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Participants underwent baseline brain MRI scans and were monitored for at least two years or until their seizures became resistant to medication.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "During a median follow-up period of 31 months, 85 patients developed drug-resistant epilepsy while 122 remained responsive to treatment.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "Among individual brain scan markers, only severe white matter changes and the presence of lacunes were linked to a higher risk of drug-resistant epilepsy.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "The findings offer preliminary evidence that a high burden of cerebral small vessel disease negatively affects seizure outcomes.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "The authors state that larger prospective studies are needed to confirm whether the combined disease score can predict medication resistance.",
+   "subject": "humans"
+  },
+  {
+   "id": "f8",
+   "statement": "The study's limitations include its retrospective design at a single center and the uncertainty of applying these results to younger people.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "quote not found verbatim in the source"
+ ]
+}

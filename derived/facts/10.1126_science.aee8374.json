@@ -1,0 +1,39 @@
+{
+ "study_id": "10.1126/science.aee8374",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "9a43ccd3d8bd800b",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-04T15:13:26+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The researchers found cells that can develop into neurons in specialized tissues outside the brain, with the largest clusters situated next to the eyes.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "A technique called targeted spatial transcriptomics showed that these extra-brain tissues contain a mixed group of neural stem cells and progenitor cells.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "The study mapped paths that let young nerve cells move into brain lobes near the neuropil, forming a pattern where the oldest cells are on the outside of each brain region.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Experiments manipulating these tissues showed they are necessary and enough for the production of new neurons after hatching.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "The discovery points to unique cephalopod tissues that drive the growth of the largest nervous system found in invertebrates.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote"
+ ]
+}
