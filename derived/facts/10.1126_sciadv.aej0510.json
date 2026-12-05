@@ -1,0 +1,32 @@
+{
+ "study_id": "10.1126/sciadv.aej0510",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "291b314b8ff8fbba",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-05T15:59:16+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "In mice, tau tubulin kinases are found in high concentrations at the axon initial segment and play a role in regulating its chemical modifications.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Experiments using knockout-rescue models showed that TTBK2 activity at the axon initial segment and primary cilia affects the activity of neuronal networks in different ways.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Before this study, the precise location of these kinases within neurons and their specific effects in different cellular areas were not well understood.",
+   "subject": "other"
+  },
+  {
+   "id": "f4",
+   "statement": "The study identifies the axon initial segment as a new, previously unknown location where these kinases function in neurons.",
+   "subject": "other"
+  }
+ ],
+ "rejected": []
+}

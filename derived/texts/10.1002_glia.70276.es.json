@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1002/glia.70276",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "6820382583148290",
+ "generated_at": "2026-12-05T16:25:06+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores utilizaron moscas de la fruta para examinar cómo la enzima small wing influye en las reacciones de las células gliales ante el daño nervioso y la acumulación de amiloide.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "La reducción de esta enzima ralentizó la eliminación de las fibras nerviosas cortadas e impidió los cambios normales en determinadas moléculas lipídicas, lo que provocó niveles más altos de un lípido y más bajos de otro.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "El bloqueo del receptor Draper causó problemas similares en la señalización lipídica, mientras que la ausencia de la enzima también impidió que las células gliales aumentaran los niveles del receptor Draper y alteró sus señales de calcio.",
+   "fact_ids": [
+    "f4",
+    "f6"
+   ]
+  },
+  {
+   "text": "La eliminación de otra enzima llamada Pten corrigió estos problemas de señalización lipídica y ayudó a las células gliales a eliminar nuevamente los nervios dañados.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "En moscas con acumulación de amiloide beta 42, la reducción de la enzima small wing alteró el equilibrio de los lípidos en el cerebro y mejoró la supervivencia, aunque no modificó la cantidad de amiloide presente.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-05T16:32:17+00:00"
+ }
+}

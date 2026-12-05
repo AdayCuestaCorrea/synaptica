@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1007/s10072-026-09598-w",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "f8b47cf91788793c",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-05T16:06:37+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Participants had eye scans using optical coherence tomography and a test of retinal electrical activity called full-field electroretinography.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Brain scans were used to measure the size of three specific deep brain regions: the substantia nigra, subthalamic nucleus, and red nucleus.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "People with Parkinson's disease showed lower electrical responses from the retina and a thinner layer of blood vessels behind the retina, but the ratio of blood vessels to tissue stayed the same.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The thickness of the retina's nerve cell layer was mostly normal, except for a small, specific area that was thinner.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The size of the measured brain regions did not differ significantly between the Parkinson's group and the healthy controls.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "Eye changes were visible in early Parkinson's disease even though the brain volumes did not show clear differences from healthy people.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "The results suggest that eye tests might be useful as a non-invasive way to detect early Parkinson's disease, even when brain scans look normal.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "quote not found verbatim in the source"
+ ]
+}

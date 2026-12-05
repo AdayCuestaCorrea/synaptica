@@ -1,0 +1,51 @@
+{
+ "study_id": "10.1002/glia.70287",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "95837c64a061d7dd",
+ "generated_at": "2026-12-05T16:29:11+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores emplearon un modelo de ratón en el que el gen HRas normal de los oligodendrocitos adultos fue sustituido por una versión mutante asociada al síndrome de Costello, lo que provocó defectos estructurales en la mielina.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Los ratones macho presentaron déficits en el aprendizaje y la actividad sin pérdida de memoria, mientras que las hembras mostraron retrasos en el aprendizaje, patrones que coincidían con el daño en la microestructura de la mielina dependiente del tiempo y el sexo, observado mediante resonancia magnética ponderada por difusión.",
+   "fact_ids": [
+    "f2",
+    "f4"
+   ]
+  },
+  {
+   "text": "Los genes asociados a la inflamación y la función inmunitaria estaban más activos en un tracto de sustancia blanca del sistema nervioso central, y los problemas de aprendizaje observados fueron temporales, posiblemente influenciados por reacciones compensatorias de los oligodendrocitos y la microglía.",
+   "fact_ids": [
+    "f5",
+    "f3"
+   ]
+  },
+  {
+   "text": "El tratamiento de los ratones macho mutantes con fármacos que controlan la óxido nítrico sintasa 2 restauró sus capacidades de aprendizaje.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-05T16:33:17+00:00"
+ }
+}

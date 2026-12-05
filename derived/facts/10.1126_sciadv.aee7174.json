@@ -1,0 +1,37 @@
+{
+ "study_id": "10.1126/sciadv.aee7174",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "034bfda48acdec91",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-05T15:58:14+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "In a mouse model of Alzheimer's disease, levels of extracellular ATP in the cortex rose significantly by two months of age, which happened before the appearance of amyloid plaques or memory problems.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "The rise in extracellular ATP was linked to the activation of immune cells, the release of inflammatory chemicals, and changes in how brain connections are maintained.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Removing the P2X7 receptor gene in the mice stopped the early chain of inflammatory and synaptic changes.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Imaging of calcium signals in the brain showed that mice without the P2X7 receptor had less excessive activity in their neurons compared to the disease state.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "The results suggest that blocking the P2X7 receptor could be a useful way to slow down the progression of Alzheimer's disease.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

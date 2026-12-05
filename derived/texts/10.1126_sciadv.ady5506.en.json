@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1126/sciadv.ady5506",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "a7625f44cce816a7",
+ "generated_at": "2026-12-05T16:11:49+00:00",
+ "word_count": 115,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers investigated the function of natural serotonin release in the medial prefrontal cortex, a brain region associated with cognitive flexibility, using tracing experiments that identified the dorsal raphe nucleus as the source of these signals.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "In tissue samples, light-induced serotonin release directly suppressed the activity of specific output neurons in the medial prefrontal cortex via 5-HT1A receptors.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "In living mice, serotonin neurons displayed a specific activity pattern during a mental flexibility task, with levels rising before a reward, dropping upon its delivery, and remaining low afterward.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Activating this serotonin pathway before a decision improved performance on the flexibility task, whereas deactivating it worsened performance, without altering movement levels or signs of anxiety.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-05T16:31:16+00:00"
+ }
+}

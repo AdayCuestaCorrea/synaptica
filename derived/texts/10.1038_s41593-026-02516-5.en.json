@@ -1,0 +1,43 @@
+{
+ "study_id": "10.1038/s41593-026-02516-5",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "d8cf7dae69d60c03",
+ "generated_at": "2026-12-05T16:21:01+00:00",
+ "word_count": 97,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers observed a decrease in the connection between TDP-43 and translation-related proteins in spinal cord samples from people with ALS or FTD, as well as in cells carrying specific TDP-43 mutations.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "In mice, physical damage to the nervous system followed earlier signs of TDP-43 disease, such as the protein moving to the wrong part of the cell, becoming chemically modified, and clumping together in nerve and support cells.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "The study concludes that breaking the link between TDP-43 and the cell's protein-making machinery is enough to cause a progressive form of TDP-43 disease.",
+   "fact_ids": [
+    "f3"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-05T16:32:16+00:00"
+ }
+}

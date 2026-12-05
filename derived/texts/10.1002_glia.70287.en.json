@@ -1,0 +1,51 @@
+{
+ "study_id": "10.1002/glia.70287",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "95837c64a061d7dd",
+ "generated_at": "2026-12-05T16:29:11+00:00",
+ "word_count": 110,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers used a mouse model in which the normal HRas gene in adult oligodendrocytes was replaced with a mutant version linked to Costello Syndrome, resulting in structural myelin defects.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Male mice exhibited deficits in learning and activity without memory loss, while females showed delayed learning issues, patterns that aligned with time- and sex-dependent myelin microstructure damage observed via diffusion-weighted MRI.",
+   "fact_ids": [
+    "f2",
+    "f4"
+   ]
+  },
+  {
+   "text": "Genes associated with inflammation and immune function were more active in a central nervous system white matter tract, and the observed learning problems were temporary, potentially influenced by compensatory reactions from oligodendrocytes and microglia.",
+   "fact_ids": [
+    "f5",
+    "f3"
+   ]
+  },
+  {
+   "text": "Treating male mutant mice with drugs that control nitric oxide synthase 2 restored their learning abilities.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-05T16:33:17+00:00"
+ }
+}

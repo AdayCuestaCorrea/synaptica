@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1002/2211-5463.70379",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "57ae819e459f5cf2",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-05T16:01:22+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study created two types of nanoparticles, made of polycaprolactone and polycaprolactone-lecithin, to carry the compound curcumin.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "The researchers tested these nanoparticles on fibroblast cells from patients with a specific genetic form of Parkinson's disease and on cells treated with a chemical that damages mitochondria.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "The curcumin-loaded nanoparticles were spherical, with the polycaprolactone type measuring about 347 nanometers and the polycaprolactone-lecithin type measuring about 566 nanometers.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "Both nanoparticle types released curcumin over time, did not harm the cells at the tested doses, were absorbed by the cells, and were found to cross a model of the blood-brain barrier.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "The nanoparticles lowered the amount of alpha-synuclein protein and reduced its clumping, with the polycaprolactone-lecithin version working better than the polycaprolactone version.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "The polycaprolactone-lecithin nanoparticles partially improved the cells' maximum breathing capacity, while the polycaprolactone nanoparticles partially improved their spare breathing capacity.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f7",
+   "statement": "The results suggest that these nanoparticles could address major features of Parkinson's disease, including the clumping of alpha-synuclein and problems with mitochondria.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": []
+}

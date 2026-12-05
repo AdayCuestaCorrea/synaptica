@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1002/glia.70276",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "6820382583148290",
+ "generated_at": "2026-12-05T16:25:06+00:00",
+ "word_count": 135,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers used fruit flies to examine how the small wing enzyme influences glial cell reactions to nerve damage and amyloid buildup.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Reducing this enzyme slowed the removal of cut nerve fibers and prevented normal changes in specific lipid molecules, resulting in higher levels of one lipid and lower levels of another.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "Blocking the Draper receptor caused similar lipid signaling problems, while the lack of the enzyme also stopped glial cells from increasing Draper receptor levels and disrupted their calcium signals.",
+   "fact_ids": [
+    "f4",
+    "f6"
+   ]
+  },
+  {
+   "text": "Removing a different enzyme called Pten fixed these lipid signaling issues and helped the glial cells clear the damaged nerves again.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "In flies with amyloid beta 42 buildup, reducing the small wing enzyme changed the balance of lipids in the brain and improved survival, even though it did not change the amount of amyloid present.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-05T16:32:17+00:00"
+ }
+}

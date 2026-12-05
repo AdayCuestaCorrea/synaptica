@@ -1,0 +1,58 @@
+{
+ "study_id": "10.1002/glia.70284",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "90ffac215fe74648",
+ "generated_at": "2026-12-05T16:27:08+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores emplearon pruebas fisiológicas y secuenciación de ARN de célula única para examinar el hipotálamo de ratones con una forma genética de la enfermedad de Alzheimer antes de que aparecieran los síntomas.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Los ratones de tres meses de edad mostraron alteraciones en los sistemas hormonales que regulan el estrés, el metabolismo y la reproducción, así como diferencias de peso basadas en el sexo, lo que indica que los problemas hipotalámicos se producen antes del deterioro cognitivo o de los cambios cerebrales típicos.",
+   "fact_ids": [
+    "f2",
+    "f8"
+   ]
+  },
+  {
+   "text": "El análisis de la expresión génica reveló que las células vasculares del hipotálamo de las ratonas presentaban una mayor actividad en las vías de gestión de proteínas y una menor actividad en las vías relacionadas con el sistema inmunitario.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Una respuesta específica de señalización inmunitaria estaba muy activa en los tanicitos, células sensoriales especializadas situadas en la eminencia media, mientras que la comunicación entre estas células y los vasos sanguíneos cercanos se veía interrumpida a través de una vía de señalización concreta.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "El análisis de datos humanos existentes sugirió que los tanicitos son el tipo celular hipotalámico más vinculado a los factores de riesgo genético de la enfermedad de Alzheimer.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-05T16:32:18+00:00"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1073/pnas.2538062123",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "9ee097cacddca836",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-05T16:08:40+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study examined three people with brain defects, including polymicrogyria and small head size, who each had a new mutation in the Pannexin-1 gene.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The specific mutations found in the patients changed how the protein is modified and made the channel release more ATP and conduct ions more strongly than usual.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "When the mutant gene was put into developing brain cells in mice and ferrets, the cells moved incorrectly and died in greater numbers.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "In lab-grown human neurons carrying one of the mutations, the cells looked different, were more electrically active, and had abnormal levels of proteins that control cell development.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "The mutant version of the channel was more active in the early-stage brain cells derived from human stem cells.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "The findings suggest that the normal role of the Pannexin-1 channel in moving ions and releasing ATP helps build the structure of the cerebral cortex.",
+   "subject": "other"
+  }
+ ],
+ "rejected": []
+}

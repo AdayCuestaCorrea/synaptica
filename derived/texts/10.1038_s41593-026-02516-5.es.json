@@ -1,0 +1,43 @@
+{
+ "study_id": "10.1038/s41593-026-02516-5",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "d8cf7dae69d60c03",
+ "generated_at": "2026-12-05T16:21:01+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores observaron una disminución en la conexión entre TDP-43 y las proteínas relacionadas con la traducción en muestras de médula espinal de personas con ELA o DFT, así como en células que portan mutaciones específicas de TDP-43.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "En ratones, el daño físico al sistema nervioso se produjo después de señales tempranas de la enfermedad de TDP-43, como el desplazamiento de la proteína a la parte incorrecta de la célula, su modificación química y su agrupación en células nerviosas y de soporte.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "El estudio concluye que romper el vínculo entre TDP-43 y el mecanismo de síntesis de proteínas de la célula es suficiente para provocar una forma progresiva de la enfermedad de TDP-43.",
+   "fact_ids": [
+    "f3"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-05T16:32:16+00:00"
+ }
+}

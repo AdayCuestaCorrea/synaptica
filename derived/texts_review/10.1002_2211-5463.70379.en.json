@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1002/2211-5463.70379",
+ "lang": "en",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "dc845c8109f49cab",
+ "generated_at": "2026-12-05T16:23:04+00:00",
+ "word_count": 115,
+ "problems": [
+  "sentence 2: says 'causal' but no cited fact does"
+ ],
+ "sentences": [
+  {
+   "text": "Researchers developed two types of nanoparticles, composed of polycaprolactone or polycaprolactone-lecithin, to deliver curcumin to fibroblast cells from patients with a specific genetic form of Parkinson's disease and to cells treated with a mitochondrial-damaging chemical.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "These spherical particles, measuring about 347 and 566 nanometers respectively, released curcumin over time, were absorbed by the cells without causing harm at tested doses, and crossed a model of the blood-brain barrier.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "The nanoparticles lowered alpha-synuclein levels and reduced its clumping, with the polycaprolactone-lecithin version performing better, while also partially improving either maximum or spare breathing capacity depending on the type.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "The authors suggest these nanoparticles could address major features of Parkinson's disease, including alpha-synuclein clumping and mitochondrial problems.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ]
+}

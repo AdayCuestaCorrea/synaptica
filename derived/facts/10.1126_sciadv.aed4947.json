@@ -1,0 +1,32 @@
+{
+ "study_id": "10.1126/sciadv.aed4947",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "46dd6ed7bb9613f3",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-05T15:57:13+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "In a mouse model, removing cholinergic nerve fibers to the prefrontal cortex slowed the maturation of silent synapses, while boosting acetylcholine release sped it up.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "By using light to release nicotine and glutamate in brain slices, researchers showed that activating specific nicotinic receptors on silent synapses is enough to make them active, without needing glutamate.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "Exposing developing mice to nicotine around the time of birth sped up the maturation of these synapses and caused long-lasting increases in their activity.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "The study suggests that early exposure to nicotine can alter how the prefrontal cortex develops, potentially increasing the risk of neurodevelopmental issues.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

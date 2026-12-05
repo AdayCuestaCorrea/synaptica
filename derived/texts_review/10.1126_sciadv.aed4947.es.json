@@ -1,0 +1,40 @@
+{
+ "study_id": "10.1126/sciadv.aed4947",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "bc84a39c139ac1b6",
+ "generated_at": "2026-12-05T16:12:52+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 2: 'proves' is not in the English sentence"
+ ],
+ "sentences": [
+  {
+   "text": "En un modelo de ratón, los investigadores observaron que la eliminación de las fibras nerviosas colinérgicas dirigidas a la corteza prefrontal ralentizaba la maduración de las sinapsis silenciosas, mientras que el aumento de la liberación de acetilcolina la aceleraba.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Utilizando luz para liberar nicotina y glutamato en cortes cerebrales, el equipo demostró que la activación de receptores nicotínicos específicos en las sinapsis silenciosas es suficiente para hacerlas activas, sin necesidad de glutamato.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "La exposición de ratones en desarrollo a la nicotina alrededor del momento del nacimiento aceleró la maduración de estas sinapsis y provocó aumentos duraderos en su actividad.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "El estudio sugiere que la exposición temprana a la nicotina puede alterar el desarrollo de la corteza prefrontal, aumentando potencialmente el riesgo de problemas del neurodesarrollo.",
+   "fact_ids": [
+    "f4"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-05T16:31:14+00:00"
+}

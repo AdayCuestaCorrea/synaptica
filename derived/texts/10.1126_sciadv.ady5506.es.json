@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1126/sciadv.ady5506",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "a7625f44cce816a7",
+ "generated_at": "2026-12-05T16:11:49+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores estudiaron la función de la liberación natural de serotonina en la corteza prefrontal medial, una región cerebral asociada con la flexibilidad cognitiva, mediante experimentos de trazado que identificaron el núcleo del rafe dorsal como la fuente de estas señales.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "En muestras de tejido, la liberación de serotonina inducida por luz suprimió directamente la actividad de neuronas de salida específicas en la corteza prefrontal medial a través de receptores 5-HT1A.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "En ratones vivos, las neuronas serotoninérgicas mostraron un patrón de actividad específico durante una tarea de flexibilidad mental, con niveles que aumentaban antes de la recompensa, disminuían en el momento de su entrega y se mantenían bajos después.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Activar esta vía serotoninérgica antes de una decisión mejoró el rendimiento en la tarea de flexibilidad, mientras que desactivarla lo empeoró, sin alterar los niveles de movimiento ni las señales de ansiedad.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-05T16:31:16+00:00"
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "study_id": "10.1002/glia.70284",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "90ffac215fe74648",
+ "generated_at": "2026-12-05T16:27:08+00:00",
+ "word_count": 135,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers used physiological tests and single-cell RNA sequencing to examine the hypothalamus of mice with a genetic form of Alzheimer's disease before symptoms appeared.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Three-month-old mice exhibited changes in hormone systems controlling stress, metabolism, and reproduction, along with sex-based weight differences, indicating hypothalamic problems occurred before cognitive decline or typical brain changes.",
+   "fact_ids": [
+    "f2",
+    "f8"
+   ]
+  },
+  {
+   "text": "Gene expression analysis revealed that blood vessel cells in the hypothalamus of female mice showed increased activity in protein management pathways and reduced activity in immune-related pathways.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "A specific immune signaling response was strongly active in tanycytes, specialized sensory cells, located in the median eminence, while communication between these cells and nearby blood vessels was disrupted through a specific signaling pathway.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Analysis of existing human data suggested that tanycytes are the hypothalamic cell type most linked to genetic risk factors for Alzheimer's disease.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-05T16:32:18+00:00"
+ }
+}

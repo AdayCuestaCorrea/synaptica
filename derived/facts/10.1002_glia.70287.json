@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1002/glia.70287",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "11d73d76e730d692",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-05T16:04:32+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used a mouse model where the normal HRas gene in adult oligodendrocytes was swapped for a mutant version linked to Costello Syndrome, causing structural problems in myelin.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Male mice with the mutation showed deficits in learning and activity but not memory, while female mice experienced delayed learning issues.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "The learning problems in the mice were temporary and may have been influenced by compensatory reactions from oligodendrocyte cells and microglia.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Brain scans using diffusion-weighted MRI showed that the microstructure of myelin was damaged in specific regions, with patterns depending on time and sex, matching the period of worst learning performance.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "Genes related to inflammation and immune function appeared to be more active in a white matter tract of the central nervous system.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "Treating male mutant mice with drugs that control nitric oxide synthase 2 restored their learning abilities.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

@@ -1,0 +1,44 @@
+{
+ "study_id": "10.1126/sciadv.aej0510",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "042dede1579c2403",
+ "generated_at": "2026-12-05T16:17:58+00:00",
+ "word_count": 56,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "In mice, tau tubulin kinases are concentrated at the axon initial segment, a location previously not well understood.",
+   "fact_ids": [
+    "f1",
+    "f3"
+   ]
+  },
+  {
+   "text": "This research identifies that specific neuronal region as a new site where these enzymes function.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "Knockout-rescue experiments suggest that TTBK2 activity at the axon initial segment and primary cilia may affect neuronal network activity in distinct ways.",
+   "fact_ids": [
+    "f2"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-05T16:31:18+00:00"
+ }
+}

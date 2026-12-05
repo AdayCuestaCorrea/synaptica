@@ -1,0 +1,44 @@
+{
+ "study_id": "10.1126/sciadv.aej0510",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "042dede1579c2403",
+ "generated_at": "2026-12-05T16:17:58+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "En ratones, las quinasas de tau y tubulina se concentran en el segmento inicial del axón, una localización cuyo papel no se comprendía bien hasta ahora.",
+   "fact_ids": [
+    "f1",
+    "f3"
+   ]
+  },
+  {
+   "text": "Esta investigación identifica esa región neuronal específica como un nuevo sitio donde actúan estas enzimas.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "Los experimentos de knockout-rescue sugieren que la actividad de TTBK2 en el segmento inicial del axón y en los cilios primarios podría afectar la actividad de la red neuronal de maneras distintas.",
+   "fact_ids": [
+    "f2"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-05T16:31:18+00:00"
+ }
+}

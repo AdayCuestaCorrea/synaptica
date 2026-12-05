@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1084/jem.20251149",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "e9fede4d53810e2b",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-05T16:10:45+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used an animal model of multiple sclerosis called experimental autoimmune encephalomyelitis to test how nerve signals from the vagus nerve affect where specific immune cells go.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Cutting the vagus nerve below the diaphragm made the disease less severe and caused more immune cells to stay in the small intestine while fewer reached the spinal cord.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "The nerve cut raised the level of a protein called CXCL16 in the gut, mostly in macrophages, and blocking this protein canceled out the protective effect of the nerve cut.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Activating the cholinergic system lowered the amount of CXCL16 in macrophages by using a specific receptor known as the alpha-7 nicotinic acetylcholine receptor.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "Turning on the nerve cells with a chemical tool made the disease worse, while removing these cells made the disease milder.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "The specific receptor on immune cells was not needed for the disease to start, showing that the nerve's effect depends on the specific situation.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

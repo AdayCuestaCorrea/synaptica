@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1126/sciadv.ady5506",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "bb835f3deb700cb9",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-05T15:56:11+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study investigated the previously unknown function of natural serotonin release in the medial prefrontal cortex, a brain area known to control cognitive flexibility.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Tracing experiments showed that serotonin signals reaching the prelimbic part of the medial prefrontal cortex originate from the dorsal raphe nucleus.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "In tissue samples, triggering serotonin release with light directly suppressed the activity of specific output neurons in the medial prefrontal cortex through 5-HT1A receptors.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "In living mice, serotonin neurons showed a specific pattern of activity during a task requiring mental flexibility, with signals that changed based on how difficult the rule shift was.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "Measuring serotonin levels in the brain confirmed a three-stage pattern: levels rose before a reward, dropped when the reward was given, and stayed low afterward.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "Turning on this serotonin pathway before a decision improved the mice's performance on the flexibility task, while turning it off made performance worse.",
+   "subject": "animals"
+  },
+  {
+   "id": "f7",
+   "statement": "Changing the activity of these serotonin neurons did not alter the mice's movement levels or signs of anxiety.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

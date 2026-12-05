@@ -1,0 +1,37 @@
+{
+ "study_id": "10.1002/pro.70899",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "da680ede839ea624",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-05T16:05:34+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used biophysical and cell-based tests to see if fibrils made from the C-terminal part of the TDP-43 protein could seed the clumping of alpha-synuclein.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "The TDP-43 fibrils sped up the clumping of alpha-synuclein, with the effect getting stronger as the amount of TDP-43 fibrils increased.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "Alpha-synuclein clumps that formed alongside TDP-43 aggregates looked and were structured differently than clumps that formed on their own.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "Neurons exposed to alpha-synuclein clumps that had formed with TDP-43 aggregates showed much higher levels of harmful reactive oxygen species than neurons exposed to clumps formed without TDP-43.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "The findings suggest that the clumping of TDP-43 protein could be a starting point for the harmful clumping of alpha-synuclein that drives Parkinson's disease.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": []
+}
