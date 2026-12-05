@@ -269,11 +269,7 @@
  {
   "key": "journals:10.1038/d41586-026-02726-8",
   "is_neuro": false,
-  "basis": "llm",
-  "input_hash": "ba918e040945",
-  "prompt_version": "neuro-v1",
-  "generator": "groq/qwen/qwen3.8-27b",
-  "decided_at": "2026-12-04T14:53:42+00:00"
+  "basis": "openalex"
  },
  {
   "key": "journals:10.1038/d41586-026-02752-6",
@@ -556,11 +552,7 @@
  {
   "key": "journals:10.1038/d41586-026-03526-w",
   "is_neuro": false,
-  "basis": "llm",
-  "input_hash": "6b3e24493801",
-  "prompt_version": "neuro-v1",
-  "generator": "groq/qwen/qwen3.8-27b",
-  "decided_at": "2026-12-04T14:53:42+00:00"
+  "basis": "openalex"
  },
  {
   "key": "journals:10.1038/d41586-026-03536-8",
@@ -1024,6 +1016,11 @@
   "basis": "openalex"
  },
  {
+  "key": "journals:10.1038/d41586-026-03759-9",
+  "is_neuro": false,
+  "basis": "openalex"
+ },
+ {
   "key": "journals:10.1038/d41586-026-03760-2",
   "is_neuro": false,
   "basis": "openalex"
@@ -1464,11 +1461,7 @@
  {
   "key": "journals:10.1038/d41586-026-03915-1",
   "is_neuro": false,
-  "basis": "llm",
-  "input_hash": "9dd742be0039",
-  "prompt_version": "neuro-v1",
-  "generator": "groq/qwen/qwen3.8-27b",
-  "decided_at": "2026-12-04T14:53:42+00:00"
+  "basis": "openalex"
  },
  {
   "key": "journals:10.1038/d41586-026-03916-0",
@@ -1496,6 +1489,11 @@
   "basis": "openalex"
  },
  {
+  "key": "journals:10.1038/d41586-026-03930-2",
+  "is_neuro": false,
+  "basis": "openalex"
+ },
+ {
   "key": "journals:10.1038/d41586-026-03931-1",
   "is_neuro": false,
   "basis": "openalex"
@@ -1503,11 +1501,7 @@
  {
   "key": "journals:10.1038/d41586-026-03959-3",
   "is_neuro": false,
-  "basis": "llm",
-  "input_hash": "c2c69e054373",
-  "prompt_version": "neuro-v1",
-  "generator": "groq/qwen/qwen3.8-27b",
-  "decided_at": "2026-12-04T14:53:42+00:00"
+  "basis": "openalex"
  },
  {
   "key": "journals:10.1038/d41586-026-03969-1",
@@ -1518,6 +1512,25 @@
   "key": "journals:10.1038/d41586-026-03971-7",
   "is_neuro": false,
   "basis": "openalex"
+ },
+ {
+  "key": "journals:10.1038/d41586-026-03976-2",
+  "is_neuro": false,
+  "basis": "openalex"
+ },
+ {
+  "key": "journals:10.1038/d41586-026-03989-x",
+  "is_neuro": false,
+  "basis": "openalex"
+ },
+ {
+  "key": "journals:10.1038/d41586-026-03994-0",
+  "is_neuro": false,
+  "basis": "llm",
+  "input_hash": "c65d14c7db4b",
+  "prompt_version": "neuro-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "decided_at": "2026-12-05T15:38:29+00:00"
  },
  {
   "key": "journals:10.1038/s41586-026-10974-x",
@@ -2158,11 +2171,7 @@
  {
   "key": "journals:10.1038/s41586-026-11503-6",
   "is_neuro": false,
-  "basis": "llm",
-  "input_hash": "a2816c7c885f",
-  "prompt_version": "neuro-v1",
-  "generator": "groq/qwen/qwen3.8-27b",
-  "decided_at": "2026-12-04T14:53:42+00:00"
+  "basis": "openalex"
  },
  {
   "key": "journals:10.1126/sciadv.ady1529",
@@ -2172,6 +2181,11 @@
  {
   "key": "journals:10.1126/sciadv.ady3050",
   "is_neuro": false,
+  "basis": "openalex"
+ },
+ {
+  "key": "journals:10.1126/sciadv.ady5506",
+  "is_neuro": true,
   "basis": "openalex"
  },
  {
@@ -2219,6 +2233,11 @@
  },
  {
   "key": "journals:10.1126/sciadv.aec1017",
+  "is_neuro": false,
+  "basis": "openalex"
+ },
+ {
+  "key": "journals:10.1126/sciadv.aec1947",
   "is_neuro": false,
   "basis": "openalex"
  },
@@ -2278,12 +2297,22 @@
   "basis": "openalex"
  },
  {
+  "key": "journals:10.1126/sciadv.aed1843",
+  "is_neuro": false,
+  "basis": "openalex"
+ },
+ {
   "key": "journals:10.1126/sciadv.aed1877",
   "is_neuro": false,
   "basis": "openalex"
  },
  {
   "key": "journals:10.1126/sciadv.aed2040",
+  "is_neuro": false,
+  "basis": "openalex"
+ },
+ {
+  "key": "journals:10.1126/sciadv.aed2225",
   "is_neuro": false,
   "basis": "openalex"
  },
@@ -2307,6 +2336,11 @@
   "basis": "openalex"
  },
  {
+  "key": "journals:10.1126/sciadv.aed4947",
+  "is_neuro": true,
+  "basis": "openalex"
+ },
+ {
   "key": "journals:10.1126/sciadv.aed4949",
   "is_neuro": false,
   "basis": "openalex"
@@ -2315,6 +2349,15 @@
   "key": "journals:10.1126/sciadv.aed8025",
   "is_neuro": true,
   "basis": "openalex"
+ },
+ {
+  "key": "journals:10.1126/sciadv.aed8045",
+  "is_neuro": false,
+  "basis": "llm",
+  "input_hash": "d41d0a720767",
+  "prompt_version": "neuro-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "decided_at": "2026-12-05T15:38:29+00:00"
  },
  {
   "key": "journals:10.1126/sciadv.aed8055",
@@ -2356,6 +2399,11 @@
  },
  {
   "key": "journals:10.1126/sciadv.aee0802",
+  "is_neuro": false,
+  "basis": "openalex"
+ },
+ {
+  "key": "journals:10.1126/sciadv.aee1203",
   "is_neuro": false,
   "basis": "openalex"
  },
@@ -2408,6 +2456,15 @@
   "key": "journals:10.1126/sciadv.aee6869",
   "is_neuro": false,
   "basis": "openalex"
+ },
+ {
+  "key": "journals:10.1126/sciadv.aee7174",
+  "is_neuro": true,
+  "basis": "llm",
+  "input_hash": "c1fa094b50fb",
+  "prompt_version": "neuro-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "decided_at": "2026-12-05T15:38:29+00:00"
  },
  {
   "key": "journals:10.1126/sciadv.aee7280",
@@ -2465,12 +2522,22 @@
   "basis": "openalex"
  },
  {
+  "key": "journals:10.1126/sciadv.aef2120",
+  "is_neuro": false,
+  "basis": "openalex"
+ },
+ {
   "key": "journals:10.1126/sciadv.aef2143",
   "is_neuro": false,
   "basis": "openalex"
  },
  {
   "key": "journals:10.1126/sciadv.aef2310",
+  "is_neuro": false,
+  "basis": "openalex"
+ },
+ {
+  "key": "journals:10.1126/sciadv.aef3505",
   "is_neuro": false,
   "basis": "openalex"
  },
@@ -2555,6 +2622,11 @@
   "basis": "openalex"
  },
  {
+  "key": "journals:10.1126/sciadv.aeg1020",
+  "is_neuro": false,
+  "basis": "openalex"
+ },
+ {
   "key": "journals:10.1126/sciadv.aeg1193",
   "is_neuro": false,
   "basis": "openalex"
@@ -2574,6 +2646,11 @@
   "basis": "openalex"
  },
  {
+  "key": "journals:10.1126/sciadv.aeg1494",
+  "is_neuro": false,
+  "basis": "openalex"
+ },
+ {
   "key": "journals:10.1126/sciadv.aeg1515",
   "is_neuro": false,
   "basis": "openalex"
@@ -2586,6 +2663,11 @@
  {
   "key": "journals:10.1126/sciadv.aeg1944",
   "is_neuro": true,
+  "basis": "openalex"
+ },
+ {
+  "key": "journals:10.1126/sciadv.aeg2420",
+  "is_neuro": false,
   "basis": "openalex"
  },
  {
@@ -2609,6 +2691,11 @@
   "basis": "openalex"
  },
  {
+  "key": "journals:10.1126/sciadv.aeg3832",
+  "is_neuro": false,
+  "basis": "openalex"
+ },
+ {
   "key": "journals:10.1126/sciadv.aeg4021",
   "is_neuro": false,
   "basis": "openalex"
@@ -2620,6 +2707,11 @@
  },
  {
   "key": "journals:10.1126/sciadv.aeg4662",
+  "is_neuro": false,
+  "basis": "openalex"
+ },
+ {
+  "key": "journals:10.1126/sciadv.aeg4713",
   "is_neuro": false,
   "basis": "openalex"
  },
@@ -2732,6 +2824,11 @@
   "basis": "openalex"
  },
  {
+  "key": "journals:10.1126/sciadv.aeh0530",
+  "is_neuro": false,
+  "basis": "openalex"
+ },
+ {
   "key": "journals:10.1126/sciadv.aeh0536",
   "is_neuro": false,
   "basis": "openalex"
@@ -2802,6 +2899,11 @@
   "basis": "openalex"
  },
  {
+  "key": "journals:10.1126/sciadv.aeh2935",
+  "is_neuro": false,
+  "basis": "openalex"
+ },
+ {
   "key": "journals:10.1126/sciadv.aeh2981",
   "is_neuro": false,
   "basis": "openalex"
@@ -2842,7 +2944,17 @@
   "basis": "openalex"
  },
  {
+  "key": "journals:10.1126/sciadv.aeh4394",
+  "is_neuro": false,
+  "basis": "openalex"
+ },
+ {
   "key": "journals:10.1126/sciadv.aeh4461",
+  "is_neuro": false,
+  "basis": "openalex"
+ },
+ {
+  "key": "journals:10.1126/sciadv.aeh4545",
   "is_neuro": false,
   "basis": "openalex"
  },
@@ -2867,7 +2979,17 @@
   "basis": "openalex"
  },
  {
+  "key": "journals:10.1126/sciadv.aeh5862",
+  "is_neuro": false,
+  "basis": "openalex"
+ },
+ {
   "key": "journals:10.1126/sciadv.aeh6047",
+  "is_neuro": false,
+  "basis": "openalex"
+ },
+ {
+  "key": "journals:10.1126/sciadv.aeh6184",
   "is_neuro": false,
   "basis": "openalex"
  },
@@ -2888,6 +3010,11 @@
  },
  {
   "key": "journals:10.1126/sciadv.aeh6455",
+  "is_neuro": false,
+  "basis": "openalex"
+ },
+ {
+  "key": "journals:10.1126/sciadv.aeh6502",
   "is_neuro": false,
   "basis": "openalex"
  },
@@ -2961,6 +3088,11 @@
   "basis": "openalex"
  },
  {
+  "key": "journals:10.1126/sciadv.aeh9672",
+  "is_neuro": false,
+  "basis": "openalex"
+ },
+ {
   "key": "journals:10.1126/sciadv.aeh9798",
   "is_neuro": false,
   "basis": "openalex"
@@ -3027,6 +3159,11 @@
  },
  {
   "key": "journals:10.1126/sciadv.aei1995",
+  "is_neuro": false,
+  "basis": "openalex"
+ },
+ {
+  "key": "journals:10.1126/sciadv.aei2100",
   "is_neuro": false,
   "basis": "openalex"
  },
@@ -3164,6 +3301,16 @@
   "basis": "openalex"
  },
  {
+  "key": "journals:10.1126/sciadv.aei4547",
+  "is_neuro": false,
+  "basis": "openalex"
+ },
+ {
+  "key": "journals:10.1126/sciadv.aei4559",
+  "is_neuro": false,
+  "basis": "openalex"
+ },
+ {
   "key": "journals:10.1126/sciadv.aei4613",
   "is_neuro": false,
   "basis": "openalex"
@@ -3174,7 +3321,17 @@
   "basis": "openalex"
  },
  {
+  "key": "journals:10.1126/sciadv.aei4817",
+  "is_neuro": false,
+  "basis": "openalex"
+ },
+ {
   "key": "journals:10.1126/sciadv.aei5142",
+  "is_neuro": false,
+  "basis": "openalex"
+ },
+ {
+  "key": "journals:10.1126/sciadv.aei5386",
   "is_neuro": false,
   "basis": "openalex"
  },
@@ -3189,12 +3346,22 @@
   "basis": "openalex"
  },
  {
+  "key": "journals:10.1126/sciadv.aei5702",
+  "is_neuro": false,
+  "basis": "openalex"
+ },
+ {
   "key": "journals:10.1126/sciadv.aei5736",
   "is_neuro": false,
   "basis": "openalex"
  },
  {
   "key": "journals:10.1126/sciadv.aei5869",
+  "is_neuro": false,
+  "basis": "openalex"
+ },
+ {
+  "key": "journals:10.1126/sciadv.aei6092",
   "is_neuro": false,
   "basis": "openalex"
  },
@@ -3278,6 +3445,11 @@
   "basis": "openalex"
  },
  {
+  "key": "journals:10.1126/sciadv.aej0510",
+  "is_neuro": true,
+  "basis": "openalex"
+ },
+ {
   "key": "journals:10.1126/sciadv.aej0517",
   "is_neuro": false,
   "basis": "openalex"
@@ -3303,6 +3475,11 @@
  },
  {
   "key": "journals:10.1126/sciadv.aej0899",
+  "is_neuro": false,
+  "basis": "openalex"
+ },
+ {
+  "key": "journals:10.1126/sciadv.aej0992",
   "is_neuro": false,
   "basis": "openalex"
  },
@@ -3377,6 +3554,11 @@
   "basis": "openalex"
  },
  {
+  "key": "journals:10.1126/sciadv.aej2284",
+  "is_neuro": false,
+  "basis": "openalex"
+ },
+ {
   "key": "journals:10.1126/sciadv.aej2503",
   "is_neuro": false,
   "basis": "openalex"
@@ -3399,6 +3581,11 @@
  {
   "key": "journals:10.1126/sciadv.aej2870",
   "is_neuro": true,
+  "basis": "openalex"
+ },
+ {
+  "key": "journals:10.1126/sciadv.aej3160",
+  "is_neuro": false,
   "basis": "openalex"
  },
  {
@@ -3473,6 +3660,11 @@
  },
  {
   "key": "journals:10.1126/sciadv.aej6470",
+  "is_neuro": false,
+  "basis": "openalex"
+ },
+ {
+  "key": "journals:10.1126/sciadv.aej6790",
   "is_neuro": false,
   "basis": "openalex"
  },
@@ -3610,6 +3802,11 @@
   "basis": "openalex"
  },
  {
+  "key": "journals:10.1126/sciadv.aek4545",
+  "is_neuro": false,
+  "basis": "openalex"
+ },
+ {
   "key": "journals:10.1126/sciadv.aek4787",
   "is_neuro": false,
   "basis": "openalex"
@@ -3669,6 +3866,11 @@
   "basis": "openalex"
  },
  {
+  "key": "journals:10.1126/sciadv.aem1977",
+  "is_neuro": false,
+  "basis": "openalex"
+ },
+ {
   "key": "journals:10.1126/sciadv.aem2425",
   "is_neuro": false,
   "basis": "openalex"
@@ -3699,6 +3901,30 @@
  },
  {
   "key": "journals:10.1126/sciadv.aen9562",
+  "is_neuro": false,
+  "basis": "openalex"
+ },
+ {
+  "key": "journals:10.1126/sciadv.aeo0248",
+  "is_neuro": true,
+  "basis": "llm",
+  "input_hash": "45b05a5f9d30",
+  "prompt_version": "neuro-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "decided_at": "2026-12-05T15:38:29+00:00"
+ },
+ {
+  "key": "journals:10.1126/sciadv.aeo0947",
+  "is_neuro": false,
+  "basis": "openalex"
+ },
+ {
+  "key": "journals:10.1126/sciadv.aeo1241",
+  "is_neuro": false,
+  "basis": "openalex"
+ },
+ {
+  "key": "journals:10.1126/sciadv.aeo1567",
   "is_neuro": false,
   "basis": "openalex"
  },
@@ -3891,11 +4117,7 @@
  {
   "key": "journals:10.1126/science.aef6372",
   "is_neuro": false,
-  "basis": "llm",
-  "input_hash": "957d097c0092",
-  "prompt_version": "neuro-v1",
-  "generator": "groq/qwen/qwen3.8-27b",
-  "decided_at": "2026-12-04T14:53:42+00:00"
+  "basis": "openalex"
  },
  {
   "key": "journals:10.1126/science.aef6714",
