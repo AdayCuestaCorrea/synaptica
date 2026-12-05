@@ -51,8 +51,9 @@ SELECT ?tn FROM <http://id.nlm.nih.gov/mesh> WHERE {{
 
 
 def fetch(client: httpx.Client) -> dict[str, dict[str, Any]]:
-    """Disease id → its descriptor name and the sorted English entry terms of it and of
-    every descriptor under any of its tree numbers."""
+    """Disease id → the descriptors under any of its tree numbers (itself included), the
+    sorted English entry terms of all of them, and their rows (``ui``, ``name``, ``tree``,
+    ``term``) for matching the warehouse's studies (:mod:`.studies`)."""
     from synaptica.atlas.studies import fetch as fetch_tree
 
     out = {}
@@ -64,7 +65,12 @@ def fetch(client: httpx.Client) -> dict[str, dict[str, Any]]:
                 f"{d['id']}: MeSH {d['mesh']} is {names.get(d['mesh'])!r}, not {d['mesh_name']!r}"
             )
         terms = sorted({r["term"] for r in rows} | set(names.values()))
-        out[d["id"]] = {"descriptors": sorted(names), "terms": terms}
+        unique = sorted({tuple(r[k] for k in ("ui", "name", "tree", "term")) for r in rows})
+        out[d["id"]] = {
+            "descriptors": sorted(names),
+            "terms": terms,
+            "rows": [dict(zip(("ui", "name", "tree", "term"), r, strict=True)) for r in unique],
+        }
     return out
 
 
@@ -79,6 +85,14 @@ def write_mesh(body: dict[str, dict[str, Any]], path: Path | None = None) -> boo
             "diseases": body,
         },
     )
+
+
+@functools.cache
+def mesh_rows(path: Path | None = None) -> dict[str, list[dict[str, str]]]:
+    p = path or MESH
+    if not p.exists():
+        return {}
+    return {k: v["rows"] for k, v in json.loads(p.read_text("utf-8"))["diseases"].items()}
 
 
 @functools.cache

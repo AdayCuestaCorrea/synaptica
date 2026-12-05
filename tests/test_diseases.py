@@ -170,3 +170,45 @@ def test_most_cited_keeps_only_works_pubmed_indexes_under_the_disease() -> None:
     assert asked["filter"] == ("concepts.wikidata:https://www.wikidata.org/wiki/Q11085,"
                                "type:article")  # fmt: skip
     assert asked["term"] == '(11[uid] OR 22[uid] OR 55[uid]) AND "Parkinson Disease"[Majr]'
+
+
+# ---- recent studies from the warehouse (v268) --------------------------------------------
+
+
+def test_recent_studies_by_mesh_or_by_text(tmp_path: Path) -> None:
+    """Half the recent records have no MeSH yet (S6): the title or keywords also count, and
+    the MeSH descriptors under the disease's (relapsing-remitting MS) count as it."""
+    import duckdb
+
+    from synaptica.diseases import studies
+
+    path = tmp_path / "w.duckdb"
+    with duckdb.connect(str(path)) as con:
+        con.execute("""create table dim_study (study_id varchar, pmid varchar, doi varchar,
+            pmcid varchar, sources varchar[], title varchar, entered_on date,
+            published_on date, is_neuro boolean, news_type varchar)""")
+        con.execute("create table int_pubmed__records (pmid varchar, mesh_uis varchar[], "
+                    "keywords varchar[])")  # fmt: skip
+        d = dt.date(2026, 12, 1)
+        con.executemany("insert into dim_study values (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)", [
+            ("s1", "1", None, None, ["pubmed"], "Dopamine and gait", d, d, True, None),
+            ("s2", "2", None, None, ["pubmed"], "Early Parkinson's disease biomarkers", d, d,
+             True, None),
+            ("s3", "3", None, None, ["pubmed"], "Relapses over ten years", d, d, True, None),
+            ("s4", "4", None, None, ["pubmed"], "Parkinson's disease, noise", d, d, True,
+             "noise"),
+            ("s5", "5", None, None, ["pubmed"], "Focal onset seizures in adults", d, d, True,
+             None),
+        ])  # fmt: skip
+        con.executemany("insert into int_pubmed__records values (?, ?, ?)", [
+            ("1", ["D010300"], []),  # Parkinson Disease
+            ("2", [], []),
+            ("3", ["D020529"], []),  # Multiple Sclerosis, Relapsing-Remitting
+        ])  # fmt: skip
+    found = studies.disease_studies(path, ("study_id", "title", "pmid", "doi", "pmcid",
+                                           "sources"), abstract=lambda *a, **k: None)  # fmt: skip
+    assert [(s["study_id"], s["basis"]) for s in found["parkinson"]] == [
+        ("s1", "mesh"), ("s2", "text")]  # fmt: skip
+    assert [s["study_id"] for s in found["multiple-sclerosis"]] == ["s3"]
+    assert [s["study_id"] for s in found["epilepsy"]] == ["s5"]  # a measured extra term
+    assert studies.counts(found)["parkinson"] == {"studies": 2, "mesh": 1, "text": 1}

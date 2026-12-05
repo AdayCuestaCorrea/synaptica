@@ -1,6 +1,6 @@
 # Fase 3 — la parte de datos de Neuro Diseases (adelantada, sin Sofía)
 
-> **Medido el 2026-12-05 (SCOPE v267–v268).** Aday pidió adelantar de la Fase 3 todo lo que no necesita a Sofía. Esto es la parte de datos de las fichas de Neuro Diseases según el [ADR D11](../adr/0011-fuentes-fase-3.md): los ensayos abiertos en España y la línea del tiempo de estudios. **No se publica nada:** una ficha solo existe con su aprobación registrada, y qué enfermedades llevan ficha es su lista. Mientras tanto, la tabla (`src/synaptica/diseases/diseases.toml`) tiene las cuatro enfermedades de ejemplo del spike S6. `pipeline.yml` no se toca: los comandos se lanzan a mano hasta que se cierre la Fase 1.
+> **Medido el 2026-12-05 (SCOPE v267–v269).** Aday pidió adelantar de la Fase 3 todo lo que no necesita a Sofía. Esto es la parte de datos de las fichas de Neuro Diseases según el [ADR D11](../adr/0011-fuentes-fase-3.md): los ensayos abiertos en España y la línea del tiempo de estudios. **No se publica nada:** una ficha solo existe con su aprobación registrada, y qué enfermedades llevan ficha es su lista. Mientras tanto, la tabla (`src/synaptica/diseases/diseases.toml`) tiene las cuatro enfermedades de ejemplo del spike S6. `pipeline.yml` no se toca: los comandos se lanzan a mano hasta que se cierre la Fase 1.
 
 ```sh
 uv run syn diseases mesh                 # términos MeSH de cada enfermedad → src/synaptica/diseases/mesh.json
@@ -65,7 +65,22 @@ La búsqueda libre del REec (`multiple`) mete otras enfermedades: S6 encontró E
 | Esclerosis múltiple | 476 | 1033 | 2017 | 3570 | 2938 |
 | Epilepsia | 1222 | 2158 | 2902 | 4415 | 3852 |
 
-## 3. Lo que falta y de quién depende
+## 3. Estudios recientes del almacén (v268)
+
+La línea del tiempo de D11 acaba con los estudios recientes del almacén. `diseases.studies` los empareja con el mismo `Matcher` que las parejas del Atlas y las técnicas de Lab. Un estudio es de la enfermedad si su MeSH tiene el descriptor o uno que cuelga de él. También si el título o las palabras clave la nombran, o si el resumen la nombra dos veces (solo de la caché). El texto se lee en todos los estudios, igual que en las técnicas, porque S6 midió que al 46 % de lo reciente le falta el MeSH.
+
+Medido sobre la copia de la rama `data` del 2026-12-05 (16 864 estudios de neurociencia desde el 2026-11-13):
+
+| Enfermedad | Estudios | Por MeSH | Solo por texto |
+|---|---|---|---|
+| Alzhéimer | 663 | 321 | 342 |
+| Párkinson | 380 | 186 | 194 |
+| Esclerosis múltiple | 167 | 82 | 85 |
+| Epilepsia | 279 | 119 | 160 |
+
+El texto dobla lo que da MeSH, como predijo S6. Se leyeron por encima 8 títulos por texto de cada enfermedad, y todos son de ella. No hay comando propio: el almacén se lee al construir la web, como en Lab, cuando la ficha exista.
+
+## 4. Lo que falta y de quién depende
 
 - **De Sofía:** la lista de enfermedades, los temas de Neuro Learn y la aprobación de cada ficha. Cuando llegue su lista, cada enfermedad es una fila de `diseases.toml`, más `syn diseases mesh`. Habrá que volver a leer a mano lo que la regla del REec guarde de cada enfermedad nueva, como aquí.
 - **Del cierre de la Fase 1:** los dos comandos al pipeline. `timeline` basta una vez por semana; `trials`, cada día, porque CT.gov pide tener los datos al día.
