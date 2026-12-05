@@ -80,7 +80,18 @@ Medido sobre la copia de la rama `data` del 2026-12-05 (16 864 estudios de neuro
 
 El texto dobla lo que da MeSH, como predijo S6. Se leyeron por encima 8 títulos por texto de cada enfermedad, y todos son de ella. No hay comando propio: el almacén se lee al construir la web, como en Lab, cuando la ficha exista.
 
-## 4. Lo que falta y de quién depende
+## 4. Fuentes de los neuromitos (v269)
+
+`syn learn myth-sources` fija 25 secciones de Wikipedia (CC BY-SA 4.0), cada una en la revisión que leyó S6:
+- las 18 de «Neuromito» en español, una por mito;
+- las 6 subsecciones de «Neuromyths» de *Educational neuroscience*;
+- la sección «Brain» de la lista de ideas erróneas, en inglés.
+
+Tienen entre 100 y 1000 palabras. No se redacta nada.
+
+**Aviso:** la sección española del 10 % atribuye el mito a que solo el 10 % del encéfalo serían neuronas y el resto glía. Esa proporción es en sí un error: las cifras medidas se acercan a 1 a 1. Una semilla de Wikipedia no se toma como verdad. Los textos de neuromitos tendrán que contrastarse con las fuentes inglesas y los artículos CC BY de S6 (Dekker 2012, Macdonald 2017, Torrijos-Muelas 2021), y pasar por Sofía.
+
+## 5. Lo que falta y de quién depende
 
 - **De Sofía:** la lista de enfermedades, los temas de Neuro Learn y la aprobación de cada ficha. Cuando llegue su lista, cada enfermedad es una fila de `diseases.toml`, más `syn diseases mesh`. Habrá que volver a leer a mano lo que la regla del REec guarde de cada enfermedad nueva, como aquí.
 - **Del cierre de la Fase 1:** los dos comandos al pipeline. `timeline` basta una vez por semana; `trials`, cada día, porque CT.gov pide tener los datos al día.

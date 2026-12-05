@@ -38,6 +38,8 @@ glossary_app = typer.Typer(help="Neuro Glossary: terms, their Wikipedia sources 
 app.add_typer(glossary_app, name="glossary")
 lab_app = typer.Typer(help="Neuro Lab: one page per laboratory technique.")
 app.add_typer(lab_app, name="lab")
+learn_app = typer.Typer(help="Neuro Learn (Phase 3): sources, nothing published yet.")
+app.add_typer(learn_app, name="learn")
 diseases_app = typer.Typer(help="Neuro Diseases (Phase 3): timeline and trials, unpublished.")
 app.add_typer(diseases_app, name="diseases")
 
@@ -1665,3 +1667,20 @@ def diseases_trials(
             typer.echo(f"{d['id']}: CT.gov {c['ctgov']}, REec {c['reec_kept']} of "
                        f"{c['reec_search']} found, {c['both']} in both, "
                        f"{len(body['trials'])} trials{note}")  # fmt: skip
+
+
+@learn_app.command("myth-sources")
+def learn_myth_sources() -> None:
+    """The Wikipedia sections the neuromyths may be drafted from (Spanish «Neuromito», one
+    per myth, and the English «Neuromyths»), each at a pinned revision ->
+    src/synaptica/learn/myth_sources.json. By hand; no LLM, nothing published."""
+    from synaptica.http import make_client
+    from synaptica.learn import myths
+
+    with make_client() as client:
+        fetched, failed = myths.update(client)
+    typer.echo(f"Neuromyths: {len(myths.PINNED)} sections pinned, {fetched} fetched")
+    for f in failed:
+        typer.echo(f"  failed: {f}", err=True)
+    if failed:
+        raise typer.Exit(1)

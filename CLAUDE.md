@@ -147,6 +147,7 @@ uv sync --group atlas && uv run --group atlas syn atlas build [--offline] [--cac
 uv run syn diseases mesh                  # términos de entrada de MeSH de cada enfermedad de diseases.toml (y de lo que cuelga de ella) → src/synaptica/diseases/mesh.json (a mano; nunca en el pipeline)
 uv run syn diseases trials [--only ID]    # ensayos abiertos en España: ClinicalTrials.gov (filtro estricto) + REec (su indicación en inglés nombra la enfermedad), unidos por n.º UE, sin datos personales → data/raw/diseases/trials/ (a mano hasta cerrar la Fase 1; sin publicar)
 uv run syn diseases timeline [--only ID]  # estudios por año en PubMed (solo recuento) y los 10 más citados (OpenAlex por Wikidata + MeSH en PubMed) → data/raw/diseases/timeline/ (a mano hasta cerrar la Fase 1; sin publicar)
+uv run syn learn myth-sources             # fuentes de los neuromitos de Neuro Learn: secciones de Wikipedia («Neuromito» ES, «Neuromyths» EN) fijadas por revisión → src/synaptica/learn/myth_sources.json (a mano; sin IA; nada publicado)
 uv run syn glossary sources [--refresh]    # fuente de cada término de Neuro Glossary: entradilla de Wikipedia EN y ES → src/synaptica/glossary/sources.json (a mano; nunca en el pipeline)
 uv run syn glossary awaiting-en           # términos que Sofía corrigió solo en español y esperan su inglés (fila 34)
 uv run syn glossary draft-en --term ID --meaning M --definition D --model claude-opus-5-5   # su español + borrador EN a texts.csv si pasan las comprobaciones (cada borrador, con OK de Aday)
