@@ -38,6 +38,8 @@ glossary_app = typer.Typer(help="Neuro Glossary: terms, their Wikipedia sources 
 app.add_typer(glossary_app, name="glossary")
 lab_app = typer.Typer(help="Neuro Lab: one page per laboratory technique.")
 app.add_typer(lab_app, name="lab")
+diseases_app = typer.Typer(help="Neuro Diseases (Phase 3): timeline and trials, unpublished.")
+app.add_typer(diseases_app, name="diseases")
 
 
 def _llm(provider: str | None, model: str | None):
@@ -1570,3 +1572,96 @@ def glossary_sources(
     if r.failed:
         typer.echo(f"Failed: {', '.join(r.failed)}", err=True)
         raise typer.Exit(code=1)
+
+
+# ---- Neuro Diseases (Phase 3, v267): the data side, nothing published -------------------
+
+
+def _only(only: str | None) -> list[dict]:
+    from synaptica.diseases.table import diseases
+
+    rows = diseases()
+    if not only:
+        return rows
+    want = set(only.split(","))
+    unknown = want - {d["id"] for d in rows}
+    if unknown:
+        raise typer.BadParameter(f"unknown disease: {', '.join(sorted(unknown))}")
+    return [d for d in rows if d["id"] in want]
+
+
+@diseases_app.command("mesh")
+def diseases_mesh() -> None:
+    """English entry terms of each disease's MeSH descriptor and those under it (NLM's
+    SPARQL endpoint) -> src/synaptica/diseases/mesh.json, which decides which REec trials
+    are the disease's. By hand, never in the pipeline; the same MeSH writes the same file."""
+    from synaptica.diseases import table
+    from synaptica.http import make_client
+
+    with make_client() as client:
+        body = table.fetch(client)
+    changed = table.write_mesh(body)
+    for k, v in body.items():
+        typer.echo(f"{k}: {len(v['descriptors'])} descriptors, {len(v['terms'])} terms")
+    typer.echo("changed" if changed else "no change")
+
+
+@diseases_app.command("timeline")
+def diseases_timeline(
+    only: Annotated[str | None, typer.Option(help="Disease ids, comma-separated")] = None,
+) -> None:
+    """PubMed studies per year (counts only) and the most cited works of each disease ->
+    raw/diseases/timeline/<id>.json. By hand while Phase 1 is open; nothing published."""
+    import datetime as dt
+    import os
+
+    from synaptica.diseases import timeline
+    from synaptica.http import Throttle, make_client
+    from synaptica.ingest.openalex import auth_params
+    from synaptica.ingest.pubmed import base_params
+    from synaptica.wiki import write_json
+
+    key = os.environ.get("NCBI_API_KEY") or None
+    params, throttle = base_params(key), Throttle(10 if key else 2.5)  # 3/s gave 429s
+    raw, today = config.get_paths().raw, dt.datetime.now(dt.UTC).date()
+    with make_client() as client:
+        for d in _only(only):
+            body = timeline.build(client, d, today, params, throttle, auth_params())
+            out = timeline.path(raw, d["id"])
+            out.parent.mkdir(parents=True, exist_ok=True)
+            changed = write_json(out, body)
+            total = sum(y["studies"] for y in body["per_year"])
+            typer.echo(f"{d['id']}: {total} studies since {timeline.FIRST_YEAR}, "
+                       f"{len(body['most_cited'])} most cited"
+                       + ("" if changed else " (no change)"))  # fmt: skip
+
+
+@diseases_app.command("trials")
+def diseases_trials(
+    only: Annotated[str | None, typer.Option(help="Disease ids, comma-separated")] = None,
+) -> None:
+    """Open trials in Spain: ClinicalTrials.gov (strict filter) and REec (its English
+    indication must name the disease), joined by EU number -> raw/diseases/trials/<id>.json.
+    No personal data. By hand while Phase 1 is open; nothing published."""
+    import datetime as dt
+
+    from synaptica.diseases import table, trials
+    from synaptica.http import Throttle, make_client
+    from synaptica.wiki import write_json
+
+    raw, today = config.get_paths().raw, dt.datetime.now(dt.UTC).date()
+    with make_client() as client:
+        for d in _only(only):
+            terms = table.terms_for(d)
+            if terms is None:
+                typer.echo(f"{d['id']}: no MeSH terms; run `syn diseases mesh` first", err=True)
+                raise typer.Exit(1)
+            body = trials.build(client, d, terms, today, Throttle(1))
+            out = trials.path(raw, d["id"])
+            out.parent.mkdir(parents=True, exist_ok=True)
+            changed = write_json(out, body)
+            c = body["counts"]
+            note = "" if changed else " (no change)"
+            typer.echo(f"{d['id']}: CT.gov {c['ctgov']}, REec {c['reec_kept']} of "
+                       f"{c['reec_search']} found, {c['both']} in both, "
+                       f"{len(body['trials'])} trials{note}")  # fmt: skip

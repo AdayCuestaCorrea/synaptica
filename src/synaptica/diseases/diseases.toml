@@ -1,0 +1,50 @@
+# Neuro Diseases: the diseases with a sheet. A PLACEHOLDER: the list is Sofía's (SCOPE §7,
+# Phase 3), and these are the four examples spike S6 measured (2026-11-30), only to build
+# and test the data side (v267). Nothing from this table is published.
+#
+# `mesh`: the MeSH descriptor UI; its name (`mesh_name`) is what ClinicalTrials.gov's
+# ConditionMeshTerm and PubMed's [Majr] ask for. `wikidata`: its item, for OpenAlex's
+# concepts (OpenAlex has no MeSH filter, measured 2026-12-05). `reec_search`: the words
+# REec's free search gets (its `multiple` field); what is kept is decided on the indication.
+# `extra_terms` (optional): English words for REec's indication that MeSH lacks, each found
+# in the measure of 2026-12-05 (docs/fases/fase-3-datos.md), never added on a hunch.
+
+[[disease]]
+id = "alzheimer"
+name_es = "Enfermedad de Alzheimer"
+name_en = "Alzheimer's disease"
+mesh = "D000544"
+mesh_name = "Alzheimer Disease"
+wikidata = "Q11081"
+reec_search = "alzheimer"
+extra_terms = ["dementia Alzheimer's type"]  # REec 2025-524581-14-00
+
+[[disease]]
+id = "parkinson"
+name_es = "Enfermedad de Parkinson"
+name_en = "Parkinson's disease"
+mesh = "D010300"
+mesh_name = "Parkinson Disease"
+wikidata = "Q11085"
+reec_search = "parkinson"
+
+[[disease]]
+id = "multiple-sclerosis"
+name_es = "Esclerosis múltiple"
+name_en = "Multiple sclerosis"
+mesh = "D009103"
+mesh_name = "Multiple Sclerosis"
+wikidata = "Q8277"
+reec_search = "esclerosis multiple"
+
+[[disease]]
+id = "epilepsy"
+name_es = "Epilepsia"
+name_en = "Epilepsy"
+mesh = "D004827"
+mesh_name = "Epilepsy"
+wikidata = "Q41571"
+reec_search = "epilepsia"
+# REec 2022-502282-24-00 and 2025-521640-38-00 (Epilepsy in ClinicalTrials.gov's MeSH):
+extra_terms = ["focal onset seizures", "focal-onset seizures", "partial onset seizures",
+               "primary generalized tonic-clonic seizures"]

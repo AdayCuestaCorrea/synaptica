@@ -68,3 +68,11 @@ Aday preguntó si la tabla del REec y los hitos tenían que pasar por Sofía. El
 - **Términos del REec → DeCS, con medición previa.** Los términos de indicación en español salen de DeCS, la traducción del MeSH al español que mantiene BIREME. Al arrancar la Fase 3, antes de usarlos, se miden contra los ensayos que están en el REec y en ClinicalTrials.gov con su número UE (20 en S6). En ellos el MeSH de CT.gov da la enfermedad correcta, así que no hace falta su respuesta. Si los términos fallan en esos ensayos, la decisión vuelve a Aday con las cifras: sus opciones eran que Sofía revise la tabla una vez por enfermedad (B) o volver a lo cerrado en la v259 (C).
 - **Por comprobar al arrancar:** el acceso a DeCS y su licencia, que se anotan en `docs/fuentes.md` antes de usarlo.
 
+## Actualización 2026-12-05 (v267): la parte de datos, hecha y medida
+
+Aday pidió adelantar de la Fase 3 lo que no necesita a Sofía. `src/synaptica/diseases/` y `syn diseases mesh | trials | timeline` lo hacen con las 4 enfermedades de ejemplo de S6, sin publicar nada ni tocar `pipeline.yml`. La medida está en [`fase-3-datos.md`](../fases/fase-3-datos.md). Lo que cambia respecto a lo de arriba:
+
+- **DeCS no hace falta.** Sus datos exigen firmar un acuerdo de licencia con BIREME/OPS. La regla del REec decide con la **indicación en inglés** y los términos de entrada de MeSH, que son de dominio público, más unos pocos `extra_terms` medidos. Contra el MeSH que ClinicalTrials.gov da a los 20 ensayos del REec que tiene con número UE, los únicos desacuerdos (3) son errores de ese MeSH. Al leer a mano los 57 ensayos, ninguno guardado es de otra enfermedad.
+- **«Los más citados» no salen de un filtro MeSH de OpenAlex, que no existe.** Salen del *concept* de OpenAlex de la enfermedad, buscado por su ítem de Wikidata, filtrado después en PubMed por la enfermedad como tema principal de MeSH. Quita el ruido que vio S6.
+- Con la lista de Sofía, cada enfermedad nueva es una fila de `diseases.toml`. Lo que la regla guarde se vuelve a leer a mano antes de publicarlo.
+
