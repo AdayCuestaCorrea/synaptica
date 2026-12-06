@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1007/s00604-026-08626-y",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "7fd5b4d4cc8dc5ad",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-06T19:12:21+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study created a sensor array using a single type of nanorod that reacts with three different chemical dyes.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "Four specific chemicals blocked the color changes in the sensor to varying degrees, creating unique patterns for each one.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "A machine learning system correctly identified the chemicals in over 95% of tests.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "The model accurately measured the amount of chemicals present, covering a wide range from 10 nanomolar to 2 millimolar.",
+   "subject": "computational"
+  },
+  {
+   "id": "f5",
+   "statement": "A specific analysis method was used to explain how the machine learning model made its decisions based on the chemical reactions.",
+   "subject": "computational"
+  },
+  {
+   "id": "f6",
+   "statement": "The sensor was tested on real human urine samples and artificial plasma, showing it works even with other substances present.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

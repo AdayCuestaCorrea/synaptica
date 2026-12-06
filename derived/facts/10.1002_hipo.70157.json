@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1002/hipo.70157",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "2805b5089ac777e3",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-06T19:09:17+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used brain slices from mice treated with a chemical to create a lab model of seizure-like activity.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Researchers recorded electrical signals from two specific brain areas at the same time using electrodes that measure cell voltage or potassium levels.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "Cutting the connection to the CA3 region lowered the chance of the brain slices developing persistent abnormal activity from 69% to 27% within 40 minutes.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "In slices that developed persistent activity, the measure of directional timing between brain regions was lowest at the start of the seizure and rose as the activity continued.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "Blocking a specific type of inhibitory receptor stopped the initial seizure-like events and quickly caused persistent activity, with the CA3 region leading the timing in most cases.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "The results suggest that a specific form of neural inhibition acts like a gate that limits how activity spreads from the CA3 region to the entorhinal cortex.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f7",
+   "statement": "The study found that having an intact connection to the CA3 region or a specific timing pattern is not necessary for the persistent abnormal activity to occur.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": []
+}

@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1007/s10548-026-01266-8",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "694e89076cdbde19",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-06T19:15:25+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Standard methods for measuring brain connections only look at links between pairs of areas, missing the more complex relationships between multiple areas at once.",
+   "subject": "computational"
+  },
+  {
+   "id": "f2",
+   "statement": "The researchers showed that measuring these complex, multi-area interactions provides more data and can tell the difference between brain activity during rest and during a task.",
+   "subject": "computational"
+  },
+  {
+   "id": "f3",
+   "statement": "During rest, the study found that using just one of two specific mathematical measures was enough to describe the complex interactions, as both gave very similar results.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "When the brain was performing a task, both mathematical measures were required to fully capture the different types of complex interactions, such as redundancy and synergy.",
+   "subject": "computational"
+  },
+  {
+   "id": "f5",
+   "statement": "The team developed a new mathematical method to measure the statistical links between groups of three brain regions and applied it to large-scale brain networks.",
+   "subject": "computational"
+  },
+  {
+   "id": "f6",
+   "statement": "The new three-region networks showed unique groupings of brain areas that added to what is seen in standard pair-based analyses and included extra connection details.",
+   "subject": "computational"
+  },
+  {
+   "id": "f7",
+   "statement": "Even though there are many possible combinations of three regions, the networks had a limited and organized structure that made them possible to calculate and understand.",
+   "subject": "computational"
+  },
+  {
+   "id": "f8",
+   "statement": "The authors suggest this new approach is a promising next step for studying brain organization, but they also point out important biological and technical difficulties that need to be addressed.",
+   "subject": "computational"
+  }
+ ],
+ "rejected": []
+}

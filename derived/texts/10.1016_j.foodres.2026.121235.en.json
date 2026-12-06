@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1016/j.foodres.2026.121235",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "3ab77d9238fbd11c",
+ "generated_at": "2026-12-06T19:27:06+00:00",
+ "word_count": 115,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers verified the chemical structure of ganodermanontriol using NMR spectroscopy before testing it in animals, where it reduced the severity of colitis and pain sensitivity caused by dextran sulfate sodium.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "This treatment also lowered the expression of the TRPV1 protein in specific nerve cells and altered the composition of gut bacteria by increasing the amounts of Lactobacillus and Pediococcus.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "Transferring these specific microbes to other animals showed they help protect against colitis and pain, while removing the TRPV1-expressing nerve cells stopped the protective benefits of the treatment.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "The authors conclude that the compound works by changing gut bacteria and affecting sensory nerves, offering a potential new direction for treating inflammatory bowel disease.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-06T19:44:20+00:00"
+ }
+}

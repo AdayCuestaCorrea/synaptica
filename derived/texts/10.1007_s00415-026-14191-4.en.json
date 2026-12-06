@@ -1,0 +1,60 @@
+{
+ "study_id": "10.1007/s00415-026-14191-4",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "523d8dd53400d557",
+ "generated_at": "2026-12-06T19:30:08+00:00",
+ "word_count": 130,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers tracked 81 Chinese patients with Alzheimer's disease receiving lecanemab for six months, comparing their cognitive and biological changes against a matched historical control group from the Alzheimer's Disease Neuroimaging Initiative.",
+   "fact_ids": [
+    "f1",
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "While overall cognitive function remained stable relative to the controls, specific domains like language and executive function, along with neuropsychiatric symptoms, showed significant improvement.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Concurrently, the concentration of amyloid and tau proteins in the brain decreased, and blood levels of specific tau variants and a glial activity marker also declined.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "Brain activity patterns shifted, with reduced signals in the right hippocampus and cerebellum but increased activity in the left medial superior frontal gyrus, a change associated with naming ability.",
+   "fact_ids": [
+    "f8",
+    "f9"
+   ]
+  },
+  {
+   "text": "The authors concluded that in this specific cohort, lecanemab was associated with stable cognition, symptom improvements, and reduced disease markers.",
+   "fact_ids": [
+    "f10"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-06T19:44:21+00:00"
+ }
+}

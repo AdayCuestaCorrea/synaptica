@@ -1,0 +1,39 @@
+{
+ "study_id": "10.1007/s11011-026-02044-y",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "0b32fbe444604acb",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-06T19:20:32+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The chemicals were given by mouth to the rats for a period of 28 days.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Rats exposed to diethyl phthalate had lower levels of antioxidant enzymes and anti-inflammatory markers, and showed behavior consistent with anxiety.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "In the prefrontal cortex, diethyl phthalate exposure increased markers for immune cells and decreased markers for neurons compared to the control group.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Giving D-ribose-L-cysteine along with diethyl phthalate raised antioxidant levels and reduced inflammatory markers and anxiety-like behavior, with the best results at a dose of 200 mg/kg.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "The findings suggest that D-ribose-L-cysteine can reduce the oxidative stress and neuroinflammation caused by diethyl phthalate in the prefrontal cortex.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote"
+ ]
+}

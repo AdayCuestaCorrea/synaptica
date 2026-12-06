@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1007/s10548-026-01266-8",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "13e6d7456bee67ad",
+ "generated_at": "2026-12-06T19:42:16+00:00",
+ "word_count": 105,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers developed a new mathematical method to measure statistical links between groups of three brain regions, addressing the limitation that standard pair-based analyses miss complex multi-area interactions.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "This approach revealed unique groupings of brain areas with a limited and organized structure, adding connection details beyond what is seen in standard pair-based analyses.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "The method provided more data to distinguish rest from task activity, where one measure sufficed for rest but both were required to capture redundancy and synergy during tasks.",
+   "fact_ids": [
+    "f2",
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "The authors suggest this is a promising next step for studying brain organization, while noting important biological and technical difficulties that need to be addressed.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-06T19:45:21+00:00"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "study_id": "10.1007/s11481-026-10328-4",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "8075bf2cdf574907",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-06T19:23:36+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "In laboratory tests and in mice with a Parkinson's-like condition, NADPH increased the amount of toxic protein clumps absorbed by microglia, the brain's immune cells.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "The researchers found that NADPH works by blocking a specific receptor called P2X7R and strengthening its connection with a protein called NMMHC IIA, which helps the immune cells absorb the clumps.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "In living mice, NADPH lowered the level of toxic proteins in normal animals, but this benefit was weaker in mice whose immune cells lacked the P2X7R receptor.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "The removal of toxic proteins by NADPH was linked to the survival of dopamine-producing neurons and better movement in the mice.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "The results suggest that the interaction between the P2X7R receptor and NMMHC IIA protein could be a new target for treating Parkinson's disease.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": [
+  "quote not found verbatim in the source"
+ ]
+}

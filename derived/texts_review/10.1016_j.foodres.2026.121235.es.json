@@ -1,0 +1,44 @@
+{
+ "study_id": "10.1016/j.foodres.2026.121235",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "3ab77d9238fbd11c",
+ "generated_at": "2026-12-06T19:27:06+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 3: 'proves' is not in the English sentence",
+  "sentence 1: words not in the Spanish dictionary ['espectroscopía']"
+ ],
+ "sentences": [
+  {
+   "text": "Los investigadores verificaron la estructura química del ganodermanontriol mediante espectroscopía de resonancia magnética nuclear antes de probarlo en animales, donde redujeron la gravedad de la colitis y la sensibilidad al dolor causadas por el sulfato de dextrano sódico.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Este tratamiento también redujo la expresión de la proteína TRPV1 en células nerviosas específicas y alteró la composición de las bacterias intestinales al aumentar las cantidades de Lactobacillus y Pediococcus.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "La transferencia de estos microbios específicos a otros animales demostró que ayudan a proteger contra la colitis y el dolor, mientras que la eliminación de las células nerviosas que expresan TRPV1 detuvo los beneficios protectores del tratamiento.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Los autores concluyen que el compuesto actúa modificando las bacterias intestinales y afectando a los nervios sensoriales, lo que ofrece una posible nueva dirección para el tratamiento de la enfermedad inflamatoria intestinal.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-06T19:44:18+00:00"
+}

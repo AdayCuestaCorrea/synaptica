@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1016/j.foodres.2026.121235",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "81fe0f140e41f18e",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-06T19:10:18+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The chemical structure of the compound ganodermanontriol was verified using NMR spectroscopy.",
+   "subject": "other"
+  },
+  {
+   "id": "f2",
+   "statement": "Treating animals with ganodermanontriol reduced the severity of colitis and pain sensitivity caused by dextran sulfate sodium, while also lowering the expression of the TRPV1 protein in specific nerve cells.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "The treatment changed the composition of the gut bacteria, specifically increasing the amounts of Lactobacillus and Pediococcus.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Transferring the gut bacteria from treated animals to others showed that these specific microbes help protect against colitis and pain.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "Removing the TRPV1-expressing nerve cells stopped the protective benefits of the treatment, indicating these nerves are necessary for the effect.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "The results suggest that the compound works by changing gut bacteria and affecting sensory nerves, offering a potential new direction for treating inflammatory bowel disease.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

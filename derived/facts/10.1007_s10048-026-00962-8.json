@@ -1,0 +1,37 @@
+{
+ "study_id": "10.1007/s10048-026-00962-8",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "51e7d53f0f3a24c9",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-06T19:13:22+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study reports on a 28-year-old female patient who exhibits a complete clinical presentation of cold-induced sweating syndrome or Crisponi syndrome.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Genetic testing revealed that the patient carries two copies of a specific DNA change in the CNTFR gene that disrupts the protein sequence.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "This genetic change is not found in general population records and is expected to prevent the production of a functional receptor protein needed for cell signaling.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The researchers did not find any other genetic errors in the related genes that work together with CNTFR.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The results suggest that the CNTFR gene is a new cause of this condition in humans, based on similarities to mice that lack this gene.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

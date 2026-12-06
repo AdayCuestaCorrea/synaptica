@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1007/s10548-026-01266-8",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "13e6d7456bee67ad",
+ "generated_at": "2026-12-06T19:42:16+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores desarrollaron un nuevo método matemático para medir las relaciones estadísticas entre grupos de tres regiones cerebrales, superando la limitación de los análisis estándar basados en pares, que pasan por alto las interacciones complejas entre múltiples áreas.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "Este enfoque reveló agrupaciones únicas de áreas cerebrales con una estructura limitada y organizada, aportando detalles de conexión que van más allá de lo que se observa en los análisis estándar basados en pares.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "El método proporcionó más datos para distinguir la actividad en reposo de la actividad durante tareas, donde una sola medida bastaba para el reposo, pero se requerían ambas para capturar la redundancia y la sinergia durante las tareas.",
+   "fact_ids": [
+    "f2",
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Los autores sugieren que este es un paso prometedor para estudiar la organización cerebral, aunque señalan importantes dificultades biológicas y técnicas que deben abordarse.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-06T19:45:21+00:00"
+ }
+}

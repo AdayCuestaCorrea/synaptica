@@ -1,0 +1,55 @@
+{
+ "study_id": "10.1007/s10548-026-01262-y",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "a048865dfc22ab22",
+ "generated_at": "2026-12-06T19:39:14+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores analizaron registros de electroencefalograma de 61 adultos sanos mientras se encontraban en sueño sin movimientos rápidos de los ojos.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Para gestionar la irregularidad temporal de las señales neuronales, el equipo aplicó el algoritmo de Lomb-Scargle, un método matemático diseñado para analizar este tipo de datos.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Los patrones de actividad cerebral resultantes mostraron dinámicas libres de escala, una regularidad estadística en la que la potencia de la señal disminuye a medida que aumenta la frecuencia.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Esta disminución de la potencia fue más marcada durante el sueño profundo en comparación con las etapas más ligeras, y también resultó más intensa en los participantes más jóvenes que en los mayores.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "Los hallazgos sugieren que la actividad cerebral se vuelve más organizada a medida que el sueño se profundiza, una tendencia que es más fuerte en los individuos más jóvenes.",
+   "fact_ids": [
+    "f5"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-06T19:45:21+00:00"
+ }
+}

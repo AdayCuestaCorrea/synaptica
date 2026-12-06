@@ -1,0 +1,54 @@
+{
+ "study_id": "10.1007/s11064-026-04975-5",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "0353e412f9666b5c",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-06T19:22:35+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Type 2 diabetes was created in the rats by administering nicotinamide and streptozotocin.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "The treated rats received eight weeks of treadmill exercise, a daily dose of 200 mg/kg of cinnamon extract, or both.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Researchers measured brain chemicals BDNF and TNF-α, the activity of the enzyme cathepsin B, and memory performance using a Y-shaped maze test.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Diabetic rats had lower levels of BDNF and cathepsin B, higher levels of TNF-α, and worse memory scores than the healthy control rats.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "Both exercise and cinnamon extract improved cathepsin B activity, lowered TNF-α levels, and improved maze performance compared to the diabetic control group.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "The group that received both exercise and cinnamon extract had the highest BDNF levels, cathepsin B activity, and maze performance among the diabetic rats.",
+   "subject": "animals"
+  },
+  {
+   "id": "f7",
+   "statement": "The combination of exercise and cinnamon showed a specific interaction effect on BDNF and maze performance, but not on TNF-α or cathepsin B activity.",
+   "subject": "animals"
+  },
+  {
+   "id": "f8",
+   "statement": "While the combined treatment helped several measures, the authors note that the interaction effects were specific to certain outcomes and do not prove a general synergistic effect for all variables.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote"
+ ]
+}

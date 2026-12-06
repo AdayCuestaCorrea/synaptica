@@ -1,0 +1,37 @@
+{
+ "study_id": "10.1007/s10548-026-01262-y",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "9705b2a9a1a22f02",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-06T19:14:23+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study analyzed EEG data from 61 healthy adults during non-rapid eye movement sleep.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Researchers used a specific mathematical method called the Lomb-Scargle algorithm to handle the irregular timing of brain activity patterns.",
+   "subject": "computational"
+  },
+  {
+   "id": "f3",
+   "statement": "The brain activity patterns showed a specific type of statistical regularity known as scale-free dynamics, where power decreases as frequency increases.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "The rate at which the brain activity's power decreased was more pronounced in deep sleep (NREM3) than in lighter sleep (NREM2), and in younger people than in older people.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The findings indicate that brain activity becomes more organized as sleep gets deeper, a trend that is stronger in younger individuals.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

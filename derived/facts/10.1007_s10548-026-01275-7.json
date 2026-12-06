@@ -1,0 +1,37 @@
+{
+ "study_id": "10.1007/s10548-026-01275-7",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "88dc8393636ca0c2",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-06T19:17:27+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used high-frequency repetitive transcranial magnetic stimulation to stimulate either the left ventrolateral prefrontal cortex or the vertex of the scalp.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Participants viewed complex scenes that combined neutral backgrounds with either neutral or negative objects.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "People who received stimulation to the left ventrolateral prefrontal cortex recognized negative objects and neutral backgrounds paired with neutral objects better than those who received stimulation to the vertex.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The difference in memory performance between negative and neutral items, known as the emotional memory trade-off, was larger in the group stimulated at the left ventrolateral prefrontal cortex compared to the vertex group.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The findings suggest that stimulating the left ventrolateral prefrontal cortex may enhance the selection of memories, improving recall for negative objects while reducing recall for the neutral backgrounds associated with them.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

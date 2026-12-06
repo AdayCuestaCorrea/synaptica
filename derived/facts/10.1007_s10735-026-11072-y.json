@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1007/s10735-026-11072-y",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "91ff69c0875d530f",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-06T19:19:30+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used male C57BL/6J mice that were given the bacteria Lactobacillus plantarum ZS62 for seven days before being induced into a state of continuous seizures.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Researchers tracked seizure activity for six hours after the initial episode and examined gut health, brain barrier integrity, and immune cell markers in the brain 15 days later.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Mice treated with the bacteria showed less severe and less frequent seizures, and their brain cells in the hippocampus were better preserved compared to the injury caused by the seizures.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "The treatment helped restore proteins that seal the gut lining and lowered levels of inflammatory markers and bacterial toxins in the blood.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "The bacteria caused brain immune cells to switch from a pro-inflammatory type to an anti-inflammatory type, a change observed in both the mice and in lab-grown cells.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "In lab tests, the metabolites GABA and low-dose lactate encouraged the anti-inflammatory state, while high-dose lactate was harmful to cells and promoted the pro-inflammatory state.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f7",
+   "statement": "The authors note that because the bacteria were given before the seizures and long-term seizure recurrence was not monitored, the results do not prove the treatment prevents epilepsy from developing.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

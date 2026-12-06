@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1002/hipo.70157",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "df5712d65554ea5a",
+ "generated_at": "2026-12-06T19:24:38+00:00",
+ "word_count": 153,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers used brain slices from mice treated with a chemical to create a lab model of seizure-like activity, recording electrical signals from two specific brain areas simultaneously using electrodes that measure cell voltage or potassium levels.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Cutting the connection to the CA3 region lowered the chance of the slices developing persistent abnormal activity from 69% to 27% within 40 minutes.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "In slices that developed persistent activity, the measure of directional timing between regions was lowest at the start and rose as activity continued, while blocking a specific inhibitory receptor stopped initial events and quickly caused persistent activity with the CA3 region leading the timing.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "The results suggest that a specific form of neural inhibition acts like a gate limiting how activity spreads from the CA3 region to the entorhinal cortex, although an intact CA3 connection or specific timing pattern is not necessary for the persistent abnormal activity to occur.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-06T19:44:19+00:00"
+ }
+}

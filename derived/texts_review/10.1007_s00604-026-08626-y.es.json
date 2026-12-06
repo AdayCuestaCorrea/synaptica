@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1007/s00604-026-08626-y",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "14aa01e44037899c",
+ "generated_at": "2026-12-06T19:33:10+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 1: words not in the Spanish dictionary ['nanobarras']"
+ ],
+ "sentences": [
+  {
+   "text": "Los investigadores desarrollaron una matriz de sensores compuesta por un único tipo de nanobarras que interactúa con tres tintes químicos distintos.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Al introducir cuatro sustancias químicas específicas, estas inhibieron los cambios de color resultantes en distintos grados, generando patrones de respuesta únicos para cada compuesto.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "A continuación, un algoritmo de aprendizaje automático clasificó estas sustancias con una tasa de éxito superior al 95 % en múltiples ensayos.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "El mismo modelo también cuantificó la concentración de estas sustancias, abarcando un rango desde 10 nanomolar hasta 2 milimolar.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "Tras aplicar un análisis específico para interpretar la lógica del modelo, el sistema se evaluó con orina humana real y plasma artificial, demostrando su funcionalidad en presencia de otras sustancias.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-06T19:44:18+00:00"
+}

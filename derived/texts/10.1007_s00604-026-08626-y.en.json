@@ -1,0 +1,56 @@
+{
+ "study_id": "10.1007/s00604-026-08626-y",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "14aa01e44037899c",
+ "generated_at": "2026-12-06T19:33:10+00:00",
+ "word_count": 105,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers developed a sensor array composed of a single nanorod type that interacts with three distinct chemical dyes.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "When four specific chemicals were introduced, they inhibited the resulting color shifts to different extents, generating unique response patterns for each substance.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "A machine learning algorithm then classified these chemicals with a success rate exceeding 95% across multiple trials.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "The same model also quantified the concentration of these chemicals, spanning a range from 10 nanomolar to 2 millimolar.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "After applying a specific analysis to interpret the model's logic, the system was evaluated on real human urine and artificial plasma, demonstrating functionality in the presence of other substances.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-06T19:45:20+00:00"
+ }
+}

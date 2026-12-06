@@ -1,0 +1,60 @@
+{
+ "study_id": "10.1007/s00415-026-14191-4",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "523d8dd53400d557",
+ "generated_at": "2026-12-06T19:30:08+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores siguieron a 81 pacientes chinos con enfermedad de Alzheimer que recibían lecanemab durante seis meses, comparando sus cambios cognitivos y biológicos con un grupo de control histórico emparejado de la Iniciativa de Neuroimagen de la Enfermedad de Alzheimer.",
+   "fact_ids": [
+    "f1",
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "Si bien la función cognitiva global se mantuvo estable en comparación con los controles, dominios específicos como el lenguaje y la función ejecutiva, junto con los síntomas neuropsiquiátricos, mostraron una mejora significativa.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Simultáneamente, la concentración de proteínas amiloide y tau en el cerebro disminuyó, y los niveles en sangre de variantes específicas de tau y un marcador de actividad glial también se redujeron.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "Los patrones de actividad cerebral cambiaron, con señales reducidas en el hipocampo derecho y el cerebelo, pero un aumento de la actividad en el giro frontal superior medial izquierdo, un cambio asociado con la capacidad de nombrar.",
+   "fact_ids": [
+    "f8",
+    "f9"
+   ]
+  },
+  {
+   "text": "Los autores concluyeron que, en esta cohorte específica, el lecanemab se asoció con una cognición estable, mejoras en los síntomas y una reducción de los marcadores de la enfermedad.",
+   "fact_ids": [
+    "f10"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-06T19:44:21+00:00"
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "study_id": "10.1007/s11033-026-13250-3",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "14982fe23fb5f3cf",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-06T19:21:33+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The research investigated how adding the compound β-myrcene affected chemical and genetic signs of damage in the hearts and brains of rats treated with the chemotherapy drug paclitaxel.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "The animals were divided into four groups: a control group, a group receiving only paclitaxel, a group receiving only β-myrcene, and a group receiving both substances.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Researchers measured levels of specific antioxidants and a marker of oxidative stress in the heart and brain tissue of the rats.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "The study also assessed the activity of genes linked to cell death and examined the physical structure of the tissues under a microscope.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "Rats treated with paclitaxel alone showed lower antioxidant levels, higher oxidative stress markers, and gene expression patterns consistent with increased cell death in both the heart and brain compared to the control group.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "Giving β-myrcene alongside paclitaxel was associated with improved antioxidant levels and reduced oxidative stress, with gene expression moving closer to that of the untreated controls.",
+   "subject": "animals"
+  },
+  {
+   "id": "f7",
+   "statement": "Microscopic examination showed that physical damage to the heart muscle and prefrontal cortex was less severe in rats that received both drugs than in those receiving paclitaxel alone.",
+   "subject": "animals"
+  },
+  {
+   "id": "f8",
+   "statement": "The results suggest that β-myrcene partially reduced the heart and brain injury caused by paclitaxel in the rats.",
+   "subject": "animals"
+  },
+  {
+   "id": "f9",
+   "statement": "The authors note that more research is required to understand how the compound works and to check if it interferes with the cancer-fighting ability of paclitaxel.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": [
+  "statement copies the source wording"
+ ]
+}

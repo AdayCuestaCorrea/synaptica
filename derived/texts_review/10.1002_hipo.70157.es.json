@@ -1,0 +1,43 @@
+{
+ "study_id": "10.1002/hipo.70157",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "df5712d65554ea5a",
+ "generated_at": "2026-12-06T19:24:38+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 4: words not in the Spanish dictionary ['entorrinal']"
+ ],
+ "sentences": [
+  {
+   "text": "Los investigadores utilizaron cortes cerebrales de ratones tratados con una sustancia química para crear un modelo de laboratorio de actividad similar a las convulsiones, registrando simultáneamente las señales eléctricas de dos áreas cerebrales específicas mediante electrodos que miden el voltaje celular o los niveles de potasio.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Cortar la conexión con la región CA3 redujo la probabilidad de que los cortes desarrollaran una actividad anormal persistente del 69 % al 27 % en 40 minutos.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "En los cortes que desarrollaron actividad persistente, la medida del timing direccional entre regiones fue la más baja al inicio y aumentó a medida que continuaba la actividad, mientras que bloquear un receptor inhibitorio específico detuvo los eventos iniciales y provocó rápidamente una actividad persistente con la región CA3 liderando el timing.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Los resultados sugieren que una forma específica de inhibición neuronal actúa como una puerta que limita cómo se propaga la actividad desde la región CA3 hasta la corteza entorrinal, aunque una conexión intacta con CA3 o un patrón de timing específico no son necesarios para que ocurra la actividad anormal persistente.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-06T19:44:18+00:00"
+}

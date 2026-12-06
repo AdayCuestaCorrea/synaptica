@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1007/s10548-026-01269-5",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "5b177f0942c31298",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-06T19:16:26+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study analyzed data from 36 young and 39 older adults who underwent passive, simple reaction-time, and go/no-go tasks.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Heartbeat-evoked potentials were measured from brain activity recorded around the R peaks of the heartbeat after standard data cleaning.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "After adjusting for multiple comparisons, the only significant difference was that older adults had a more positive brain signal at a central scalp location between 200 and 600 milliseconds after the heartbeat.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The specific brain signal measure identified in the passive task was then tested in the two active task conditions without modification.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The difference between age groups remained significant even after applying various statistical controls and sensitivity analyses, including checks for sex and cognitive function.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "The amplitude of the T-wave in the heart signal did not differ between age groups and did not explain the observed brain activity differences.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "The age-related difference in brain activity was also significant in narrower time windows and in windows defined relative to the T-wave for each participant.",
+   "subject": "humans"
+  },
+  {
+   "id": "f8",
+   "statement": "The results support a reproducible age-related difference in central brain activity evoked by heartbeats that is not easily explained by simple differences in heart signal amplitude.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

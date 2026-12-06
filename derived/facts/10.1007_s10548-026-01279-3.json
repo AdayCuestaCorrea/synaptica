@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1007/s10548-026-01279-3",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "8a2ef21181daa338",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-06T19:18:29+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Researchers compared brain activity patterns between participants who had normal verbal retrieval abilities and those with impaired verbal retrieval.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "In a subgroup of 41 participants, the study used diffusion tensor imaging to measure the structural integrity of specific language-related white matter tracts.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Participants with impaired verbal retrieval showed lower late theta brain activity compared to those with intact verbal retrieval, while no such difference was found for alpha activity.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Among those with impaired verbal retrieval, higher theta brain coherence was linked to lower structural integrity in some frontal and superior white matter tracts, but higher integrity in ventral tracts.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The relationship between white matter integrity and theta brain activity was not observed in the group with intact verbal retrieval.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "The authors suggest that changes in frontal theta brain waves may be connected to verbal retrieval problems and the condition of white matter.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "This is described as the first study to combine EEG and diffusion tensor imaging to examine brain changes related to verbal retrieval issues after traumatic brain injury.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote"
+ ]
+}

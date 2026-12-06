@@ -1,0 +1,54 @@
+{
+ "study_id": "10.1007/s11481-026-10333-7",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "417110681beccced",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-06T19:24:38+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Rats were given daily cocaine injections for one week before receiving an injection of the spike protein.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "The animals continued to receive occasional cocaine injections for 54 days after the initial treatment.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Rats that received both cocaine and the spike protein showed a lasting decrease in weight gain compared to control groups or rats that received only the spike protein.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Rats treated with cocaine and the spike protein had lower thresholds for withdrawing their paws from pressure, which suggests they experienced increased sensitivity to pain.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "The presence of the spike protein and/or cocaine raised the ratio of two specific immune proteins in the hippocampus, indicating a shift toward a pro-inflammatory condition.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "Rats that were exposed to the spike protein spent less time sniffing an attractive odor.",
+   "subject": "animals"
+  },
+  {
+   "id": "f7",
+   "statement": "In a maze test, rats given cocaine spent more time in open areas, while rats exposed to the spike protein or cocaine entered open areas more quickly than control rats.",
+   "subject": "animals"
+  },
+  {
+   "id": "f8",
+   "statement": "The results show that cocaine negatively affects Long-COVID-like symptoms, suggesting that people with both conditions need more clinical monitoring.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote"
+ ]
+}
