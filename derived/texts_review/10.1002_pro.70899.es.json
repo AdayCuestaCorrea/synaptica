@@ -1,0 +1,46 @@
+{
+ "study_id": "10.1002/pro.70899",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "a1b088dcd98ff9c4",
+ "generated_at": "2026-12-06T16:15:04+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 4: words not in the Spanish dictionary ['coagregación']"
+ ],
+ "sentences": [
+  {
+   "text": "Los investigadores emplearon ensayos biofísicos y celulares para determinar si las fibrillas derivadas de la región C-terminal de la proteína TDP-43 podían iniciar la agregación de la alfa-sinucleína.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "La presencia de estas fibrillas de TDP-43 se asoció con un aumento en la velocidad de agrupamiento de la alfa-sinucleína, un efecto que se intensificaba a medida que aumentaba la concentración de fibrillas de TDP-43.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "El análisis estructural reveló que los agregados de alfa-sinucleína formados en presencia de TDP-43 diferían en apariencia y organización de aquellos generados de forma independiente.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Las neuronas expuestas a estos complejos de coagregación exhibieron niveles significativamente elevados de especies reactivas de oxígeno, un marcador de estrés oxidativo, en comparación con las células tratadas únicamente con alfa-sinucleína.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "Los autores concluyen que la agregación de TDP-43 podría constituir un paso inicial para el agrupamiento patológico de la alfa-sinucleína asociado a la enfermedad de Parkinson.",
+   "fact_ids": [
+    "f5"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-06T16:27:13+00:00"
+}

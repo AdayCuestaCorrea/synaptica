@@ -1,0 +1,55 @@
+{
+ "study_id": "10.1007/s11571-026-10616-y",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "3404cd38f9d12c56",
+ "generated_at": "2026-12-06T16:21:08+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Este artículo teórico revisita el marco de neurodinámica de masas de Walter Freeman aplicando el concepto de Arquitectónica Operativa.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Los autores sugieren que ambos enfoques son teorías complementarias que, en conjunto, revelan un nuevo nivel de organización cerebral.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "El estudio propone que la cognición depende de dinámicas cerebrales metastables, anidadas, extendidas en el tiempo, recurrentes, anticipatorias y autorreguladoras.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Además, los autores plantean que la conciencia requiere relevancia recursiva de sí misma, una propiedad en la que las operaciones cerebrales actuales influyen en la organización de niveles superiores.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "Por último, el artículo delinea varias predicciones experimentalmente comprobables para ayudar a reformular las preguntas centrales de la neurociencia teórica.",
+   "fact_ids": [
+    "f5"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-06T16:28:16+00:00"
+ }
+}

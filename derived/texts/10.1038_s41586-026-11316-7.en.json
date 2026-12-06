@@ -1,0 +1,56 @@
+{
+ "study_id": "10.1038/s41586-026-11316-7",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "11588694eab13353",
+ "generated_at": "2026-12-06T16:07:57+00:00",
+ "word_count": 144,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers used a method called MIRA to trigger reactive astrogliosis, a state of astrocyte activation, in mice by expressing a specific kinase only in astrocytes.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "In the striatum, this induced astrogliosis caused astrocytes to grow larger, change their shape, and alter their chemical signaling and interactions with neighboring cells.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Mice with astrogliosis limited to the striatum displayed higher levels of movement and brain activity but had worse motor skills.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "When astrogliosis was triggered throughout the entire brain, mice showed more severe behavioral problems linked to changes in immune signaling and the breakdown of tissue structure.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "The chemical markers found in the affected mouse astrocytes were similar to those observed in human diseases that cause nerve cell death, leading the researchers to conclude that reactive astrogliosis alone is enough to cause some of the brain and behavior problems seen in various central nervous system diseases.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-06T16:27:15+00:00"
+ }
+}

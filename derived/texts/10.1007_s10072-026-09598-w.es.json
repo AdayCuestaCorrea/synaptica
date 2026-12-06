@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1007/s10072-026-09598-w",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "25cdfbd87490952c",
+ "generated_at": "2026-12-06T16:19:07+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores evaluaron a los participantes mediante tomografía de coherencia óptica, una técnica que permite visualizar las estructuras oculares; electroretinografía de campo completo, que mide la actividad eléctrica de la retina; y resonancias magnéticas cerebrales para determinar el volumen de la sustancia negra, el núcleo subtalámico y el núcleo rojo.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Las personas con enfermedad de Parkinson mostraron respuestas eléctricas retinianas reducidas y una capa coroidal más delgada, mientras que la capa de células nerviosas de la retina se mantuvo en gran medida normal, salvo por un área específica de adelgazamiento.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Aunque el tamaño de estas regiones profundas del cerebro no difería significativamente del de los controles sanos, los pacientes en etapas tempranas presentaban cambios oculares distintivos.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Los autores sugieren que estos marcadores oculares podrían servir como un método no invasivo para detectar la enfermedad de Parkinson en fases iniciales, incluso cuando la neuroimagen cerebral no revela anomalías.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-06T16:28:15+00:00"
+ }
+}

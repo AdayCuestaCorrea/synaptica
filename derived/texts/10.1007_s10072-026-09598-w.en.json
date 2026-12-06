@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1007/s10072-026-09598-w",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "25cdfbd87490952c",
+ "generated_at": "2026-12-06T16:19:07+00:00",
+ "word_count": 111,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers examined participants using optical coherence tomography, a technique that images eye structures, full-field electroretinography, which measures retinal electrical activity, and brain scans to assess the volume of the substantia nigra, subthalamic nucleus, and red nucleus.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Individuals with Parkinson's disease exhibited reduced retinal electrical responses and a thinner choroidal layer, while the retinal nerve cell layer remained largely normal except for one specific thinning area.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Although the sizes of these deep brain regions did not differ significantly from healthy controls, distinct eye changes were present in early-stage patients.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "The authors suggest that these ocular markers could serve as a non-invasive method for detecting early Parkinson's disease when brain imaging appears unremarkable.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-06T16:28:15+00:00"
+ }
+}

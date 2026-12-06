@@ -1,0 +1,50 @@
+{
+ "study_id": "10.1038/s41586-026-11286-w",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "2201ad761fe64039",
+ "generated_at": "2026-12-06T16:06:56+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores estudiaron ratones mediante una tarea en la que los animales cronometraban sus propios movimientos, con el objetivo de determinar si las funciones de la dopamina en la recompensa, la motivación y el movimiento están vinculadas por un mecanismo que ajusta la tendencia a moverse.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Las ráfagas individuales de dopamina no se limitaban a recompensar momentos específicos, sino que desplazaban el cronometraje del siguiente movimiento, que ocurría entre 10 y 60 segundos después; las señales más intensas provocaban movimientos más tempranos, mientras que las más débiles los retrasaban.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Los cambios en las reglas de la tarea, en el tipo de recompensa o en el nivel de saciedad del animal alteraban la magnitud de las señales de dopamina, lo cual, a su vez, modificaba la rapidez con la que se movían los animales.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "La rapidez y la naturaleza bidireccional de estos cambios en el cronometraje sugieren que están impulsados por procesos celulares flexibles, como las variaciones en la excitabilidad neuronal, en lugar de por cambios sinápticos lentos.",
+   "fact_ids": [
+    "f5"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-06T16:27:14+00:00"
+ }
+}

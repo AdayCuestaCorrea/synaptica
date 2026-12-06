@@ -1,0 +1,35 @@
+{
+ "study_id": "10.1038/s41586-026-11340-7",
+ "lang": "en",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "71c3901dc0be2b33",
+ "generated_at": "2026-12-06T16:11:01+00:00",
+ "word_count": 94,
+ "problems": [
+  "sentence 3: says 'proves' but no cited fact does"
+ ],
+ "sentences": [
+  {
+   "text": "In a mouse model, researchers combined genetic tools with light-based stimulation to train animals to report when they detected activation of vagus nerve cells that sense mechanical changes in the gut.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Using high-resolution imaging and brain manipulation, the team found that insular cortex activity reflected sensory input in all tasks, while signals corresponding to conscious reports appeared only during a harder version of the task.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Modulating activity in this region demonstrated that the insular cortex is needed for reporting internal signals and plays a specific role in helping perception when the situation is uncertain.",
+   "fact_ids": [
+    "f5"
+   ]
+  }
+ ]
+}

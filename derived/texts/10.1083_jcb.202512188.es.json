@@ -1,0 +1,44 @@
+{
+ "study_id": "10.1083/jcb.202512188",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "35a7f212b44d71b9",
+ "generated_at": "2026-12-06T16:25:11+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "En las neuronas, las vesículas que contienen la bomba de protones completa, un mecanismo que regula la acidez interna, se desplazan casi exclusivamente hacia el cuerpo celular, un patrón que concuerda con el hecho de que estas vesículas en movimiento retrógrado son más ácidas.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Cuando los investigadores eliminaron una parte proteica específica del complejo mRAVE, disminuyeron la acidez, el movimiento y la capacidad de degradación de desechos de las lisosomas que se dirigen hacia el cuerpo celular en el axón.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "El estudio identifica el ensamblaje de la bomba de protones, impulsado por el complejo mRAVE, como un factor principal que controla el grado de acidez de las lisosomas en distintas partes de la neurona.",
+   "fact_ids": [
+    "f4"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-06T16:28:16+00:00"
+ }
+}

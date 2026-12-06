@@ -1,0 +1,41 @@
+{
+ "study_id": "10.1073/pnas.2538062123",
+ "lang": "en",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "ff203796ec72c0d7",
+ "generated_at": "2026-12-06T16:23:09+00:00",
+ "word_count": 103,
+ "problems": [
+  "sentence 2: says 'causal' but no cited fact does"
+ ],
+ "sentences": [
+  {
+   "text": "Researchers investigated three individuals with brain defects, such as polymicrogyria and small head size, who each carried a new mutation in the Pannexin-1 gene.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "These genetic variants were associated with altered protein modification, resulting in the channel releasing more ATP and conducting ions more strongly than usual.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "In mouse and ferret models, as well as lab-grown human neurons and stem cell derivatives, the mutant gene was linked to incorrect cell movement, increased cell death, and abnormal electrical activity.",
+   "fact_ids": [
+    "f3",
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "The authors suggest that the normal function of this channel in ion movement and ATP release helps build the structure of the cerebral cortex.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ]
+}

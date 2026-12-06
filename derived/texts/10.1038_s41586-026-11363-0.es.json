@@ -1,0 +1,59 @@
+{
+ "study_id": "10.1038/s41586-026-11363-0",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "fc50b47f81e6e1c4",
+ "generated_at": "2026-12-06T16:13:02+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores estudiaron la lagartija australiana Pogona vitticeps para comprobar si la melatonina de la glándula pineal ayuda a activar los circuitos del ritmo del sueño en el animal.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Si bien la extirpación de la glándula pineal redujo la actividad diurna, no alteró el ciclo diario de descanso y actividad, aunque sí eliminó el breve ritmo de sueño que suele observarse durante el sueño.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "La administración de melatonina a lagartijas despiertas sin glándula pineal inició rápidamente un ritmo de ondas cerebrales de larga duración, un proceso que ocurría tanto si el animal estaba despierto como dormido, pero solo en ausencia de luz externa.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "La respuesta conductual a este ritmo desencadenado por la melatonina no siempre coincidía con el sueño normal, ya que las lagartijas a veces permanecían alerta y de pie, con los ojos abriéndose y cerrándose en sincronía con las ondas cerebrales.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  },
+  {
+   "text": "Los autores concluyeron que la melatonina es esencial para generar el patrón de ondas cerebrales del sueño, pero no provoca que el animal muestre comportamientos típicos de sueño.",
+   "fact_ids": [
+    "f9"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-06T16:27:15+00:00"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "study_id": "10.1038/s41586-026-11340-7",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "1d8a734c271f8cf7",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-06T16:00:21+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used mice and combined genetic tools with non-invasive light-based stimulation to create a method for measuring how internal body sensations are perceived.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Mice were trained to report when they detected light activation of specific nerve cells in the vagus nerve that sense mechanical changes in the gut.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "The researchers used high-resolution imaging and brain manipulation techniques to examine how the insular cortex processes these internal sensations.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Activity in the insular cortex reflected the sensory input in all tasks, but the brain signals corresponding to the conscious report of the sensation appeared only during a harder version of the task.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "Changing the activity in the insular cortex showed that this brain area is needed for reporting internal signals and plays a specific role in helping perception when the situation is uncertain.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}
