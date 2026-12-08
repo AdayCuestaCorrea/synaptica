@@ -1,0 +1,44 @@
+{
+ "study_id": "10.1007/s11571-026-10614-0",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "f7d07b855ace22aa",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-08T00:31:58+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study analyzes data recorded from the medial temporal lobe of human participants.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Local field potentials were used to identify the specific time periods during which these concept cells were active.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The team looked at how the activity of individual neurons can be used to understand the behavior of larger groups of cells.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The authors suggest that memories are stored in groups of neurons that share some members, and that computer models can help study these groups.",
+   "subject": "computational"
+  },
+  {
+   "id": "f5",
+   "statement": "Virtual reality environments were discussed as a tool for investigating how memories are formed in various situations.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "The work demonstrates that combining single-cell data, local field potentials, and computer models helps researchers understand complex brain functions.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "quote not found verbatim in the source"
+ ]
+}

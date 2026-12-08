@@ -1,0 +1,43 @@
+{
+ "study_id": "10.1002/jimd.70285",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "e7ae2aef282f4e0e",
+ "generated_at": "2026-12-08T00:47:38+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 1: words not in the Spanish dictionary ['espectrometría']",
+  "sentence 2: words not in the Spanish dictionary ['esfingolípidos']"
+ ],
+ "sentences": [
+  {
+   "text": "Un estudio nacional, prospectivo, controlado y transversal comparó a 54 adultos con enfermedad de Fabry con 54 controles emparejados, utilizando espectrometría de masas para medir 178 tipos diferentes de lípidos en su sangre.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Los participantes con enfermedad de Fabry mostraron cambios generalizados en sus perfiles lipídicos, que incluían niveles más bajos de ciertos esfingolípidos y patrones alterados de ceramidas.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Las fosfatidiletanolaminas, una clase de lípidos de membrana, fueron el grupo más estrechamente vinculado a los problemas renales, ya que niveles más altos de variantes específicas se asociaban con una menor función renal en los pacientes, pero no en los controles.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "La asociación entre los lípidos y los problemas cardíacos fue más débil, aunque los pacientes con insuficiencia cardíaca avanzada presentaban relaciones de ceramidas más elevadas.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-08T01:02:53+00:00"
+}

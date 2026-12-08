@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1002/glia.70280",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "25f56211fd285e6e",
+ "generated_at": "2026-12-08T00:42:33+00:00",
+ "word_count": 122,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers examined lab-grown mouse brain cells to investigate TMEM44, a protein found mainly in astrocytes, and observed that its genetic instructions fluctuated in a daily cycle while the protein itself remained constantly present in the endoplasmic reticulum.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "When the production of TMEM44 was blocked, the levels of two major clock proteins dropped, and the overall amount of new protein being made by the cells was reduced.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "The study showed that TMEM44 physically interacts with the cellular machinery responsible for building proteins, and that the natural daily fluctuation in protein production was weakened when TMEM44 was removed.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "The authors suggest that TMEM44 helps regulate the daily changes in protein production and the levels of clock proteins in astrocytes.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-08T01:02:55+00:00"
+ }
+}

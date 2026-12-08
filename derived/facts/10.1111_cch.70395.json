@@ -1,0 +1,40 @@
+{
+ "study_id": "10.1111/cch.70395",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "2910a7647b480b1a",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-08T00:40:12+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study was a cross-sectional comparison of 22 boys with Duchenne muscular dystrophy and 22 typically developing peers of similar age.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Parents completed questionnaires to rate their child's executive functioning and their child's perceived occupational performance and satisfaction.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Parents of children with DMD reported more difficulty with overall executive function and inhibitory control compared to parents of typically developing peers, but no difference was found for working memory.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Children with DMD were rated by their parents as having lower occupational performance and lower satisfaction with that performance than the typically developing peers.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "Within the group of children with DMD, parent-reported executive functioning scores were not significantly correlated with the children's occupational performance or satisfaction scores.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "statement copies the source wording",
+  "statement copies the source wording"
+ ]
+}

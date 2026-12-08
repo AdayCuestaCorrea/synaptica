@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1073/pnas.2625636123",
+ "lang": "en",
+ "status": "rejected_by_judge",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "ae995d2941ea8773",
+ "generated_at": "2026-12-08T00:57:45+00:00",
+ "word_count": 109,
+ "problems": [
+  "judge: Device described as contact in Spanish and English, but abstract says non‑contact."
+ ],
+ "sentences": [
+  {
+   "text": "Researchers developed a non-contact microfluidic device to measure how intact tumor slices from cancer patients react to drugs, tracking cell death by measuring the release of lactate dehydrogenase while the tissue is exposed to the chemotherapy agents lomustine and temozolomide.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "The system was tested on a glioblastoma cell line called LN229 to create a score that evaluates drug effectiveness for individual patients.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "When applied to actual patient brain tumor slices, the predicted drug responses matched clinical markers such as tumor grade and the duration patients lived without disease progression.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "The authors suggest that using this platform in clinical settings could help improve personalized treatment plans and patient results.",
+   "fact_ids": [
+    "f5"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": false,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": false,
+  "passed": false,
+  "reason": "Device described as contact in Spanish and English, but abstract says non‑contact.",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-08T01:03:56+00:00"
+ }
+}

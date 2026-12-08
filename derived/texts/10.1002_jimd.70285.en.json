@@ -1,0 +1,51 @@
+{
+ "study_id": "10.1002/jimd.70285",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "e7ae2aef282f4e0e",
+ "generated_at": "2026-12-08T00:47:38+00:00",
+ "word_count": 102,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "A nationwide, prospective, controlled cross-sectional study compared 54 adults with Fabry disease to 54 matched controls, using mass spectrometry to measure 178 different types of lipids in their blood.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Participants with Fabry disease exhibited widespread changes in their lipid profiles, including lower levels of certain sphingolipids and altered ceramide patterns.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Phosphatidylethanolamines, a class of membrane lipids, were the group most strongly linked to kidney problems, as higher levels of specific variants were associated with lower kidney function in patients but not in controls.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "The association between lipids and heart issues was weaker, although patients with advanced heart failure displayed higher ceramide ratios.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-08T01:02:55+00:00"
+ }
+}

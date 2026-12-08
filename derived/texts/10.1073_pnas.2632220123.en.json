@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1073/pnas.2632220123",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "90ceedb95a0d5e18",
+ "generated_at": "2026-12-08T01:00:47+00:00",
+ "word_count": 148,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers injected 55 DNA fragments linked to blood-brain barrier genes into mouse brain blood vessel cells using a virus, finding that 14 successfully triggered specific gene expression.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "In six of these active fragments, genetic patterns for ERG and LEF were consistently required for function, whereas patterns for FOX and ZIC were only sometimes important.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "A method called CUT&RUN, which maps protein binding to DNA, showed that four specific proteins bind to nearly all 55 fragments, with slightly higher binding levels in the 14 active fragments compared to the 41 inactive ones.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "The proteins KLF4 and ZIC3 were found mostly in open areas of DNA unique to brain blood vessel cells, making these areas strong candidates for specific control regions.",
+   "fact_ids": [
+    "f6"
+   ]
+  },
+  {
+   "text": "The authors conclude that these findings offer basic information for future research trying to create blood vessel cells with blood-brain barrier features in a lab setting.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-08T01:03:57+00:00"
+ }
+}

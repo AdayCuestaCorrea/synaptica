@@ -1,0 +1,35 @@
+{
+ "study_id": "10.1002/pro.70896",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "f2666eb5620bd2de",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-08T00:30:56+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study introduces a deep learning tool called FENNEC that uses raw photon arrival times to detect conformational changes and photophysical artifacts in single-molecule FRET data.",
+   "subject": "computational"
+  },
+  {
+   "id": "f2",
+   "statement": "The neural network was trained using only simulated data, without needing any labeled experimental data.",
+   "subject": "computational"
+  },
+  {
+   "id": "f3",
+   "statement": "The classification method does not depend on knowing the number of underlying states, which allows it to complement existing methods that determine state numbers and kinetics.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "When applied to a dynamic DNA hairpin, the tool recovered the expected population distributions.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": [
+  "statement copies the source wording",
+  "statement copies the source wording"
+ ]
+}

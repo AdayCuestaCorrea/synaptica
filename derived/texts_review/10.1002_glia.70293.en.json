@@ -1,0 +1,48 @@
+{
+ "study_id": "10.1002/glia.70293",
+ "lang": "en",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "5c79e028c7d081b6",
+ "generated_at": "2026-12-08T00:45:36+00:00",
+ "word_count": 113,
+ "problems": [
+  "sentence 2: drops the caution of its facts (may, suggests, possibly…)"
+ ],
+ "sentences": [
+  {
+   "text": "Researchers investigated how APOE gene variants and amyloid-beta influence energy-producing organelles in brain support cells derived from mice and human stem cells.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "The team assessed indicators of cell energy production, including oxygen use, sugar breakdown, and cellular stress levels.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Cells with the APOE4 version showed disrupted main energy production, relying mostly on sugar while struggling to use fats, unlike APOE3 cells.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "This fat usage difficulty was accompanied by fat droplet buildup and higher fat damage, while APOE4 cells had less stable organelles that produced more harmful stress molecules.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "The amyloid protein worsened these energy problems in APOE4 cells, suggesting these cells are more vulnerable to damage from the protein.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ]
+}

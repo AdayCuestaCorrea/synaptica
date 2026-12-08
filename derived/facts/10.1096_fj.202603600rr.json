@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1096/fj.202603600rr",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "20dccd407577f449",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-08T00:38:08+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used RNA sequencing to measure gene activity in mouse retinas at eight different times during a 12-hour light and 12-hour dark cycle, using three separate mice for each time point.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Out of 14,427 genes that make proteins, 2,800 showed a statistically significant daily rhythm in their expression levels.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "The most common estimated cycle lengths for these rhythmic genes were 21 hours (894 genes) and 24 hours (1,198 genes), though these specific period groups did not remain significant after statistical correction.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "The analysis did not find strong statistical evidence that the overall number of rhythmic genes was higher than expected by chance.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "Pathway analysis found 332 biological processes linked to the rhythmic genes, many of which are involved in how retinal cells develop, how synapses work, and visual processing.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "Genes that peaked during the light phase were mostly involved in folding proteins and processing RNA, while genes peaking in the dark phase were linked to metabolic processes.",
+   "subject": "animals"
+  },
+  {
+   "id": "f7",
+   "statement": "In a separate group of mice, optical imaging showed that the density of blood vessels around the optic nerve changed significantly depending on the time of day.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

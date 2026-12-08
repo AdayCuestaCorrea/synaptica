@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1002/jimd.70285",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "876539f50dab2d51",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-08T00:29:55+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study was a nationwide, prospective, controlled cross-sectional study that compared 54 adults with Fabry disease to 54 matched controls.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Researchers used mass spectrometry to measure 178 different types of lipids in the participants' blood.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "People with Fabry disease showed widespread changes in their lipid profiles, such as lower levels of certain sphingolipids and altered ceramide patterns.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Phosphatidylethanolamines were the lipid group most strongly linked to kidney problems in the study.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "In patients with Fabry disease, higher levels of specific phosphatidylethanolamines were linked to lower kidney function, a connection not seen in the control group.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "The link between lipids and heart issues was weaker, though patients with advanced heart failure had higher ceramide ratios.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

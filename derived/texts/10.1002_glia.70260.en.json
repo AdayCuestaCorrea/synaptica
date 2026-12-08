@@ -1,0 +1,53 @@
+{
+ "study_id": "10.1002/glia.70260",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "68666906dea12679",
+ "generated_at": "2026-12-08T00:41:14+00:00",
+ "word_count": 95,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "In adult female rats, reducing hyaluronan levels removed the spread-out extracellular matrix and altered the shape of the nets surrounding certain neurons.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "While the number of specific inhibitory neurons and overall brain cell density remained unchanged, immune cells developed more branches without increasing in total count, and the ends of star-shaped support cells stayed attached to blood vessels.",
+   "fact_ids": [
+    "f3",
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Blood vessels became longer and branched more while maintaining their width, yet blood flow decreased in the cortex, hippocampus, and thalamus.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "All physical and blood flow changes disappeared completely after the drug was removed from the diet.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-08T01:02:54+00:00"
+ }
+}

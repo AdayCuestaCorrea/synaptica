@@ -1,0 +1,41 @@
+{
+ "study_id": "10.1002/pro.70896",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "bf9b551430a9ac5f",
+ "generated_at": "2026-12-08T00:50:40+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 1: words not in the Spanish dictionary ['conformacionales']"
+ ],
+ "sentences": [
+  {
+   "text": "Los investigadores presentaron FENNEC, una herramienta de aprendizaje profundo que analiza los tiempos de llegada de los fotones para detectar cambios conformacionales y artefactos fotofísicos en datos de FRET de molécula única, una técnica que mide la transferencia de energía entre moléculas fluorescentes.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "La red neuronal se entrenó exclusivamente con datos simulados, lo que elimina la necesidad de entradas experimentales etiquetadas durante la fase de desarrollo del modelo.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Dado que el método de clasificación no requiere conocimiento previo del número de estados subyacentes, complementa los enfoques existentes que determinan el número de estados y la cinética.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Al aplicarse a un horquilla de ADN dinámica, la herramienta recuperó con éxito las distribuciones de población esperadas.",
+   "fact_ids": [
+    "f4"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-08T01:02:53+00:00"
+}

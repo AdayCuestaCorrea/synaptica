@@ -1,0 +1,50 @@
+{
+ "study_id": "10.1002/pro.70896",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "bf9b551430a9ac5f",
+ "generated_at": "2026-12-08T00:50:40+00:00",
+ "word_count": 93,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers introduced FENNEC, a deep learning tool that analyzes raw photon arrival times to detect conformational changes and photophysical artifacts in single-molecule FRET data, a technique measuring energy transfer between fluorescent molecules.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "The neural network was trained exclusively on simulated data, eliminating the need for labeled experimental inputs during the model development phase.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Because the classification method does not require prior knowledge of the number of underlying states, it complements existing approaches that determine state numbers and kinetics.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "When applied to a dynamic DNA hairpin, the tool successfully recovered the expected population distributions.",
+   "fact_ids": [
+    "f4"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-08T01:02:56+00:00"
+ }
+}

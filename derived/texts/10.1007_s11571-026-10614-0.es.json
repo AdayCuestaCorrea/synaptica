@@ -1,0 +1,46 @@
+{
+ "study_id": "10.1007/s11571-026-10614-0",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "8e984ddbdac05f43",
+ "generated_at": "2026-12-08T00:53:42+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores analizaron los potenciales de campo local, señales eléctricas registradas en el lóbulo temporal medial de participantes humanos, para identificar los períodos específicos en los que las células de concepto estaban activas.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "El equipo examinó cómo la actividad de neuronas individuales puede ayudar a comprender el comportamiento de grupos celulares más grandes, lo que sugiere que los recuerdos se almacenan en conjuntos de neuronas que comparten algunos miembros.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Si bien se discutieron los entornos de realidad virtual como una herramienta para investigar cómo se forman los recuerdos en distintas situaciones, el trabajo demuestra que combinar datos de células individuales, potenciales de campo local y modelos informáticos ayuda a los investigadores a comprender funciones cerebrales complejas.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-08T01:03:55+00:00"
+ }
+}

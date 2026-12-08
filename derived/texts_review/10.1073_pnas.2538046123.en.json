@@ -1,0 +1,45 @@
+{
+ "study_id": "10.1073/pnas.2538046123",
+ "lang": "en",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "7cf071ac37bcd080",
+ "generated_at": "2026-12-08T00:55:43+00:00",
+ "word_count": 142,
+ "problems": [
+  "sentence 4: drops the caution of its facts (may, suggests, possibly…)"
+ ],
+ "sentences": [
+  {
+   "text": "In a preregistered experiment, human participants viewed animated shape clips illustrating social interactions while their brain activity was recorded using fMRI.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "The researchers developed two computational models: a graph-neural-network model that leverages visual relationships to identify social interactions, and a generative inverse-planning model that infers interactions by working backward from agents' goals and physical constraints.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Both models accounted for brain activity in the posterior superior temporal sulcus and the temporoparietal junction, even when the influence of the other model was statistically removed.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Further exploratory analysis indicated that brain activity in both regions shifted over time from early perceptual processing to later higher-order reasoning, implying a temporal rather than spatial hierarchy.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "The findings suggest that both social perception and mentalizing brain regions perform a mix of bottom-up relational and higher-order inferential computations, and that theory-driven models can predict fMRI responses to social scenes.",
+   "fact_ids": [
+    "f5"
+   ]
+  }
+ ]
+}

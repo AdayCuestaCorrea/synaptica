@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1002/glia.70280",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "25f56211fd285e6e",
+ "generated_at": "2026-12-08T00:42:33+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores examinaron células cerebrales de ratón cultivadas en el laboratorio para estudiar TMEM44, una proteína presente principalmente en los astrocitos, y observaron que sus instrucciones genéticas fluctuaban en un ciclo diario, mientras que la propia proteína permanecía constantemente presente en el retículo endoplásmico.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Cuando se bloqueó la producción de TMEM44, los niveles de dos proteínas reloj principales disminuyeron y la cantidad total de proteína nueva que las células estaban sintetizando se redujo.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "El estudio mostró que TMEM44 interactúa físicamente con la maquinaria celular encargada de construir proteínas y que la fluctuación diaria natural en la producción de proteínas se debilitó cuando se eliminó TMEM44.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Los autores sugieren que TMEM44 ayuda a regular los cambios diarios en la producción de proteínas y los niveles de proteínas reloj en los astrocitos.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-08T01:02:55+00:00"
+ }
+}

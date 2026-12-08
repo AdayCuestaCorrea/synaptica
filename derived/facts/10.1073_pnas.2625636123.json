@@ -1,0 +1,37 @@
+{
+ "study_id": "10.1073/pnas.2625636123",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "904b202a1578887f",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-08T00:34:00+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The researchers created a non-contact microfluidic device to measure how intact tumor slices from cancer patients react to drugs.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "The system tracks cell death by measuring the release of lactate dehydrogenase while the tissue is exposed to the chemotherapy drugs lomustine and temozolomide.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "The device was tested on a glioblastoma cell line called LN229 to create a score that evaluates drug effectiveness for individual patients.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "When used on actual patient brain tumor slices, the predicted drug responses matched clinical markers like tumor grade and how long patients lived without the disease progressing.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The authors suggest that using this platform in clinical settings could help improve personalized treatment plans and patient results.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

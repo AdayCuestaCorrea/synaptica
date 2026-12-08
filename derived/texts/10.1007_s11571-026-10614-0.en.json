@@ -1,0 +1,46 @@
+{
+ "study_id": "10.1007/s11571-026-10614-0",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "8e984ddbdac05f43",
+ "generated_at": "2026-12-08T00:53:42+00:00",
+ "word_count": 99,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers analyzed local field potentials, electrical signals recorded from the medial temporal lobe of human participants, to identify the specific time periods during which concept cells were active.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "The team examined how the activity of individual neurons can be used to understand the behavior of larger groups of cells, suggesting that memories are stored in groups of neurons that share some members.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "While virtual reality environments were discussed as a tool for investigating how memories are formed in various situations, the work demonstrates that combining single-cell data, local field potentials, and computer models helps researchers understand complex brain functions.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-08T01:03:55+00:00"
+ }
+}

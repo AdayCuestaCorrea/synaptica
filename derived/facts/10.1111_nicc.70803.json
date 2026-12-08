@@ -1,0 +1,44 @@
+{
+ "study_id": "10.1111/nicc.70803",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "7e2bb0de087ac3c0",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-08T00:41:14+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study was a prospective, parallel-group randomized controlled trial that assigned coronary intensive care patients to either a virtual reality art-making group or a routine care group.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Participants in the intervention group took part in three immersive virtual reality art-making sessions in addition to their standard medical care.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Out of 68 patients who were randomized, 66 completed the final assessment and were included in the main analysis.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Compared to routine care, the virtual reality intervention was associated with lower scores for anxiety, stress, anger, and delirium, as well as higher scores for mental and spiritual recovery.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "At the end of the study, a smaller percentage of patients in the intervention group screened positive for delirium compared to the routine care group.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "The authors state that larger and longer studies across multiple centers are needed to confirm these results.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "statement copies the source wording"
+ ]
+}

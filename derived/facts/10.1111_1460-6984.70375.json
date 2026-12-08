@@ -1,0 +1,44 @@
+{
+ "study_id": "10.1111/1460-6984.70375",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "d0ff46b996b66a70",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-08T00:39:09+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Researchers compared how the brain's word networks functioned when patients were taking their medication versus when they were not, using a method that looks at central and outer parts of the network.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The words spoken by the participants were checked for how common they are, how old people were when they learned them, and how easy they are to picture.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "After accounting for the order of the tests, patients spoke 2.2 to 2.8 more words when they were on their medication compared to when they were off it.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "When the researchers made the total number of words equal between groups, the differences in the size of the word networks became smaller.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The most central words in the network were more common and familiar, but there was little proof that the medication changed the type of words used.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "The results support the idea that word lists have a general structure of core and outer words, but they do not strongly show that the medication rearranges the brain's word system.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote"
+ ]
+}

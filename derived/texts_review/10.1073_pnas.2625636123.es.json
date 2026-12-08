@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1073/pnas.2625636123",
+ "lang": "es",
+ "status": "rejected_by_judge",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "ae995d2941ea8773",
+ "generated_at": "2026-12-08T00:57:45+00:00",
+ "word_count": null,
+ "problems": [
+  "judge: Device described as contact in Spanish and English, but abstract says non‑contact."
+ ],
+ "sentences": [
+  {
+   "text": "Los investigadores desarrollaron un dispositivo microfluídico de contacto no invasivo para medir cómo reaccionan las secciones tumorales intactas de pacientes con cáncer a los fármacos, siguiendo la muerte celular mediante la medición de la liberación de lactato deshidrogenasa mientras el tejido se expone a los agentes de quimioterapia lomustina y temozolomida.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "El sistema se probó en una línea celular de glioblastoma denominada LN229 para crear una puntuación que evalúa la eficacia del fármaco en pacientes individuales.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Al aplicarse a secciones reales de tumores cerebrales de pacientes, las respuestas a los fármacos predichas coincidieron con marcadores clínicos como el grado del tumor y la duración de la supervivencia de los pacientes sin progresión de la enfermedad.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "Los autores sugieren que el uso de esta plataforma en entornos clínicos podría ayudar a mejorar los planes de tratamiento personalizados y los resultados de los pacientes.",
+   "fact_ids": [
+    "f5"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": false,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": false,
+  "passed": false,
+  "reason": "Device described as contact in Spanish and English, but abstract says non‑contact.",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-08T01:03:56+00:00"
+ }
+}

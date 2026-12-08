@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1073/pnas.2632220123",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "8b97c3690ab7b616",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-08T00:35:02+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study tested DNA fragments linked to blood-brain barrier genes by injecting them into mouse brain blood vessel cells using a virus.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Out of 55 DNA fragments examined, 14 successfully triggered the expression of specific genes in the brain's blood vessel cells.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "In six of the active DNA fragments, specific genetic patterns for ERG and LEF were consistently required for function, while patterns for FOX and ZIC were only sometimes important.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "A method called CUT&RUN showed that four specific proteins bind to nearly all of the 55 DNA fragments tested in isolated mouse brain cells.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "The level of protein binding was slightly higher in the 14 DNA fragments that worked in the living animal compared to the 41 that did not.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "The proteins KLF4 and ZIC3 were found mostly in open areas of DNA that are unique to brain blood vessel cells, making these areas strong candidates for specific control regions.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f7",
+   "statement": "The findings offer basic information for future research trying to create blood vessel cells with blood-brain barrier features in a lab setting.",
+   "subject": "other"
+  }
+ ],
+ "rejected": []
+}
