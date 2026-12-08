@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1021/acs.jmedchem.6c02786",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "8c3df9c5d4503a68",
+ "generated_at": "2026-12-08T19:20:54+00:00",
+ "word_count": 154,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers sought a potent activator for TASK-3 channels, which regulate nerve activity and represent a potential target for pain treatment, because effective drugs for these channels were previously missing.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "The study describes the creation of YS2025655, a new compound developed by modifying existing molecules, which activated the target channels at a concentration of 0.399 micromolar, making it much more effective than the standard reference drug NPBA.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "At a concentration of 10 micromolar, the compound mainly affected the intended TASK-3 channels rather than other tested ion channels, and it had only a weak effect on the hERG channel, which is important for heart safety.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "When given orally to mice, the compound was effectively absorbed into the bloodstream and reduced pain responses in rodent models that simulate pathological pain conditions.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "The findings suggest the compound is a strong and specific tool for research and a promising starting point for developing future pain medications.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-08T19:26:08+00:00"
+ }
+}

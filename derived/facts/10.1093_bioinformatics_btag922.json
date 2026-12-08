@@ -1,0 +1,39 @@
+{
+ "study_id": "10.1093/bioinformatics/btag922",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "d67dcbe7740ee3ab",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-08T19:00:17+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The method combines structural predictions from AlphaFold3 with graph neural networks to analyze how individual amino acids interact within the protein structure.",
+   "subject": "computational"
+  },
+  {
+   "id": "f2",
+   "statement": "The model demonstrated the best performance compared to existing methods on standard test datasets for predicting binding residues and affinities.",
+   "subject": "computational"
+  },
+  {
+   "id": "f3",
+   "statement": "The tool can identify which specific amino acids contribute most to the prediction of binding sites and binding strength.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "In a specific test case, the model was applied to the MERS coronavirus proofreading enzyme and its RNA partners, showing high accuracy.",
+   "subject": "computational"
+  },
+  {
+   "id": "f5",
+   "statement": "The findings suggest that AlphaFold3 data can be used directly to study RNA-protein interactions and support applications like selecting RNA aptamers.",
+   "subject": "computational"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote"
+ ]
+}

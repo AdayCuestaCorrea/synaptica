@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1042/bsr20250324",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "4b82ef9768009ab2",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-08T18:56:08+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The paper is a review that summarizes how the proteasome system works in neurons and synapses, focusing on the protein PI31 and its possible use as a treatment for age-related brain diseases.",
+   "subject": "other"
+  },
+  {
+   "id": "f2",
+   "statement": "PI31 is a protein weighing 31 kilodaltons that helps assemble the proteasome and moves it within nerve cells.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "In the nervous system, PI31 attaches proteasomes to motor proteins so they can travel between the cell body and the synapses.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "When PI31 is missing, proteasomes cannot move properly, which causes a buildup of tagged proteins, problems at synapses, and gradual nerve cell death.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "Changes in the PI31 gene that lower its activity are linked to severe neurological problems that start very early in life in humans.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "In a mouse model of Parkinson's disease, higher amounts of PI31 protected nerve cells from damage.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

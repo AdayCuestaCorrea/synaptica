@@ -1,0 +1,58 @@
+{
+ "study_id": "10.1007/s00586-026-10554-7",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "7e11a1b4da1f6090",
+ "generated_at": "2026-12-08T19:06:32+00:00",
+ "word_count": 131,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers combined computer analysis, genetic data, and animal experiments to identify a new blood marker for spinal cord injury, analyzing gene activity from two separate groups of people with the condition.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "The gene LSP1 emerged as the primary marker distinguishing these cases, with genetic analysis suggesting that individuals with naturally higher LSP1 levels may be more likely to develop the injury.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "In C57BL/6 mice models, LSP1 levels rose rapidly after injury and co-localized with neutrophils, a type of immune cell.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Disabling the LSP1 gene in these animals reduced immune cell activity and scarring while supporting nerve cell recovery and improved movement.",
+   "fact_ids": [
+    "f7"
+   ]
+  },
+  {
+   "text": "The authors conclude that LSP1 is a promising diagnostic tool for acute spinal cord injury and a potential target for anti-inflammatory treatments.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-08T19:25:06+00:00"
+ }
+}

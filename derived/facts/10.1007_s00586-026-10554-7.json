@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1007/s00586-026-10554-7",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "0f6f62ff27c55484",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-08T18:48:52+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study sought to find a new blood marker and treatment target for spinal cord injury by combining computer analysis, genetic data, and animal experiments.",
+   "subject": "other"
+  },
+  {
+   "id": "f2",
+   "statement": "The researchers analyzed gene activity data from the blood of two separate groups of people with spinal cord injury.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The gene LSP1 was identified as the main marker that could distinguish spinal cord injury cases in both human data sets.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Genetic analysis suggested that people with naturally higher levels of LSP1 may be more likely to develop spinal cord injury.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The study used C57BL/6 mice with a spinal cord injury, including some mice where the LSP1 gene was turned off, to test the effects of the gene.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "In injured mice, LSP1 levels rose quickly and were found in the same places as a type of immune cell called neutrophils.",
+   "subject": "animals"
+  },
+  {
+   "id": "f7",
+   "statement": "Turning off the LSP1 gene in mice reduced immune cell activity and scarring, helped nerve cells recover, and improved their ability to move.",
+   "subject": "animals"
+  },
+  {
+   "id": "f8",
+   "statement": "The authors conclude that LSP1 is a promising tool for diagnosing acute spinal cord injury and a potential target for anti-inflammatory treatments.",
+   "subject": "other"
+  }
+ ],
+ "rejected": []
+}

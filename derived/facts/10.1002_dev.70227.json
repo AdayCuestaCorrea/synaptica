@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1002/dev.70227",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "89db67c21e6f9db7",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-08T18:47:50+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used magnetoencephalography and a frequency-tagging method to measure how the brain follows different levels of speech structure in 21 children and 23 adults.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "In a quiet listening condition, both the children and the adults demonstrated strong neural tracking of multiple levels of speech structure.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "During quiet listening, the children's brains tracked phrase-level speech structures less strongly than the adults' brains did.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "In both the quiet listening and silent movie conditions, the children showed stronger tracking of syllable-level speech structures than the adults.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "When participants were distracted by a visual task, the brain's tracking of hierarchical speech structures was mostly maintained.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "When participants had to listen to competing speech, the tracking of higher-level speech structures was disrupted in both the children and the adults.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "Analysis of attentional resources showed that under competing speech, children had less attentional gain for phrases but relatively more gain for syllables.",
+   "subject": "humans"
+  },
+  {
+   "id": "f8",
+   "statement": "The results suggest that the basic ability to process hierarchical speech is present in childhood, but the way attention controls this processing continues to develop.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

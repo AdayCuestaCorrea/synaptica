@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1038/s41593-026-02518-3",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "783350fba2675904",
+ "generated_at": "2026-12-08T19:01:21+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "En un modelo de ratón sin pericitos, los pericitos humanos derivados de células madre migraron hacia los capilares cerebrales y formaron microvasos híbridos humano-ratón.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Estas células trasplantadas repararon las fugas de la barrera hematoencefálica y protegieron contra la pérdida de neuronas, un proceso que dependió de PDGFRB y pleiotrofina.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "En cortes cerebrales de ratones 5xFAD y APOE4-P301S, los pericitos derivados de células madre eliminaron, respectivamente, las placas de amiloide-β y la proteína tau.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Los autores concluyen que los pericitos derivados de células madre tienen el potencial de servir como terapia de reemplazo para trastornos neurológicos caracterizados por la pérdida de pericitos.",
+   "fact_ids": [
+    "f4"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-08T19:25:04+00:00"
+ }
+}

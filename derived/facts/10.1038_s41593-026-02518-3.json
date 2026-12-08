@@ -1,0 +1,34 @@
+{
+ "study_id": "10.1038/s41593-026-02518-3",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "7a1c56c201def412",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-08T18:46:42+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "In mice lacking pericytes, the human stem cell-derived pericytes migrated to brain capillaries and formed hybrid human-mouse microvessels.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "The transplanted cells repaired blood-brain barrier leaks and protected against neuron loss, a process that depended on PDGFRB and pleiotrophin.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "In brain slices taken from 5xFAD and APOE4-P301S mice, the stem cell-derived pericytes cleared amyloid-β plaques and tau, respectively.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "The authors conclude that the stem cell-derived pericytes have the potential to serve as a replacement therapy for neurological disorders characterized by pericyte loss.",
+   "subject": "other"
+  }
+ ],
+ "rejected": [
+  "statement copies the source wording"
+ ]
+}

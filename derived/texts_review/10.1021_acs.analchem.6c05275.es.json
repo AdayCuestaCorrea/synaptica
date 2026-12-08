@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1021/acs.analchem.6c05275",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "d610a798ee448dfc",
+ "generated_at": "2026-12-08T19:17:50+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 2: words not in the Spanish dictionary ['glicoesfingolípidos']",
+  "sentence 4: words not in the Spanish dictionary ['subpoblaciones', 'esfingolípidos']"
+ ],
+ "sentences": [
+  {
+   "text": "Los investigadores desarrollaron un método de citometría de masas a nivel de célula individual que utiliza un montaje de tres capilares concéntricos para medir epicatequina, sus metabolitos y lípidos en células individuales.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "La incorporación de catiónización con plata en el fluido de vaina aumentó la señal de la epicatequina 17 veces y la de los glicoesfingolípidos 10 veces, sin reducir la detección de otros compuestos.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "El sistema optimizado detectó cientos de compuestos intracelulares a una tasa de aproximadamente 30 células por minuto.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Al aplicarse a células HT22 expuestas a daño oxidativo, el método identificó subpoblaciones de células que mostraron diferencias significativas en el metabolismo de los esfingolípidos tras la intervención con epicatequina.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "Los autores concluyen que la catiónización metálica en línea es una forma eficiente de mejorar las señales a nivel de célula individual, lo que ayuda a aclarar cómo actúan los polifenoles intracelulares y aumenta el número de metabolitos endógenos que pueden detectarse.",
+   "fact_ids": [
+    "f5"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-08T19:25:03+00:00"
+}

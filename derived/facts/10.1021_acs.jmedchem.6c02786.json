@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1021/acs.jmedchem.6c02786",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "4665b55f39cf9529",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-08T18:54:04+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Researchers sought a strong activator for TASK-3 channels because these channels control nerve activity and are a potential target for treating pain, but effective drugs for them were previously missing.",
+   "subject": "other"
+  },
+  {
+   "id": "f2",
+   "statement": "The study describes the creation of a new chemical compound, YS2025655, which was developed by systematically modifying the structure of existing molecules to improve their function.",
+   "subject": "other"
+  },
+  {
+   "id": "f3",
+   "statement": "The new compound activated the target channels at a concentration of 0.399 micromolar, making it much more effective than the standard reference drug NPBA.",
+   "subject": "other"
+  },
+  {
+   "id": "f4",
+   "statement": "At a concentration of 10 micromolar, the compound mainly affected the intended TASK-3 channels rather than other tested ion channels, and it had only a weak effect on the hERG channel, which is important for heart safety.",
+   "subject": "other"
+  },
+  {
+   "id": "f5",
+   "statement": "When given orally to mice, the compound was effectively absorbed into the bloodstream.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "The compound reduced pain responses in rodent models that simulate pathological pain conditions.",
+   "subject": "animals"
+  },
+  {
+   "id": "f7",
+   "statement": "The findings suggest the compound is a strong and specific tool for research and a promising starting point for developing future pain medications.",
+   "subject": "other"
+  }
+ ],
+ "rejected": []
+}

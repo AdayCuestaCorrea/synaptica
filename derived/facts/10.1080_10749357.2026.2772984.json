@@ -1,0 +1,44 @@
+{
+ "study_id": "10.1080/10749357.2026.2772984",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "29b772f8e6878f33",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-08T18:58:13+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study was a randomized trial in which 43 stroke patients received either real or fake brain stimulation combined with therapy for two weeks.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Patients in the active treatment group had better swallowing assessment scores than the control group at the end of therapy and at the four-week follow-up.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Improvements in how much patients could eat and the severity of their swallowing difficulties were still present at the follow-up visit.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Brain activity in the left prefrontal cortex and both supplementary motor areas changed differently in the treatment group compared to the control group.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "Two specific connections between brain regions were stronger in the treatment group after the therapy was finished.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "The authors suggest that adding this brain stimulation to standard therapy may improve swallowing and that some of these benefits last for four weeks.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote"
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1007/s11517-026-03732-8",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "58f84e465c604472",
+ "generated_at": "2026-12-08T19:09:36+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores desarrollaron una nueva interfaz cerebro-ordenador que integra señales visuales con parpadeos intencionales, lo que permite a los usuarios seleccionar entre ocho comandos utilizando simultáneamente solo cuatro objetivos visuales.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "El estudio evaluó este sistema híbrido mediante el análisis de datos fuera de línea y pruebas en línea, comparando su rendimiento con el de una interfaz cerebro-ordenador visual estándar de dos pasos.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "En las pruebas fuera de línea, el nuevo sistema transfirió información a una tasa significativamente mayor que el sistema estándar en todas las ventanas de tiempo, siendo la diferencia más notable durante una ventana de 2,5 segundos.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Durante las pruebas en línea en tiempo real, el sistema estándar alcanzó una precisión del 87,8 % y una velocidad de 26,2 bits por minuto, mientras que el nuevo sistema mantuvo una precisión similar del 87,2 % pero logró una velocidad mucho mayor de 50,9 bits por minuto.",
+   "fact_ids": [
+    "f4"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-08T19:25:07+00:00"
+ }
+}

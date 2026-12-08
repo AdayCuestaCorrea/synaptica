@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1007/s00586-026-10554-7",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "7e11a1b4da1f6090",
+ "generated_at": "2026-12-08T19:06:32+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 4: words not in the Spanish dictionary ['cicatricial']"
+ ],
+ "sentences": [
+  {
+   "text": "Los investigadores combinaron el análisis informático, los datos genéticos y los experimentos con animales para identificar una nueva marcaje sanguíneo de la lesión medular, analizando la actividad génica de dos grupos distintos de personas con esta afección.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "El gen LSP1 surgió como el marcador principal que distingue estos casos, y el análisis genético sugiere que las personas con niveles naturalmente más altos de LSP1 podrían tener mayor probabilidad de desarrollar la lesión.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "En modelos de ratones C57BL/6, los niveles de LSP1 aumentaron rápidamente tras la lesión y se localizaron en las mismas zonas que los neutrófilos, un tipo de célula inmunitaria.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "La desactivación del gen LSP1 en estos animales redujo la actividad de las células inmunitarias y la formación de tejido cicatricial, al tiempo que favoreció la recuperación de las células nerviosas y mejoró el movimiento.",
+   "fact_ids": [
+    "f7"
+   ]
+  },
+  {
+   "text": "Los autores concluyen que LSP1 es una herramienta diagnóstica prometedora para la lesión medular aguda y un posible objetivo para tratamientos antiinflamatorios.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-08T19:25:03+00:00"
+}

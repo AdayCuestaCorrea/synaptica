@@ -1,0 +1,37 @@
+{
+ "study_id": "10.1021/acs.analchem.6c05275",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "c56917bdab114c80",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-08T18:53:03+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study developed a single-cell mass cytometry method using a three-concentric-capillary setup to measure epicatechin, its metabolites, and lipids in individual cells.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "Using silver cationization in the sheath fluid increased the signal for epicatechin by 17 times and for glycosphingolipids by 10 times without reducing the detection of other compounds.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "The optimized system detected hundreds of intracellular compounds at a rate of approximately 30 cells per minute.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "When applied to HT22 cells exposed to oxidative damage, the method identified distinct subpopulations of cells that showed significant differences in sphingolipid metabolism after epicatechin intervention.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "The findings show that online metal cationization is an efficient way to enhance single-cell signals, helping to clarify how intracellular polyphenols work and increasing the number of endogenous metabolites that can be detected.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": []
+}

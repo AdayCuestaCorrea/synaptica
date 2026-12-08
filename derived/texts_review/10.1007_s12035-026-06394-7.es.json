@@ -1,0 +1,44 @@
+{
+ "study_id": "10.1007/s12035-026-06394-7",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "7f16063a851af111",
+ "generated_at": "2026-12-08T19:14:46+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 1: words not in the Spanish dictionary ['espectrometría']",
+  "sentence 2: words not in the Spanish dictionary ['plaquetaria']"
+ ],
+ "sentences": [
+  {
+   "text": "Los investigadores analizaron 140 muestras de plaquetas de 18 personas con enfermedad de Alzheimer y 17 controles sanos cognitivamente, emparejados por edad, mediante espectrometría de masas, examinando células en reposo, células activadas y los fluidos que liberan.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Tras agrupar a los participantes según su estado del gen APOE y la actividad plaquetaria inicial, el equipo identificó 244 proteínas que diferían significativamente entre los grupos, la mayoría presentes en menores cantidades en las muestras de Alzheimer y que afectan a la estructura celular, la producción de proteínas y la generación de energía.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Se encontraron en mayores cantidades en las muestras de Alzheimer las proteínas implicadas en la degradación de otras proteínas y en el manejo de estrés químico específico, con las mayores diferencias observadas en plaquetas no estimuladas, lo que sugiere un cambio en su condición básica de reposo.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "El método principal de medición se contrastó con un segundo método de prueba dirigido, y ambos coincidieron en hasta el 88% de los resultados.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-08T19:25:03+00:00"
+}

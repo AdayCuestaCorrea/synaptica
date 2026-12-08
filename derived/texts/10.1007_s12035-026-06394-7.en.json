@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1007/s12035-026-06394-7",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "7f16063a851af111",
+ "generated_at": "2026-12-08T19:14:46+00:00",
+ "word_count": 130,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers analyzed 140 platelet samples from 18 people with Alzheimer's disease and 17 age-matched cognitively healthy controls using mass spectrometry, examining resting cells, activated cells, and their released fluids.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "After grouping participants by APOE gene status and initial platelet activity, the team identified 244 proteins that differed significantly between the groups, with most appearing in lower amounts in the Alzheimer's samples and affecting cell structure, protein production, and energy generation.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Proteins involved in breaking down other proteins and handling specific chemical stress were found in higher amounts in the Alzheimer's samples, with the biggest differences seen in unstimulated platelets, suggesting a change in their basic, resting condition.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "The main measurement method was checked against a second, targeted testing method, and the two agreed on up to 88% of the results.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-08T19:26:06+00:00"
+ }
+}

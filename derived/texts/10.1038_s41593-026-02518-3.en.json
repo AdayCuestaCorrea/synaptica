@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1038/s41593-026-02518-3",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "783350fba2675904",
+ "generated_at": "2026-12-08T19:01:21+00:00",
+ "word_count": 86,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "In a mouse model lacking pericytes, human stem cell-derived pericytes migrated to brain capillaries and formed hybrid human-mouse microvessels.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "These transplanted cells repaired blood-brain barrier leaks and protected against neuron loss, a process that depended on PDGFRB and pleiotrophin.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "In brain slices from 5xFAD and APOE4-P301S mice, the stem cell-derived pericytes cleared amyloid-β plaques and tau, respectively.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "The authors conclude that the stem cell-derived pericytes have the potential to serve as a replacement therapy for neurological disorders characterized by pericyte loss.",
+   "fact_ids": [
+    "f4"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-08T19:25:04+00:00"
+ }
+}

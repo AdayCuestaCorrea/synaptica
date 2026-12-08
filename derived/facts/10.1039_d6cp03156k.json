@@ -1,0 +1,37 @@
+{
+ "study_id": "10.1039/d6cp03156k",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "bd40ed1a26f4735c",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-08T18:55:05+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study created a 33-amino-acid peptide called PT-HD7 and tested whether it binds to a lab-made version of the MEF2A protein.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "Experiments using surface plasmon resonance showed that the peptide binds specifically to MEF2A with an affinity of 68.6 nanomolar.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "Computer simulations suggested that water-repelling interactions are the main force holding the peptide and MEF2A together, with a binding energy of -32.5 kilocalories per mole.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "The same experiments found that the peptide prevents MEF2A from forming a complex with HDAC7, a type of enzyme that normally blocks MEF2 activity.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "The authors suggest this peptide could help in developing treatments for neurodegenerative diseases where MEF2 activity is lost.",
+   "subject": "other"
+  }
+ ],
+ "rejected": []
+}

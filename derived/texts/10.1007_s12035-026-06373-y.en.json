@@ -1,0 +1,50 @@
+{
+ "study_id": "10.1007/s12035-026-06373-y",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "f55f3d8b5e29d3b3",
+ "generated_at": "2026-12-08T19:11:41+00:00",
+ "word_count": 115,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers used a cell culture model of hippocampal neurons to examine the role of the protein AMOTL1.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Removing the AMOTL1 gene changed the structure of both excitatory and inhibitory synapses, reduced the number of dendritic spines, and lowered the levels of postsynaptic scaffolding proteins.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "When protein production was stopped, cells without AMOTL1 broke down the protein KIBRA at a higher rate, while neurons lacking AMOTL1 showed higher levels of the HSP70 protein, which the authors suggest indicates stress in the cell's protein management system.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "The findings suggest that AMOTL1 performs several roles in neurons, such as kinase activity related to synapses, interacting with other proteins, and regulating protein levels.",
+   "fact_ids": [
+    "f5"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-08T19:26:05+00:00"
+ }
+}

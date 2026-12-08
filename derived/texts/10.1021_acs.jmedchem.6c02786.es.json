@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1021/acs.jmedchem.6c02786",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "8c3df9c5d4503a68",
+ "generated_at": "2026-12-08T19:20:54+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores buscaron un activador potente para los canales TASK-3, que regulan la actividad nerviosa y constituyen un objetivo terapéutico potencial para el dolor, dado que hasta ahora faltaban fármacos eficaces para estas dianas.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "El estudio describe el desarrollo de YS2025655, un nuevo compuesto creado mediante la modificación de moléculas existentes, que activó los canales diana a una concentración de 0,399 micromolar, resultando mucho más eficaz que el fármaco de referencia estándar NPBA.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "A una concentración de 10 micromolar, el compuesto afectó principalmente a los canales TASK-3 previstos, en lugar de a otros canales iónicos probados, y ejerció solo un efecto débil sobre el canal hERG, clave para la seguridad cardíaca.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "Al administrarse por vía oral en ratones, el compuesto se absorbió eficazmente en el torrente sanguíneo y redujo las respuestas al dolor en modelos de roedores que simulan condiciones de dolor patológico.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Los resultados sugieren que el compuesto es una herramienta potente y específica para la investigación, así como un punto de partida prometedor para el desarrollo de futuros analgésicos.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-08T19:26:08+00:00"
+ }
+}

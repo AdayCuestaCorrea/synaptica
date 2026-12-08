@@ -1,0 +1,32 @@
+{
+ "study_id": "10.1007/s11517-026-03732-8",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "49cab34ffd0421a1",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-08T18:49:53+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The researchers developed a new brain-computer interface that combines visual signals with signals from intentional eye blinks to allow users to choose from eight different commands using only four visual targets at once.",
+   "subject": "computational"
+  },
+  {
+   "id": "f2",
+   "statement": "The study evaluated the new system through both offline data analysis and online testing, comparing its performance against a standard two-step visual brain-computer interface.",
+   "subject": "computational"
+  },
+  {
+   "id": "f3",
+   "statement": "In offline testing, the new hybrid system transferred information at a significantly higher rate than the standard system across all time windows, with the biggest difference seen when using a 2.5-second window.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "During live online testing, the standard system had an accuracy of 87.8% and a speed of 26.2 bits per minute, while the new system had a similar accuracy of 87.2% but a much higher speed of 50.9 bits per minute.",
+   "subject": "computational"
+  }
+ ],
+ "rejected": []
+}

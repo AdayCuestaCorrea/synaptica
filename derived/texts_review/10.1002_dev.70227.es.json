@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1002/dev.70227",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "4087d929bc840aa6",
+ "generated_at": "2026-12-08T19:02:23+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 5: words not in the Spanish dictionary ['atencional']"
+ ],
+ "sentences": [
+  {
+   "text": "Los investigadores emplearon la magnetoencefalografía y un método de etiquetado por frecuencia para evaluar cómo el cerebro sigue distintos niveles de estructura del habla en 21 niños y 23 adultos.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Durante la escucha en silencio, ambos grupos mostraron un fuerte seguimiento neural de múltiples niveles del habla, aunque los niños seguían las estructuras a nivel de frase con menos intensidad que los adultos.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "En las condiciones de escucha en silencio y de película muda, los niños exhibieron un seguimiento más fuerte de las estructuras del habla a nivel de sílaba en comparación con los adultos.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "Si bien el seguimiento de las estructuras jerárquicas del habla se mantuvo en gran medida cuando los participantes estaban distraídos por una tarea visual, se vio interrumpido en ambos grupos cuando escuchaban un habla competidor.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "El análisis indicó que, en presencia de habla competidora, los niños obtenían menos ganancia atencional para las frases, pero una ganancia relativamente mayor para las sílabas, lo que sugiere que la capacidad básica para procesar el habla jerárquico está presente en la infancia, pero la forma en que la atención controla este procesamiento sigue desarrollándose.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-08T19:25:03+00:00"
+}

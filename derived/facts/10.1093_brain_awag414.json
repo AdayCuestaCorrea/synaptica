@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1093/brain/awag414",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "b2ca62d6b6afc815",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-08T19:01:21+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study reviews evidence that primary cilia dysfunction is a shared cellular mechanism in amyotrophic lateral sclerosis and spinal muscular atrophy.",
+   "subject": "other"
+  },
+  {
+   "id": "f2",
+   "statement": "In ALS, motor neurons from patients and autopsy brain tissue showed fewer and shorter cilia, along with disrupted Sonic Hedgehog signaling, linked to specific risk genes.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "In SMA, a lack of SMN protein before birth leads to lower cilia density in living tissue and shorter cilia in lab cultures, which also disrupts Wnt signaling.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "The drug risdiplam was able to reverse the cilia defects in both lab cultures and in living animals when delivered through the placenta.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "Spinocerebellar ataxia type 11 is cited as a related example where a mutation in a cilia-related kinase is linked to the degeneration of specific brain cells in adults.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "The paper is a review that summarizes the structure of cilia, classic ciliopathies, and potential treatments for motor neuron diseases.",
+   "subject": "other"
+  }
+ ],
+ "rejected": []
+}

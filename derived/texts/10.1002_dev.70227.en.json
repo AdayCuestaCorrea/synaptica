@@ -1,0 +1,58 @@
+{
+ "study_id": "10.1002/dev.70227",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "4087d929bc840aa6",
+ "generated_at": "2026-12-08T19:02:23+00:00",
+ "word_count": 136,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers employed magnetoencephalography and a frequency-tagging method to assess how the brain follows different levels of speech structure in 21 children and 23 adults.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "During quiet listening, both groups demonstrated strong neural tracking of multiple speech levels, although children tracked phrase-level structures less strongly than adults.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "In both quiet listening and silent movie conditions, children exhibited stronger tracking of syllable-level speech structures compared to adults.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "While tracking of hierarchical speech structures was mostly maintained when participants were distracted by a visual task, it was disrupted in both groups when they listened to competing speech.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Analysis indicated that under competing speech, children had less attentional gain for phrases but relatively more gain for syllables, suggesting that the basic ability to process hierarchical speech is present in childhood, but the way attention controls this processing continues to develop.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-08T19:25:05+00:00"
+ }
+}

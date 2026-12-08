@@ -1,0 +1,46 @@
+{
+ "study_id": "10.1080/10903127.2026.2771928",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "28d04a3d8cfa45d9",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-08T18:59:15+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study was a retrospective analysis that combined prehospital and hospital records from the ESO Data Collaborative.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Neurologic emergencies were identified using the primary International Classification of Diseases, 10th Revision codes recorded in the emergency department.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The main outcome measured was whether emergency medical services documented a diagnostic impression of a neurologic emergency.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Among the 34,810 transports, 3.3% were found to have a neurologic emergency, which included 295 cases of stroke, 737 cases of seizure, and 134 cases of traumatic brain injury.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "Patients with a Glasgow Coma Scale score of 9 to 12 or less than 9 had a lower risk of their neurologic emergency being unidentified compared to patients with a score of 13 to 15.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "The risk of a neurologic emergency not being identified was increased for patients with suspected alcohol or drug use.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote",
+  "statement copies the source wording",
+  "statement copies the source wording"
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "study_id": "10.1073/pnas.2617723123",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "13dace15194a794a",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-08T18:57:10+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study looked at 47 people who had been diagnosed with a complete spinal cord injury.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Every person in the group was able to move their legs on purpose when a specific type of electrical stimulation was applied to their lower spine.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Using a lower level of electrical stimulation made it easier to tell the difference between when the legs were resting and when they were moving on purpose, compared with a higher level of stimulation.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The results show that how active the spinal cord networks are is closely linked to how well a person can move their legs on purpose.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The authors say their data strongly suggest that people with a complete spinal cord injury can regain useful control of their leg movements if the right kind of spinal stimulation is used.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote"
+ ]
+}

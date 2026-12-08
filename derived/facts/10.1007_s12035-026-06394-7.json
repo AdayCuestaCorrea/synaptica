@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1007/s12035-026-06394-7",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "89fac2f8e22aac03",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-08T18:52:00+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used a mass spectrometry technique to analyze 140 platelet samples from 18 people with Alzheimer's disease and 17 age-matched cognitively healthy controls.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The researchers examined four different types of platelet samples: resting cells, activated cells, and the fluids released by each of these groups.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "After grouping participants by their APOE gene status and initial platelet activity, the team found 244 proteins that differed significantly between the Alzheimer's group and the control group.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Most of the changed proteins were found in lower amounts in the Alzheimer's samples, affecting processes related to cell structure, protein production, and energy generation.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "Proteins involved in breaking down other proteins and handling specific chemical stress were found in higher amounts in the Alzheimer's samples.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "The biggest differences between the groups were seen in the platelets that had not been stimulated, suggesting a change in their basic, resting condition.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f7",
+   "statement": "The main measurement method was checked against a second, targeted testing method, and the two agreed on up to 88% of the results.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": []
+}
