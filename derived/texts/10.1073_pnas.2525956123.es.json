@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1073/pnas.2525956123",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "7aa8379c6ad1f696",
+ "generated_at": "2026-12-09T21:54:09+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores emplearon ratones adultos para poner a prueba un método que consiste en eliminar la microglía nativa, las células inmunitarias presentes de forma natural en el cerebro y la médula espinal, y sustituirla por células modificadas.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Las células trasplantadas, que portaban una modificación genética específica en su receptor de supervivencia, se establecieron con mayor eficacia, lo que les permitió superar a las propias células de recuperación del cerebro para expandirse más rápido y cubrir un territorio más amplio.",
+   "fact_ids": [
+    "f4",
+    "f6"
+   ]
+  },
+  {
+   "text": "Una vez introducidas en los ratones, estas células modificadas se extendieron por amplias zonas del cerebro y mostraron un aspecto y un comportamiento similares a los de las células inmunitarias propias del órgano, incluida su reacción ante la inflamación.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "La administración del antibiótico doxiciclina provocó que las células trasplantadas produjeran más factor neurotrófico derivado del cerebro y activaran su receptor en el tejido cerebral.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Los autores describen sus hallazgos como una demostración de concepto que muestra que las células inmunitarias modificadas pueden utilizarse para administrar factores de crecimiento al cerebro de manera controlada.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-09T21:59:21+00:00"
+ }
+}

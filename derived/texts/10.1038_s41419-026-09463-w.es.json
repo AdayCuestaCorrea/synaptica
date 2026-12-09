@@ -1,0 +1,58 @@
+{
+ "study_id": "10.1038/s41419-026-09463-w",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "3be2e95ebb50e256",
+ "generated_at": "2026-12-09T21:52:06+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores estudiaron la enfermedad de Parkinson en ratones mediante modelos inducidos por inyección de MPTP o mutaciones genéticas específicas.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "La imagen de alta resolución reveló que la proteína DNAJC6 facilita el transporte de la proteína STING desde las vesículas hasta los lisosomas, un proceso que las mutaciones específicas de DNAJC6 alteran, provocando la acumulación y activación de STING.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "Esta activación de STING desencadena la degradación de la proteína GPX4, lo que contribuye a la neuroferroptosis, un tipo específico de muerte celular observado principalmente en las neuronas de los ratones afectados.",
+   "fact_ids": [
+    "f7",
+    "f6"
+   ]
+  },
+  {
+   "text": "En estos modelos animales, aumentar los niveles normales de DNAJC6 redujo la inflamación y protegió a las neuronas productoras de dopamina, mientras que introducir mutaciones o disminuir los niveles de DNAJC6 agravó los síntomas de la enfermedad y el daño celular.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "El estudio sugiere que la activación de STING en las neuronas podría estar impulsada por el interferón y niveles elevados de calcio, en lugar de la vía estándar que se observa habitualmente en las células inmunitarias.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-09T21:59:21+00:00"
+ }
+}

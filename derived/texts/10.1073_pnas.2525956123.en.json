@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1073/pnas.2525956123",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "7aa8379c6ad1f696",
+ "generated_at": "2026-12-09T21:54:09+00:00",
+ "word_count": 136,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers used adult mice to test a method for removing native microglia, the immune cells naturally found in the brain and spinal cord, and replacing them with modified cells.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Transplanted cells carrying a specific genetic modification to their survival receptor established themselves better, gaining an edge over the brain's own recovering cells to spread faster and cover more territory.",
+   "fact_ids": [
+    "f4",
+    "f6"
+   ]
+  },
+  {
+   "text": "Once moved into the mice, these modified cells spread across wide areas of the brain and looked and behaved like the brain's own immune cells, including reacting to inflammation.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "Administering the antibiotic doxycycline triggered the transplanted cells to produce more brain-derived neurotrophic factor and activate its receptor in the brain.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "The authors describe their findings as a proof-of-concept showing that modified immune cells can be used to deliver growth factors to the brain in a controlled way.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-09T21:59:21+00:00"
+ }
+}

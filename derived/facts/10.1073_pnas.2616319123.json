@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1073/pnas.2616319123",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "e527d2104e419214",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-09T21:32:19+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study investigated how brain cell activity regulates the stability of a protein called Neuroligin 2 (NL2) using a chemical tagging process.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "Researchers used a broad protein analysis method to find that a specific enzyme named USP8 binds directly to NL2.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "The enzyme USP8 was shown to block the addition of a chemical tag to a specific spot on the NL2 protein, a spot identified as lysine 749.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "When the USP8 enzyme was disabled, the NL2 protein became unstable, causing inhibitory receptors to scatter and the brain's calming signals to fail.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "The loss of this molecular control caused the neural network to become overly excited, resulting in higher rates of electrical firing.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "In mice, removing the USP8 gene or blocking it with drugs led to behaviors similar to autism, such as poor social interaction and increased anxiety.",
+   "subject": "animals"
+  },
+  {
+   "id": "f7",
+   "statement": "The authors suggest that the connection between USP8 and NL2 is a key control point for brain balance and a potential target for treating autism.",
+   "subject": "other"
+  }
+ ],
+ "rejected": []
+}

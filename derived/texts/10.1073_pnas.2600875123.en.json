@@ -1,0 +1,45 @@
+{
+ "study_id": "10.1073/pnas.2600875123",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "83eadc1d83679933",
+ "generated_at": "2026-12-09T21:56:14+00:00",
+ "word_count": 82,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers measured GABAergic inhibition, the suppressive signaling in the brain, in slices from mice while artificially altering the size of the brain's fluid space using chemical solutions.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "The strength of this continuous inhibition changed in direct proportion to the volume of the fluid space, behaving like a substance diluted in a larger or smaller container.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "The authors excluded the possibility that changes in GABA removal caused these effects, noting that this mechanism controls excitability separately from standard GABA release or receptor processes.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-09T21:59:22+00:00"
+ }
+}

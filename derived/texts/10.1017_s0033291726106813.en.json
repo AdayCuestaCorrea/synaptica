@@ -1,0 +1,51 @@
+{
+ "study_id": "10.1017/s0033291726106813",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "e370919cbc77b740",
+ "generated_at": "2026-12-09T21:41:53+00:00",
+ "word_count": 104,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers applied statistical models to determine whether genetic risk for depression modified the association between sleep and activity metrics and the severity of depressive symptoms.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Specifically, a higher genetic risk score, elevated resting heart rate, increased sedentary time, and greater sleep variability were associated with more severe symptoms, whereas higher step counts and physical activity at various intensities were linked to less severe symptoms.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "The association between sleep variability and symptom severity was notably stronger among teenagers possessing a higher genetic risk for depression.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "These patterns remained consistent across different ancestry groups, though the authors emphasize that these findings require confirmation in longitudinal studies.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-09T21:58:20+00:00"
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1038/s41419-026-09463-w",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "5e9c151febc3e7ef",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-09T21:29:15+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used mice with Parkinson's disease induced by MPTP injection or a specific genetic mutation.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "High-resolution imaging showed that the DNAJC6 protein helps move the STING protein from vesicles to lysosomes for breakdown.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "Specific mutations in DNAJC6 prevented the proper transport of STING, causing it to build up and activate, which then triggered the breakdown of the GPX4 protein.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "In the mouse models, increasing the amount of normal DNAJC6 protein reduced inflammation and protected dopamine-producing neurons.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "Introducing DNAJC6 mutations or reducing its levels made the disease symptoms and cellular damage worse in the mice.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "The researchers observed that the STING and GPX4 proteins were mainly present in the neurons of the Parkinson's disease mice.",
+   "subject": "animals"
+  },
+  {
+   "id": "f7",
+   "statement": "The activation of STING was found to cause the breakdown of GPX4, a process that contributes to a specific type of cell death called neuro-ferroptosis.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f8",
+   "statement": "The study suggests that STING activation in neurons might be caused by interferon and high calcium levels, rather than the usual pathway seen in immune cells.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": []
+}

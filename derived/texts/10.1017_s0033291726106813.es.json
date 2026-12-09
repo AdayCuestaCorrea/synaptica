@@ -1,0 +1,51 @@
+{
+ "study_id": "10.1017/s0033291726106813",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "e370919cbc77b740",
+ "generated_at": "2026-12-09T21:41:53+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores aplicaron modelos estadísticos para determinar si el riesgo genético de depresión modificaba la asociación entre las métricas de sueño y actividad y la gravedad de los síntomas depresivos.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Concretamente, una puntuación de riesgo genético más alta, una frecuencia cardíaca en reposo elevada, un mayor tiempo sedentario y una mayor variabilidad del sueño se asociaron con síntomas más graves, mientras que un mayor número de pasos y la actividad física de distintas intensidades se vincularon con síntomas menos severos.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "La asociación entre la variabilidad del sueño y la gravedad de los síntomas fue notablemente más fuerte entre los adolescentes con un mayor riesgo genético de depresión.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "Estos patrones se mantuvieron consistentes en distintos grupos de ascendencia, aunque los autores enfatizan que estos hallazgos requieren confirmación en estudios longitudinales.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-09T21:58:20+00:00"
+ }
+}

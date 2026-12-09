@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1021/acssensors.6c04053",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "18377bc805a7e46f",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-09T21:27:08+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study aimed to create a new calcium sensor that is both bright and resistant to fading during long imaging sessions, based on a specific fluorescent protein called mStayGold.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "Researchers used a method involving testing many different spots for modification and guided evolution to create a stable base version of the fluorescent protein.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "A calcium-binding component made of calmodulin and a peptide was added to the base protein, and the combination was repeatedly tweaked to improve how well it glows and reacts to calcium.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "The final sensor, named HiCaRI, showed a strong decrease in brightness when calcium was present, with a specific sensitivity level measured at 155 nanomolar calcium concentration.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "The new sensor is brighter and lasts longer under light exposure compared to older calcium sensors that are based on green fluorescent protein.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "When tested in lab-grown nerve cells, the sensor reliably detected short bursts of calcium activity that happened naturally in the cells.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f7",
+   "statement": "The findings show that this type of fluorescent protein can be used to build durable calcium sensors and that the new tool is suitable for watching calcium changes in neurons over extended periods.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": []
+}

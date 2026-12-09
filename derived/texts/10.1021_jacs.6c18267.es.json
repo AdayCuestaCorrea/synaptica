@@ -1,0 +1,51 @@
+{
+ "study_id": "10.1021/jacs.6c18267",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "f23c0aa1d85d61ff",
+ "generated_at": "2026-12-09T21:50:04+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores han desarrollado un nanosensor que combina la sujeción eléctrica de células con la detección química para monitorizar interacciones individuales entre células asesinas naturales y células cancerosas.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Este dispositivo emplea una sonda química para detectar cuándo la perforina crea agujeros en la membrana de la célula diana, mientras que una reacción interna independiente mide la actividad de la granzima B, una proteína que elimina la célula diana.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "El sensor se probó en pares de células asesinas naturales y células de leucemia humana para distinguir los ataques exitosos de los intentos fallidos en los que la célula diana sobrevive.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "Este método permite a los investigadores observar en tiempo real la conexión entre el daño en la membrana y la actividad interna de eliminación celular.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-09T21:59:20+00:00"
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1021/acssensors.6c04053",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "71aeb1b0d8215bbd",
+ "generated_at": "2026-12-09T21:47:01+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores desarrollaron un nuevo sensor de calcio basado en la proteína fluorescente mStayGold, utilizando la evolución guiada para crear una versión base estable.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Añadieron un componente de unión al calcio compuesto por calmodulina y un péptido, y ajustaron repetidamente la combinación para mejorar su brillo y su respuesta al calcio.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "El sensor resultante, denominado HiCaRI, mostró una fuerte disminución del brillo en presencia de calcio, con un nivel de sensibilidad específico medido a una concentración de calcio de 155 nanomolar.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "Esta herramienta es más brillante y tiene una mayor durabilidad bajo exposición a la luz que los sensores anteriores de proteína fluorescente verde, y detectó de forma fiable ráfagas breves de actividad natural de calcio en células nerviosas cultivadas en laboratorio.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Los autores sugieren que esta proteína fluorescente puede utilizarse para construir sensores de calcio duraderos, aptos para observar los cambios de calcio en las neuronas durante períodos prolongados.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-09T21:58:21+00:00"
+ }
+}

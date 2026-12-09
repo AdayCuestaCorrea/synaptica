@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1073/pnas.2618120123",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "c39ebeb7738b9bb4",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-09T21:34:24+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study analyzed 1,644 neonatal brain MRI scans from the HEALthy Brain and Child Development Study to automatically identify and measure developing teeth.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The researchers measured the size, mineral content, and shape of the teeth in the images.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The computer model used to find the teeth in the images was highly accurate, with a score of 0.94.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "The dental measurements were better at estimating the babies' age than standard body measurements, with an average error of 6.9 days.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The level of dental maturity at birth was linked to the baby's sex, how long the pregnancy lasted, and the mother's body mass index before pregnancy.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "Babies whose teeth were more developed at birth tended to get their first tooth earlier and had more teeth by their first birthday.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "The method for measuring teeth and estimating age worked correctly when tested on a separate group of babies.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

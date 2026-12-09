@@ -1,0 +1,37 @@
+{
+ "study_id": "10.1021/acssensors.6c02809",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "028cc5fbff1a8782",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-09T21:26:04+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The researchers built a specialized microelectrode array to track brain activity in the preoptic region of mice.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "The study measured both behavior and electrical brain signals in mice while gradually raising the dose of the anesthetic sevoflurane.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "At low anesthetic levels, the preoptic area consistently switched back and forth between two distinct electrical patterns: light anesthesia and burst suppression.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Different types of neurons in the preoptic area reacted in clearly different ways to the changing anesthetic states.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "The results add support to the idea that anesthesia involves shifting between unstable states rather than a single steady condition.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

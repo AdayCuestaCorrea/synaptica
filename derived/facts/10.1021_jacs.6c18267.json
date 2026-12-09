@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1021/jacs.6c18267",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "d5e2df23026d77a7",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-09T21:28:10+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study aims to understand how the timing of membrane damage by perforin affects the delivery of granzyme into target cells at single immune synapses.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "The researchers created a new nanosensor that combines electrical cell clamping with chemical detection to monitor single interactions between natural killer cells and cancer cells.",
+   "subject": "other"
+  },
+  {
+   "id": "f3",
+   "statement": "A chemical probe was used to detect when perforin created holes in the target cell membrane, allowing the probe to enter and produce an electrical signal.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "A separate chemical reaction inside the cell was used to measure the activity of granzyme B, a protein that kills the target cell.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "The sensor was tested on pairs of natural killer cells and human leukemia cells to tell apart successful kills from failed attempts where the target cell survived.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "The method allows researchers to watch the connection between membrane damage and internal cell-killing activity happen in real time.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": []
+}

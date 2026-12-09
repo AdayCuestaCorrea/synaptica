@@ -1,0 +1,45 @@
+{
+ "study_id": "10.1038/s41593-026-02524-5",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "81c3bd713a867d8b",
+ "generated_at": "2026-12-09T21:37:34+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "En un estudio sobre la esclerosis lateral amiotrófica (ELA) humana, los investigadores observaron que una mayor cantidad total de intrones con repeticiones se asociaba con un inicio más temprano de los síntomas, mientras que una mayor proporción de ARN intrónico se vinculaba con una progresión más rápida de la enfermedad; estos intrones contenían más secuencias capaces de formar bucles R, estructuras en las que el ARN desplaza al ADN, especialmente en regiones de repeticiones de hexanucleót.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Se determinó que la proteína SFPQ suprime los intrones que contienen bucles R en las neuronas motoras humanas, mientras que las proteínas TDP-43 y FUS no ejercían este efecto.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Los investigadores validaron el valor pronóstico de intrones específicos sensibles a SFPQ utilizando datos de secuenciación de ARN de células sanguíneas de pacientes con ELA esporádica, y los microARN presentes en el plasma que provienen de estos intrones pueden agrupar a los pacientes con ELA según la progresión de su enfermedad.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-09T21:58:20+00:00"
+ }
+}

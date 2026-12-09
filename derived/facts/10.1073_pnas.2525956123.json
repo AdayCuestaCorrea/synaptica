@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1073/pnas.2525956123",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "e9b79389fecbb5f0",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-09T21:30:17+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used adult mice as an animal model to test a method for removing native brain immune cells and replacing them with modified cells that can produce a specific protein on demand.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "The research focuses on microglia, which are the immune cells naturally found in the brain and spinal cord, as potential carriers for medical treatments.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "Giving the mice the antibiotic doxycycline triggered the transplanted cells to produce more brain-derived neurotrophic factor and activate its receptor in the brain.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Transplanted cells that carried a specific genetic modification to their survival receptor were better able to establish themselves in the host brain.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "After being moved into the mice, the modified cells spread across wide areas of the brain and looked and behaved like the brain's own immune cells, including reacting to inflammation.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "The genetic modification gave the transplanted cells an edge over the brain's own recovering cells, allowing them to spread faster and cover more territory.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f7",
+   "statement": "The authors describe their findings as a proof-of-concept showing that modified immune cells can be used to deliver growth factors to the brain in a controlled way.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

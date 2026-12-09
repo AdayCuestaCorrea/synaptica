@@ -1,0 +1,50 @@
+{
+ "study_id": "10.1021/acssensors.6c02809",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "3d490531df7d5a77",
+ "generated_at": "2026-12-09T21:43:56+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores emplearon una matriz de microelectrodos especializada para monitorizar las señales eléctricas cerebrales y el comportamiento de ratones mientras se les administraban dosis gradualmente crecientes del anestésico sevoflurano.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Durante los periodos de baja concentración anestésica, el área preóptica parecía alternar entre dos patrones eléctricos distintos, lo que sugiere un cambio entre la anestesia ligera y la supresión por ráfagas.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Los distintos tipos de neuronas presentes en esta región mostraron respuestas claramente diferentes ante estos estados anestésicos cambiantes.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "Estos hallazgos aportan un apoyo adicional a la hipótesis de que la anestesia implica transiciones entre estados inestables, en lugar de un único estado estable.",
+   "fact_ids": [
+    "f5"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-09T21:58:21+00:00"
+ }
+}

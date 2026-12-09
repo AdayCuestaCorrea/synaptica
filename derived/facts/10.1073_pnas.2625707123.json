@@ -1,0 +1,29 @@
+{
+ "study_id": "10.1073/pnas.2625707123",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "35c8ab5198df017b",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-09T21:35:27+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Turning on G12/13 signaling in AgRP neurons made these brain cells more active, which led to the mice eating more, gaining weight, and storing more fat.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "The hormone ghrelin could only activate AgRP neurons and trigger eating when the G12/13 signaling pathway was working normally.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "The results suggest that medicines aimed at G12/13 signaling in these brain cells could help lower food intake in humans with obesity.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote"
+ ]
+}

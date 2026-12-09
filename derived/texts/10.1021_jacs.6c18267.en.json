@@ -1,0 +1,51 @@
+{
+ "study_id": "10.1021/jacs.6c18267",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "f23c0aa1d85d61ff",
+ "generated_at": "2026-12-09T21:50:04+00:00",
+ "word_count": 103,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers developed a nanosensor that combines electrical cell clamping with chemical detection to monitor single interactions between natural killer cells and cancer cells.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "This device uses a chemical probe to detect when perforin creates holes in the target cell membrane, while a separate internal reaction measures the activity of granzyme B, a protein that kills the target cell.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "The sensor was tested on pairs of natural killer cells and human leukemia cells to distinguish successful kills from failed attempts where the target cell survived.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "The method allows researchers to watch the connection between membrane damage and internal cell-killing activity happen in real time.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-09T21:59:20+00:00"
+ }
+}

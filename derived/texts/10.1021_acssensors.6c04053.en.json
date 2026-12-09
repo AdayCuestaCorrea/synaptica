@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1021/acssensors.6c04053",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "71aeb1b0d8215bbd",
+ "generated_at": "2026-12-09T21:47:01+00:00",
+ "word_count": 127,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers developed a new calcium sensor based on the fluorescent protein mStayGold by using guided evolution to create a stable base version.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "They added a calcium-binding component made of calmodulin and a peptide, then repeatedly tweaked the combination to improve its glow and reaction to calcium.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "The resulting sensor, named HiCaRI, showed a strong decrease in brightness when calcium was present, with a specific sensitivity level measured at 155 nanomolar calcium concentration.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "This tool is brighter and lasts longer under light exposure than older green fluorescent protein sensors, and it reliably detected short bursts of natural calcium activity in lab-grown nerve cells.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "The authors suggest that this fluorescent protein can be used to build durable calcium sensors suitable for watching calcium changes in neurons over extended periods.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-09T21:58:21+00:00"
+ }
+}

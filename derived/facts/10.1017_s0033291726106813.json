@@ -1,0 +1,44 @@
+{
+ "study_id": "10.1017/s0033291726106813",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "402ffbf683438502",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-09T21:25:03+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Researchers used statistical models to check if genetic risk for depression changed the link between sleep and activity measures and how severe depression symptoms were.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "A higher genetic risk score for depression, a higher resting heart rate, more time spent sitting, and more variation in sleep were linked to more severe depression symptoms.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Taking more steps and being more physically active at different intensity levels were linked to less severe depression symptoms.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The connection between sleep variation and depression severity was stronger for teenagers who had a higher genetic risk for depression.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The results were mostly the same when the researchers looked at different ancestry groups separately.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "The authors note that these findings need to be confirmed in studies that follow people over time.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote"
+ ]
+}

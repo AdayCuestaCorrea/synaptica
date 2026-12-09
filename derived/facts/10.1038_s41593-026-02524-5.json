@@ -1,0 +1,39 @@
+{
+ "study_id": "10.1038/s41593-026-02524-5",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "11a0eb6417172518",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-09T21:22:57+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "A higher total amount of repeat-containing introns was linked to an earlier start of symptoms, while a higher proportion of intronic RNA output was linked to faster disease progression.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "In ALS, these introns contained more sequences capable of forming R-loops, especially at hexanucleotide repeat regions.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The protein SFPQ was found to suppress R-loop-containing introns in human motor neurons, while the proteins TDP-43 and FUS did not have this effect.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The researchers validated that specific SFPQ-responsive introns have prognostic value using RNA sequencing data from blood cells of patients with sporadic ALS.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "MicroRNAs found in plasma that come from these introns can group ALS patients based on how their disease progresses.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "statement copies the source wording"
+ ]
+}

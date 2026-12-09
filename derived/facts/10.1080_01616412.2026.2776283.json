@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1080/01616412.2026.2776283",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "be3a583ced42db06",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-09T21:37:34+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The research used a mouse model of partial sciatic nerve injury to test how treating stem cells with adrenaline affects nerve repair.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Stem cells were left alone or treated for one day with adrenaline, or adrenaline combined with the blockers propranolol or phentolamine, before being implanted into the mice.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "The mice's sensitivity to cold and their ability to balance on a spinning rod were measured at four, six, eight, and ten weeks after the injury.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Treating the cells with adrenaline raised the levels of specific nerve-related genes, but adding the blocker phentolamine lowered those gene levels compared to adrenaline alone.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "By the tenth week, mice that received stem cells treated with adrenaline or its combinations had thicker nerve fibers and more myelinated axons than mice with the nerve injury but no cell treatment.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "Compared to mice receiving untreated stem cells, those receiving adrenaline-treated cells had more myelinated axons and signs that the nerve and nearby muscle were better preserved.",
+   "subject": "animals"
+  },
+  {
+   "id": "f7",
+   "statement": "While the cell-treated groups appeared to have less microscopic damage to the nerve structure than the injury-only group, this difference was not statistically significant.",
+   "subject": "animals"
+  },
+  {
+   "id": "f8",
+   "statement": "The authors note that these are preliminary results suggesting a role for a specific type of adrenaline receptor, but the exact mechanisms and effects of the blocking drugs are not yet fully understood.",
+   "subject": "other"
+  }
+ ],
+ "rejected": []
+}

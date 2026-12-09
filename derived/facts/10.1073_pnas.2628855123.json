@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1073/pnas.2628855123",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "8d5e7476fd3c53e2",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-09T21:36:29+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Leigh syndrome is a serious childhood brain disorder linked to problems with how mitochondria make energy.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Two specific genetic changes in a protein called NDUFV1, found in people with Leigh syndrome, sit close to where the molecule NADH binds.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "When these changes were added to the energy-producing machinery of E. coli bacteria, the protein became less stable and worked less efficiently.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "One of the changed versions of the protein produced much more of a type of harmful chemical byproduct called reactive oxygen species.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "In one version, the shape change pushed the fuel molecule out of place, blocking the normal energy transfer and letting oxygen get into the active area.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "In the other version, the protein could no longer tell the difference between the fuel it needs and the waste product, which slowed down the flow of electrons.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f7",
+   "statement": "These findings explain at the molecular level how the energy system breaks down in people with Leigh syndrome.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote"
+ ]
+}
