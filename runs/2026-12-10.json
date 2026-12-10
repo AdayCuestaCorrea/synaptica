@@ -1,0 +1,148 @@
+[
+ {
+  "started_at": "2026-12-10T01:06:52Z",
+  "trigger": "backup",
+  "changed": true,
+  "status": "failed",
+  "finished_at": "2026-12-10T01:13:39Z",
+  "steps": [
+   {
+    "name": "Set up job",
+    "conclusion": "success",
+    "seconds": 2
+   },
+   {
+    "name": "Run actions/checkout@v7.0.1",
+    "conclusion": "success",
+    "seconds": 2
+   },
+   {
+    "name": "Check out the data branch",
+    "conclusion": "success",
+    "seconds": 2
+   },
+   {
+    "name": "Restore the private cache",
+    "conclusion": "success",
+    "seconds": 1
+   },
+   {
+    "name": "Run astral-sh/setup-uv@v10.3.3",
+    "conclusion": "success",
+    "seconds": 5
+   },
+   {
+    "name": "Install",
+    "conclusion": "success",
+    "seconds": 1
+   },
+   {
+    "name": "Anything new?",
+    "conclusion": "success",
+    "seconds": 25
+   },
+   {
+    "name": "Ingest",
+    "conclusion": "success",
+    "seconds": 376
+   },
+   {
+    "name": "dbt build (for the classifier)",
+    "conclusion": "failure",
+    "seconds": 8
+   },
+   {
+    "name": "Groq key accepted",
+    "conclusion": "success",
+    "seconds": 1
+   },
+   {
+    "name": "Judge pending texts (Groq)",
+    "conclusion": "failure",
+    "seconds": 0
+   },
+   {
+    "name": "Checkpoint after judging",
+    "conclusion": "success",
+    "seconds": 2
+   },
+   {
+    "name": "Filter and classify (Groq)",
+    "conclusion": "failure",
+    "seconds": 7
+   },
+   {
+    "name": "Checkpoint after classifying",
+    "conclusion": "success",
+    "seconds": 2
+   },
+   {
+    "name": "Summarize (Groq)",
+    "conclusion": "failure",
+    "seconds": 2
+   },
+   {
+    "name": "Checkpoint the private cache",
+    "conclusion": "success",
+    "seconds": 2
+   },
+   {
+    "name": "dbt build",
+    "conclusion": "failure",
+    "seconds": 4
+   },
+   {
+    "name": "Mirror due?",
+    "conclusion": "success",
+    "seconds": 0
+   },
+   {
+    "name": "Build the website",
+    "conclusion": "failure",
+    "seconds": 1
+   },
+   {
+    "name": "Sofía's review queue",
+    "conclusion": "failure",
+    "seconds": 1
+   }
+  ],
+  "sources_changed": {},
+  "summary": null,
+  "changes_since_previous": {},
+  "dbt": {
+   "counts": {
+    "fail": 1,
+    "pass": 48,
+    "skipped": 30,
+    "success": 27
+   },
+   "tests": {
+    "data": {
+     "fail": 1,
+     "pass": 47,
+     "skipped": 19
+    },
+    "unit": {
+     "pass": 1,
+     "skipped": 6
+    }
+   },
+   "issues": [
+    {
+     "status": "fail",
+     "node": "accepted_values_stg_europepmc__records_is_open_access__True",
+     "failures": 1
+    }
+   ]
+  },
+  "llm_tokens": {
+   "qwen/qwen3.8-27b": {
+    "requests": 1,
+    "tokens": 1784
+   }
+  },
+  "texts": {},
+  "titles": {}
+ }
+]
