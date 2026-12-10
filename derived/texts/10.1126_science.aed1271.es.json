@@ -1,0 +1,44 @@
+{
+ "study_id": "10.1126/science.aed1271",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "0d0dbd25eac5c06c",
+ "generated_at": "2026-12-10T23:19:51+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "En modelos animales, los investigadores identificaron una vía de comunicación entre los tumores con mutación en BAP1 y el tronco encefálico, donde las células tumorales producen noradrenalina para fomentar el crecimiento nervioso hacia el tumor.",
+   "fact_ids": [
+    "f1",
+    "f4"
+   ]
+  },
+  {
+   "text": "Esta actividad neural implica señales del locus coeruleus que activan la glándula suprarrenal para liberar más noradrenalina, lo cual afecta al corazón y desplaza la producción de células de la médula ósea hacia la mielopoyesis.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Cuando se interrumpió el circuito de comunicación entre el tumor y el sistema nervioso, el crecimiento tumoral se ralentizó.",
+   "fact_ids": [
+    "f3"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-10T23:39:27+00:00"
+ }
+}

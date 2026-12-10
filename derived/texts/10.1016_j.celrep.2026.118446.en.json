@@ -1,0 +1,53 @@
+{
+ "study_id": "10.1016/j.celrep.2026.118446",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "6d9a9f8ce8dd577e",
+ "generated_at": "2026-12-10T23:33:18+00:00",
+ "word_count": 117,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers tested macrophages derived from mouse bone marrow, which carried a specific genetic modification to Rac2, against human A172 glioblastoma cells in both two-dimensional and three-dimensional cultures.",
+   "fact_ids": [
+    "f1",
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "In a three-dimensional assay using the vascularized membranes of developing chick eggs, these modified macrophages reduced the tumor mass more effectively than standard modified macrophages.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "The genetic alteration also enabled the macrophages to engulf glioma cells coated with specific antibodies without a chimeric antigen receptor, while simultaneously increasing the release of the signaling protein IL-1α under conditions mimicking the tumor environment.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "Based on these findings, the authors suggest that enhancing this specific protein might represent a useful strategy for improving cancer therapies that utilize immune cells.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-10T23:40:30+00:00"
+ }
+}

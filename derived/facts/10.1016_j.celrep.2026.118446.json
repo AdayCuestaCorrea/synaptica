@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1016/j.celrep.2026.118446",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "0166edb540433253",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-10T23:11:29+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used macrophages taken from mouse bone marrow that were modified with a specific genetic change to Rac2.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "The modified macrophages were tested against human A172 glioblastoma cells.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "The researchers tested the modified immune cells in both flat two-dimensional cultures and three-dimensional models.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "A three-dimensional test was performed on the membranes of developing chick eggs, which have blood vessels and a soft structure.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "The modified macrophages shrank the tumor mass more than the standard modified macrophages did in the egg model.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "The genetic change also helped macrophages eat glioma cells that were coated with specific antibodies, even without the chimeric antigen receptor.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f7",
+   "statement": "The modified cells released more of a signaling protein called IL-1α, even when exposed to conditions that imitate the tumor's environment.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f8",
+   "statement": "The authors suggest that boosting this specific protein could be a useful approach for improving cancer treatments that use immune cells.",
+   "subject": "other"
+  }
+ ],
+ "rejected": []
+}

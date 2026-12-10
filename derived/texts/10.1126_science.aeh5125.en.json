@@ -1,0 +1,43 @@
+{
+ "study_id": "10.1126/science.aeh5125",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "2b573d2c229ccbaf",
+ "generated_at": "2026-12-10T23:21:06+00:00",
+ "word_count": 73,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers tested rhesus macaques using a combinatorial optimization task to observe how the animals estimate the best possible result based on previously seen choices.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Recordings from individual neurons in the dorsolateral prefrontal cortex revealed activity matching the calculation of the best possible outcome, even when the animals faced a problem for the first time.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "These findings suggest that this brain region is involved in the real-time analysis of complex problems like economic decisions.",
+   "fact_ids": [
+    "f3"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-10T23:39:28+00:00"
+ }
+}

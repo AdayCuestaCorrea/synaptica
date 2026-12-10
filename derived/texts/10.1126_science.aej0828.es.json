@@ -1,0 +1,45 @@
+{
+ "study_id": "10.1126/science.aej0828",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "a2ea1f2a5c24c6a3",
+ "generated_at": "2026-12-10T23:23:08+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores emplearon ratones carentes del gen Depdc5 y neuronas humanas para estudiar cómo se desarrollan las convulsiones y los problemas de memoria a través de distintas vías una vez que mTORC1, un complejo proteico que regula el crecimiento celular, se vuelve excesivamente activo.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Si bien el tratamiento de los ratones con rapamicina retrasó el inicio de las convulsiones, no mejoró su memoria; en cambio, bloquear la respuesta integrada al estrés, un mecanismo de defensa celular, mejoró la memoria, pero no detuvo las convulsiones.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "La eliminación del gen Raptor en los ratones corrigió las convulsiones, los problemas de memoria y la reducción de la esperanza de vida al restablecer las vías de señalización, y se creó un nuevo fármaco, un oligonucleótido antisentido dirigido contra Raptor, para revertir las convulsiones, restaurar la memoria y prolongar la vida en estos animales.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-10T23:39:29+00:00"
+ }
+}

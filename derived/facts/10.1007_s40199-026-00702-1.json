@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1007/s40199-026-00702-1",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "f2bc978438c39e60",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-10T23:08:27+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The research compared the effects of three gut-derived compounds, urolithin A, its methylated form, and urolithin B, on glioblastoma.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "The study used computer simulations and lab tests on U-87 MG brain tumor cells to check how the compounds affect cell survival and division.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "Computer analysis linked the compounds to major cancer signaling routes, with the methylated form specifically connecting to energy metabolism and immune checkpoint pathways.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "Simulations suggested that urolithin A and its methylated form fit best with the AKT1 protein, while urolithin B fit best with MMP9.",
+   "subject": "computational"
+  },
+  {
+   "id": "f5",
+   "statement": "The analysis found a link between key target proteins and immune-suppressing cells, but the authors note this does not prove the compounds actually change the immune system.",
+   "subject": "computational"
+  },
+  {
+   "id": "f6",
+   "statement": "Lab tests showed all three compounds reduced the survival of tumor cells, with urolithin A being the most effective at killing them.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f7",
+   "statement": "The results provide early evidence that these compounds can harm glioblastoma cells in a lab setting.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f8",
+   "statement": "The authors state that the predicted effects of the methylated compound are only a starting point and need more testing before any conclusions can be drawn.",
+   "subject": "computational"
+  }
+ ],
+ "rejected": []
+}

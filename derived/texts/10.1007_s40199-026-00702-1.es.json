@@ -1,0 +1,58 @@
+{
+ "study_id": "10.1007/s40199-026-00702-1",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "ab78c69922294a87",
+ "generated_at": "2026-12-10T23:29:14+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores emplearon simulaciones informáticas y pruebas de laboratorio en células de tumor cerebral U-87 MG para comparar cómo tres compuestos derivados del intestino, la urolitina A, su forma metilada y la urolitina B, afectan la supervivencia y la división celular.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "El análisis computacional vinculó estos compuestos con las principales vías de señalización del cáncer, sugiriendo que la urolitina A y su forma metilada se ajustan mejor a la proteína AKT1, mientras que la urolitina B encaja mejor con MMP9.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Aunque el análisis halló un vínculo entre las proteínas diana clave y las células inmunosupresoras, los autores señalan que esto no demuestra que los compuestos modifiquen realmente el sistema inmunitario.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "Las pruebas de laboratorio mostraron que los tres compuestos reducen la supervivencia de las células tumorales, siendo la urolitina A la más eficaz, lo que proporciona evidencia preliminar de que estos compuestos pueden dañar las células de glioblastoma en un entorno de laboratorio.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "Los autores afirman que los efectos previstos del compuesto metilado son solo un punto de partida y requieren más pruebas antes de que se puedan extraer conclusiones.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-10T23:40:28+00:00"
+ }
+}

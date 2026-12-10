@@ -1,0 +1,53 @@
+{
+ "study_id": "10.1016/j.celrep.2026.118446",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "6d9a9f8ce8dd577e",
+ "generated_at": "2026-12-10T23:33:18+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores probaron macrófagos derivados de la médula ósea de ratón, portadores de una modificación genética específica en Rac2, frente a células humanas de glioblastoma A172 en cultivos bidimensionales y tridimensionales.",
+   "fact_ids": [
+    "f1",
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "En un ensayo tridimensional que utilizaba las membranas vascularizadas de huevos de pollo en desarrollo, estos macrófagos modificados redujeron la masa tumoral con mayor eficacia que los macrófagos modificados estándar.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "La alteración genética también permitió a los macrófagos fagocitar células de glioma recubiertas con anticuerpos específicos sin necesidad de un receptor quimérico de antígeno, al tiempo que aumentaba la liberación de la proteína de señalización IL-1α en condiciones que imitaban el entorno tumoral.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "A partir de estos hallazgos, los autores sugieren que potenciar esta proteína específica podría representar una estrategia útil para mejorar las terapias contra el cáncer que utilizan células inmunitarias.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-10T23:40:30+00:00"
+ }
+}

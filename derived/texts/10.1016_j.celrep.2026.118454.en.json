@@ -1,0 +1,51 @@
+{
+ "study_id": "10.1016/j.celrep.2026.118454",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "950318db9045e497",
+ "generated_at": "2026-12-10T23:35:21+00:00",
+ "word_count": 131,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers used mice with heart failure, gut bacteria transfers, broad biological data analysis, and a light-based tracking method to investigate the link between heart failure and cognitive issues.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "While mice with heart failure showed cognitive problems and changes in gut bacteria, human patients with the condition were found to have higher levels of the immune protein interleukin-17.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "In the mice, heart failure was associated with more Th17 immune cells in the blood, higher levels of IL-17A in the colon and hippocampus, damage to the blood-brain barrier, and the entry of these cells into the brain.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Blocking the movement of Th17 cells or stopping the Th17/IL-17 immune pathway lowered the number of these cells in the brain and improved cognitive performance in the mice.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-10T23:40:33+00:00"
+ }
+}

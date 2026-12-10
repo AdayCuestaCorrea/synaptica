@@ -1,0 +1,51 @@
+{
+ "study_id": "10.1016/j.celrep.2026.118467",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "69252023f8f11fff",
+ "generated_at": "2026-12-10T23:37:24+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores emplearon ratas transgénicas y una prueba conductual de aseo a compañeros de jaula en estado de angustia para estudiar cómo se forman y expresan los vínculos sociales específicos.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Observaron que la tendencia a asear a un compañero concreto puede separarse de la capacidad de reconocer a ese individuo, ya que la eliminación de neuronas que expresan el receptor de oxitocina o la supresión del gen de dicho receptor en el hipocampo dorsal impidió a las ratas generar respuestas de afiliación hacia compañeros nuevos.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "Los grupos específicos de neuronas activados durante la interacción con un compañero establecido son necesarios para mostrar afiliación hacia esa persona en particular, y, tras desactivar estos grupos neuronales, pasar más tiempo con el mismo compañero no restauró la afiliación, aunque la inyección de oxitocina en el hipocampo dorsal aumentó las respuestas de afiliación.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Los hallazgos sugieren que el hipocampo dorsal utiliza mecanismos distintos para formar y para expresar la afiliación específica hacia una pareja.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-10T23:41:29+00:00"
+ }
+}

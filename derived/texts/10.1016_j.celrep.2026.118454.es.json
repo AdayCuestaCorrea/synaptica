@@ -1,0 +1,51 @@
+{
+ "study_id": "10.1016/j.celrep.2026.118454",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "950318db9045e497",
+ "generated_at": "2026-12-10T23:35:21+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores emplearon ratones con insuficiencia cardíaca, transferencias de bacterias intestinales, un análisis amplio de datos biológicos y un método de seguimiento basado en luz para estudiar la relación entre la insuficiencia cardíaca y los problemas cognitivos.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Si bien los ratones con insuficiencia cardíaca mostraron problemas cognitivos y cambios en las bacterias intestinales, en los pacientes humanos con esta afección se observaron niveles más altos de la proteína inmunitaria interleucina-17.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "En los ratones, la insuficiencia cardíaca se asoció con un mayor número de células inmunitarias Th17 en la sangre, niveles elevados de IL-17A en el colon y el hipocampo, daño en la barrera hematoencefálica y la entrada de estas células al cerebro.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Bloquear el movimiento de las células Th17 o detener la vía inmunitaria Th17/IL-17 redujo la cantidad de estas células en el cerebro y mejoró el rendimiento cognitivo en los ratones.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-10T23:40:33+00:00"
+ }
+}

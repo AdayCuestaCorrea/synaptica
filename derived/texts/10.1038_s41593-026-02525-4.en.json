@@ -1,0 +1,53 @@
+{
+ "study_id": "10.1038/s41593-026-02525-4",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "d3c57aca1c36f1d9",
+ "generated_at": "2026-12-10T23:26:10+00:00",
+ "word_count": 113,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers mapped the cortico-thalamic-basal ganglia network in mice by using 851 experiments with a modified rabies virus to trace backward connections.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Combining this new backward-tracing data with earlier forward-tracing data revealed that the network is organized into distinct modules arranged in a hierarchical structure with two-way connections.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Five specific modules in the cortex, thalamus, and striatum form parallel subnetworks, and comparing the connection map with a gene expression map helped identify potential cell types involved in starting and sending signals.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Sequencing and labeling techniques verified the specific identities of certain neurons that send signals to the network, finding new types of cells specific to certain projections in the visual cortex and superior colliculus.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-10T23:39:29+00:00"
+ }
+}

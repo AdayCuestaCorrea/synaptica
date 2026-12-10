@@ -1,0 +1,51 @@
+{
+ "study_id": "10.1016/j.celrep.2026.118467",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "69252023f8f11fff",
+ "generated_at": "2026-12-10T23:37:24+00:00",
+ "word_count": 132,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers used transgenic rats and a behavioral test of grooming distressed cage-mates to investigate how specific social bonds form and are expressed.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "They found that the tendency to groom a specific cage-mate can be separated from the ability to recognize that individual, as removing oxytocin receptor-expressing neurons or deleting the oxytocin receptor gene in the dorsal hippocampus prevented rats from forming affiliative responses to new cage-mates.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "The specific groups of neurons activated while interacting with an established cage-mate are necessary for showing affiliation toward that particular individual, and after these neuronal groups were disabled, spending more time with the same cage-mate did not restore affiliation, but injecting oxytocin into the dorsal hippocampus increased affiliative responses.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "The findings suggest that the dorsal hippocampus uses different mechanisms to form and to express partner-specific affiliation.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-10T23:41:29+00:00"
+ }
+}

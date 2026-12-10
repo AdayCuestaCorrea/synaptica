@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1016/j.celrep.2026.118454",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "6b023b789ab6ac38",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-10T23:12:30+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used mice with heart failure, gut bacteria transfers, broad biological data analysis, and a light-based tracking method to investigate the link between heart failure and cognitive issues.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Mice with heart failure showed cognitive problems and changes in gut bacteria, and transferring gut bacteria from these mice to others caused similar cognitive problems.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "In human patients with heart failure, levels of the immune protein interleukin-17 were found to be higher.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Mice with heart failure had more Th17 immune cells in their blood, higher levels of IL-17A in the colon and hippocampus, and damage to the blood-brain barrier.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "Tracking experiments showed that Th17 immune cells from the body enter the brain after heart failure develops.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "Blocking the movement of Th17 cells or stopping the Th17/IL-17 immune pathway lowered the number of these cells in the brain and improved cognitive performance in the mice.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

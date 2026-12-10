@@ -1,0 +1,45 @@
+{
+ "study_id": "10.1038/s41593-026-02525-4",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "d3c57aca1c36f1d9",
+ "generated_at": "2026-12-10T23:26:10+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 2: words not in the Spanish dictionary ['anterógrado']",
+  "sentence 3: words not in the Spanish dictionary ['subredes']"
+ ],
+ "sentences": [
+  {
+   "text": "Los investigadores cartografiaron la red cortico-talámica-ganglios basales en ratones mediante 851 experimentos con un virus de la rabia modificado para trazar las conexiones hacia atrás.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Al combinar estos nuevos datos de trazado retrógrado con los datos anteriores de trazado anterógrado, se reveló que la red está organizada en módulos distintos dispuestos en una estructura jerárquica con conexiones bidireccionales.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Cinco módulos específicos en la corteza, el tálamo y el estriado forman subredes paralelas, y la comparación del mapa de conexiones con un mapa de expresión génica ayudó a identificar los posibles tipos de células implicados en iniciar y enviar señales.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Las técnicas de secuenciación y marcado verificaron las identidades específicas de ciertas neuronas que envían señales a la red, descubriendo nuevos tipos de células específicos de determinadas proyecciones en la corteza visual y el colículo superior.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-10T23:39:26+00:00"
+}

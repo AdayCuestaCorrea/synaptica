@@ -1,0 +1,44 @@
+{
+ "study_id": "10.1016/j.celrep.2026.118434",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "1e235a9e8fa6165d",
+ "generated_at": "2026-12-10T23:31:17+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Este estudio de células retinianas demuestra que los procesos no lineales en la fototransducción de los conos y la transferencia de señales a otras células de la retina determinan la salida de la retina cuando se expone a escenas visuales naturales.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Dado que los modelos existentes que incorporan estos efectos no lineales suelen basarse en la observación más que en la teoría, resulta difícil vincularlos con funciones específicas de células o sinapsis.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "Por consiguiente, se espera que la incorporación de estas no linealidades de las primeras etapas en los modelos visuales ayude a los investigadores a comprender mejor los mecanismos celulares detrás de características específicas del procesamiento visual.",
+   "fact_ids": [
+    "f3"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-10T23:40:29+00:00"
+ }
+}

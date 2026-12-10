@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1021/acs.jafc.6c13916",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "4e9cd5ac1a78b10b",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-10T23:16:44+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used a mouse model in which male C57BL/6 mice were given the toxins DON and T-2 toxin by mouth.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Exposure to the two toxins together changed the gut bacteria, specifically lowering the amounts of Akkermansiaceae and Lachnospiraceae.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "The toxins damaged the gut lining, indicated by lower levels of the protein Occludin and higher levels of LPS in the blood.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "The exposure also changed blood amino acids, disrupted the kynurenine metabolic pathway, caused injury to synapses, and led to cognitive problems.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "Transplanting the gut bacteria from exposed mice into other mice reproduced the gut inflammation, metabolic changes, and synaptic damage.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "The results support the idea that the connection between the gut microbiota and the brain drives the central nervous system injury caused by the toxins.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

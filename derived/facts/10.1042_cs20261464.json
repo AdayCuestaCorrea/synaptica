@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1042/cs20261464",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "867d50d3b04ee2a5",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-10T23:19:51+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used a mouse model of spinal cord injury at the T10 level, where the gene Cathepsin C was silenced using a viral vector injected into the spinal cord.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Reducing the activity of Cathepsin C helped protect spinal tissue and nerve cells, and it led to better recovery of movement in the hind legs.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Silencing the gene caused immune cells in the spinal cord to switch from a state that promotes inflammation to one that supports repair.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "The shift in immune cell state was marked by lower levels of inflammatory chemicals and higher levels of proteins associated with tissue repair.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "Experiments on cells grown in a lab, including a specific cell line and microglia taken from mice, supported the results seen in the animals.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "A protein analysis of the immune cells found that a receptor called TLR2 was consistently reduced when the Cathepsin C gene was silenced.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f7",
+   "statement": "The signaling pathway that normally follows activation of the TLR2 receptor was significantly reduced in the treated cells.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f8",
+   "statement": "Changing the levels of the TLR2 receptor reversed the effects of silencing Cathepsin C, showing that TLR2 is required for the change in immune cell behavior.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": []
+}

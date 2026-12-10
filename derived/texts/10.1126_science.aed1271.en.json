@@ -1,0 +1,44 @@
+{
+ "study_id": "10.1126/science.aed1271",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "0d0dbd25eac5c06c",
+ "generated_at": "2026-12-10T23:19:51+00:00",
+ "word_count": 74,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "In animal models, researchers identified a communication pathway between BAP1-mutant tumors and the brainstem, where tumor cells produce norepinephrine to encourage nerve growth into the tumor.",
+   "fact_ids": [
+    "f1",
+    "f4"
+   ]
+  },
+  {
+   "text": "This neural activity involves signals from the locus coeruleus triggering the adrenal gland to release more norepinephrine, which affects the heart and shifts bone marrow cell production toward myelopoiesis.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "When the communication loop between the tumor and the nervous system was broken, tumor growth slowed down.",
+   "fact_ids": [
+    "f3"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-10T23:39:27+00:00"
+ }
+}

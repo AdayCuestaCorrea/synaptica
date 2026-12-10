@@ -1,0 +1,45 @@
+{
+ "study_id": "10.1126/science.aej0828",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "a2ea1f2a5c24c6a3",
+ "generated_at": "2026-12-10T23:23:08+00:00",
+ "word_count": 113,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers used mice lacking the Depdc5 gene and human neurons to investigate how seizures and memory problems develop through different pathways after mTORC1, a protein complex that regulates cell growth, becomes overactive.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "While treating the mice with rapamycin slowed the start of seizures, it did not help their memory, whereas blocking the integrated stress response, a cellular defense mechanism, improved memory but did not stop the seizures.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "Removing the Raptor gene from the mice fixed the seizures, memory issues, and shortened lifespan by resetting the signaling pathways, and a new drug called an antisense oligonucleotide that targets Raptor was created to reverse seizures, restore memory, and lengthen life in the mice.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-10T23:39:29+00:00"
+ }
+}

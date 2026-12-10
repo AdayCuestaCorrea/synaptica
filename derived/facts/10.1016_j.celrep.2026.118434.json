@@ -1,0 +1,32 @@
+{
+ "study_id": "10.1016/j.celrep.2026.118434",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "6d9ef358a73f5e73",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-10T23:09:27+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study demonstrates that nonlinear processes in cone phototransduction and in the transfer of cone signals to other retinal cells influence how neurons respond to visual input.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "These nonlinear effects play a major role in shaping the retina's output when exposed to natural visual scenes.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "Adding these early-stage nonlinearities to visual models is expected to help researchers better understand the cellular mechanisms behind specific features of visual processing.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "Existing models that include nonlinear effects are often based on observation rather than theory, making it hard to link them to specific cell or synapse functions.",
+   "subject": "computational"
+  }
+ ],
+ "rejected": []
+}

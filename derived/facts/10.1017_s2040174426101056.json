@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1017/s2040174426101056",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "fff78efd00449c8b",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-10T23:15:40+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used a rat model where female rats were either kept sedentary or performed high-intensity interval training before, during, or throughout pregnancy.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Adult offspring of both sexes were tested for spatial memory in a maze and had their brain tissue analyzed for the levels of four specific genes involved in mitochondrial function.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "In male offspring, exercise performed by the mother during pregnancy raised the expression of all four measured genes, and exercise during both pre-pregnancy and pregnancy raised the expression of one of them.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "In female offspring, maternal exercise during pregnancy increased the expression of two of the genes, and exercise during both periods increased the expression of one of them.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "Male rats showed the most consistent improvements in their ability to find the target in the maze when their mothers exercised both before and during pregnancy.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "Female rats mainly showed better maze performance when their mothers exercised during pregnancy.",
+   "subject": "animals"
+  },
+  {
+   "id": "f7",
+   "statement": "The timing of maternal exercise that caused the largest changes in gene expression did not always match the timing that produced the clearest improvements in behavior.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

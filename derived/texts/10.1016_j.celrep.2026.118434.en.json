@@ -1,0 +1,44 @@
+{
+ "study_id": "10.1016/j.celrep.2026.118434",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "1e235a9e8fa6165d",
+ "generated_at": "2026-12-10T23:31:17+00:00",
+ "word_count": 81,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "This study of retinal cells demonstrates that nonlinear processes in cone phototransduction and signal transfer to other retinal cells shape the retina's output when exposed to natural visual scenes.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Because existing models that include these nonlinear effects are often based on observation rather than theory, it is difficult to link them to specific cell or synapse functions.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "Consequently, adding these early-stage nonlinearities to visual models is expected to help researchers better understand the cellular mechanisms behind specific features of visual processing.",
+   "fact_ids": [
+    "f3"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-10T23:40:29+00:00"
+ }
+}

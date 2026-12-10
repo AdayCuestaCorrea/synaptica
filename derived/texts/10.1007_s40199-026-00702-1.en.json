@@ -1,0 +1,58 @@
+{
+ "study_id": "10.1007/s40199-026-00702-1",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "ab78c69922294a87",
+ "generated_at": "2026-12-10T23:29:14+00:00",
+ "word_count": 152,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers used computer simulations and lab tests on U-87 MG brain tumor cells to compare how three gut-derived compounds, urolithin A, its methylated form, and urolithin B, affect cell survival and division.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Computational analysis linked the compounds to major cancer signaling routes, suggesting that urolithin A and its methylated form fit best with the AKT1 protein, while urolithin B fit best with MMP9.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Although the analysis found a link between key target proteins and immune-suppressing cells, the authors note this does not prove the compounds actually change the immune system.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "Lab tests showed all three compounds reduced the survival of tumor cells, with urolithin A being the most effective, providing early evidence that these compounds can harm glioblastoma cells in a lab setting.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "The authors state that the predicted effects of the methylated compound are only a starting point and need more testing before any conclusions can be drawn.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-10T23:40:28+00:00"
+ }
+}
