@@ -1,0 +1,46 @@
+{
+ "study_id": "10.1126/sciadv.aed9754",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "2afdb865669ed168",
+ "generated_at": "2026-12-11T04:26:39+00:00",
+ "word_count": 88,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Transcriptomic analyses of glioblastoma samples identified components associated with GABAergic synapses, while a risk score based on these markers distinguished survival outcomes in a glioma patient cohort.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "In animal models, structural and functional experiments showed that GABAergic neurons near the tumor interact with glioblastoma cells, and activating these neurons slowed tumor growth, an effect reduced when GABA-B receptors were blocked.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "The drug R-baclofen inhibited glioblastoma growth in various experimental models, including those resistant to temozolomide, by disrupting signaling pathways, hindering cell cycle progression, and triggering cell death mechanisms.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-11T04:41:57+00:00"
+ }
+}

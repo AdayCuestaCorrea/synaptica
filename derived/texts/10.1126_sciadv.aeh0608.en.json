@@ -1,0 +1,50 @@
+{
+ "study_id": "10.1126/sciadv.aeh0608",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "f58087763a51d652",
+ "generated_at": "2026-12-11T04:34:47+00:00",
+ "word_count": 116,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers used functional magnetic resonance imaging to scan the brains and spinal cords of healthy people while they experienced a pain-reducing stimulus.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "As the effect built up, activity dropped in specific brain areas linked to pain and the dorsal horn of the spinal cord, while brain regions responsible for sending pain-inhibiting signals down to the spine became more active.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "Analysis of functional connectivity, how much the activity of two regions moves together, showed that the connection between the spinal cord and the brain's pain-control centers weakened during the effect.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "The results show that the pain-reducing effect works by both the brain actively suppressing spinal signals and the spine sending weaker pain signals up to the brain.",
+   "fact_ids": [
+    "f5"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-11T04:42:57+00:00"
+ }
+}

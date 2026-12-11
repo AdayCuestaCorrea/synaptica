@@ -1,0 +1,51 @@
+{
+ "study_id": "10.1126/sciadv.aeh5764",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "f3f9531f938f2e77",
+ "generated_at": "2026-12-11T04:36:49+00:00",
+ "word_count": 89,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "In a mouse model of naturally low blood cholesterol created by removing the Pcsk9 gene, researchers investigated whether lowering cholesterol protects against hearing damage caused by the cancer drug cisplatin.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "These mice showed less hearing loss than standard wild-type mice, with tissue analysis revealing that they retained inner ear hair cells in high-frequency areas where the standard mice lost them.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "The amount of hearing loss was associated with the starting level of cholesterol in the blood.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "The authors suggest that statins may protect hearing by lowering cholesterol levels.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-11T04:42:58+00:00"
+ }
+}

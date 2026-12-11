@@ -1,0 +1,46 @@
+{
+ "study_id": "10.1038/s41586-026-11400-y",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "5aa30e5537caabb9",
+ "generated_at": "2026-12-11T04:23:38+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores identificaron una molécula de grasa de forma cónica, la fosfatidiletanolamina, que las células T CD8+ producen en mayores cantidades al activarse para eliminar células tumorales e infectadas.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Estas moléculas se empaquetan en burbujas distintas, separadas de los gránulos estándar, y, una vez absorbidas por las células diana, desencadenan una respuesta de estrés interno que provoca la muerte celular.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Este mecanismo basado en grasas funciona incluso cuando están ausentes los métodos de eliminación típicos basados en proteínas, y el tratamiento previo de las células T con etanolamina mejoró la eficacia global de la terapia.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-11T04:41:56+00:00"
+ }
+}

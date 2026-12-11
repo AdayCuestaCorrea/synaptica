@@ -1,0 +1,43 @@
+{
+ "study_id": "10.1126/sciadv.aeh5764",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "f3f9531f938f2e77",
+ "generated_at": "2026-12-11T04:36:49+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 1: words not in the Spanish dictionary ['antitumoral']",
+  "sentence 4: words not in the Spanish dictionary ['estatinos']"
+ ],
+ "sentences": [
+  {
+   "text": "En un modelo de ratón con colesterol sanguíneo naturalmente bajo, creado mediante la eliminación del gen Pcsk9, los investigadores estudiaron si la reducción del colesterol protege frente al daño auditivo causado por el fármaco antitumoral cisplatino.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Estos ratones mostraron menos pérdida auditiva que los ratones silvestres estándar, y el análisis de tejidos reveló que conservaban células ciliadas del oído interno en las zonas de alta frecuencia donde los ratones estándar las perdían.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "La magnitud de la pérdida auditiva se asoció con el nivel inicial de colesterol en la sangre.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "Los autores sugieren que los fármacos estatinos podrían proteger la audición al reducir los niveles de colesterol.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-11T04:41:54+00:00"
+}

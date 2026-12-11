@@ -1,0 +1,50 @@
+{
+ "study_id": "10.1002/ejp.70476",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "d0610b7ca0f86355",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-11T04:21:06+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study was a single-blind, parallel-group randomized controlled trial conducted in Oxford, UK, that assigned adults with fibromyalgia and insomnia symptoms to either a digital therapy or a control group.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Every participant in the study received standard sleep hygiene advice and continued their usual medical care.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The researchers measured fibromyalgia-related quality of life at 3 months as the primary outcome, and also tracked quality of life, insomnia severity, sleep quality, pain, cognition, and fear of movement at 3, 6, and 12 months.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "No significant difference in fibromyalgia-related quality of life was found between the two groups at 3, 6, or 12 months.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The digital therapy did not lead to improvements in insomnia severity or sleep quality at any of the measured time points.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "Participants in a focus group reported that it was hard to engage with the program because their main concerns were about pain, while the therapy focused only on sleep.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "The authors suggest that low engagement with the program may limit its usefulness for people with fibromyalgia.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote",
+  "statement copies the source wording"
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "study_id": "10.1126/sciadv.aef4346",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "6d017910f59eb4d9",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-11T04:09:51+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The researchers built a computer simulation of the CA3 region of the hippocampus that included three specific types of inhibitory neurons: parvalbumin-positive basket cells, cholecystokinin-positive basket cells, and theta-off, ripple-on cells.",
+   "subject": "computational"
+  },
+  {
+   "id": "f2",
+   "statement": "The simulation showed that sharp-wave ripples and memory replay occur when theta-off, ripple-on cells stop suppressing cholecystokinin-positive basket cells, which then allows pyramidal cells to fire.",
+   "subject": "computational"
+  },
+  {
+   "id": "f3",
+   "statement": "The model indicates that a temporary weakening of the connection between theta-off, ripple-on cells and cholecystokinin-positive basket cells determines how long a replay event lasts.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "The study proposes a mechanism explaining why memory replays tend to include reward-related locations more often than other places.",
+   "subject": "computational"
+  },
+  {
+   "id": "f5",
+   "statement": "The model predicted that replay sequences ending at reward locations would be shorter, a prediction that was supported by checking against experimental data.",
+   "subject": "computational"
+  }
+ ],
+ "rejected": []
+}

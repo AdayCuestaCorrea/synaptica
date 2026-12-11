@@ -1,0 +1,58 @@
+{
+ "study_id": "10.1038/s41586-026-11397-4",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "660d63e56ebb8aad",
+ "generated_at": "2026-12-11T04:21:06+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores probaron una terapia génica en ratones y marmosetas con mutaciones en SHANK3, administrando una versión reducida del gen mediante un vector viral a nivel sistémico.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "En el modelo de ratón, el tratamiento se asoció con menos problemas de conducta, un aumento de las proteínas sinápticas y una mejor transmisión de señales entre regiones cerebrales específicas.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Una sola dosis en marmosetas mejoró funciones previamente alteradas, como reacciones más normales ante novedades, una mejor conducta social y un rendimiento mejorado en algunas tareas cognitivas.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Las resonancias cerebrales indicaron patrones de comunicación restaurados entre la corteza y el estriado, mientras que los animales tratados mostraron una mejor conducta y función cerebral en comparación con los no tratados.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "Los autores describen el trabajo como exploratorio y sugieren que se necesitan estudios independientes para confirmar los resultados antes de un mayor desarrollo.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-11T04:41:55+00:00"
+ }
+}

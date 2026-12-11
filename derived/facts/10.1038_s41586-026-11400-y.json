@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1038/s41586-026-11400-y",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "dab1aadc277a644e",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-11T04:07:48+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "A new type of immune weapon, a cone-shaped fat molecule called phosphatidylethanolamine, was found to kill tumor and infected cells.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "When activated, CD8+ T cells ramped up the production of these specific fat molecules.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "The fat molecules were packed into special bubbles separate from the usual killing granules and released from the cell.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "Target cells absorbed the fat molecules, which then triggered a stress response inside the cell that led to its death.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "This fat-based killing method worked even when the standard protein-based killing methods were missing.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "Treating T cells with a substance called ethanolamine before therapy made the treatment more effective.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": []
+}

@@ -1,0 +1,37 @@
+{
+ "study_id": "10.1002/adma.75995",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "6e8f4dc15523f49c",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-11T04:19:01+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study introduces a new fluorescence imaging system that uses meta-optics to capture high-resolution images at multiple depths in a laboratory setting.",
+   "subject": "other"
+  },
+  {
+   "id": "f2",
+   "statement": "The device maintains the same magnification across different depths, covers a wide area, and doubles the spatial resolution compared to standard methods.",
+   "subject": "other"
+  },
+  {
+   "id": "f3",
+   "statement": "A deep learning model called FEM-SRNet was developed to enhance the resolution of the fluorescence endo-microscopy images.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "The deep learning model allows for brain imaging in a laboratory setting in just 0.1 seconds, which is about 350 times faster than previous methods.",
+   "subject": "computational"
+  },
+  {
+   "id": "f5",
+   "statement": "Using the model, clear 3D images of the glymphatic system were captured in a volume of 800 by 800 by 100 micrometers within one second.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": []
+}

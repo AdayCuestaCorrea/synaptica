@@ -1,0 +1,46 @@
+{
+ "study_id": "10.1038/s41586-026-11400-y",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "5aa30e5537caabb9",
+ "generated_at": "2026-12-11T04:23:38+00:00",
+ "word_count": 76,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers identified a cone-shaped fat molecule, phosphatidylethanolamine, which CD8+ T cells produce in higher quantities upon activation to kill tumor and infected cells.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "These molecules are packed into distinct bubbles separate from standard granules and, once absorbed by target cells, trigger an internal stress response that results in cell death.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "This fat-based mechanism functions even when typical protein-based killing methods are absent, and pre-treating T cells with ethanolamine enhanced the overall effectiveness of the therapy.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-11T04:41:56+00:00"
+ }
+}

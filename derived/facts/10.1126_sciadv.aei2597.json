@@ -1,0 +1,37 @@
+{
+ "study_id": "10.1126/sciadv.aei2597",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "08f7aa6d45d0de89",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-11T04:15:58+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "In people with alcohol use disorder, lower levels of a specific type of fatty acid in the blood were linked to more severe depression symptoms.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "In rats that had been exposed to alcohol long-term, stopping the alcohol caused low levels of these fatty acids in the blood and a specific brain region, which was connected to changes in liver and brain enzymes.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Raising the fatty acid levels in the brain or blocking a specific liver enzyme reduced anxiety, depression, and alcohol craving in the withdrawing rats, and also lowered inflammation in their brain immune cells.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "In rats that had never been exposed to alcohol, blocking the activity of these fatty acids in the brain caused similar negative emotional behaviors and inflammation.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "The positive effects of the fatty acid treatment were lost only when a specific receptor was disabled in microglia, a type of brain immune cell, but not when it was disabled in astrocytes.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": []
+}

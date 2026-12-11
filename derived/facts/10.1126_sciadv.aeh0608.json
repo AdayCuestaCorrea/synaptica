@@ -1,0 +1,37 @@
+{
+ "study_id": "10.1126/sciadv.aeh0608",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "1e16dcbb351bad43",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-11T04:11:52+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used functional magnetic resonance imaging to scan the brains and spinal cords of healthy people while they experienced a pain-reducing stimulus.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "As the pain-reducing effect built up, activity dropped in specific brain areas linked to pain and in the dorsal horn of the spinal cord.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "At the same time, brain regions responsible for sending pain-inhibiting signals down to the spine became more active.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Analysis of how brain areas communicate showed that the connection between the spinal cord and the brain's pain-control centers weakened during the effect.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The results show that the pain-reducing effect works by both the brain actively suppressing spinal signals and the spine sending weaker pain signals up to the brain.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

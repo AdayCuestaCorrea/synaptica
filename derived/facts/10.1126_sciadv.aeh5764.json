@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1126/sciadv.aeh5764",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "f7251104e4fcda05",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-11T04:12:53+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study investigated if lowering blood cholesterol levels protects against hearing damage caused by the cancer drug cisplatin, without using statin medications.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "The researchers used mice with a specific gene (Pcsk9) removed to create a model of naturally low blood cholesterol.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Mice with the gene knockout showed less hearing loss than standard wild-type mice after receiving the drug.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Tissue analysis showed that the low-cholesterol mice kept their inner ear hair cells, while the standard mice lost them in the high-frequency areas.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "The amount of hearing loss was linked to the starting level of cholesterol in the blood.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "The findings suggest that statins may protect hearing by lowering cholesterol levels.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

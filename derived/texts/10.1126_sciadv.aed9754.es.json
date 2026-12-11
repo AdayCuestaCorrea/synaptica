@@ -1,0 +1,46 @@
+{
+ "study_id": "10.1126/sciadv.aed9754",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "2afdb865669ed168",
+ "generated_at": "2026-12-11T04:26:39+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los análisis transcriptómicos de muestras de glioblastoma identificaron componentes asociados con las sinapsis GABAérgicas, mientras que una puntuación de riesgo basada en estos marcadores distinguía los resultados de supervivencia en una cohorte de pacientes con glioma.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "En modelos animales, los experimentos estructurales y funcionales mostraron que las neuronas GABAérgicas cercanas al tumor interactúan con las células de glioblastoma, y que la activación de estas neuronas ralentizaba el crecimiento tumoral, un efecto que se reducía al bloquear los receptores GABA-B.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "El fármaco R-baclofeno inhibió el crecimiento del glioblastoma en diversos modelos experimentales, incluidos los resistentes a temozolomida, al interrumpir las vías de señalización, dificultar la progresión del ciclo celular y activar los mecanismos de muerte celular.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-11T04:41:57+00:00"
+ }
+}

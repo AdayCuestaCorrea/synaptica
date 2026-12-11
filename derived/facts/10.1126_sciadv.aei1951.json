@@ -1,0 +1,44 @@
+{
+ "study_id": "10.1126/sciadv.aei1951",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "e996ee9810ba73ec",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-11T04:14:56+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The protein's ability to respond to many different colors of light and its difficulty in switching back to its original state limit how precisely it can be controlled in time.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "The researchers used a combination of high-resolution imaging, light measurement, genetic changes, and electrical recording to understand how the protein works and to improve it.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "The team mapped the 3D shape of the protein while it was active and attached to a partner protein, finding that the part holding the light-absorbing molecule is different from what was seen in other animal light receptors.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "By making specific genetic changes based on the protein's shape, the scientists found the parts that control which colors of light it detects, including a specific amino acid that acts as a key stabilizer.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "Using this knowledge, the researchers created modified versions of the protein that can be switched on and off with light more reliably and with better separation between the on and off states, while still keeping their ability to signal to the cell.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "The study provides a method for creating light-sensitive proteins that can be switched between two stable states, adding new tools for controlling nerve cells with high precision.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": [
+  "quote not found verbatim in the source"
+ ]
+}

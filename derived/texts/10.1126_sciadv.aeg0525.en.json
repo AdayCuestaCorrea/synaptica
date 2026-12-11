@@ -1,0 +1,50 @@
+{
+ "study_id": "10.1126/sciadv.aeg0525",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "dad7847d32c9852c",
+ "generated_at": "2026-12-11T04:32:45+00:00",
+ "word_count": 127,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers examined macaque monkeys trained to identify the direction of moving visual stimuli by looking at colored targets that did not depend on a specific location.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Brain activity in the extrastriate and parietal visual areas showed a strong signal linked to the planned eye movement when the monkeys already knew where to look, while a signal related to the visual perception of the motion direction was still present when the monkeys did not yet know which target to choose.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "Analysis of the group of neurons showed that the signals related to perception and to motor choice changed over time in different ways.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "The findings help explain how much different factors contribute to brain activity during decisions and show that the specific behavioral situation has a major effect.",
+   "fact_ids": [
+    "f5"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-11T04:42:56+00:00"
+ }
+}

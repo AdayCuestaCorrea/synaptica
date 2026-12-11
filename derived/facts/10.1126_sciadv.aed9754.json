@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1126/sciadv.aed9754",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "2235b65433cdfe0b",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-11T04:08:50+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Transcriptomic analyses of glioblastoma samples revealed the presence of components associated with GABAergic synapses.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "A risk score based on GABAergic synaptic markers was able to distinguish survival outcomes in a glioma patient cohort.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Structural and functional experiments demonstrated that GABAergic neurons located near the tumor interact with glioblastoma cells.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Activating the nearby GABAergic neurons slowed tumor growth, an effect that was reduced when the tumor cells' GABA-B receptors were blocked or removed.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "The drug R-baclofen inhibited glioblastoma growth in various experimental models, including those resistant to temozolomide, without needing GABA-B receptors on astrocytes.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "R-baclofen treatment disrupted specific signaling pathways, hindered cell cycle progression, and triggered cell death mechanisms in the tumor cells.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": []
+}

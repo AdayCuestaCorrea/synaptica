@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1002/adhm.72064",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "bbdfcc3ceca7fbd1",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-11T04:18:00+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study introduces a nanoparticle drug designed to deliver cold-like protective and anti-inflammatory effects to the spinal cord with minimal invasion.",
+   "subject": "other"
+  },
+  {
+   "id": "f2",
+   "statement": "The treatment was tested in animal models of spinal cord injury involving contusion, crush, and transection.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "The treatment was associated with improved survival of nerve cells, preservation of nerve fibers, and better functional recovery.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "The researchers found that the drug restores the blood-spinal cord barrier through a previously unknown pathway involving TRPM8 and pericyte autophagy.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "The same biological mechanism was observed in models of brain injury.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "Traditional therapeutic hypothermia is limited by the need for invasive catheters, a narrow time window for treatment, and systemic risks.",
+   "subject": "other"
+  }
+ ],
+ "rejected": []
+}

@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1038/s41586-026-11397-4",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "04c76118f60f297a",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-11T04:06:47+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study tested a gene therapy in mice and marmosets that carry mutations in the SHANK3 gene.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "The treatment involved delivering a smaller version of the SHANK3 gene using a virus vector throughout the body.",
+   "subject": "other"
+  },
+  {
+   "id": "f3",
+   "statement": "In the mouse model, the therapy led to fewer behavioral issues, more proteins at the synapse, and better signal transmission between specific brain regions.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "In marmosets, a single dose of the therapy improved several areas of function that were previously impaired in the animals.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "Treated marmosets showed more normal reactions to new things, better social behavior, and improved performance on some cognitive tasks.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "Brain scans indicated that the therapy restored normal communication patterns between the cortex and striatum in the treated marmosets.",
+   "subject": "animals"
+  },
+  {
+   "id": "f7",
+   "statement": "Compared to animals that did not receive the treatment, the treated group showed better behavior and brain function, resembling the control group more closely.",
+   "subject": "animals"
+  },
+  {
+   "id": "f8",
+   "statement": "The authors describe the work as exploratory and say it supports the need for independent studies to confirm the results before further development.",
+   "subject": "other"
+  }
+ ],
+ "rejected": []
+}

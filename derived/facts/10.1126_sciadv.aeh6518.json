@@ -1,0 +1,37 @@
+{
+ "study_id": "10.1126/sciadv.aeh6518",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "c083bc552d6d2285",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-11T04:13:55+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study examined 25.4 million anonymized movement paths from about 90 million people in 11 US cities.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Researchers used a computer model called neural embeddings to estimate how far apart neighborhoods are based on actual movement, even when few people travel directly between them.",
+   "subject": "computational"
+  },
+  {
+   "id": "f3",
+   "statement": "The method identified mobility barriers, which are pairs of neighborhoods that are near each other on a map but rarely connected by people's movement.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "Differences in local amenities, city borders, and segregation by race and income were the main factors creating these barriers, while physical structures like roads had a smaller effect.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "People were more likely to cross these barriers during non-commuting times and if they lived in diverse, wealthier, or transit-friendly neighborhoods.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

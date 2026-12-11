@@ -1,0 +1,58 @@
+{
+ "study_id": "10.1038/s41586-026-11397-4",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "660d63e56ebb8aad",
+ "generated_at": "2026-12-11T04:21:06+00:00",
+ "word_count": 122,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers tested a gene therapy in mice and marmosets with SHANK3 mutations by delivering a smaller version of the gene using a virus vector throughout the body.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "In the mouse model, the treatment was associated with fewer behavioral issues, increased synaptic proteins, and improved signal transmission between specific brain regions.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "A single dose in marmosets improved previously impaired functions, including more normal reactions to new things, better social behavior, and enhanced performance on some cognitive tasks.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Brain scans indicated restored communication patterns between the cortex and striatum, while treated animals showed better behavior and brain function compared to untreated counterparts.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "The authors describe the work as exploratory and suggest that independent studies are needed to confirm the results before further development.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-11T04:41:55+00:00"
+ }
+}
