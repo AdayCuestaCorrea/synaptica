@@ -1,0 +1,37 @@
+{
+ "study_id": "10.1126/sciadv.aef4511",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "5c4095e95e3ff62f",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-11T23:52:19+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used live calcium imaging to find two groups of cold-sensing neurons: one group with long-lasting activity that uses the TRPM8 protein, and another with short bursts of activity that lacks TRPM8.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Both neuron groups respond to the size of a temperature drop in the safe range, but only the short-burst group reacts to how fast the cooling happens.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Blocking the TRPM8 protein with drugs or removing its gene showed that the long-lasting cold response relies on TRPM8.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "A behavior test showed that the long-lasting cold neurons are needed to sense steady cool temperatures but are not needed to sense changing cool temperatures.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "The results suggest that cold sensation is shaped by two modes: one that depends on TRPM8 and one that does not.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

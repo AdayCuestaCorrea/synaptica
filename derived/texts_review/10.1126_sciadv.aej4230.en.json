@@ -1,0 +1,54 @@
+{
+ "study_id": "10.1126/sciadv.aej4230",
+ "lang": "en",
+ "status": "rejected_by_judge",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "0cc32aa5ad515f72",
+ "generated_at": "2026-12-12T00:24:20+00:00",
+ "word_count": 111,
+ "problems": [
+  "judge: Misstates the visual pathway as lower instead of ventral, deviating from abstract."
+ ],
+ "sentences": [
+  {
+   "text": "Researchers combined computer models with brain scans to investigate how the brain processes faces and bodies, using specific test images to identify areas and model components that react to these stimuli.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "By comparing responses to everyday photos, the team found that both systems contained groups dedicated to faces, bodies, or both, although these groups were distributed differently in each.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "The model components focusing on faces or bodies helped explain the activity in corresponding brain regions, and the overlap between face and body processing increased as information moved through the lower visual pathway.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "These findings suggest that both the brain and the models organize person perception by mixing specialized and general processing.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": false,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": false,
+  "passed": false,
+  "reason": "Misstates the visual pathway as lower instead of ventral, deviating from abstract.",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-12T00:28:26+00:00"
+ }
+}

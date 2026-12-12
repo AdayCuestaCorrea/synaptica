@@ -1,0 +1,43 @@
+{
+ "study_id": "10.1126/sciadv.aek1102",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "5d963e9b83194b49",
+ "generated_at": "2026-12-12T00:16:07+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores registraron la actividad neuronal en la pars reticulata de la sustancia negra y en el campo ocular frontal de monos que realizaban una tarea de elección secuencial.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Antes de que apareciera el objetivo, la pars reticulata de la sustancia negra mostró una modulación más intensa relacionada con la escena en comparación con el campo ocular frontal.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Esta diferencia entre las dos regiones cerebrales fue consistente en todos los análisis y en los tres monos del estudio.",
+   "fact_ids": [
+    "f3"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-12T00:27:25+00:00"
+ }
+}

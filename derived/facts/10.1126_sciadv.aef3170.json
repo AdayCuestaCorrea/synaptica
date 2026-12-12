@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1126/sciadv.aef3170",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "bce112c6b277fe9e",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-11T23:51:18+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study aims to find ways to help retinal ganglion cells regrow their axons to treat conditions like glaucoma.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "Adult retinal ganglion cells have a very limited ability to survive and regrow after injury.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "The protein Bcl2 helps neurons survive and grow during development, but its effectiveness drops as cells mature.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "A version of Bcl2 directed to the endoplasmic reticulum, but not the standard or mitochondria-targeted versions, strongly helped adult retinal ganglion cells survive and regrow axons.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "Gene expression analysis showed that ER-Bcl2 turned back on genes that are usually quiet in adults, specifically Ikzf1 and Ikzf3 for survival and Stk17b for axon growth.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "Combining ER-Bcl2 with other growth-promoting signals helped maintain cell survival and encouraged long-distance axon regrowth.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f7",
+   "statement": "The authors suggest that ER-Bcl2 is a promising approach for improving neural repair and restoring vision.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": []
+}

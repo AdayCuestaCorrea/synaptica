@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1002/hbm.70713",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "3f990725a560f581",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-11T23:57:29+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The research used a large-scale, multi-laboratory electroencephalography (EEG) design to analyze brain activity patterns.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "A total of 771 people completed a two-choice Flanker task and 265 completed a Go/NoGo task while their brain waves were recorded.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The researchers used a support-vector classifier to distinguish between errors and correct responses based on whole-brain activity.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "The analysis successfully identified errors before the physical response was made in both experimental tasks.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The results show that the brain accumulates information about an error before the person actually executes the response.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "Analysis of feature weights suggests the dorsolateral prefrontal cortex and anterior cingulate cortex may be part of a network involved in accumulating error evidence.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

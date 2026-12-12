@@ -1,0 +1,43 @@
+{
+ "study_id": "10.1126/sciadv.aek1102",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "5d963e9b83194b49",
+ "generated_at": "2026-12-12T00:16:07+00:00",
+ "word_count": 62,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers recorded neural activity in the substantia nigra pars reticulata and frontal eye field of monkeys performing a sequential choice task.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Before the target appeared, the substantia nigra pars reticulata displayed stronger modulation related to the scene compared to the frontal eye field.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "This difference between the two brain regions was consistent across all analyses and all three monkeys in the study.",
+   "fact_ids": [
+    "f3"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-12T00:27:25+00:00"
+ }
+}

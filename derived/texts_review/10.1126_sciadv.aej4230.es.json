@@ -1,0 +1,54 @@
+{
+ "study_id": "10.1126/sciadv.aej4230",
+ "lang": "es",
+ "status": "rejected_by_judge",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "0cc32aa5ad515f72",
+ "generated_at": "2026-12-12T00:24:20+00:00",
+ "word_count": null,
+ "problems": [
+  "judge: Misstates the visual pathway as lower instead of ventral, deviating from abstract."
+ ],
+ "sentences": [
+  {
+   "text": "Los investigadores combinaron modelos informáticos con escaneos cerebrales para investigar cómo el cerebro procesa rostros y cuerpos, utilizando imágenes de prueba específicas para identificar las áreas y componentes del modelo que reaccionan a estos estímulos.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Al comparar las respuestas a fotografías cotidianas, el equipo observó que ambos sistemas contenían grupos dedicados a rostros, cuerpos o a ambos, aunque estos grupos se distribuían de manera diferente en cada uno.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Los componentes del modelo centrados en rostros o cuerpos ayudaron a explicar la actividad en las regiones cerebrales correspondientes, y la superposición entre el procesamiento de rostros y cuerpos aumentó a medida que la información avanzaba por la vía visual inferior.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Estos hallazgos sugieren que tanto el cerebro como los modelos organizan la percepción de las personas mediante una mezcla de procesamiento especializado y general.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": false,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": false,
+  "passed": false,
+  "reason": "Misstates the visual pathway as lower instead of ventral, deviating from abstract.",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-12T00:28:26+00:00"
+ }
+}

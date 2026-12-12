@@ -1,0 +1,51 @@
+{
+ "study_id": "10.1126/sciadv.aei2799",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "0d75ea1e1880673a",
+ "generated_at": "2026-12-12T00:14:04+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores compararon ratones jóvenes con ratones mayores que presentaban problemas de memoria de moderados a graves, midiendo la actividad génica una y cinco horas después de una tarea de aprendizaje.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Este proceso de aprendizaje provocó cambios específicos en el estado de las neuronas y activó distintos conjuntos de genes en momentos diferentes.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "La alteración de estos programas génicos relacionados con el aprendizaje fue más grave en los ratones con mayor pérdida de memoria, afectando principalmente a neuronas excitadoras, oligodendrocitos y microglía, mientras que un gran grupo de genes mostró cambios en su actividad basal que reducían su capacidad de respuesta al aprendizaje.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "El análisis identificó posibles vías de comunicación molecular y entre células que podrían vincular el envejecimiento del hipocampo con el deterioro de la memoria.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-12T00:26:27+00:00"
+ }
+}

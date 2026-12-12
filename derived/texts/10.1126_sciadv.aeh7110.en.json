@@ -1,0 +1,56 @@
+{
+ "study_id": "10.1126/sciadv.aeh7110",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "4db614acab9cfc33",
+ "generated_at": "2026-12-12T00:11:01+00:00",
+ "word_count": 107,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers tested a soft hydrogel device, which supports neural stem cell survival and differentiation, in spinal cord injury models using both rats and dogs.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "When placed in a rotating magnetic field, the device generates small electrical currents around the cells without requiring physical wires.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "These currents triggered specific cell signaling pathways and increased the production of t-PA, a protein that helped axons grow and reduced scar tissue.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "In the animal models, the treatment was associated with better nerve cell development, longer axons, reconnected synapses, and improved movement.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "The authors state that this new platform solves the mechanical and biological problems found in traditional wired electrical stimulation devices.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-12T00:26:27+00:00"
+ }
+}

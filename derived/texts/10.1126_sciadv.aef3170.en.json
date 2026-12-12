@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1126/sciadv.aef3170",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "31a765d09ca350c8",
+ "generated_at": "2026-12-12T00:06:51+00:00",
+ "word_count": 130,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "This study investigated methods to help adult retinal ganglion cells, which have a very limited ability to survive and regrow after injury, to treat conditions like glaucoma.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "While the protein Bcl2 helps neurons survive during development but loses effectiveness as cells mature, a version directed to the endoplasmic reticulum strongly helped adult retinal ganglion cells survive and regrow axons.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Gene expression analysis showed that this endoplasmic reticulum-targeted Bcl2 turned back on genes usually quiet in adults, specifically Ikzf1 and Ikzf3 for survival and Stk17b for axon growth.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "Combining this targeted protein with other growth-promoting signals helped maintain cell survival and encouraged long-distance axon regrowth.",
+   "fact_ids": [
+    "f6"
+   ]
+  },
+  {
+   "text": "The authors suggest that this endoplasmic reticulum-targeted Bcl2 is a promising approach for improving neural repair and restoring vision.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-12T00:26:25+00:00"
+ }
+}

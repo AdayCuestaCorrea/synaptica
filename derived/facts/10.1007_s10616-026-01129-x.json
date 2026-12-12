@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1007/s10616-026-01129-x",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "fbb28a0bb283cdd6",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-12T00:05:50+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used a rat model of cardiac arrest and resuscitation to simulate brain injury after cardiac arrest.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "The researchers also tested the compound on brain cells grown in a lab dish using a method that simulates oxygen and sugar deprivation.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "Rats treated with the plant compound showed better survival, improved neurological scores, and less brain swelling and tissue damage than untreated rats.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "The treatment reduced markers of cell death and increased markers that protect cells, which helped stop the programmed death of neurons in both the animals and the lab cells.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "The protective effect was linked to the activation of a specific signaling pathway that lowered oxidative stress and inflammatory chemicals in the brain.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "The authors note that these animal and cell results are preliminary and need further testing to confirm the compound as a treatment for brain injury after cardiac arrest.",
+   "subject": "other"
+  }
+ ],
+ "rejected": []
+}

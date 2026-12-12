@@ -1,0 +1,37 @@
+{
+ "study_id": "10.1007/s10943-026-02859-0",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "0eb105a5bb0d2cf0",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-12T00:06:51+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study measured religiosity, forgiveness, selflessness, and health in 74 people with brain conditions such as stroke, traumatic brain injury, or multiple sclerosis.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "About 235 people were invited to join the study, and 31% of them agreed to participate.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Higher levels of forgiveness were linked to higher religiosity and lower selflessness scores.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Forgiveness and religiosity did not predict health results, but greater selflessness was connected to better mental health and reduced pain.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The findings support a model where both religiosity and selflessness shape forgiveness, with selflessness being the main factor affecting health.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

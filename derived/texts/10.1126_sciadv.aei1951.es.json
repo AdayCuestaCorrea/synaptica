@@ -1,0 +1,55 @@
+{
+ "study_id": "10.1126/sciadv.aei1951",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "1a478048d8233902",
+ "generated_at": "2026-12-12T00:20:12+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores combinaron técnicas de imagen de alta resolución, medición de luz, modificaciones genéticas y registro eléctrico para estudiar los mecanismos de una proteína fotosensible específica.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Al mapear la estructura tridimensional de la proteína en su estado activo y unida a su pareja, el equipo observó que la región que aloja la molécula absorbente de luz difiere de las estructuras observadas en otros receptores de luz de animales.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Guiados por estos datos estructurales, los científicos identificaron componentes específicos que determinan qué colores de luz detecta la proteína, incluido un aminoácido particular que actúa como estabilizador clave.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "Aplicando estos conocimientos, los investigadores diseñaron versiones modificadas de la proteína que alternan entre los estados activo e inactivo con mayor fiabilidad ante la luz, mostrando una mejor separación entre estos estados mientras conservan su capacidad para enviar señales a la célula.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "El estudio ofrece un método para crear proteínas fotosensibles que conmutan entre dos estados estables, lo que añade nuevas herramientas para controlar las células nerviosas con alta precisión.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-12T00:27:27+00:00"
+ }
+}

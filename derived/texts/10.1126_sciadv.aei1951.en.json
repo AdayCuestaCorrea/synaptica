@@ -1,0 +1,55 @@
+{
+ "study_id": "10.1126/sciadv.aei1951",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "1a478048d8233902",
+ "generated_at": "2026-12-12T00:20:12+00:00",
+ "word_count": 152,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers employed a combination of high-resolution imaging, light measurement, genetic modifications, and electrical recording to investigate the mechanisms of a specific light-sensitive protein.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "By mapping the three-dimensional structure of the protein while it was active and bound to a partner, the team discovered that the region holding the light-absorbing molecule differs from structures observed in other animal light receptors.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Guided by this structural data, the scientists identified specific components that determine which colors of light the protein detects, including a particular amino acid that functions as a key stabilizer.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "Applying these insights, the researchers engineered modified versions of the protein that switch between on and off states more reliably with light, exhibiting better separation between these states while retaining their ability to signal to the cell.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "The study offers a method for creating light-sensitive proteins that toggle between two stable states, thereby adding new tools for controlling nerve cells with high precision.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-12T00:27:27+00:00"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1007/s00381-026-07556-7",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "f16fd9a9fee2f96c",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-12T00:02:42+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study is a retrospective review of a single-center database of 350 children who had craniofacial surgery between January 2015 and February 2026.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Fourteen children met the criteria for the main analysis, and one 18-year-old with Apert syndrome who did not have surgery was described separately.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Eleven of the 14 children in the main group had Crouzon syndrome, while the others had Apert syndrome or other skull conditions.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Nine children (64%) had vision loss, but three of them regained measurable vision after surgery because their optic nerves were not yet permanently damaged.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "Vision could only be recovered if the pressure on the optic nerve was relieved before the nerve damage became permanent.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "The authors suggest that regular eye scans and frequent imaging of the eye socket are needed to prevent permanent vision loss.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "The study proposes two new treatment plans that need to be tested in future studies to confirm they work.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote"
+ ]
+}

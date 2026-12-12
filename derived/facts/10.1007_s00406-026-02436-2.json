@@ -1,0 +1,32 @@
+{
+ "study_id": "10.1007/s00406-026-02436-2",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "7f72723c3a368103",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-12T00:03:45+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used immunohistochemistry to measure changes in the stress marker HSP70 in the retrosplenial cortex of rats.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "This research examined whether the new antipsychotic drugs xanomeline and evenamide can protect neurons from damage.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Doses of 1 mg/kg and 10 mg/kg of xanomeline, and 10 mg/kg of evenamide, were found to strongly reduce the brain damage caused by the drug MK-801.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Neither xanomeline nor evenamide caused the brain to produce the HSP70 marker on its own, which suggests the drugs do not cause direct nerve damage.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

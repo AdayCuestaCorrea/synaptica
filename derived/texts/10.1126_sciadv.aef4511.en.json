@@ -1,0 +1,50 @@
+{
+ "study_id": "10.1126/sciadv.aef4511",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "f5d06e3227580d5f",
+ "generated_at": "2026-12-12T00:07:56+00:00",
+ "word_count": 109,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Using live calcium imaging in animals, researchers identified two distinct populations of cold-sensing neurons, one exhibiting long-lasting activity via the TRPM8 protein and another showing short bursts without it.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "While both groups respond to the magnitude of temperature drops within a safe range, only the short-burst neurons react to the speed of cooling.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Pharmacological and genetic inhibition of TRPM8 demonstrated that the sustained response depends on this protein, and behavioral tests indicated these neurons are required for sensing steady cool temperatures but not changing ones.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "The findings suggest that cold sensation is shaped by two modes, one relying on TRPM8 and the other independent of it.",
+   "fact_ids": [
+    "f5"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-12T00:26:25+00:00"
+ }
+}

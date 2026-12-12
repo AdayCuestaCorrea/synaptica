@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1126/sciadv.aef3170",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "31a765d09ca350c8",
+ "generated_at": "2026-12-12T00:06:51+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Este estudio investigó métodos para ayudar a las células ganglionares de la retina adultas, que tienen una capacidad muy limitada para sobrevivir y regenerarse tras una lesión, a tratar afecciones como el glaucoma.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Si bien la proteína Bcl2 ayuda a la supervivencia de las neuronas durante el desarrollo, pierde eficacia a medida que las células maduran; sin embargo, una versión dirigida al retículo endoplásmico contribuyó significativamente a que las células ganglionares de la retina adultas sobrevivieran y regeneraran sus axones.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "El análisis de la expresión génica reveló que esta Bcl2 dirigida al retículo endoplásmico reactivó genes que suelen estar inactivos en adultos, concretamente Ikzf1 e Ikzf3 para la supervivencia y Stk17b para el crecimiento axonal.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "La combinación de esta proteína dirigida con otras señales que promueven el crecimiento ayudó a mantener la supervivencia celular y favoreció la regeneración de axones a larga distancia.",
+   "fact_ids": [
+    "f6"
+   ]
+  },
+  {
+   "text": "Los autores sugieren que esta Bcl2 dirigida al retículo endoplásmico es un enfoque prometedor para mejorar la reparación neural y restaurar la visión.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-12T00:26:25+00:00"
+ }
+}

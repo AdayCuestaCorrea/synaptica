@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1126/sciadv.aeh7110",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "4db614acab9cfc33",
+ "generated_at": "2026-12-12T00:11:01+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 3: words not in the Spanish dictionary ['cicatrizal']"
+ ],
+ "sentences": [
+  {
+   "text": "Los investigadores probaron un dispositivo de hidrogel blando, que favorece la supervivencia y la diferenciación de células madre neurales, en modelos de lesión medular utilizando tanto ratas como perros.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Al colocarse en un campo magnético rotatorio, el dispositivo genera pequeñas corrientes eléctricas alrededor de las células sin necesidad de cables físicos.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Estas corrientes activaron vías de señalización celular específicas y aumentaron la producción de t-PA, una proteína que ayudó al crecimiento de los axones y redujo el tejido cicatrizal.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "En los modelos animales, el tratamiento se asoció con un mejor desarrollo de las células nerviosas, axones más largos, sinapsis restablecidas y una mejora en el movimiento.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "Los autores afirman que esta nueva plataforma resuelve los problemas mecánicos y biológicos presentes en los dispositivos tradicionales de estimulación eléctrica con cables.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-12T00:26:24+00:00"
+}

@@ -1,0 +1,55 @@
+{
+ "study_id": "10.1126/sciadv.aei2597",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "b8586f445332be33",
+ "generated_at": "2026-12-12T00:22:16+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "En personas con trastorno por consumo de alcohol, niveles sanguíneos más bajos de un ácido graso específico se asociaron con síntomas depresivos más graves.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "En ratas expuestas al alcohol a largo plazo, la abstinencia provocó niveles bajos de estos ácidos grasos en la sangre y en una región cerebral concreta, lo cual se vinculó con cambios en las enzimas del hígado y del cerebro.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Aumentar los niveles de ácidos grasos en el cerebro o bloquear una enzima hepática específica redujo la ansiedad, la depresión y el deseo de alcohol en las ratas en abstinencia, y también disminuyó la inflamación en sus células inmunitarias cerebrales.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "En ratas que nunca habían estado expuestas al alcohol, bloquear la actividad de estos ácidos grasos en el cerebro provocó comportamientos emocionales negativos e inflamación similares.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "Los efectos positivos del tratamiento con ácidos grasos se perdieron únicamente cuando se desactivó un receptor específico en la microglía, un tipo de célula inmunitaria cerebral, pero no cuando se desactivó en los astrocitos.",
+   "fact_ids": [
+    "f5"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-12T00:27:29+00:00"
+ }
+}

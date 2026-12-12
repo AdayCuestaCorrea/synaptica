@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1002/mrm.70711",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "43f997d097fe9878",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-11T23:59:35+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used 300 brain scans from rodents taken on a 3 T MRI machine to train the model without using labels.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "The system uses a transformer encoder to turn raw MRI spectrum data into a compressed format for analysis.",
+   "subject": "computational"
+  },
+  {
+   "id": "f3",
+   "statement": "The framework was tested on three specific tasks: removing noise, calculating difference maps, and fitting complex curves to the data.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "Using the pre-trained model allowed the curve-fitting parts of the network to learn much faster than building a new network from zero.",
+   "subject": "computational"
+  },
+  {
+   "id": "f5",
+   "statement": "The entire analysis of a whole brain could be finished in under five minutes when using the pre-trained model.",
+   "subject": "computational"
+  },
+  {
+   "id": "f6",
+   "statement": "The authors conclude that this pre-training method creates a flexible tool for analyzing CEST MRI data that works similarly to standard least-squares fitting.",
+   "subject": "computational"
+  }
+ ],
+ "rejected": []
+}

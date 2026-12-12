@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1126/sciadv.aeh7110",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "00b8b1992e3b14e2",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-11T23:53:21+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study tested the device in spinal cord injury models using both rats and dogs.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "The device is a soft hydrogel that holds a conductive network and supports the survival and differentiation of neural stem cells.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "When placed in a rotating magnetic field, the device creates small electrical currents around the cells without needing any physical wires.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "The electrical currents triggered specific cell signaling pathways and increased the production of a protein called t-PA, which helped axons grow and reduced scar tissue.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "In the animal models, the treatment led to better nerve cell development, longer axons, reconnected synapses, and improved movement.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "The authors state that this new platform solves the mechanical and biological problems found in traditional wired electrical stimulation devices.",
+   "subject": "other"
+  }
+ ],
+ "rejected": []
+}

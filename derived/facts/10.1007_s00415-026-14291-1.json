@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1007/s00415-026-14291-1",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "4bdbd5a75758a7bb",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-12T00:04:46+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study followed 204 people with progressive supranuclear palsy over six years.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Living for a shorter time was linked to having the main disease form, starting symptoms at a younger age, and having more severe problems with movement, thinking, and daily activities.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The researchers created a prediction tool using eight factors, including age when symptoms began, disease type, and scores for eye movement, perception, attention, and daily living.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The best-performing model had a C-index of 0.747 and a 5-year AUC of 0.800.",
+   "subject": "computational"
+  },
+  {
+   "id": "f5",
+   "statement": "The model estimated that high-risk patients would live 1.38 years less over a five-year period compared to others.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "The study found that survival was linked to the overall burden of symptoms, not just how bad the movement problems were.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "The authors state that the model needs to be tested in larger groups of patients at multiple centers before it can be used in clinics.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote"
+ ]
+}

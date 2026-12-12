@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1038/s41593-026-02522-7",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "682bdecaa7fb8c28",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-11T23:56:28+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study found that young mice of both sexes start showing the ability to care for pups between 14 and 15 days after birth, without needing to have seen pups before.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "This new caregiving ability matches the start of brain activity in specific neurons that produce a chemical called galanin, which are known to be needed for parenting in adult mice.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "When researchers used a chemical method to turn off these specific neurons, the young mice stopped showing caregiving behavior.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Analysis of the brain connections showed that the links to these neurons changed quickly and specifically during this time, shifting from a young pattern to one that looks like an adult's.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "Removing a type of immune cell in the brain called microglia stopped both the change in neural connections and the start of caregiving behavior on day 15.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "The research identifies a process that relies on microglia to restructure the brain circuits for parenting, which is necessary for this social behavior to begin in early life.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

@@ -1,0 +1,44 @@
+{
+ "study_id": "10.1126/sciadv.aei2799",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "c5f1f1abfe584bfa",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-11T23:54:22+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The researchers compared young mice with older mice that had moderate to severe memory problems.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Gene activity was measured one hour and five hours after the mice underwent a learning task.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Learning caused specific changes in the state of nerve cells and triggered different sets of genes at different times.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "The disruption of these learning-related gene programs was more severe in mice with worse memory loss, mainly impacting excitatory neurons, oligodendrocytes, and microglia.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "A large group of genes showed changes in their baseline activity that reduced their ability to respond to learning.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "The analysis identified potential molecular and cell-to-cell communication pathways that may connect hippocampal aging to memory decline.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote"
+ ]
+}

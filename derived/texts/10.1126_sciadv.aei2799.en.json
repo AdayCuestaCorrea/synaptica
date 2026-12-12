@@ -1,0 +1,51 @@
+{
+ "study_id": "10.1126/sciadv.aei2799",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "0d75ea1e1880673a",
+ "generated_at": "2026-12-12T00:14:04+00:00",
+ "word_count": 104,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers compared young mice with older mice exhibiting moderate to severe memory problems by measuring gene activity one hour and five hours after a learning task.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "This learning process caused specific changes in nerve cell states and triggered different sets of genes at distinct time points.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "The disruption of these learning-related gene programs was more severe in mice with worse memory loss, mainly impacting excitatory neurons, oligodendrocytes, and microglia, while a large group of genes showed baseline activity changes that reduced their ability to respond to learning.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "The analysis identified potential molecular and cell-to-cell communication pathways that may connect hippocampal aging to memory decline.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-12T00:26:27+00:00"
+ }
+}

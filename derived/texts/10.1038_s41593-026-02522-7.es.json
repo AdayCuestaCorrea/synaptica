@@ -1,0 +1,46 @@
+{
+ "study_id": "10.1038/s41593-026-02522-7",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "e59a097c0ba17a7d",
+ "generated_at": "2026-12-12T00:18:09+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "En un estudio con ratones jóvenes, los investigadores observaron que ambos sexos comienzan a mostrar comportamientos de cuidado parental entre los 14 y 15 días después del nacimiento, un momento que coincide con la activación de las neuronas productoras de galanina, esenciales para la crianza en la edad adulta.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Cuando estas neuronas específicas se silenciaron químicamente, los ratones dejaron de cuidar a sus crías, mientras que el análisis de las conexiones cerebrales reveló que los enlaces sinápticos cambiaban rápidamente de un patrón juvenil a uno similar al adulto durante esta ventana de desarrollo.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "La eliminación de la microglía, un tipo de célula inmune del cerebro, impidió tanto la reestructuración de estos circuitos neuronales como el inicio del comportamiento de cuidado al día 15, lo que identifica un proceso dependiente de la microglía necesario para iniciar esta conducta social.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-12T00:27:26+00:00"
+ }
+}
