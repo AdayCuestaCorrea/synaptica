@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1007/s00234-026-04308-x",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "ef482cb559979df0",
+ "generated_at": "2026-12-12T04:11:47+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores revisaron retrospectivamente a 50 pacientes que se sometieron a resonancia magnética de 2D y 3D del cuello entre febrero de 2021 y enero de 2022.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Dos radiólogos evaluaron de forma independiente la gravedad de la compresión nerviosa en estas imágenes utilizando el sistema de Park, un método de puntuación específico para clasificar estas afecciones.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "El análisis reveló que las puntuaciones de gravedad asignadas a partir de ambos tipos de imagen tenían una relación similar con los síntomas clínicos reales de los pacientes.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "En consecuencia, los autores concluyen que la técnica de imagen 3D es tan fiable y clínicamente relevante como el método estándar de 2D y podría servir como alternativa.",
+   "fact_ids": [
+    "f4"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-12T04:26:04+00:00"
+ }
+}

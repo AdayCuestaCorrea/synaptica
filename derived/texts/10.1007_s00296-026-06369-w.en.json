@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1007/s00296-026-06369-w",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "2c8f6c74f61d32e0",
+ "generated_at": "2026-12-12T04:14:50+00:00",
+ "word_count": 144,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "A cross-sectional study compared 72 people with Familial Mediterranean Fever, split into 32 symptomatic and 40 asymptomatic groups, against 33 healthy controls matched for age and sex.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Researchers used ultrasound to measure the median nerve in 32 wrists from the symptomatic group, 112 from the asymptomatic group, and 66 from the control group.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Most ultrasound measurements of the median nerve were larger in both FMF groups compared to the healthy controls, with the exception of two specific ratio measurements.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "The cross-sectional area of the nerve at the carpal tunnel outlet was the best ultrasound marker for distinguishing symptomatic patients, with a cut-off value of 9.5 mm², while being female was the only factor independently associated with symptoms.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "The findings suggest that structural changes in the median nerve can exist in people with FMF even when they do not have obvious carpal tunnel symptoms.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-12T04:27:02+00:00"
+ }
+}

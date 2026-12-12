@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1080/17501911.2026.2774672",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "ca7c4f3f5b3eb064",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-12T03:59:23+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study compared DNA methylation patterns in the blood of 60 mothers of children with Down syndrome and 48 age-matched control mothers from West Bengal, India.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Researchers measured differences in DNA methylation, estimated biological age using specific epigenetic clocks, and calculated epigenetic telomere length.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The analysis found 3,477 specific DNA sites with different methylation levels between the two groups, with 63% of these sites showing increased methylation.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The regions of DNA that control gene activity on chromosome 21 were significantly more methylated in the mothers of children with Down syndrome.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The genes affected by these methylation changes were linked to biological processes involving neurotransmitter transport, cell communication, stress responses, and metabolism.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "The estimated biological age of the mothers of children with Down syndrome was 3.2 to 3.4 years higher than expected, suggesting a starting point of earlier aging rather than a faster rate of aging.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "The estimated length of telomeres, which protect the ends of chromosomes, was significantly shorter in the mothers of children with Down syndrome compared to the control group.",
+   "subject": "humans"
+  },
+  {
+   "id": "f8",
+   "statement": "The authors note that because blood samples were collected after the children were born, the findings need to be confirmed with studies that sample mothers before pregnancy.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

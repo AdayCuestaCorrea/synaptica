@@ -1,0 +1,56 @@
+{
+ "study_id": "10.1002/mrm.70711",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "0466b5c8eaf0ddee",
+ "generated_at": "2026-12-12T04:08:45+00:00",
+ "word_count": 106,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers trained a computational model using 300 unlabeled brain scans from rodents acquired on a 3 T MRI machine.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "The system employs a transformer encoder to convert raw MRI spectrum data into a compressed format suitable for analysis.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "The framework was evaluated on three specific tasks: removing noise, calculating difference maps, and fitting complex curves to the data.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Using the pre-trained model allowed the curve-fitting components to learn faster than building a new network from zero, enabling whole-brain analysis in under five minutes.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "The authors conclude that this pre-training method creates a flexible tool for analyzing CEST MRI data that works similarly to standard least-squares fitting.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-12T04:26:03+00:00"
+ }
+}

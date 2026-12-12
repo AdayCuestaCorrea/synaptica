@@ -1,0 +1,53 @@
+{
+ "study_id": "10.1002/hbm.70717",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "2f3557ced6390ad2",
+ "generated_at": "2026-12-12T04:06:43+00:00",
+ "word_count": 145,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers examined brain differences between instrumental imagination, which involves solving problems by finding patterns, and expressive imagination, which involves creating new ideas from memories, by having participants complete questionnaires and undergo brain scans while mentally creating stories using either a logical or spontaneous approach.",
+   "fact_ids": [
+    "f1",
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "After the scans, software calculated the originality of the recreated stories, revealing that while both conditions produced equally original narratives, only the logical stories were linked to the ability to think in diverse ways.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Brain scans indicated that functional connectivity, how much the activity of two regions moves together, between the attention and default mode networks was weaker when participants used the expressive approach compared to the logical one.",
+   "fact_ids": [
+    "f6"
+   ]
+  },
+  {
+   "text": "The authors conclude that having less control over the default mode network helps with expressive imagination, supporting the idea that different types of imagination are associated with distinct patterns of brain activity.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-12T04:26:02+00:00"
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "study_id": "10.1002/hbm.70717",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "2f3557ced6390ad2",
+ "generated_at": "2026-12-12T04:06:43+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores analizaron las diferencias cerebrales entre la imaginación instrumental, que consiste en resolver problemas identificando patrones, y la imaginación expresiva, que implica crear ideas nuevas a partir de recuerdos, mediante cuestionarios y escaneos cerebrales mientras los participantes creaban mentalmente historias con un enfoque lógico o espontáneo.",
+   "fact_ids": [
+    "f1",
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "Tras las escaneos, un software calculó la originalidad de las historias recreadas, revelando que, si bien ambas condiciones generaban narrativas igualmente originales, solo las historias lógicas se asociaban con la capacidad de pensar de manera diversa.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Los escaneos cerebrales indicaron que la conectividad funcional, es decir, hasta qué punto la actividad de dos regiones se mueve de forma conjunta, entre las redes de atención y de modo por defecto era más débil cuando los participantes utilizaban el enfoque expresivo en comparación con el lógico.",
+   "fact_ids": [
+    "f6"
+   ]
+  },
+  {
+   "text": "Los autores concluyen que tener menos control sobre la red de modo por defecto favorece la imaginación expresiva, lo que respalda la idea de que los distintos tipos de imaginación se asocian con patrones de actividad cerebral diferentes.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-12T04:26:02+00:00"
+ }
+}

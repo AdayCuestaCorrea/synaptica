@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1007/s00381-026-07556-7",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "890c6958452f91d4",
+ "generated_at": "2026-12-12T04:18:53+00:00",
+ "word_count": 104,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "A retrospective review of a single-center database identified fourteen children from a cohort of 350 who underwent craniofacial surgery between January 2015 and February 2026.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Eleven of these fourteen children had Crouzon syndrome, while the remainder had Apert syndrome or other skull conditions.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Nine children experienced vision loss, yet three regained measurable vision after surgery because the pressure on their optic nerves was relieved before the damage became permanent.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "The authors suggest that regular eye scans and frequent imaging of the eye socket are needed to prevent permanent vision loss, while proposing two new treatment plans that require future testing to confirm their efficacy.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-12T04:27:03+00:00"
+ }
+}

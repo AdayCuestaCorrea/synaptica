@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1007/s11571-026-10622-0",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "df028542eb74c8a0",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-12T03:52:11+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study introduces a new neural network model called PMSTGFNet designed to decode motor imagery from EEG signals.",
+   "subject": "computational"
+  },
+  {
+   "id": "f2",
+   "statement": "The model uses a two-part parallel structure to process raw brainwave data by focusing on different spatial and temporal scales.",
+   "subject": "computational"
+  },
+  {
+   "id": "f3",
+   "statement": "The new model was tested against seven other methods using data from healthy volunteers and stroke patients.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "In tests using data from the same individuals across different sessions, the model reached accuracies of 80.63% and 89.06% on two datasets.",
+   "subject": "computational"
+  },
+  {
+   "id": "f5",
+   "statement": "Using a five-fold validation method on three datasets, the model achieved accuracies of 84.52%, 89.65%, and 71.39%.",
+   "subject": "computational"
+  },
+  {
+   "id": "f6",
+   "statement": "When tested on data from a person the model had never seen before, it achieved an accuracy of 59.03% on the stroke patient dataset.",
+   "subject": "computational"
+  },
+  {
+   "id": "f7",
+   "statement": "The authors conclude that the model offers a good trade-off between how well it decodes signals and how much computing power it requires.",
+   "subject": "computational"
+  }
+ ],
+ "rejected": []
+}

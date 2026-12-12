@@ -1,0 +1,43 @@
+{
+ "study_id": "10.1007/s00381-026-07556-7",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "890c6958452f91d4",
+ "generated_at": "2026-12-12T04:18:53+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 1: words not in the Spanish dictionary ['craneofacial']"
+ ],
+ "sentences": [
+  {
+   "text": "Una revisión retrospectiva de una base de datos de un solo centro identificó a catorce niños de una cohorte de 350 que se sometieron a cirugía craneofacial entre enero de 2015 y febrero de 2026.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Once de estos catorce niños padecían el síndrome de Crouzon, mientras que el resto presentaba el síndrome de Apert u otras afecciones craneales.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Nueve niños experimentaron pérdida de visión, aunque tres recuperaron una visión medible tras la cirugía, ya que la presión sobre sus nervios ópticos se alivió antes de que el daño se volviera permanente.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Los autores sugieren que son necesarios escaneos oculares regulares y una imagen frecuente del globo ocular para prevenir la pérdida permanente de visión, al tiempo que proponen dos nuevos planes de tratamiento que requieren pruebas futuras para confirmar su eficacia.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-12T04:26:00+00:00"
+}

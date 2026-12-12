@@ -1,0 +1,48 @@
+{
+ "study_id": "10.1002/mrm.70711",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "0466b5c8eaf0ddee",
+ "generated_at": "2026-12-12T04:08:45+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 4: words not in the Spanish dictionary ['preentrenado']",
+  "sentence 5: words not in the Spanish dictionary ['preentrenamiento']"
+ ],
+ "sentences": [
+  {
+   "text": "Los investigadores entrenaron un modelo computacional utilizando 300 escaneos cerebrales sin etiquetar de roedores, obtenidos con un equipo de resonancia magnética de 3 T.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "El sistema emplea un codificador transformer para convertir los datos brutos del espectro de la resonancia magnética en un formato comprimido apto para el análisis.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "El marco de trabajo se evaluó en tres tareas específicas: eliminar el ruido, calcular mapas de diferencias y ajustar curvas complejas a los datos.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "El uso del modelo preentrenado permitió que los componentes de ajuste de curvas aprendieran más rápido que si se construyera una red nueva desde cero, lo que posibilitó el análisis de todo el cerebro en menos de cinco minutos.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Los autores concluyen que este método de preentrenamiento crea una herramienta flexible para analizar datos de resonancia magnética CEST que funciona de manera similar al ajuste estándar por mínimos cuadrados.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-12T04:26:00+00:00"
+}

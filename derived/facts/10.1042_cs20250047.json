@@ -1,0 +1,37 @@
+{
+ "study_id": "10.1042/cs20250047",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "02c5921a0636241e",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-12T03:56:16+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study is a review that summarizes existing research on how the father's environment before conception affects his gut bacteria and, in turn, the child's brain development and behavior.",
+   "subject": "other"
+  },
+  {
+   "id": "f2",
+   "statement": "The review explains that changes in the genetic material of sperm, such as non-coding RNAs, can pass information from father to child that is not part of the DNA sequence.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "The gut bacteria live in a partnership with the host and act as a main connection point between outside environmental exposures and the body's biology.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "Research on how a mother's gut bacteria affect her children is well established, but evidence that a father's gut bacteria change his sperm and affect the child has only appeared recently.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "New studies show that changing a father's gut bacteria can alter the epigenetic profile of his sperm, which then affects how the offspring develops.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1007/s00415-026-14291-1",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "91f47551ff9dc32a",
+ "generated_at": "2026-12-12T04:23:57+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "En un seguimiento de seis años de 204 personas con parálisis supranuclear progresiva, una menor supervivencia se asoció con la forma principal de la enfermedad, un inicio de los síntomas a edad más temprana y una mayor gravedad de los problemas de movimiento, cognición y actividades diarias.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Los investigadores desarrollaron una herramienta de predicción basada en ocho factores, entre ellos la edad al inicio de los síntomas y el tipo de enfermedad, que alcanzó un índice C de 0,747 y un AUC a cinco años de 0,800.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Este modelo estimó que los pacientes de alto riesgo vivirían 1,38 años menos a lo largo de cinco años, lo que indica que la supervivencia estaba ligada a la carga global de los síntomas y no solo a los problemas de movimiento.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Los autores concluyen que el modelo requiere validación en grupos de pacientes más grandes y multicéntricos antes de poder utilizarse en entornos clínicos.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-12T04:28:03+00:00"
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1080/19490976.2026.2773930",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "92c2d6b77ef89fe9",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-12T04:00:25+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "A marine carotenoid called fucoxanthin reduced pain sensitivity and anxiety-like behaviors in male and female mice with inflammation-induced pain.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Giving feces from treated mice to others partially restored the pain-relief effects, while using broad-spectrum antibiotics reduced the benefits of the carotenoid.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "The carotenoid increased the amount of a specific gut bacterium called Akkermansia muciniphila in living mice and helped it grow in lab cultures.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Chemical analysis linked the bacteria to the production of a compound called 3-indoleacetic acid, which is related to the breakdown of the amino acid tryptophan.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "The bacteria made the compound in the lab, and adding it to mice with pain led to higher levels of the compound in their stool, blood, and spinal cord.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "Limiting the amino acid tryptophan in the diet reduced the bacteria's protective effect, while giving the compound directly helped relieve pain, anxiety, and spinal inflammation.",
+   "subject": "animals"
+  },
+  {
+   "id": "f7",
+   "statement": "A type of genetic sequencing suggested that treating mice with the compound lowered the number of a specific group of inflammatory immune cells in the spinal cord.",
+   "subject": "animals"
+  },
+  {
+   "id": "f8",
+   "statement": "Reducing a specific protein in the immune cells helped relieve pain, while increasing that protein blocked the protective effects of the compound in the mice.",
+   "subject": "animals"
+  },
+  {
+   "id": "f9",
+   "statement": "Laboratory tests indicated that the compound may physically interact with the protein in the immune cells.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": []
+}

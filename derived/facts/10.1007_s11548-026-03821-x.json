@@ -1,0 +1,44 @@
+{
+ "study_id": "10.1007/s11548-026-03821-x",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "d340f3c27b275361",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-12T03:51:10+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used pig brain tissue as the material for testing the new device.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "The new device was tested against a standard automated pipetting method using eight samples for each approach.",
+   "subject": "other"
+  },
+  {
+   "id": "f3",
+   "statement": "The new tool breaks apart tissue by pushing it between two rollers spinning in opposite directions.",
+   "subject": "other"
+  },
+  {
+   "id": "f4",
+   "statement": "Both the new device and the existing method successfully separated cells into single units at a similar high rate.",
+   "subject": "other"
+  },
+  {
+   "id": "f5",
+   "statement": "The new device produced a higher concentration of cells in the liquid than the existing device, which was enough for testing.",
+   "subject": "other"
+  },
+  {
+   "id": "f6",
+   "statement": "The technique used to analyze the cells measures DNA content to help judge how aggressive a tumor is.",
+   "subject": "other"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote"
+ ]
+}

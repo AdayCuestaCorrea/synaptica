@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1021/acsbiomaterials.6c01002",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "37d2861a19b8adfb",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-12T03:53:12+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Glioblastoma is a highly aggressive brain tumor that often returns after treatment and resists standard therapies.",
+   "subject": "other"
+  },
+  {
+   "id": "f2",
+   "statement": "The typical treatment plan involves surgery, radiation, and chemotherapy, but this approach offers limited benefit and patients live on average for about 15 months.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The lack of successful clinical translation is largely because traditional lab models fail to capture the complex interactions within the tumor environment.",
+   "subject": "other"
+  },
+  {
+   "id": "f4",
+   "statement": "Newer modeling techniques such as organoids, bioprinted structures, and organ-on-a-chip devices create more realistic representations of the tumor environment and how it responds to drugs.",
+   "subject": "other"
+  },
+  {
+   "id": "f5",
+   "statement": "Genomic analysis and computer-based methods are used alongside these physical models to check their accuracy and help screen for potential drugs.",
+   "subject": "computational"
+  },
+  {
+   "id": "f6",
+   "statement": "This paper is a review that summarizes current understanding of the tumor environment, discusses new engineering methods, and presents treatment strategies aimed at that environment.",
+   "subject": "other"
+  }
+ ],
+ "rejected": []
+}

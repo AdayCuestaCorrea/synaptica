@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1007/s00234-026-04308-x",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "ef482cb559979df0",
+ "generated_at": "2026-12-12T04:11:47+00:00",
+ "word_count": 99,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers retrospectively reviewed 50 patients who underwent both 2D and 3D magnetic resonance imaging of their necks between February 2021 and January 2022.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Two radiologists independently assessed the severity of nerve compression in these scans using the Park system, a specific scoring method for grading such conditions.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "The analysis revealed that the severity grades assigned from both imaging types had a similar relationship to the patients' actual clinical symptoms.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Consequently, the authors conclude that the 3D imaging technique is as reliable and clinically relevant as the standard 2D method and could serve as an alternative.",
+   "fact_ids": [
+    "f4"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-12T04:26:04+00:00"
+ }
+}

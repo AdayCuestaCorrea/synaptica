@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1007/s11060-026-05903-x",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "0f960357b44dd777",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-12T03:50:07+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study analyzed 72 people who had radiation therapy for brain tumors, of which 18 developed moderate to severe hair loss.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The group with hair loss was compared against a control group of patients who did not experience hair loss.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Researchers mapped the layer of hair follicles on the scalp, measuring 4 millimeters deep from the skin.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The amount of hair loss was measured in 18 patients using photogrammetry, a method that builds 3D models from overlapping 2D photos.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The typical time patients were followed after treatment was 28.5 months, with a range from 6 to 75 months.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "Higher radiation doses and larger volumes of scalp tissue receiving at least 25, 30, or 35 Gy were associated with persistent hair loss.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "Predicted scalp doses and volumes, including the dose received by half the tissue and the average dose, were also significantly linked to hair loss.",
+   "subject": "humans"
+  },
+  {
+   "id": "f8",
+   "statement": "The authors conclude that photogrammetry is a practical and non-invasive way to measure the volume of hair loss.",
+   "subject": "other"
+  }
+ ],
+ "rejected": []
+}

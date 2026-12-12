@@ -1,0 +1,51 @@
+{
+ "study_id": "10.1002/hbm.70713",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "8e9571752b3aee72",
+ "generated_at": "2026-12-12T04:05:32+00:00",
+ "word_count": 92,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "A large-scale, multi-laboratory electroencephalography study analyzed brain activity in 771 people performing a two-choice Flanker task and 265 completing a Go/NoGo task.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Using a support-vector classifier, a machine learning method that categorizes data, researchers distinguished errors from correct responses based on whole-brain activity before the physical response was made.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "These findings indicate that the brain accumulates information about an error prior to the execution of the response.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "Analysis of feature weights suggests the dorsolateral prefrontal cortex and anterior cingulate cortex may be part of a network involved in accumulating error evidence.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-12T04:26:01+00:00"
+ }
+}

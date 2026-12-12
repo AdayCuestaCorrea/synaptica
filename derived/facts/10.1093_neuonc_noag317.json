@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1093/neuonc/noag317",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "e4f9ce167ca99375",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-12T04:04:30+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study looked back at records from one medical center to examine patients with non-small cell lung cancer and leptomeningeal disease who had a specific blood test on their spinal fluid.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The group included 148 people, and nearly all of them had a specific genetic change in their tumor, with the EGFR mutation being the most frequent.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "People who started with a high number of tumor cells in their spinal fluid tended to live for a shorter time than those with lower counts.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "When researchers tracked changes over time, they found that a rise of 10 tumor cells in the spinal fluid was linked to a greater risk of dying.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "Following a type of radiation treatment, the number of tumor cells in the spinal fluid went down for most patients, but the standard cell test only showed a complete clear-up for a small minority.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "A drop of at least 30% in the tumor cell count was connected to a longer period before the disease worsened in the brain and spinal cord.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "The level of tumor DNA found in the spinal fluid matched up with the number of whole tumor cells present.",
+   "subject": "humans"
+  },
+  {
+   "id": "f8",
+   "statement": "Certain genetic changes were more common in patients with high tumor cell counts, but this link did not hold up after the researchers adjusted for the many different tests they ran.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

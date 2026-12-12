@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1073/pnas.2626088123",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "237998e803266125",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-12T03:57:17+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used 5xFAD mice, a model of Alzheimer's disease, to see how viral infections outside the body affect amyloid-beta in the brain.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Giving the mice lymphocytic choriomeningitis virus changed the brain's immune environment and was linked to fewer amyloid-beta plaques.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Infection with SARS-CoV-2 lowered amyloid-beta levels in the cortex and hippocampus and led to a temporary boost in memory.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "The viruses were not found in the brain tissue or the dura, meaning the changes happened without the virus entering the brain.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "A labeling technique showed that the total amount of old plaques dropped, but the speed at which they grew did not change.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "The drop in plaques happened alongside changes in microglia and higher activity of genes related to cell cleaning.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

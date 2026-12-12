@@ -1,0 +1,37 @@
+{
+ "study_id": "10.1039/d6fo04001b",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "7763015bcc2336b4",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-12T03:55:15+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study tested a brain extract in mice that were either chemically aged or naturally old.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Giving the extract to the mice improved their cognitive performance.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "The extract increased the production of an enzyme called AChE in the aged mice.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Chemical and gene-activity tests showed the extract changed how the hippocampus uses sugar.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "In a lab dish, the extract changed sugar use in immune cells, which then made nearby nerve cells produce more of the AChE enzyme.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": []
+}

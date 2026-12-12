@@ -1,0 +1,51 @@
+{
+ "study_id": "10.1002/hbm.70713",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "8e9571752b3aee72",
+ "generated_at": "2026-12-12T04:05:32+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Un estudio electroencefalográfico a gran escala, realizado en múltiples laboratorios, analizó la actividad cerebral de 771 personas que ejecutaban una tarea de Flanker de dos opciones y de 265 que completaban una tarea Go/NoGo.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Mediante un clasificador de vectores de soporte, un método de aprendizaje automático que categoriza datos, los investigadores distinguieron los errores de las respuestas correctas a partir de la actividad cerebral global antes de que se produjera la respuesta física.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Estos hallazgos indican que el cerebro acumula información sobre un error antes de la ejecución de la respuesta.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "El análisis de los pesos de las características sugiere que la corteza prefrontal dorsolateral y la corteza cingulada anterior podrían formar parte de una red implicada en la acumulación de evidencia de error.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-12T04:26:01+00:00"
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1007/s00415-026-14291-1",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "91f47551ff9dc32a",
+ "generated_at": "2026-12-12T04:23:57+00:00",
+ "word_count": 113,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "In a six-year follow-up of 204 people with progressive supranuclear palsy, shorter survival was linked to the main disease form, younger symptom onset, and more severe movement, thinking, and daily activity problems.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "The researchers developed a prediction tool using eight factors, including age at symptom onset and disease type, which achieved a C-index of 0.747 and a 5-year AUC of 0.800.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "This model estimated that high-risk patients would live 1.38 years less over five years, indicating that survival was linked to the overall burden of symptoms rather than just movement issues.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "The authors conclude that the model requires testing in larger, multi-center patient groups before it can be used in clinical settings.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-12T04:28:03+00:00"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "study_id": "10.1007/s00406-026-02436-2",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "702faba1b7338ca9",
+ "generated_at": "2026-12-12T04:21:55+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores emplearon inmunohistoquímica para medir los cambios en el marcador de estrés HSP70 en la corteza retrosplenial de ratas, con el fin de examinar si los nuevos fármacos antipsicóticos xanomelina y evenamida pueden proteger a las neuronas del daño.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Se observó que las dosis de 1 mg/kg y 10 mg/kg de xanomelina, y 10 mg/kg de evenamida, reducían de forma notable el daño cerebral provocado por la droga MK-801.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Dado que ni la xanomelina ni la evenamida provocan por sí mismas la producción del marcador HSP70 en el cerebro, los resultados sugieren que estos fármacos no causan un daño nervioso directo.",
+   "fact_ids": [
+    "f4"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-12T04:27:04+00:00"
+ }
+}

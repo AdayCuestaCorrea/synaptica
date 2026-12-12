@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1080/00015458.2026.2778383",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "8682b25baf50d8e0",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-12T03:58:21+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study is a retrospective review of medical records from a single center covering a ten-year period.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Out of 125 people who had surgery for early-stage lung adenocarcinoma, 12 developed brain metastases during the follow-up period.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The typical time before brain metastases appeared was two years, with the earliest case at one year and the latest at five years.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The study found no significant link between the timing of brain metastases and factors such as tumor size, lymph node status, body mass index, or smoking history.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "Three-quarters of the brain metastases were found during routine scans in patients who did not have symptoms.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "The authors suggest that future studies involving multiple institutions and molecular data are needed to better identify high-risk patients.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

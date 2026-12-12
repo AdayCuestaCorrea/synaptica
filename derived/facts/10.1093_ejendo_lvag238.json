@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1093/ejendo/lvag238",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "9f70b3d586193c3b",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-12T04:02:28+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The adrenal gland is made of two separate but connected parts: the outer cortex that makes steroids and the inner medulla that makes catecholamines.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "In normal conditions, cortisol from the outer layer controls the inner layer's production of epinephrine by boosting a specific enzyme.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "Chemicals from the inner layer also affect the outer layer's hormone production by changing blood flow and enzyme activity nearby.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "This two-way communication helps the body adapt to stress and maintain balance in metabolism, the heart, and the immune system.",
+   "subject": "other"
+  },
+  {
+   "id": "f5",
+   "statement": "When the adrenal gland does not make enough cortisol, the inner layer cannot make enough epinephrine, which weakens the body's quick reaction to stress.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "Tumors that make excess hormones can create mixed chemical profiles and increase risks to the heart and metabolism.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "Paragangliomas show that cortisol signals can change how these tumors behave, while the chemicals they release can affect steroid production.",
+   "subject": "humans"
+  },
+  {
+   "id": "f8",
+   "statement": "This paper reviews how the two parts of the adrenal gland interact in health and disease to suggest better ways to diagnose and treat adrenal problems.",
+   "subject": "other"
+  }
+ ],
+ "rejected": []
+}

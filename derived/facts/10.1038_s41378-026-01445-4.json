@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1038/s41378-026-01445-4",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "27c79e79118b9a0f",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-12T03:54:15+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used a continuous microfluidic process with a horseshoe-shaped mixer to create liposomes containing the drug amentoflavone, which were then purified by dialysis.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "The mixing process was simulated to be 99.93% efficient at a Reynolds number of 10, producing liposomes with an average size of 103.17 nanometers and a polydispersity index of 0.2229.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "In U251 human glioblastoma cells, liposomes carrying a fluorescent dye showed higher internal fluorescence than the free dye itself.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "The amentoflavone liposomes reduced cell growth, colony and tumorsphere formation, and lowered the levels of the stemness proteins Nanog, CD133, and ALDH1.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "Computational analysis identified AKT as a key signaling target, and experiments showed that a drop in AKT phosphorylation happened before a drop in Gli1 protein levels.",
+   "subject": "computational"
+  },
+  {
+   "id": "f6",
+   "statement": "The results suggest a link between the liposome treatment and changes in AKT/Gli1 signaling, but they do not prove that the drug binds directly to AKT or that this pathway is the sole cause of the effects.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f7",
+   "statement": "The study serves as an in vitro proof of concept for the formulation, and the authors recommend further testing in blood-brain barrier and living animal models.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": []
+}

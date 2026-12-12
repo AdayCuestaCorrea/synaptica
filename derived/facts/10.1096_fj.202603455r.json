@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1096/fj.202603455r",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "e157c77733921e3d",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-12T04:05:31+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used a mouse model of high blood pressure created by injecting angiotensin II for 28 days, and tested the animals' memory and learning using three different maze tasks.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Researchers examined brain tissue and a specific line of immune cells to measure markers of oxidative stress, mitochondrial damage, and inflammatory proteins.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "In the high-blood-pressure mice, the drug caused damage to mitochondria, released mitochondrial DNA into the cell, and increased levels of inflammatory signals.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "The drug diminazene aceturate improved the mice's cognitive performance and reduced brain inflammation by activating a protective antioxidant pathway, even though it did not significantly lower their blood pressure.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "Blocking the Nrf2 protein stopped the drug from working, showing that this specific pathway is necessary for the protective effects.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "The authors describe these results as preclinical evidence that the drug could help with cognitive problems caused by high blood pressure.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

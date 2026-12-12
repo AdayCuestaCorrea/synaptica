@@ -1,0 +1,37 @@
+{
+ "study_id": "10.1093/neuonc/noag310",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "5a340d3bbf297e31",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-12T04:03:29+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study analyzed tumor samples from people with recurring glioblastoma who were treated with a drug blocking VEGF and the chemotherapy drug irinotecan.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Mice with established brain tumors were given a combination of a toxin-linked antibody, an immune booster, and a VEGF-blocking drug.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "In the human samples, a mix of specific immune cells was found in patients who responded to the treatment.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "In the mouse models, the triple therapy changed the tumor blood vessels and led to the formation of small immune hubs rich in B cells.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "The combination treatment helped the mice live longer and created a lasting immune memory against the tumor.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

@@ -1,0 +1,59 @@
+{
+ "study_id": "10.1093/clinchem/hvag184",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "f7d8b757ad425fb3",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-12T04:01:26+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study is a narrative review that looks at the biology of the APOE gene, the lab methods used to detect it, and where its genetic status might be useful in clinical settings.",
+   "subject": "other"
+  },
+  {
+   "id": "f2",
+   "statement": "Knowing a person's APOE genotype by itself cannot diagnose Alzheimer disease or accurately predict the risk of the disease for that specific individual.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The review categorizes APOE assessment into three levels: genetic makeup, protein levels, and functional characteristics like how the protein interacts with lipids.",
+   "subject": "other"
+  },
+  {
+   "id": "f4",
+   "statement": "The authors compare various laboratory techniques, including DNA sequencing, protein assays, and lipid analysis methods, to evaluate their validity and practical barriers.",
+   "subject": "other"
+  },
+  {
+   "id": "f5",
+   "statement": "The review assesses the utility of APOE testing across different groups, including healthy adults, patients with symptoms, and people considering anti-amyloid treatments.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "The review concludes that APOE genotyping has a specific but restricted role in clinical practice.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "While APOE testing should not be used alone to diagnose the disease, it can help guide discussions about treatment safety and organize research participants.",
+   "subject": "humans"
+  },
+  {
+   "id": "f8",
+   "statement": "Tests that measure APOE protein and lipids might offer more functional information than DNA tests, but these methods are still mostly experimental.",
+   "subject": "other"
+  },
+  {
+   "id": "f9",
+   "statement": "For functional APOE tests to become standard clinical tools, they need standardized methods, validation in future studies, and proof that they add value beyond existing Alzheimer biomarkers.",
+   "subject": "other"
+  }
+ ],
+ "rejected": [
+  "statement copies the source wording"
+ ]
+}

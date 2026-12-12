@@ -1,0 +1,48 @@
+{
+ "study_id": "10.1007/s00296-026-06369-w",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "2c8f6c74f61d32e0",
+ "generated_at": "2026-12-12T04:14:50+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 4: words not in the Spanish dictionary ['ecográfico']"
+ ],
+ "sentences": [
+  {
+   "text": "Un estudio transversal comparó a 72 personas con Fiebre Mediterránea Familiar, divididas en un grupo de 32 con síntomas y otro de 40 asintomáticos, frente a 33 controles sanos emparejados por edad y sexo.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Los investigadores utilizaron ecografía para medir el nervio mediano en 32 muñecas del grupo sintomático, 112 del grupo asintomático y 66 del grupo de control.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "La mayoría de las mediciones por ecografía del nervio mediano fueron mayores en ambos grupos de FMF en comparación con los controles sanos, con la excepción de dos medidas de relación específicas.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "El área transversal del nervio en la salida del túnel carpiano fue el mejor marcador ecográfico para distinguir a los pacientes sintomáticos, con un valor umbral de 9,5 mm², mientras que ser mujer fue el único factor asociado de forma independiente con los síntomas.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Los hallazgos sugieren que los cambios estructurales en el nervio mediano pueden existir en personas con FMF incluso cuando no presentan síntomas evidentes de túnel carpiano.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-12T04:26:00+00:00"
+}
