@@ -1,0 +1,59 @@
+{
+ "study_id": "epmc:PMC:PMC13855883",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "674a0b69518be579",
+ "generated_at": "2026-12-12T23:06:19+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "En un ensayo cruzado aleatorizado con control simulado, 41 personas con enfermedad de Parkinson y 44 controles sanos emparejados recibieron estimulación real o falsa del nervio vago auricular transcutáneo mientras se registraban su actividad cardíaca y cerebral.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Los investigadores midieron la variabilidad de la frecuencia cardíaca mediante métricas como la desviación estándar de los latidos y evaluaron la actividad cerebral mediante imágenes que rastrean la intensidad de señales de baja frecuencia y la sincronización regional.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Los participantes con enfermedad de Parkinson mostraron una menor variabilidad de la frecuencia cardíaca y diferencias generalizadas en la actividad cerebral en comparación con los controles, y la gravedad de los síntomas se asoció con ambas medidas, aunque estas métricas no estaban correlacionadas estadísticamente en la línea base.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "En comparación con la estimulación simulada, la estimulación real del nervio vago aumentó determinadas medidas de variabilidad de la frecuencia cardíaca y alteró los patrones de actividad cerebral.",
+   "fact_ids": [
+    "f7"
+   ]
+  },
+  {
+   "text": "Los autores sugieren que estos hallazgos indican anomalías simultáneas en el sistema nervioso autónomo y la función cerebral, y que la estimulación aguda se asocia con cambios en ambos sistemas, lo que implica que podría modularlos.",
+   "fact_ids": [
+    "f8",
+    "f9"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-12T23:11:27+00:00"
+ }
+}

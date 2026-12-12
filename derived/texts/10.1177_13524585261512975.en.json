@@ -1,0 +1,56 @@
+{
+ "study_id": "10.1177/13524585261512975",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "308f55d7bb633f63",
+ "generated_at": "2026-12-12T23:01:16+00:00",
+ "word_count": 126,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "A retrospective cross-sectional study at two specialized neuroimmunology centers examined adults with Susac syndrome using specific fluid-attenuated inversion recovery and susceptibility-sensitive magnetic resonance imaging sequences.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "In 21% of these patients, at least one structure resembling a paramagnetic rim lesion was identified, usually in the corpus callosum, with no individual having more than two such structures.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "These rim-like abnormalities were often incomplete, off-center, or partly inside the lesion, a pattern that differs from the sharply peripheral appearance typical of multiple sclerosis.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "Additionally, among the 17 patients who had venule-optimized scans, 35% showed venule-like or intralesional dark structures on the images.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "The authors suggest that susceptibility MRI abnormalities can occur in Susac syndrome but are usually rare, limited in number, and look different from standard multiple sclerosis findings.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-12T23:10:26+00:00"
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1111/gtc.70171",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "caf5135ee8c0ea28",
+ "generated_at": "2026-12-12T22:55:11+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Mediante células HeLa y técnicas de GFP dividida, los investigadores identificaron una población de la proteína humana VAPB en el retículo endoplásmico, donde su dominio MSP se orienta hacia el lumen.",
+   "fact_ids": [
+    "f1",
+    "f4"
+   ]
+  },
+  {
+   "text": "Esta orientación contrasta con la de VAPB en la superficie celular, cuyo extremo N-terminal mira hacia el exterior, y con los fragmentos proteicos detectados en el fluido circundante.",
+   "fact_ids": [
+    "f3",
+    "f2"
+   ]
+  },
+  {
+   "text": "La cantidad de VAPB en la superficie celular era menor cuando se eliminaba el dominio MSP o cuando estaban presentes mutaciones asociadas a la esclerosis lateral amiotrófica, concretamente P56S y T46I.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Los autores sugieren que la población de VAPB orientada hacia el lumen del retículo podría vincular la proteína localizada en este orgánulo con su función fuera de la célula.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-12T23:10:24+00:00"
+ }
+}

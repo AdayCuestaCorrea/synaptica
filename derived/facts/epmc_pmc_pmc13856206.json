@@ -1,0 +1,52 @@
+{
+ "study_id": "epmc:PMC:PMC13856206",
+ "status": "ok",
+ "abstract_from": "europepmc",
+ "abstract_hash": "e9b3d0dc17ef4da5",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-12T22:45:01+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study analyzed brain scans from 53 people with congenital adrenal hyperplasia and 53 matched control participants.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Researchers measured the volume of gray and white matter in each brain hemisphere to calculate an index of overall asymmetry.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Statistical models tested the impact of the condition, biological sex, and their combination on asymmetry, while accounting for age and total brain size.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The study found no significant interaction between having the condition and being male or female regarding brain asymmetry.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "Men displayed a greater rightward shift in brain asymmetry than women.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "Participants with the condition showed a rightward shift in asymmetry compared to the control group.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "The asymmetry difference linked to the condition might be caused by genetic factors or medical treatment rather than prenatal hormones alone.",
+   "subject": "humans"
+  },
+  {
+   "id": "f8",
+   "statement": "The lack of a specific interaction suggests that prenatal androgen exposure has a limited effect on overall brain asymmetry.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

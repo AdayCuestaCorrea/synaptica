@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1111/psyg.70255",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "a669464d82a7d695",
+ "generated_at": "2026-12-12T22:59:14+00:00",
+ "word_count": 106,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "A multi-centre longitudinal cohort study tracked 979 people with late-onset dementia over 12 months, categorizing twelve neuropsychiatric symptom types by their absence, new onset, resolution, or ongoing status.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Researchers assessed caregiver burden and depression using specific questionnaires and applied a statistical method that accounts for differences between participants to analyze the data.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "The emergence of previously absent symptoms and the worsening of unchanged symptoms were both associated with higher scores for caregiver burden and depression.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "An increase in overall symptom severity was linked to higher levels of caregiver burden and depression, with new and worsening symptoms associated with worse psychological outcomes for caregivers after one year.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-12T23:10:25+00:00"
+ }
+}

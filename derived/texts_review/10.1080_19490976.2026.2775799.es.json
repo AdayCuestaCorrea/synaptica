@@ -1,0 +1,58 @@
+{
+ "study_id": "10.1080/19490976.2026.2775799",
+ "lang": "es",
+ "status": "rejected_by_judge",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "3d59e59a4e351866",
+ "generated_at": "2026-12-12T22:48:05+00:00",
+ "word_count": null,
+ "problems": [
+  "judge: Spanish version contains inaccurate wording (… instead of …)."
+ ],
+ "sentences": [
+  {
+   "text": "En un modelo murino del síndrome de Williams, los investigadores observaron que los ratones machos con una copia ausente del gen Gtf2ird1 presentaban anomalías conductuales, una reducción de la bacteria intestinal Alistipes inops y un metabolismo alterado del triptófano.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "El trasplante de bacterias intestinales de estos ratones mutantes a ratones normales provocó que los receptores desarrollaran problemas conductuales similares, lo que sugiere que los microbios intestinales impulsan los síntomas.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "El cambio genético redujo la actividad de la proteína IDO1 y del receptor AhR en el colon, lo que derivó en inflamación y daño en el revestimiento intestinal.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "La administración de un fármaco para potenciar la actividad de IDO1 restauró los niveles de Alistipes inops y redujo la inflamación, un proceso que requiere el receptor AhR, mientras que el intestino dañado disminuyó posteriormente los niveles de transportadores en los vasos sanguíneos cerebrales y aumentó la excitabilidad cortical.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "La introducción de la bacteria Alistipes inops en los ratones mutantes resolvió sus problemas metabólicos, intestinales y conductuales.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": false,
+  "passed": false,
+  "reason": "Spanish version contains inaccurate wording (\"receptores\" instead of \"recipientes\").",
+  "spanish_natural": 3,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-12T23:09:25+00:00"
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "study_id": "10.1177/13524585261512975",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "308f55d7bb633f63",
+ "generated_at": "2026-12-12T23:01:16+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Un estudio retrospectivo transversal realizado en dos centros especializados en neuroinmunología examinó a adultos con síndrome de Susac mediante secuencias específicas de resonancia magnética con atenuación de líquido (FLAIR) y sensibilidad a la susceptibilidad.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "En el 21% de estos pacientes se identificó al menos una estructura similar a una lesión con borde paramagnético, generalmente en el cuerpo calloso, sin que ningún individuo presentara más de dos de estas estructuras.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Estas anomalías con aspecto de borde solían ser incompletas, descentradas o parcialmente internas a la lesión, un patrón que difiere de la apariencia periférica nítida típica de la esclerosis múltiple.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "Además, entre los 17 pacientes que realizaron escaneos optimizados para vénulas, el 35% mostró estructuras oscuras con aspecto de vénula o intralesionales en las imágenes.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "Los autores sugieren que las anomalías de la resonancia magnética de susceptibilidad pueden ocurrir en el síndrome de Susac, aunque suelen ser raras, limitadas en número y con un aspecto diferente a los hallazgos estándar de la esclerosis múltiple.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-12T23:10:26+00:00"
+ }
+}

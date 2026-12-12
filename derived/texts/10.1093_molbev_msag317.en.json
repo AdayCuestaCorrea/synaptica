@@ -1,0 +1,59 @@
+{
+ "study_id": "10.1093/molbev/msag317",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "02ac34718bf735db",
+ "generated_at": "2026-12-12T22:50:07+00:00",
+ "word_count": 125,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers analyzed genetic data from 54 species across 26 orders to examine four evolutionary shifts toward metamorphic development in crustaceans and insects.",
+   "fact_ids": [
+    "f1",
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "The analysis compared these lineages against related groups that do not undergo metamorphosis, as well as ancestor and descendant points in the evolutionary tree.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "The shift to metamorphosis was consistently linked to an increase in gene family number and expansion, repeatedly affecting functions related to early development, body formation, and nervous system growth.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Computer models identified specific gene families that expanded in a way suggesting an evolutionary advantage, including genes involved in the development of nerves, senses, and body segments.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  },
+  {
+   "text": "The findings support the idea that different lineages used different parts of a common set of developmental tools to achieve similar metamorphic outcomes.",
+   "fact_ids": [
+    "f9"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-12T23:09:25+00:00"
+ }
+}

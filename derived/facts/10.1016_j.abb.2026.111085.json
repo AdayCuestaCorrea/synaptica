@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1016/j.abb.2026.111085",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "4ef16e6cf090a150",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-12T22:47:04+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Computer simulations were used to test how piperlongumine binds to the proteins AKT1 and MMP-9.",
+   "subject": "computational"
+  },
+  {
+   "id": "f2",
+   "statement": "Piperlongumine lowered the number of living cells in every cell line tested, with the effect getting stronger as the dose and time increased.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "In U87 cells, the compound stopped the cells from moving and raised the rate of programmed cell death from 18.57% to 39.48%.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "Simulations showed that piperlongumine forms a stable chemical bond with a specific part of the AKT1 protein.",
+   "subject": "computational"
+  },
+  {
+   "id": "f5",
+   "statement": "The computer models did not show a stable connection between piperlongumine and the MMP-9 protein.",
+   "subject": "computational"
+  },
+  {
+   "id": "f6",
+   "statement": "Computer predictions suggest the compound can be absorbed if taken by mouth and can cross the barrier into the brain.",
+   "subject": "computational"
+  },
+  {
+   "id": "f7",
+   "statement": "The authors state that the effect on the AKT1 protein must be verified with real lab experiments.",
+   "subject": "computational"
+  }
+ ],
+ "rejected": [
+  "statement copies the source wording"
+ ]
+}

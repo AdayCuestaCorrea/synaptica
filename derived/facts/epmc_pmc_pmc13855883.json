@@ -1,0 +1,59 @@
+{
+ "study_id": "epmc:PMC:PMC13855883",
+ "status": "ok",
+ "abstract_from": "europepmc",
+ "abstract_hash": "a8aa086ead7da2c9",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-12T22:40:55+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study was a randomized, sham-controlled crossover trial involving 41 people with Parkinson's disease and 44 matched healthy controls.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Participants with Parkinson's disease received both real and fake (sham) transcutaneous auricular vagus nerve stimulation while their heart and brain activity were recorded.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Heart rate variability was measured using several specific metrics, including the standard deviation of heartbeats and the power of high and low frequency heart rate fluctuations.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Brain activity was assessed using imaging metrics that measure the strength of low-frequency brain signals and how synchronized different brain regions are.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "People with Parkinson's disease showed lower heart rate variability and widespread differences in brain activity compared to the healthy control group.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "The severity of Parkinson's disease symptoms was associated with both heart rate variability and brain activity, but these two measures were not statistically correlated with each other at the start of the study.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "Real vagus nerve stimulation, compared to the fake stimulation, increased certain heart rate variability measures and changed brain activity patterns.",
+   "subject": "humans"
+  },
+  {
+   "id": "f8",
+   "statement": "The results suggest that people with Parkinson's disease have simultaneous abnormalities in their autonomic nervous system and brain function.",
+   "subject": "humans"
+  },
+  {
+   "id": "f9",
+   "statement": "The study suggests that acute vagus nerve stimulation is associated with changes in both heart rate variability and brain activity, indicating it may modulate both systems.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "statement copies the source wording"
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "study_id": "epmc:PMC:PMC13855882",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "1aba148a7b97f54d",
+ "generated_at": "2026-12-12T23:03:17+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 2: words not in the Spanish dictionary ['muestral']"
+ ],
+ "sentences": [
+  {
+   "text": "Un estudio observacional a largo plazo siguió los hábitos de vida declarados por personas mayores que participaban en un programa de salud multifacético, que incluía educación, asesoramiento sobre el estilo de vida, ejercicios mentales, entrenamiento de coordinación y actividades de bienestar.",
+   "fact_ids": [
+    "f1",
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "Los participantes, que completaron cuestionarios en la línea basal, a los seis meses y al año, se dividieron en quienes trabajaban de forma independiente y quienes asistían a sesiones grupales con un guía una o dos veces al mes, con un tamaño muestral que disminuyó de 1188 a 96.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Las puntuaciones globales de estilo de vida fueron más altas en ambos puntos de seguimiento en comparación con el inicio, aunque no hubo diferencias significativas en las mejoras entre los formatos individual y grupal.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "Aunque las personas con puntuaciones iniciales más bajas tendían a mostrar mejoras mayores, el diseño observacional y la alta tasa de abandono impiden afirmar que el programa causó estos cambios en el estilo de vida.",
+   "fact_ids": [
+    "f8",
+    "f9"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-12T23:09:23+00:00"
+}

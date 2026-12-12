@@ -1,0 +1,49 @@
+{
+ "study_id": "epmc:PMC:PMC13856148",
+ "status": "ok",
+ "abstract_from": "europepmc",
+ "abstract_hash": "ff10344a9c9a2539",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-12T22:43:59+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The researchers were able to successfully generate the specific brain maps they were looking for in 15 out of the 18 participants.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The measurements of magnetic properties varied significantly between different parts of the brain, with the posterior limb of the internal capsule showing lower values than the thalamus.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The lentiform nucleus had higher magnetic susceptibility than the caudate and thalamus, a difference that matched estimates of iron levels found in previous tissue studies.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The posterior limb of the internal capsule had much lower susceptibility than other areas, which is consistent with it being more heavily insulated by myelin at this early stage of development.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The method used to set the baseline for the measurements changed the absolute numbers and the ranking of participants, even though it kept the pattern of differences within each individual's brain.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "Links between the brain measurements and development were only found when using a whole-brain baseline, and these links disappeared when a different baseline based on fluid around the brain was used.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "The study shows that this high-resolution imaging technique works in newborns and can detect differences related to brain iron and myelination, but the choice of baseline method is critical for comparing results across different people.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote"
+ ]
+}

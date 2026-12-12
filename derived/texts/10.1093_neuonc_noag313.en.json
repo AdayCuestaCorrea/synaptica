@@ -1,0 +1,51 @@
+{
+ "study_id": "10.1093/neuonc/noag313",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "91de22fecaac47c9",
+ "generated_at": "2026-12-12T22:52:08+00:00",
+ "word_count": 109,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "A prospective study in Denmark examined how radiation doses to specific brain areas relate to cognitive changes over five years in sixty-five patients treated for brain tumors other than glioblastoma.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Using statistical models to connect average radiation doses to different brain regions with cognitive trajectories, researchers found that overall cognitive performance remained mostly stable for the group.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "A secondary analysis revealed an association between higher radiation doses to the left frontal lobe and poorer overall cognitive performance.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "The findings suggest that radiation exposure to the left hippocampus and temporal lobe is linked to less favorable verbal learning outcomes, highlighting the potential value of dose constraints based on brain anatomy.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-12T23:09:26+00:00"
+ }
+}

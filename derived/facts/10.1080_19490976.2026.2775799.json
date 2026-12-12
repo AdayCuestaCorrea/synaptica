@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1080/19490976.2026.2775799",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "617332cb51a169e8",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-12T22:33:40+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Male mice with one missing copy of the Gtf2ird1 gene showed behaviors similar to Williams syndrome, along with changes in gut bacteria, a drop in the specific bacterium Alistipes inops, and altered tryptophan metabolism.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Transplanting gut bacteria from the mutant mice into normal mice caused the normal mice to develop the same behavioral issues, suggesting the gut microbes drive the symptoms.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "The genetic change in the mice lowered the activity of the IDO1 protein and the AhR receptor in the colon, which led to inflammation and damage to the gut lining.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Giving a drug to boost IDO1 activity brought back the Alistipes inops bacteria and reduced gut inflammation, a process that required the AhR receptor to work.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "The damaged gut lowered the levels of a specific transporter in brain blood vessels, reduced certain amino acids in the cortex, and made brain circuits more excitable than normal.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "Introducing only the Alistipes inops bacterium into the mutant mice fixed their metabolic, gut, and behavioral problems.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

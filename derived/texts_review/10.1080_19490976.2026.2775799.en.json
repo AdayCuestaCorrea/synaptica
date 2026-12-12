@@ -1,0 +1,58 @@
+{
+ "study_id": "10.1080/19490976.2026.2775799",
+ "lang": "en",
+ "status": "rejected_by_judge",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "3d59e59a4e351866",
+ "generated_at": "2026-12-12T22:48:05+00:00",
+ "word_count": 146,
+ "problems": [
+  "judge: Spanish version contains inaccurate wording (… instead of …)."
+ ],
+ "sentences": [
+  {
+   "text": "In a mouse model of Williams syndrome, researchers observed that male mice with one missing copy of the Gtf2ird1 gene exhibited behavioral abnormalities, a reduction in the gut bacterium Alistipes inops, and altered tryptophan metabolism.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Transplanting gut bacteria from these mutant mice into normal mice caused the recipients to develop similar behavioral issues, suggesting that the gut microbes drive the symptoms.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "The genetic change lowered the activity of the IDO1 protein and the AhR receptor in the colon, which led to inflammation and damage to the gut lining.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Administering a drug to boost IDO1 activity restored Alistipes inops levels and reduced inflammation, a process requiring the AhR receptor, while the damaged gut subsequently lowered transporter levels in brain blood vessels and increased cortical excitability.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Introducing only the Alistipes inops bacterium into the mutant mice resolved their metabolic, gut, and behavioral problems.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": false,
+  "passed": false,
+  "reason": "Spanish version contains inaccurate wording (\"receptores\" instead of \"recipientes\").",
+  "spanish_natural": 3,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-12T23:09:25+00:00"
+ }
+}

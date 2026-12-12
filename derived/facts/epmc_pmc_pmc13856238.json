@@ -1,0 +1,42 @@
+{
+ "study_id": "epmc:PMC:PMC13856238",
+ "status": "ok",
+ "abstract_from": "europepmc",
+ "abstract_hash": "4ef55717469f181e",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-12T22:46:02+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The research tested if a specific deep learning model could improve the clarity of brain scans taken with a low-strength 0.25-T MRI machine.",
+   "subject": "computational"
+  },
+  {
+   "id": "f2",
+   "statement": "The team compared four different versions of the software, ranging from a simplified version to the full complex model, by measuring how well they reduced noise and preserved image structure.",
+   "subject": "computational"
+  },
+  {
+   "id": "f3",
+   "statement": "The third version of the model produced the clearest images with the least error, while maintaining a structural similarity score similar to the other versions.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "The third version used 75.6% fewer computational components and required 30.1% less time to train and 24.3% less time to process images than the full model.",
+   "subject": "computational"
+  },
+  {
+   "id": "f5",
+   "statement": "The third version was less affected by patient position during the scan and performed better than standard image filters and a basic neural network while using only 28% of the basic network's size.",
+   "subject": "computational"
+  },
+  {
+   "id": "f6",
+   "statement": "The authors suggest the intermediate model offers a good balance of quality and speed, but note that the method still needs to be tested on actual patient groups in clinical settings.",
+   "subject": "computational"
+  }
+ ],
+ "rejected": []
+}

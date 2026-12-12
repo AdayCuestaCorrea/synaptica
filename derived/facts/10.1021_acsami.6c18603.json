@@ -1,0 +1,37 @@
+{
+ "study_id": "10.1021/acsami.6c18603",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "1f265afa9031d26f",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-12T22:32:38+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Glioblastoma is a severe brain cancer where patients typically live for less than 15 months on average.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "High levels of the MGMT protein cause resistance to the chemotherapy drug temozolomide by fixing the DNA damage the drug causes.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "The researchers developed a polymer-based drug carrier designed to cross the blood-brain barrier and deliver both temozolomide and MGMT silencing RNA.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "The carrier breaks apart inside tumor cells to release the chemotherapy drug and the RNA that blocks the resistance gene.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "In animal tests, the new treatment extended the median survival of mice with resistant brain tumors to 65 days, compared to 29 days for the control group.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

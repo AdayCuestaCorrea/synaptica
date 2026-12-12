@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1093/neuonc/noag313",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "91de22fecaac47c9",
+ "generated_at": "2026-12-12T22:52:08+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 1: numbers differ ([] vs ['65'])"
+ ],
+ "sentences": [
+  {
+   "text": "Un estudio prospectivo en Dinamarca examinó cómo las dosis de radiación a áreas específicas del cerebro se relacionan con los cambios cognitivos a lo largo de cinco años en 65 pacientes tratados por tumores cerebrales distintos del glioblastoma.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Al utilizar modelos estadísticos para vincular las dosis medias de radiación a distintas regiones cerebrales con las trayectorias cognitivas, los investigadores observaron que el rendimiento cognitivo global se mantuvo mayoritariamente estable en el grupo.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Un análisis secundario reveló una asociación entre dosis más altas de radiación al lóbulo frontal izquierdo y un peor rendimiento cognitivo global.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "Los hallazgos sugieren que la exposición a radiación del hipocampo izquierdo y del lóbulo temporal se asocia con resultados menos favorables en el aprendizaje verbal, lo que destaca el potencial valor de las restricciones de dosis basadas en la anatomía cerebral.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-12T23:09:23+00:00"
+}

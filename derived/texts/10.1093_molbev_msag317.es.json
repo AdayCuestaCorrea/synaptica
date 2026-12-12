@@ -1,0 +1,59 @@
+{
+ "study_id": "10.1093/molbev/msag317",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "02ac34718bf735db",
+ "generated_at": "2026-12-12T22:50:07+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores analizaron datos genéticos de 54 especies pertenecientes a 26 órdenes para examinar cuatro transiciones evolutivas hacia el desarrollo metamórfico en crustáceos e insectos.",
+   "fact_ids": [
+    "f1",
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "El análisis comparó estos linajes con grupos emparentados que no experimentan metamorfosis, así como con puntos ancestrales y descendientes en el árbol evolutivo.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "La transición hacia la metamorfosis se asoció de forma consistente con un aumento en el número y la expansión de familias génicas, afectando repetidamente a funciones relacionadas con el desarrollo temprano, la formación del cuerpo y el crecimiento del sistema nervioso.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Los modelos informáticos identificaron familias génicas específicas que se expandieron de una manera que sugiere una ventaja evolutiva, incluidas las implicadas en el desarrollo de nervios, sentidos y segmentos corporales.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  },
+  {
+   "text": "Los resultados respaldan la idea de que distintos linajes utilizaron diferentes componentes de un conjunto común de herramientas de desarrollo para lograr resultados metamórficos similares.",
+   "fact_ids": [
+    "f9"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-12T23:09:25+00:00"
+ }
+}

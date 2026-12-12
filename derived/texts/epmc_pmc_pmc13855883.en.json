@@ -1,0 +1,59 @@
+{
+ "study_id": "epmc:PMC:PMC13855883",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "674a0b69518be579",
+ "generated_at": "2026-12-12T23:06:19+00:00",
+ "word_count": 145,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "In a randomized, sham-controlled crossover trial, 41 people with Parkinson's disease and 44 matched healthy controls underwent real or fake transcutaneous auricular vagus nerve stimulation while their heart and brain activity were recorded.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Researchers measured heart rate variability using metrics like the standard deviation of heartbeats and assessed brain activity via imaging that tracks low-frequency signal strength and regional synchronization.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Participants with Parkinson's disease exhibited lower heart rate variability and widespread brain activity differences compared to controls, with symptom severity associated with both measures, though these metrics were not statistically correlated at baseline.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Compared to the fake stimulation, real vagus nerve stimulation increased specific heart rate variability measures and altered brain activity patterns.",
+   "fact_ids": [
+    "f7"
+   ]
+  },
+  {
+   "text": "The authors suggest these findings indicate simultaneous abnormalities in the autonomic nervous system and brain function, and that acute stimulation is associated with changes in both systems, implying it may modulate them.",
+   "fact_ids": [
+    "f8",
+    "f9"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-12T23:11:27+00:00"
+ }
+}

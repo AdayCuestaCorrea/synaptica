@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1111/gtc.70171",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "344c995dc777039c",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-12T22:36:44+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used HeLa cells to show that the human protein VAPB exists in different membrane orientations.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "Pieces of the VAPB and VAPA proteins containing the MSP domain were found outside the cells in the surrounding fluid.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "VAPB located on the cell surface had its N-terminal end facing the outside of the cell.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "Using split-GFP and selective membrane permeabilization, researchers found a group of VAPB in the ER with its MSP domain facing the ER lumen, alongside the usual group facing the cytoplasm.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "Mutations linked to amyotrophic lateral sclerosis, specifically P56S and T46I, lowered the amount of VAPB found on the cell surface.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "Removing the MSP domain significantly decreased the presence of VAPB on the cell surface.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f7",
+   "statement": "The results suggest that the VAPB population facing the ER lumen may connect the ER-localized protein to its role outside the cell.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": []
+}

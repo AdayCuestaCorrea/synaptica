@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1111/psyg.70255",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "8e278b4fb8cd509d",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-12T22:37:50+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The research was a multi-centre longitudinal cohort study that included 979 people with late-onset dementia who completed a 12-month follow-up.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Researchers categorized twelve types of neuropsychiatric symptoms into groups based on whether they were absent, new, gone, or ongoing, with ongoing symptoms further split into improved, unchanged, or worsened.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The study measured caregiver burden and depression levels using specific questionnaires and analyzed the data with a statistical method that accounts for differences between participants.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "When a symptom that was previously absent appeared, it was associated with higher scores for caregiver burden and depression.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "When a symptom that had stayed the same got worse, it was associated with higher scores for caregiver burden and depression.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "An increase in the overall severity of neuropsychiatric symptoms was linked to higher levels of caregiver burden and depression.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "The appearance of new symptoms and the worsening of existing ones were linked to worse psychological outcomes for caregivers after one year.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

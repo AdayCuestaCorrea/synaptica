@@ -1,0 +1,44 @@
+{
+ "study_id": "10.1093/neuonc/noag313",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "6b7dfa862fd958d4",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-12T22:35:43+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study was a prospective investigation into how radiation doses to specific brain areas relate to changes in cognitive function over five years, with a main focus on the hippocampus and verbal memory.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Sixty-five patients in Denmark who had radiation for brain tumors other than glioblastoma were tested on their cognitive abilities at the start of treatment and at multiple points up to five years later.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Researchers used statistical models to estimate how cognitive function changed over time and connected these changes to the average radiation dose received by different brain regions.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The analysis showed that cognitive performance remained mostly stable for the group of patients over the five-year period.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "A secondary analysis found an association between higher radiation doses to the left frontal lobe and poorer overall cognitive performance.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "The findings suggest that radiation exposure to the left hippocampus and temporal lobe is linked to less favorable verbal learning outcomes, highlighting the potential value of dose constraints based on brain anatomy.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "statement copies the source wording"
+ ]
+}

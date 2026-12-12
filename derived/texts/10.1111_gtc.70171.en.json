@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1111/gtc.70171",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "caf5135ee8c0ea28",
+ "generated_at": "2026-12-12T22:55:11+00:00",
+ "word_count": 107,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Using HeLa cells and split-GFP techniques, researchers identified a population of the human protein VAPB within the endoplasmic reticulum where its MSP domain faces the lumen.",
+   "fact_ids": [
+    "f1",
+    "f4"
+   ]
+  },
+  {
+   "text": "This orientation contrasts with VAPB on the cell surface, which has its N-terminal end facing outward, and with protein fragments detected in the surrounding fluid.",
+   "fact_ids": [
+    "f3",
+    "f2"
+   ]
+  },
+  {
+   "text": "The amount of VAPB on the cell surface was lower when the MSP domain was removed or when mutations linked to amyotrophic lateral sclerosis, specifically P56S and T46I, were present.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "The authors suggest that the VAPB population facing the ER lumen may connect the ER-localized protein to its role outside the cell.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-12T23:10:24+00:00"
+ }
+}

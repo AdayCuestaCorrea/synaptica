@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1111/psyg.70255",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "a669464d82a7d695",
+ "generated_at": "2026-12-12T22:59:14+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Un estudio de cohorte longitudinal multicéntrico siguió a 979 personas con demencia de inicio tardío durante 12 meses, clasificando doce tipos de síntomas neuropsiquiátricos según su ausencia, aparición nueva, resolución o estado persistente.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Los investigadores evaluaron la carga del cuidador y la depresión mediante cuestionarios específicos y aplicaron un método estadístico que tiene en cuenta las diferencias entre los participantes para analizar los datos.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "La aparición de síntomas previamente ausentes y el empeoramiento de los síntomas que no habían cambiado se asociaron con puntuaciones más altas de carga del cuidador y depresión.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Un aumento en la gravedad global de los síntomas se vinculó con mayores niveles de carga del cuidador y depresión, de modo que los síntomas nuevos y empeorados se asociaron con peores resultados psicológicos para los cuidadores tras un año.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-12T23:10:25+00:00"
+ }
+}
