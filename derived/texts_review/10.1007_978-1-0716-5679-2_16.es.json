@@ -1,0 +1,40 @@
+{
+ "study_id": "10.1007/978-1-0716-5679-2_16",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "a8eea03b80ea2cc4",
+ "generated_at": "2026-12-13T22:21:49+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 3: 'proves' is not in the English sentence"
+ ],
+ "sentences": [
+  {
+   "text": "Los investigadores desarrollaron un método detallado para inyectar células madre neurales entéricas en el colon de ratones a través de la capa externa de la pared intestinal.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "El éxito del trasplante de estas células depende en gran medida de pasos técnicos específicos que no se han estandarizado por completo en investigaciones anteriores.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Estudios preclínicos previos han demostrado que estas células madre pueden instalarse, multiplicarse y diferenciarse en células especializadas dentro del intestino.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "El procedimiento descrito está diseñado para ser una forma práctica y escalable de probar tratamientos basados en células para trastornos de los nervios intestinales en entornos de laboratorio.",
+   "fact_ids": [
+    "f4"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-13T22:24:52+00:00"
+}

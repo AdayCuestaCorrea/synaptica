@@ -1,0 +1,39 @@
+{
+ "study_id": "10.1007/978-1-0716-5679-2_14",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "9a417a3193a94e72",
+ "generated_at": "2026-12-13T22:16:46+00:00",
+ "word_count": 61,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers used CRISPR/Cas9, a precise genome editing technique, to generate mice carrying specific genetic mutations associated with human neurocristopathies, overcoming previous technical barriers that hindered the replication of these clinical conditions in animal models.",
+   "fact_ids": [
+    "f1",
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "The authors conclude that this approach offers a useful tool for investigating the genetic and physical characteristics of these disorders and for developing potential treatments.",
+   "fact_ids": [
+    "f4"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-13T22:25:55+00:00"
+ }
+}

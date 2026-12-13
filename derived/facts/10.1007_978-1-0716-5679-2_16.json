@@ -1,0 +1,32 @@
+{
+ "study_id": "10.1007/978-1-0716-5679-2_16",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "1684f787df48f5bd",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-13T21:57:27+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study presents a detailed method for injecting enteric neural stem cells into the colon of mice through the outer layer of the gut wall.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "The success of transplanting these cells relies heavily on the specific technical steps used, which have not been fully standardized in previous research.",
+   "subject": "other"
+  },
+  {
+   "id": "f3",
+   "statement": "Previous preclinical studies have shown that these stem cells can settle in, multiply, and develop into specialized cells within the gut.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "The described procedure is designed to be a practical and expandable way to test cell-based treatments for gut nerve disorders in laboratory settings.",
+   "subject": "other"
+  }
+ ],
+ "rejected": []
+}

@@ -1,0 +1,51 @@
+{
+ "study_id": "10.1126/sciadv.aeg4680",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "818c2b4aed52a5dc",
+ "generated_at": "2026-12-13T22:02:36+00:00",
+ "word_count": 129,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers investigated how physical forces influence cell organization using lab-grown tissue models derived from human stem cells.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "The arrangement of specific cells within these models depended on the physical size of the structures, which was influenced by surface stiffness; on harder surfaces, the models merged to form larger structures with mixed cell types, whereas smaller models mostly contained a single cell type.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "This relationship between structure size and cell arrangement was confirmed by growing the models in tiny wells that kept their size constant, and using drugs to alter internal cell tension changed the final pattern by modifying the size of the tissue models.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "A mathematical model indicated that simple chemical signals spreading through the tissue, combined with local inhibition, are sufficient to explain how size determines the pattern.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-13T22:24:53+00:00"
+ }
+}

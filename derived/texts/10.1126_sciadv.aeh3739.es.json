@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1126/sciadv.aeh3739",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "cecf63097cda97fb",
+ "generated_at": "2026-12-13T22:04:39+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Un sistema informático genera un modelo digital personalizado del movimiento del paciente al analizar los datos de cinco sensores que lleva puestos durante un breve paseo sobre terreno llano.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "En un grupo de 11 pacientes con ictus, las predicciones del modelo para caminar en pendientes alcanzaron una precisión de aproximadamente el 95 %, mientras que las de subir escaleras rondaron el 80 %.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Un ensayo aleatorizado de 28 días con 21 participantes reveló que utilizar dichas predicciones para guiar la terapia se asoció con mejoras mayores en las puntuaciones de función de las piernas en comparación con el grupo de control.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Los autores sugieren que esta tecnología podría ayudar a crear planes de rehabilitación más personalizados para la recuperación tras un ictus.",
+   "fact_ids": [
+    "f4"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-13T22:24:53+00:00"
+ }
+}

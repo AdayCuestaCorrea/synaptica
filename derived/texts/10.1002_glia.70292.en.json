@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1002/glia.70292",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "7368c834e3a066f5",
+ "generated_at": "2026-12-13T22:06:40+00:00",
+ "word_count": 126,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers investigated how the protein HSPB4 influences the activity of Müller glial cells in mice under normal and stressful conditions.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Experiments with cultured cells showed that HSPB4 directly controls the expression of Fgf2, a gene product whose levels were higher in Müller glial cells from mice lacking the HSPB4 gene.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "Diabetic mice without HSPB4 displayed more signs of glial cell activation and inflammation than control mice, a process associated with HSPB4 reducing the activation of the NF-κB signaling pathway.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "In human retinas affected by diabetic retinopathy, the NF-κB protein was found at higher levels in Müller glial cells.",
+   "fact_ids": [
+    "f6"
+   ]
+  },
+  {
+   "text": "The authors conclude that HSPB4 is required for Müller glial cell stability and may be a promising treatment for diabetic retinopathy.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-13T22:24:54+00:00"
+ }
+}

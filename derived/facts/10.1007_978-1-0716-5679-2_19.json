@@ -1,0 +1,27 @@
+{
+ "study_id": "10.1007/978-1-0716-5679-2_19",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "6023b6e0270c6b31",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-13T22:00:32+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study presents a protocol for differentiating human induced pluripotent stem cells into cranial neural crest cells, genetically modifying them, and injecting the resulting cells into immunodeficient mice.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "The research aims to create cancer models using cranial neural crest cells that were derived from human induced pluripotent stem cells.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "The method allows for the study of tumor formation within a specific human cellular background that is defined by its developmental and genetic characteristics.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": []
+}

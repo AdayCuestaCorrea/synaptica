@@ -1,0 +1,37 @@
+{
+ "study_id": "10.1007/978-1-0716-5679-2_10",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "d64b1ca00d39272f",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-13T21:51:21+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study presents a step-by-step method for analyzing neural crest cells using a technique that measures both gene activity and DNA accessibility in the same cell nucleus.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "The method used allows researchers to link specific DNA regions that control gene activity with the actual genes being turned on in individual cells.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "The study focuses on how open areas of DNA, which act as switches for genes, help control how genes are read and processed.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "The authors note that looking only at which genes are active is not enough to understand the rules that control how different cell types form.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "The described approach is intended to help researchers understand the variety of neural crest cells and the mechanisms that decide their final identities.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": []
+}

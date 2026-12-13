@@ -1,0 +1,37 @@
+{
+ "study_id": "10.1007/978-1-0716-5679-2_11",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "6b4801728289d815",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-13T21:52:22+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study is a computational analysis of publicly available single-cell RNA sequencing data from mouse cranial tissues at embryonic day 8.25.",
+   "subject": "computational"
+  },
+  {
+   "id": "f2",
+   "statement": "The analysis used the Scanpy software to process data from 10x Genomics files, performing quality control, normalization, dimensionality reduction, and clustering.",
+   "subject": "computational"
+  },
+  {
+   "id": "f3",
+   "statement": "Neural crest cell clusters were identified by looking for specific marker genes within the broader cell population.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "The analysis found two distinct groups of premigratory neural crest cells that match lineage-biased states described in earlier research.",
+   "subject": "computational"
+  },
+  {
+   "id": "f5",
+   "statement": "The authors note that interpreting the data requires attention to parameter sensitivity and the limitations of visualization methods like UMAP.",
+   "subject": "computational"
+  }
+ ],
+ "rejected": []
+}

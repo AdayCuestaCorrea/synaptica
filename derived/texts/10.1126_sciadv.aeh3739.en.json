@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1126/sciadv.aeh3739",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "cecf63097cda97fb",
+ "generated_at": "2026-12-13T22:04:39+00:00",
+ "word_count": 98,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "A computational system generates a personalized digital model of a patient's movement by analyzing data from five sensors worn during a short walk on flat ground.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "In a group of 11 stroke patients, the model's predictions for walking up slopes were about 95% accurate, while predictions for climbing stairs were about 80% accurate.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "A 28-day randomized trial involving 21 participants found that using the predictions to guide therapy was linked to greater improvements in leg function scores compared to a control group.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "The authors suggest this technology could help create more personalized rehabilitation plans for stroke recovery.",
+   "fact_ids": [
+    "f4"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-13T22:24:53+00:00"
+ }
+}

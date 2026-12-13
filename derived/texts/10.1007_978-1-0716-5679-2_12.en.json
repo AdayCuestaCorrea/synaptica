@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1007/978-1-0716-5679-2_12",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "f87b847f3cfcc421",
+ "generated_at": "2026-12-13T22:13:44+00:00",
+ "word_count": 67,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers examined mouse embryos that had been made transparent using a technique called CUBIC.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "They developed a computer-based method to align brain images by fixing differences in size, side, and position.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "This approach compared normal wild-type embryos with those missing specific genes, known as knockouts, to identify changes in brain structure and molecules.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "The new method allows for a strict statistical assessment of how the brain develops.",
+   "fact_ids": [
+    "f4"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-13T22:25:54+00:00"
+ }
+}

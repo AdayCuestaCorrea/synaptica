@@ -1,0 +1,36 @@
+{
+ "study_id": "10.1007/978-1-0716-5679-2_15",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "4135e3e9b970cd23",
+ "generated_at": "2026-12-13T22:18:48+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 1: words not in the Spanish dictionary ['autorrenovables']"
+ ],
+ "sentences": [
+  {
+   "text": "Este estudio presenta un método para aislar las células que forman el sistema nervioso del intestino en ratones en desarrollo, creando agregados autorrenovables que sirven como modelo para estudiar el desarrollo y probar tratamientos para trastornos de los nervios intestinales.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "El procedimiento consiste en utilizar enzimas y raspado físico para extraer las células, filtrar el tejido residual y cultivarlas en un líquido especial con extracto de embrión de pollo y factores de crecimiento sobre una superficie que impide la adhesión, antes de romper los agregados en células individuales para su expansión a gran escala.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Los autores señalan que esta técnica se modificó a partir de un método anterior para garantizar que sea fiable y de un tamaño suficiente para realizar pruebas químicas y biológicas detalladas.",
+   "fact_ids": [
+    "f5"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-13T22:24:52+00:00"
+}

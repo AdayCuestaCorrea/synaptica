@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1007/978-1-0716-5679-2_18",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "8bb0fb8e4603b89e",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-13T21:59:31+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The chicken chorioallantoic membrane has been a tool in cancer research for over a century.",
+   "subject": "other"
+  },
+  {
+   "id": "f2",
+   "statement": "Fertilized chicken eggs lack a fully developed immune system, which stops the body from rejecting the transplanted cancer cells.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "The transplanted cells grow into tumor-like masses that can be analyzed about two weeks after the eggs start incubating.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Using fertilized chicken eggs is cheaper than using other lab animals like mice.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "The study established a model where neuroblastoma cells, a type of childhood cancer, are placed on the chicken membrane to grow tumors.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "The researchers examined the growing tumors using fluorescence microscopy, standard tissue staining, and antibody-based staining techniques.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": []
+}

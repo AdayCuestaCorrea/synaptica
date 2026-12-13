@@ -1,0 +1,32 @@
+{
+ "study_id": "10.1007/978-1-0716-5679-2_12",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "4b2d07cb6e3bde1d",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-13T21:53:23+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study examined mouse embryos that had been made transparent using a technique called CUBIC.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "The researchers created a computer-based method to align brain images by fixing differences in size, side, and position.",
+   "subject": "computational"
+  },
+  {
+   "id": "f3",
+   "statement": "The method compared normal (wild-type) embryos with embryos missing specific genes (knockout) to find changes in brain structure and molecules.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "The new approach allows for a strict statistical assessment of how the brain develops.",
+   "subject": "computational"
+  }
+ ],
+ "rejected": []
+}

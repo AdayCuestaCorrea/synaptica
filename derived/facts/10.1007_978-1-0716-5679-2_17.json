@@ -1,0 +1,32 @@
+{
+ "study_id": "10.1007/978-1-0716-5679-2_17",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "d13b5fd644ff85d6",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-13T21:58:28+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study presents a standardized method for using light to activate specific transplanted cells while measuring muscle force in a lab setup outside the body.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "The technique allows researchers to turn on specific transplanted nerve cells and measure how the mouse colon muscles react to that activation.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "When combined with standard electrical stimulation and drug-based controls, the method offers a reliable way to check if transplanted nerve cells are working properly in mouse models of intestinal nerve disease.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Just because transplanted cells settle in and look like nerve cells does not guarantee they can send electrical signals or connect with the host's muscle circuits.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": []
+}

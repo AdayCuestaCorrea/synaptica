@@ -1,0 +1,37 @@
+{
+ "study_id": "10.1007/978-1-0716-5679-2_15",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "8469a7ce7730e5d5",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-13T21:56:27+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Cells that form the gut's nervous system serve as a useful model for investigating how these cells develop and for testing treatments for gut nerve disorders.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "The study presents a method to separate these cells from the gut of developing mice and grow them into clusters that can keep renewing themselves.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "The process involves using enzymes and physical scraping to remove the cells, filtering out leftover tissue, and growing them in a special liquid with chick embryo extract and growth factors on a surface that prevents sticking.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "The cell clusters are broken down into single cells using enzymes and gentle mixing to allow for large-scale growth.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "The method was modified from a previous technique to make it reliable and large enough for detailed chemical and biological testing.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": []
+}

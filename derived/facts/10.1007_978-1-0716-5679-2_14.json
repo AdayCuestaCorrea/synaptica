@@ -1,0 +1,32 @@
+{
+ "study_id": "10.1007/978-1-0716-5679-2_14",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "abef70d0c29d7516",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-13T21:55:25+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used a CRISPR/Cas9 method to create mice with specific genetic changes found in people with neurocristopathies, such as Hirschsprung's disease.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Previous technical difficulties made it hard to copy human disease mutations in mice, which slowed down the understanding of how these conditions develop.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "New genome editing tools now make it possible to efficiently create mice that carry mutations relevant to human clinical conditions.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "The authors suggest this approach provides a useful tool for studying the genetic and physical features of neurocristopathies and for developing treatments.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

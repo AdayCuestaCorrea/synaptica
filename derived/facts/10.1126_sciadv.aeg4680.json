@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1126/sciadv.aeg4680",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "97ac333624f3471d",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-13T21:47:18+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used lab-grown tissue models made from human stem cells to test how physical forces affect cell organization.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "The arrangement of specific cells in the tissue models changed based on the physical size of the structures, which was influenced by how stiff the surface was.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "On harder surfaces, the tissue models merged more often to form larger structures with a mix of cell types, while smaller models mostly contained a single cell type.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "The link between structure size and cell arrangement was confirmed by growing the models in tiny wells that kept their size constant.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "Using drugs to alter the internal tension of the cells changed the final pattern by modifying the size of the tissue models.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "A mathematical model showed that simple chemical signals spreading through the tissue, combined with local inhibition, are enough to explain how size determines the pattern.",
+   "subject": "computational"
+  }
+ ],
+ "rejected": []
+}

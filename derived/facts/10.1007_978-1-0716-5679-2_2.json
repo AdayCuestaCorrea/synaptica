@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1007/978-1-0716-5679-2_2",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "8d4f4b9b67be59be",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-13T22:01:35+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study provides step-by-step instructions for delivering genes into the head and body neural crest cells of developing chicken embryos using electrical pulses.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "For the best results, the electrical gene delivery must happen before the neural crest cells change from a sheet-like structure to a moving, scattered form.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "The authors specify the best time points, electrode setups, and electrical settings to ensure the genes are delivered effectively without killing the embryo.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "To make sure the added genes only turn on in the neural crest cells and not in the nearby tissues that also receive the electrical pulses, the protocol uses special DNA sequences that target only those cells.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "The paper also explains how to use a specific genetic tool to permanently insert marker genes into the DNA of the neural crest cells for long-term tracking.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "The collection of methods is intended to serve as a flexible toolset for researchers studying how neural crest development is controlled.",
+   "subject": "other"
+  }
+ ],
+ "rejected": []
+}

@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1002/glia.70292",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "7368c834e3a066f5",
+ "generated_at": "2026-12-13T22:06:40+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores estudiaron cómo la proteína HSPB4 influye en la actividad de las células gliales de Müller en ratones bajo condiciones normales y de estrés.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Los experimentos con células en cultivo mostraron que HSPB4 controla directamente la expresión de Fgf2, un producto génico cuyos niveles eran más altos en las células gliales de Müller de ratones que carecían del gen HSPB4.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "Los ratones diabéticos sin HSPB4 mostraron más signos de activación de células gliales e inflamación que los ratones de control, un proceso asociado a la reducción de la activación de la vía de señalización NF-κB por parte de HSPB4.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "En retinas humanas afectadas por retinopatía diabética, se encontró la proteína NF-κB en niveles más altos en las células gliales de Müller.",
+   "fact_ids": [
+    "f6"
+   ]
+  },
+  {
+   "text": "Los autores concluyen que HSPB4 es necesaria para la estabilidad de las células gliales de Müller y podría ser un tratamiento prometedor para la retinopatía diabética.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-13T22:24:54+00:00"
+ }
+}

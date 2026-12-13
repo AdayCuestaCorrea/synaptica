@@ -1,0 +1,45 @@
+{
+ "study_id": "10.1007/978-1-0716-5679-2_15",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "4135e3e9b970cd23",
+ "generated_at": "2026-12-13T22:18:48+00:00",
+ "word_count": 107,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "This study introduces a method to isolate cells that form the gut's nervous system from developing mice, creating self-renewing clusters that serve as a model for studying development and testing treatments for gut nerve disorders.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "The procedure involves using enzymes and physical scraping to remove the cells, filtering out leftover tissue, and growing them in a special liquid with chick embryo extract and growth factors on a surface that prevents sticking, before breaking the clusters into single cells for large-scale expansion.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "The authors state that this technique was modified from a previous method to ensure it is reliable and sufficiently large for detailed chemical and biological testing.",
+   "fact_ids": [
+    "f5"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-13T22:25:55+00:00"
+ }
+}

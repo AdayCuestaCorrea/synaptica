@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1007/978-1-0716-5679-2_12",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "f87b847f3cfcc421",
+ "generated_at": "2026-12-13T22:13:44+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores examinaron embriones de ratón que se habían hecho transparentes mediante una técnica denominada CUBIC.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Desarrollaron un método informático para alinear las imágenes cerebrales corrigiendo las diferencias de tamaño, lado y posición.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Este enfoque comparó embriones silvestres normales con aquellos que carecen de genes específicos, conocidos como knockouts, para identificar cambios en la estructura cerebral y en las moléculas.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "El nuevo método permite una evaluación estadística rigurosa de cómo se desarrolla el cerebro.",
+   "fact_ids": [
+    "f4"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-13T22:25:54+00:00"
+ }
+}
