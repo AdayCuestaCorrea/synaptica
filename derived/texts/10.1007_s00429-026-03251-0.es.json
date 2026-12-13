@@ -1,0 +1,53 @@
+{
+ "study_id": "10.1007/s00429-026-03251-0",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "daca30bd527776ea",
+ "generated_at": "2026-12-13T02:44:22+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores analizaron datos de resonancia magnética cerebral de 100 adultos sanos, 56 de ellos mujeres, para comparar los patrones de actividad en la amígdala y el hipocampo durante una tarea de emparejamiento de rostros, una tarea de control de emparejamiento de formas y en reposo.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "En la amígdala derecha, los patrones de actividad en reposo se asemejaban más a los de la tarea de emparejamiento de rostros que a los de la tarea de formas, un hallazgo que se replicó en un grupo independiente de 377 personas.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "En todo el cerebro, las regiones con respuestas más fuertes a rostros o formas mostraban una actividad en reposo que coincidía con sus patrones específicos de tarea, mientras que la similitud en la amígdala derecha se vinculó preliminarmente con la capacidad de reconocimiento emocional.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Los autores concluyen que la disposición espacial de la actividad en reposo corresponde a los patrones de la tarea de rostros en la amígdala derecha, lo que sugiere que este patrón persistente relacionado con la amenaza podría ser un objetivo futuro para comprender cómo el miedo se arraiga en los trastornos de salud mental.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-13T02:56:47+00:00"
+ }
+}

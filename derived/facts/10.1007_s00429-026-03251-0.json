@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1007/s00429-026-03251-0",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "60a9e246332f4f98",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-13T02:25:07+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study analyzed brain scan data from 100 healthy adults, 56 of whom were female, obtained from the Human Connectome Project.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Researchers compared brain activity patterns seen during a task involving angry or fearful faces and a shape-matching control task against patterns seen while participants were at rest, focusing on the amygdala and hippocampus.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Brain activity patterns in the right amygdala during rest looked more like the patterns produced by the face-matching task than by the shape-matching task.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "This similarity was also found in a separate group of 377 people used to check the results.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "Across the whole brain, areas that responded more to faces or shapes showed resting-state activity that matched their specific task-related patterns.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "In the right amygdala, the degree of similarity between resting and face-task activity was preliminarily linked to how well individuals recognized emotions.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "The results show that the spatial layout of brain activity during rest corresponds to the layout seen during the face-matching task in the right amygdala.",
+   "subject": "humans"
+  },
+  {
+   "id": "f8",
+   "statement": "The authors suggest that the continued presence of threat-related brain patterns during rest could be a process to study in the future to understand how fear becomes entrenched in mental health conditions.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

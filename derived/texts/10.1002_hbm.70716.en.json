@@ -1,0 +1,55 @@
+{
+ "study_id": "10.1002/hbm.70716",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "b4c4e2ba44bbbaac",
+ "generated_at": "2026-12-13T02:39:13+00:00",
+ "word_count": 106,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "A computational study compared five individualized brain mapping methods against two standard group-level atlases to evaluate how well they capture brain function and predict behavior.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Brain regions defined individually for each person showed more consistent internal activity than regions defined by standard group templates.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "The stability of the results depended on the specific method and metric used, with some methods producing more stable connection estimates and others more stable global network properties.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Individualized mapping methods that used prior knowledge, particularly GPIP and MSHBM, performed better at predicting behavior across different domains.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "The findings highlight the advantage of combining general group-level information with specific individual brain data.",
+   "fact_ids": [
+    "f5"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-13T02:56:45+00:00"
+ }
+}

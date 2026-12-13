@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1002/glia.70301",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "d90655b58cd7764b",
+ "generated_at": "2026-12-13T02:36:39+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 1: words not in the Spanish dictionary ['prosencéfalo']"
+ ],
+ "sentences": [
+  {
+   "text": "Partiendo de observaciones previas que indicaban que la señalización de sonic hedgehog es más intensa en la corteza del feroz en desarrollo que en la del ratón, los investigadores aumentaron los ligandos de sonic hedgehog en el prosencéfalo dorsal de los animales.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Esta manipulación dio lugar a un mayor número de células gliales radiales y de un tipo específico de célula precursora de oligodendrocitos, que posteriormente se desarrolló en oligodendrocitos completamente maduros dentro del animal vivo.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "Por el contrario, bloquear la vía de sonic hedgehog provocó una disminución en el número de estas células precursoras específicas.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "Los autores sugieren que una actividad más intensa de sonic hedgehog podría haber impulsado el aumento evolutivo en el número de oligodendrocitos maduros en el cerebro de los mamíferos.",
+   "fact_ids": [
+    "f5"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-13T02:56:43+00:00"
+}

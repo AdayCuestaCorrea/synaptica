@@ -1,0 +1,50 @@
+{
+ "study_id": "10.1007/s00406-026-02442-4",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "6f100db0efcd9137",
+ "generated_at": "2026-12-13T02:41:16+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 1: words not in the Spanish dictionary ['espectroscopía']",
+  "sentence 2: words not in the Spanish dictionary ['grelina']"
+ ],
+ "sentences": [
+  {
+   "text": "Este estudio analizó a 101 participantes sin medicación, incluidos 31 con depresión atípica, 37 con depresión no atípica y 33 controles sanos, midiendo cuatro hormonas metabólicas y utilizando espectroscopía de resonancia magnética de protones para evaluar las proporciones químicas en regiones cerebrales específicas.",
+   "fact_ids": [
+    "f1",
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "Las personas con depresión atípica mostraron niveles de insulina más altos que los controles sanos y niveles de grelina más bajos que quienes padecen depresión no atípica.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "Si bien el grupo atípico presentó una proporción química más alta en el tálamo derecho, asociada con la edad de inicio de los síntomas y su gravedad, el grupo no atípico mostró una proporción más elevada en la corteza cingulada anterior derecha en comparación con los controles.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Las pruebas cognitivas revelaron que los participantes con depresión atípica obtuvieron peores resultados que aquellos con depresión no atípica, especialmente en atención y cognición social, aunque las diferencias en razonamiento y resolución de problemas fueron menores.",
+   "fact_ids": [
+    "f7"
+   ]
+  },
+  {
+   "text": "Los autores caracterizaron los hallazgos talámicos como exploratorios, destacando el carácter preliminar de esta observación específica.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-13T02:56:43+00:00"
+}

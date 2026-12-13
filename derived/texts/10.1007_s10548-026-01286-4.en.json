@@ -1,0 +1,53 @@
+{
+ "study_id": "10.1007/s10548-026-01286-4",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "9d2dbe1998ebd1f6",
+ "generated_at": "2026-12-13T02:48:29+00:00",
+ "word_count": 168,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers analyzed electroencephalogram data from 63 people who took part in a psilocybin experiment to identify 12 repeating patterns of brain activity, using a mathematical method that combines optimal transport and dynamic time warping to compare events that vary in length and shape.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "The shapes of these patterns were determined by spatial and temporal correlations in the brain signals, with sequences that flipped between positive and negative polarity linked to patterns moving across the scalp, while those with consistent polarity were linked to fixed spatial patterns.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "The moving activity patterns occurred during short bursts of alpha brain waves, whereas the fixed patterns occurred when alpha wave activity was low, and during the psilocybin session, the moving patterns decreased compared to the fixed ones, a shift that was statistically confirmed.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "This reduction in moving activity patterns was associated with a decrease in alpha brain wave power across the participants, and the change was mainly caused by one specific cluster, suggesting that certain brain dynamics change their timing between sessions.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-13T02:57:47+00:00"
+ }
+}

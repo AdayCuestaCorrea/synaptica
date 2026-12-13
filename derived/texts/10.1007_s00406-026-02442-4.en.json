@@ -1,0 +1,58 @@
+{
+ "study_id": "10.1007/s00406-026-02442-4",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "6f100db0efcd9137",
+ "generated_at": "2026-12-13T02:41:16+00:00",
+ "word_count": 139,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "This study examined 101 unmedicated participants, including 31 with atypical depression, 37 with non-atypical depression, and 33 healthy controls, by measuring four metabolic hormones and using proton magnetic resonance spectroscopy to assess chemical ratios in specific brain regions.",
+   "fact_ids": [
+    "f1",
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "Individuals with atypical depression exhibited higher insulin levels than healthy controls and lower ghrelin levels than those with non-atypical depression.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "While the atypical group showed a higher chemical ratio in the right thalamus associated with symptom onset age and severity, the non-atypical group displayed a higher ratio in the right anterior cingulate cortex compared to controls.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Cognitive testing revealed that participants with atypical depression performed worse than those with non-atypical depression, particularly in attention and social cognition, though gaps in reasoning and problem-solving were smaller.",
+   "fact_ids": [
+    "f7"
+   ]
+  },
+  {
+   "text": "The authors characterized the thalamic findings as exploratory, highlighting the preliminary nature of this specific observation.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-13T02:56:46+00:00"
+ }
+}

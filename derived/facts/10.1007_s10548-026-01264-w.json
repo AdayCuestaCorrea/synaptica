@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1007/s10548-026-01264-w",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "b1c3d4d86e9fffbe",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-13T02:26:11+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used a multi-armed bandit task to record brain activity via electroencephalography.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Sixty participants read scientific statements of different quality to form opinions on health topics.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "After each statement, participants rated their curiosity, the statement's usefulness and clarity, and their confidence in those ratings.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Trait curiosity was measured in 53 participants using a questionnaire, and they were asked if they searched for more information later.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "Analysis of the EEG data found two brain regions, frontal and parietal, where alpha power varied based on the quality of the information.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "Lower alpha power in the frontal region was linked to higher current curiosity and a specific aspect of long-term curiosity.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "Reduced alpha power in the parietal region was connected to higher deprivation sensitivity and a tendency to search for more information.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "statement copies the source wording"
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1016/j.bbi.2026.107334",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "ab75dc94220e98e9",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-13T02:35:33+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study analyzed brain scan data from 628 people, including 66.1% with depression or anxiety disorders and 33.9% non-affected controls, to look at how specific brain regions connect.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Researchers measured symptoms of low energy and lack of pleasure using a self-report questionnaire.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Blood tests were used to create three scores: one for inflammation, one for metabolic syndrome, and one based on 25 different metabolites.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Higher scores for low-energy symptoms were linked to higher levels of inflammation, metabolic issues, and specific metabolites, but this link was not found for lack of pleasure.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "People with higher inflammation showed weaker connections between the back and front parts of the insula, a brain region involved in sensing the body.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "Greater lack of pleasure was associated with weaker connections between the ventral striatum and a part of the brain called the subgenual anterior cingulate cortex.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "The results suggest that immune and metabolic problems may contribute to low-energy symptoms, and that weaker insula connections might reflect inflammation in the body.",
+   "subject": "humans"
+  },
+  {
+   "id": "f8",
+   "statement": "The link between lack of pleasure and weaker brain circuit connections suggests this area could be a target for future treatments.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

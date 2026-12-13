@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1016/j.bbi.2026.107332",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "ca18c48a5f7f2df7",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-13T02:33:30+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used a genetic technique to remove the CCK gene specifically from excitatory neurons in the cortex of mice.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Mice lacking CCK in these neurons showed signs of depression and problems with thinking and memory.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "The removal of CCK was linked to the death of brain cells and the activation of a specific protein involved in cell death.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "The brain's immune cells, called microglia, became active in two phases as the neurons died, which may be connected to how the disease progresses.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "The mice showed changes in a key immune signaling pathway called NF-κB, along with the start of inflammatory and cell-death processes.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "The results suggest that CCK plays a major role in keeping neurons alive and balancing the immune system, and that its failure is connected to brain damage and behavior issues.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

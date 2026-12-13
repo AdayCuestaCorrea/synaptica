@@ -1,0 +1,39 @@
+{
+ "study_id": "10.1007/s10548-026-01289-1",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "902ecb538af82861",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-13T02:29:17+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study compared brain activity during archery in 13 expert and 13 novice archers using a 40-channel functional near-infrared spectroscopy device.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The researchers measured changes in oxygenated and deoxygenated hemoglobin levels in specific brain areas to assess brain activity.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Novice archers had increased blood oxygen levels in Broca's area and the subcentral area, while expert archers had decreased oxygen levels in the DLPFC and no significant increases in any measured region.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "A stronger connection between the DLPFC and frontal eye field was observed in novices, but this result did not remain significant after statistical correction for multiple comparisons.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The results support the idea that experts use brain resources more efficiently, identifying Broca's area and the subcentral area as key regions distinguishing novice and expert performance, though the underlying mechanisms need further testing with behavioral measures.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "quote not found verbatim in the source"
+ ]
+}

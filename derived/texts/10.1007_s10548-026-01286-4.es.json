@@ -1,0 +1,53 @@
+{
+ "study_id": "10.1007/s10548-026-01286-4",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "9d2dbe1998ebd1f6",
+ "generated_at": "2026-12-13T02:48:29+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores analizaron los datos de electroencefalograma de 63 personas que participaron en un experimento con psilocibina para identificar 12 patrones repetitivos de actividad cerebral, empleando un método matemático que combina el transporte óptimo y la deformación temporal dinámica para comparar eventos que varían en duración y forma.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "La forma de estos patrones estaba determinada por las correlaciones espaciales y temporales de las señales cerebrales, de modo que las secuencias que alternaban entre polaridad positiva y negativa se asociaban con patrones que se desplazaban por el cuero cabelludo, mientras que aquellas con polaridad consistente se vinculaban a patrones espaciales fijos.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Los patrones de actividad en movimiento se producían durante ráfagas breves de ondas alfa cerebrales, en cambio, los patrones fijos aparecían cuando la actividad de las ondas alfa era baja; durante la sesión de psilocibina, los patrones en movimiento disminuyeron en comparación con los fijos, un cambio que fue confirmado estadísticamente.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Esta reducción en los patrones de actividad en movimiento se asoció con una disminución de la potencia de las ondas alfa cerebrales en los participantes, y el cambio fue causado principalmente por un clúster específico, lo que sugiere que ciertas dinámicas cerebrales modifican su sincronización entre sesiones.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-13T02:57:47+00:00"
+ }
+}

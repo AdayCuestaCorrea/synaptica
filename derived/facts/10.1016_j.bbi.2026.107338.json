@@ -1,0 +1,45 @@
+{
+ "study_id": "10.1016/j.bbi.2026.107338",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "d475e4bd6f4f5b52",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-13T02:36:38+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Thirty healthy volunteers, 15 young and 15 older, each received both an interferon-beta injection and a placebo injection in a crossover design.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Brain scans were performed about 4.5 hours after injection using a 3-tesla magnetic resonance spectroscopy technique focused on the left thalamus and corona radiata.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Interferon-beta caused a significant rise in the diffusion of choline-containing compounds in the thalamus, while diffusion of N-acetylaspartate and creatine did not change.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The increase in choline diffusion after interferon-beta was associated with higher levels of the inflammatory marker IL-6 in the blood.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "Older participants had lower diffusion of N-acetylaspartate in the thalamus and lower N-acetylaspartate-to-creatine ratios in both grey and white matter compared to younger participants.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "The ratio of N-acetylaspartate to creatine in white matter decreased after interferon-beta, and this change was significantly influenced by the participant's age.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "statement copies the source wording",
+  "statement copies the source wording"
+ ]
+}

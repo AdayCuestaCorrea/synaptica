@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1007/s10278-026-02598-4",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "d6d6ccdd2f7e1342",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-13T02:32:27+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study aims to explain how a new digital registry for brain injury patients was designed and set up at one major hospital in India.",
+   "subject": "other"
+  },
+  {
+   "id": "f2",
+   "statement": "The digital system was tested in a forward-looking manner at a top-tier trauma hospital in New Delhi.",
+   "subject": "other"
+  },
+  {
+   "id": "f3",
+   "statement": "The analysis specifically looks at patients who suffered severe brain injuries, defined as having a Glasgow Coma Scale score of 8 or lower.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The system uses digital forms, software that reads text from images, automatic data collection, file uploads, and checks by trained staff to gather information.",
+   "subject": "other"
+  },
+  {
+   "id": "f5",
+   "statement": "Between January 2024 and June 2026, the registry tracked 4,561 hospital visits, of which 3,149 were for brain injuries, and connected 30,177 digital medical files to these visits.",
+   "subject": "other"
+  },
+  {
+   "id": "f6",
+   "statement": "The collected data included patient background, brain function, scan results, surgeries, intensive care details, complications, and recovery outcomes.",
+   "subject": "other"
+  },
+  {
+   "id": "f7",
+   "statement": "The results show that it is possible to integrate this data collection into the daily routine of a busy major trauma hospital.",
+   "subject": "other"
+  },
+  {
+   "id": "f8",
+   "statement": "The system currently works at only one hospital and relies on specific staff members to check the accuracy of the data and track patient follow-up.",
+   "subject": "other"
+  },
+  {
+   "id": "f9",
+   "statement": "Using this data for artificial intelligence is still a future possibility that needs further testing for quality, safety, and compatibility with other systems.",
+   "subject": "other"
+  }
+ ],
+ "rejected": []
+}

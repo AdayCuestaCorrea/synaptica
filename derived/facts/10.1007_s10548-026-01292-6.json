@@ -1,0 +1,62 @@
+{
+ "study_id": "10.1007/s10548-026-01292-6",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "b430605d0cd2ac22",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-13T02:30:19+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used a computational approach to test how different EEG features behave across three separate datasets.",
+   "subject": "computational"
+  },
+  {
+   "id": "f2",
+   "statement": "In one test, dynamic connection features produced a higher external accuracy score than static power features.",
+   "subject": "computational"
+  },
+  {
+   "id": "f3",
+   "statement": "The accuracy of static power features dropped significantly when applied to a different site's data.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "Dynamic connectivity features showed a higher accuracy score when tested on external data compared to internal data.",
+   "subject": "computational"
+  },
+  {
+   "id": "f5",
+   "statement": "In a whole-brain analysis, the 28 most important features were all related to static power.",
+   "subject": "computational"
+  },
+  {
+   "id": "f6",
+   "statement": "A specific connection marker, FCz-C4, ranked 277th out of 301 features in the analysis.",
+   "subject": "computational"
+  },
+  {
+   "id": "f7",
+   "statement": "A graph attention model focused on FCz and Cz connections and achieved a higher cross-site accuracy of 82.14%.",
+   "subject": "computational"
+  },
+  {
+   "id": "f8",
+   "statement": "The improvement in accuracy for the graph attention model over internal validation was not statistically significant.",
+   "subject": "computational"
+  },
+  {
+   "id": "f9",
+   "statement": "The results suggest, but do not prove, that static power features might hide the usefulness of dynamic connection features.",
+   "subject": "computational"
+  },
+  {
+   "id": "f10",
+   "statement": "The authors note that other factors like data collection conditions and sample makeup could also affect the results.",
+   "subject": "computational"
+  }
+ ],
+ "rejected": []
+}

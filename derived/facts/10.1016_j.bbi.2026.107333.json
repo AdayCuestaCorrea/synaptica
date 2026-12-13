@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1016/j.bbi.2026.107333",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "85c98ea4c747ec63",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-13T02:34:31+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Mice with the Adamts18 gene removed developed spontaneous balance problems and showed worse motor coordination after ethanol exposure.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Protein analysis and molecular tests showed that the cerebellums of mice lacking Adamts18 had high levels of biglycan and fibronectin, along with increased S100A8 signaling.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "The disruption of extracellular matrix metabolism in these mice was associated with higher levels of the inflammatory proteins Tnf, Il1b, and Il6.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "The lack of ADAMTS18 interfered with a specific regulatory pathway involving miR-124-3p and NR4A1, which led to increased transcription of pro-inflammatory genes.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "The observed cellular changes reduced the coverage of astrocytes around blood vessels, resulting in a compromised blood-brain barrier.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "Laboratory experiments showed that biglycan directly triggers inflammation in microglia and that fluids from these activated cells damage the tight junctions of blood vessel cells.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f7",
+   "statement": "The results suggest that ADAMTS18 could be a useful marker or treatment target for inflammatory conditions affecting the cerebellum.",
+   "subject": "other"
+  }
+ ],
+ "rejected": []
+}

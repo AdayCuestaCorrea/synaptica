@@ -1,0 +1,58 @@
+{
+ "study_id": "10.1007/s10548-026-01287-3",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "90eb65e787d9d6ff",
+ "generated_at": "2026-12-13T02:50:33+00:00",
+ "word_count": 151,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers analyzed microstates, which are short, stable patterns of brain activity, and used mathematical network analysis to examine how different brain regions were connected in participants whose depression levels were measured with the Beck Depression Inventory-Second Edition.",
+   "fact_ids": [
+    "f1",
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "Individuals with depressive symptoms exhibited a shorter average duration for one specific brain activity pattern and lower scores for network organization efficiency in a specific low-frequency range of brain waves compared to those without symptoms.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Additionally, the pars triangularis, a specific area in the right side of the brain, showed higher levels of connection and importance in the network for people with depressive symptoms.",
+   "fact_ids": [
+    "f6"
+   ]
+  },
+  {
+   "text": "However, the link between these brain network changes and depression scores disappeared when the researchers accounted for anxiety levels and how long the participants had had the disease.",
+   "fact_ids": [
+    "f7"
+   ]
+  },
+  {
+   "text": "The results suggest that depression in multiple sclerosis is linked to changes in how the brain's electrical patterns and networks are organized.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-13T02:57:48+00:00"
+ }
+}

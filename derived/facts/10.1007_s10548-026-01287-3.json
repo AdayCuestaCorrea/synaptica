@@ -1,0 +1,55 @@
+{
+ "study_id": "10.1007/s10548-026-01287-3",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "a0b6b130701d6653",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-13T02:28:15+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Participants' levels of depression were measured with a standard questionnaire called the Beck Depression Inventory-Second Edition.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The researchers analyzed short, stable patterns of brain activity, known as microstates, by using templates created from the combined data of all participants.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The study used mathematical network analysis to look at how different parts of the brain were connected to each other.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "People with depressive symptoms had a shorter average duration for one specific type of brain activity pattern compared to those without symptoms.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "In a specific low-frequency range of brain waves, the group with depressive symptoms showed lower scores for how efficiently their brain networks were organized.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "A specific area in the right side of the brain, called the pars triangularis, showed higher levels of connection and importance in the network for people with depressive symptoms.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "The link between brain network changes and depression scores disappeared when the researchers accounted for anxiety levels and how long the participants had had the disease.",
+   "subject": "humans"
+  },
+  {
+   "id": "f8",
+   "statement": "The results suggest that depression in multiple sclerosis is linked to changes in how the brain's electrical patterns and networks are organized.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote",
+  "numbers not in the quote"
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1007/s10548-026-01264-w",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "3be539cab51e8a8f",
+ "generated_at": "2026-12-13T02:46:26+00:00",
+ "word_count": 142,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "In a study of sixty humans, researchers used a multi-armed bandit task to record brain activity via electroencephalography while participants read scientific statements of varying quality to form opinions on health topics.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Following each statement, participants rated their curiosity, the statement's usefulness and clarity, and their confidence in those ratings, while trait curiosity was measured in fifty-three participants using a questionnaire and they were asked if they searched for more information later.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Analysis of the electroencephalography data identified two brain regions, frontal and parietal, where alpha power, a measure of neural oscillation, varied based on the quality of the information.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "Lower alpha power in the frontal region was linked to higher current curiosity and a specific aspect of long-term curiosity, whereas reduced alpha power in the parietal region was connected to higher deprivation sensitivity and a tendency to search for more information.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-13T02:57:46+00:00"
+ }
+}

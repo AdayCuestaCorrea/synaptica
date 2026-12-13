@@ -1,0 +1,53 @@
+{
+ "study_id": "10.1007/s00429-026-03251-0",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "daca30bd527776ea",
+ "generated_at": "2026-12-13T02:44:22+00:00",
+ "word_count": 130,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers analyzed brain scan data from 100 healthy adults, 56 of whom were female, to compare activity patterns in the amygdala and hippocampus during a face-matching task, a shape-matching control task, and rest.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "In the right amygdala, resting-state activity patterns resembled those from the face-matching task more than the shape-matching task, a finding replicated in a separate group of 377 people.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Across the whole brain, regions with stronger responses to faces or shapes showed resting activity matching their specific task patterns, while right amygdala similarity was preliminarily linked to emotion recognition ability.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "The authors conclude that the spatial layout of resting activity corresponds to face-task layouts in the right amygdala, suggesting this persistent threat-related pattern could be a future target for understanding how fear becomes entrenched in mental health conditions.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-13T02:56:47+00:00"
+ }
+}

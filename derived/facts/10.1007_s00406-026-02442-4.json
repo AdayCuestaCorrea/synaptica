@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1007/s00406-026-02442-4",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "4f698c64d53fb335",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-13T02:24:04+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study included 101 participants who had not taken medication for their condition, split into three groups: 31 with atypical depression, 37 with depression lacking atypical features, and 33 healthy controls.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Blood samples were taken to measure the levels of four specific hormones involved in regulating glucose and lipid metabolism.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "A type of brain scan called proton magnetic resonance spectroscopy was used to measure chemical ratios in the prefrontal cortex, anterior cingulate cortex, and thalamus.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "People with atypical depression had higher insulin levels than the healthy controls and lower ghrelin levels than those with non-atypical depression.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The atypical depression group showed a higher ratio of specific brain chemicals in the right thalamus compared to healthy controls, a finding that was linked to the age when symptoms started and the severity of depression, but not to hormone levels or cognitive scores.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "The group with non-atypical depression had a higher ratio of these brain chemicals in the right anterior cingulate cortex compared to the healthy controls.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "Participants with atypical depression performed worse on most cognitive tests than those with non-atypical depression, particularly in attention and social cognition, while showing smaller gaps in reasoning and problem-solving.",
+   "subject": "humans"
+  },
+  {
+   "id": "f8",
+   "statement": "The authors noted that the finding regarding the right thalamus in the atypical depression group was exploratory in nature.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

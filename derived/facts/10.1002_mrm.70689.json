@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1002/mrm.70689",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "43a91d1967a577bc",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-13T02:31:23+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study aimed to create a new mathematical approach for MR-EPT that does not require calculating the second derivative of the measured magnetic field.",
+   "subject": "computational"
+  },
+  {
+   "id": "f2",
+   "statement": "The new method, called VP-PINN, used a neural network to estimate electrical properties from the measured magnetic field and its first derivatives.",
+   "subject": "computational"
+  },
+  {
+   "id": "f3",
+   "statement": "The new method was tested against an existing method called CR-PINN using four computer simulations of brains and two physical test objects scanned at 3 Tesla.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "In simulations without noise, the existing CR-PINN method produced more accurate conductivity maps and clearer boundaries between tissues.",
+   "subject": "computational"
+  },
+  {
+   "id": "f5",
+   "statement": "The new VP-PINN method produced more accurate relative-permittivity maps in all six test cases.",
+   "subject": "computational"
+  },
+  {
+   "id": "f6",
+   "statement": "When noise was added to the simulations, the new method reduced errors in conductivity by 18% to 19% and in relative-permittivity by 72% to 77%.",
+   "subject": "computational"
+  },
+  {
+   "id": "f7",
+   "statement": "Tests with controlled noise showed that the new method's errors grew less, but changing a specific weighting parameter affected how tumor properties were ordered.",
+   "subject": "computational"
+  },
+  {
+   "id": "f8",
+   "statement": "The new method showed smaller increases in reconstruction errors under the tested noise conditions because it avoided calculating the second derivative of the field.",
+   "subject": "computational"
+  },
+  {
+   "id": "f9",
+   "statement": "The accuracy of relative-permittivity contrast was still sensitive to the structural regularization used in the model.",
+   "subject": "computational"
+  }
+ ],
+ "rejected": []
+}

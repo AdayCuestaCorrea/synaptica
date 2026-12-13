@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1007/s10548-026-01286-4",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "b229f6c4a40fe6c6",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-13T02:27:12+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study analyzed electroencephalogram data from 63 people who took part in a psilocybin experiment to find 12 repeating patterns of brain activity.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The researchers used a mathematical method that combines optimal transport and dynamic time warping to compare brain activity events that vary in length and shape.",
+   "subject": "computational"
+  },
+  {
+   "id": "f3",
+   "statement": "The shapes of the identified activity patterns were determined by the spatial and temporal correlations in the brain signals, as shown by simulated data.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "Activity sequences that flipped between positive and negative polarity were linked to patterns that moved across the scalp, while sequences with consistent polarity were linked to fixed spatial patterns.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The moving activity patterns occurred during short bursts of alpha brain waves, while the fixed patterns occurred when alpha wave activity was low.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "During the psilocybin session, the moving activity patterns decreased compared to the fixed ones, a shift that was statistically confirmed, though specific effects related to tasks or training were not.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "The reduction in moving activity patterns was associated with a decrease in alpha brain wave power across the participants.",
+   "subject": "humans"
+  },
+  {
+   "id": "f8",
+   "statement": "The change in activity patterns was mainly caused by one specific cluster, suggesting that certain brain dynamics change their timing between sessions.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

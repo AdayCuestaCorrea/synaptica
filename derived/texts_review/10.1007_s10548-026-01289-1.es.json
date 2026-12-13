@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1007/s10548-026-01289-1",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "db358bff54fb075f",
+ "generated_at": "2026-12-13T02:53:38+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 2: words not in the Spanish dictionary ['dorsolateral']",
+  "sentence 3: words not in the Spanish dictionary ['dorsolateral']"
+ ],
+ "sentences": [
+  {
+   "text": "Los investigadores compararon la actividad cerebral de 13 arqueros expertos y 13 principiantes mediante un dispositivo de espectroscopia funcional de infrarrojos cercanos de 40 canales, midiendo los cambios en los niveles de hemoglobina oxigenada y desoxigenada para evaluar el compromiso neural.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Los arqueros principiantes mostraron niveles de oxígeno en sangre elevados en el área de Broca y el área subcentral, mientras que los expertos exhibieron niveles de oxígeno reducidos en la corteza prefrontal dorsolateral y no presentaron aumentos significativos en ninguna de las regiones medidas.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Aunque se observó una conexión más fuerte entre la corteza prefrontal dorsolateral y el campo ocular frontal en los principiantes, este resultado no se mantuvo significativo tras la corrección estadística por comparaciones múltiples.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "Los hallazgos sugieren que los expertos utilizan los recursos cerebrales con mayor eficiencia, identificando el área de Broca y el área subcentral como regiones clave que distinguen el rendimiento, aunque los mecanismos subyacentes requieren más pruebas con medidas conductuales.",
+   "fact_ids": [
+    "f5"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-13T02:56:43+00:00"
+}

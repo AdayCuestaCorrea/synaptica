@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1007/s10548-026-01264-w",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "3be539cab51e8a8f",
+ "generated_at": "2026-12-13T02:46:26+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "En un estudio con sesenta personas, los investigadores utilizaron una tarea de bandit multi-brazo para registrar la actividad cerebral mediante electroencefalografía mientras los participantes leían afirmaciones científicas de distinta calidad para formarse una opinión sobre temas de salud.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Tras cada afirmación, los participantes valoraron su curiosidad, la utilidad y claridad de la información, así como su confianza en esas valoraciones; además, en cincuenta y tres participantes se midió la curiosidad de rasgo mediante un cuestionario y se les preguntó si buscaron más información posteriormente.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "El análisis de los datos de electroencefalografía identificó dos regiones cerebrales, frontal y parietal, en las que la potencia alfa, una medida de la oscilación neuronal, variaba según la calidad de la información.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "Una menor potencia alfa en la región frontal se asoció con una mayor curiosidad actual y un aspecto específico de la curiosidad a largo plazo, mientras que la reducción de la potencia alfa en la región parietal se vinculó con una mayor sensibilidad a la privación y una tendencia a buscar más información.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-13T02:57:46+00:00"
+ }
+}

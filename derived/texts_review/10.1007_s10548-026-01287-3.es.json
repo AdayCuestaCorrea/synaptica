@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1007/s10548-026-01287-3",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "90eb65e787d9d6ff",
+ "generated_at": "2026-12-13T02:50:33+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 1: words not in the Spanish dictionary ['microestados']"
+ ],
+ "sentences": [
+  {
+   "text": "Los investigadores analizaron los microestados, que son patrones cortos y estables de actividad cerebral, y emplearon el análisis matemático de redes para examinar cómo se conectaban las distintas regiones cerebrales en los participantes, cuyos niveles de depresión se midieron con el Inventario de Depresión de Beck, segunda edición.",
+   "fact_ids": [
+    "f1",
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "Las personas con síntomas depresivos mostraron una duración media más breve para un patrón específico de actividad cerebral y puntuaciones más bajas en la eficiencia de la organización de la red en un rango específico de baja frecuencia de las ondas cerebrales, en comparación con quienes no presentaban síntomas.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Además, la pars triangularis, una zona concreta del hemisferio derecho, mostró mayores niveles de conexión e importancia en la red en las personas con síntomas depresivos.",
+   "fact_ids": [
+    "f6"
+   ]
+  },
+  {
+   "text": "Sin embargo, la relación entre estos cambios en las redes cerebrales y las puntuaciones de depresión desapareció cuando los investigadores tuvieron en cuenta los niveles de ansiedad y la duración de la enfermedad en los participantes.",
+   "fact_ids": [
+    "f7"
+   ]
+  },
+  {
+   "text": "Los resultados sugieren que la depresión en la esclerosis múltiple se asocia con cambios en la organización de los patrones eléctricos y las redes del cerebro.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-13T02:56:43+00:00"
+}
