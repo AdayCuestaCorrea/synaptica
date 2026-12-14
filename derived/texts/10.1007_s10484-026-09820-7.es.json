@@ -1,0 +1,58 @@
+{
+ "study_id": "10.1007/s10484-026-09820-7",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "5449e552f847d2dd",
+ "generated_at": "2026-12-14T02:32:27+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Este estudio analizó cómo el feedback comparativo durante una única sesión de neurofeedback con EEG influyó en el comportamiento y la actividad cerebral de treinta y seis participantes con bajo nivel de habilidad en golf.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Los participantes fueron asignados aleatoriamente a recibir un feedback que indicaba que estaban en el 20 % superior de sus pares, un 20 % por debajo de la media del grupo, o a no recibir entrenamiento, mientras los investigadores medían el rendimiento en golf, la atención autoinformada y la actividad de las ondas cerebrales en la banda de 8-13 Hz.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Ambos grupos de feedback mejoraron su rendimiento en golf y reportaron una mayor atención y competencia, junto con una disminución en la potencia de las ondas cerebrales frontales y centrales en comparación con el grupo sin entrenamiento.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "Aquellos a quienes se les indicó que estaban por encima de la media mostraron una mayor mejora en el rendimiento y la confianza, y necesitaron menos intentos de práctica, aunque no se observó ninguna diferencia significativa en los cambios de la potencia de las ondas cerebrales entre los dos grupos de feedback.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "Los autores sugieren que el tipo de feedback influye en el rendimiento y en los resultados psicológicos, pero no modifica los patrones específicos de ondas cerebrales medidos en las áreas frontal y central.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-14T02:50:57+00:00"
+ }
+}

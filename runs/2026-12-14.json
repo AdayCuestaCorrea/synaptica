@@ -1,0 +1,163 @@
+[
+ {
+  "started_at": "2026-12-14T02:11:38Z",
+  "trigger": "backup",
+  "changed": true,
+  "status": "ok",
+  "finished_at": "2026-12-14T02:54:40Z",
+  "steps": [
+   {
+    "name": "Set up job",
+    "conclusion": "success",
+    "seconds": 3
+   },
+   {
+    "name": "Run actions/checkout@v7.0.1",
+    "conclusion": "success",
+    "seconds": 4
+   },
+   {
+    "name": "Check out the data branch",
+    "conclusion": "success",
+    "seconds": 2
+   },
+   {
+    "name": "Restore the private cache",
+    "conclusion": "success",
+    "seconds": 1
+   },
+   {
+    "name": "Run astral-sh/setup-uv@v10.3.3",
+    "conclusion": "success",
+    "seconds": 5
+   },
+   {
+    "name": "Install",
+    "conclusion": "success",
+    "seconds": 1
+   },
+   {
+    "name": "Anything new?",
+    "conclusion": "success",
+    "seconds": 22
+   },
+   {
+    "name": "Ingest",
+    "conclusion": "success",
+    "seconds": 148
+   },
+   {
+    "name": "dbt build (for the classifier)",
+    "conclusion": "success",
+    "seconds": 8
+   },
+   {
+    "name": "Groq key accepted",
+    "conclusion": "success",
+    "seconds": 0
+   },
+   {
+    "name": "Judge pending texts (Groq)",
+    "conclusion": "success",
+    "seconds": 1
+   },
+   {
+    "name": "Checkpoint after judging",
+    "conclusion": "success",
+    "seconds": 2
+   },
+   {
+    "name": "Filter and classify (Groq)",
+    "conclusion": "success",
+    "seconds": 69
+   },
+   {
+    "name": "Checkpoint after classifying",
+    "conclusion": "success",
+    "seconds": 2
+   },
+   {
+    "name": "Summarize (Groq)",
+    "conclusion": "success",
+    "seconds": 2257
+   },
+   {
+    "name": "Checkpoint the private cache",
+    "conclusion": "success",
+    "seconds": 1
+   },
+   {
+    "name": "dbt build",
+    "conclusion": "success",
+    "seconds": 5
+   },
+   {
+    "name": "Mirror due?",
+    "conclusion": "success",
+    "seconds": 0
+   },
+   {
+    "name": "Authenticate to Google Cloud",
+    "conclusion": "success",
+    "seconds": 1
+   },
+   {
+    "name": "Mirror the marts in BigQuery",
+    "conclusion": "success",
+    "seconds": 26
+   },
+   {
+    "name": "Build the website",
+    "conclusion": "success",
+    "seconds": 31
+   },
+   {
+    "name": "Sofía's review queue",
+    "conclusion": "success",
+    "seconds": 28
+   }
+  ],
+  "sources_changed": {},
+  "summary": null,
+  "changes_since_previous": {},
+  "dbt": {
+   "counts": {
+    "pass": 74,
+    "success": 32
+   },
+   "tests": {
+    "data": {
+     "pass": 67
+    },
+    "unit": {
+     "pass": 7
+    }
+   },
+   "issues": []
+  },
+  "llm_tokens": {
+   "qwen/qwen3.8-27b": {
+    "requests": 40,
+    "tokens": 61115
+   },
+   "openai/gpt-oss-120b": {
+    "requests": 7,
+    "tokens": 12631
+   }
+  },
+  "texts": {
+   "written": {
+    "en_verified": 6,
+    "es_verified": 3,
+    "es_failed": 4,
+    "en_rejected_by_judge": 1
+   },
+   "judge": {
+    "passed": 6,
+    "rejected": 1,
+    "spanish_natural_mean": 4.57
+   }
+  },
+  "titles": {}
+ }
+]

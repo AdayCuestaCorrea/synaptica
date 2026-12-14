@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1097/md.0000000000052010",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "15d7beac5effa708",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-14T02:21:50+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study analyzed data from stroke survivors who took part in the National Health and Nutrition Examination Survey between 1999 and 2018.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The cohort included 1,706 stroke survivors, of whom 761 died from any cause and 296 died from heart or cerebrovascular causes during the follow-up period.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Participants were divided into four groups based on whether their nutritional and inflammatory scores were above or below the median values.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "People with low nutritional scores and high inflammatory scores had the highest risk of dying from any cause or from heart and cerebrovascular conditions compared to those with high nutritional and low inflammatory scores.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The link between the combined score and overall death remained strong in additional checks, but the link to heart and cerebrovascular death became weaker and lost statistical significance in a specific type of analysis.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "Adding the combined nutritional-inflammatory score to standard risk factors slightly improved the accuracy of predicting who would die within 5 or 10 years.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "The authors note that while the combined score has potential for long-term prognosis, the improvement in prediction accuracy was small and its real-world clinical use needs more testing.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

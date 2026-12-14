@@ -1,0 +1,59 @@
+{
+ "study_id": "10.2196/104584",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "58de62a2a855ad8d",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-14T02:25:02+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study is a randomized controlled trial designed to test whether a specific Ayurveda treatment works for people over 50 with age-related muscle loss over six months.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The trial plans to recruit 160 outpatients over 50 who have been diagnosed with sarcopenia, splitting them equally between the treatment and control groups.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Muscle strength and mass were measured using handgrip tests and bioelectrical impedance analysis to confirm the diagnosis of sarcopenia.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The treatment group will receive a combination of Ayurvedic medicines and massage for six months on top of their regular medical care.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The control group will only receive the standard medical treatment recommended by their doctors.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "Participants in both groups will follow a structured exercise program for 50 to 60 minutes a day, four to six times a week.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "The main measure of success is the Short Physical Performance Battery score, which evaluates physical ability.",
+   "subject": "humans"
+  },
+  {
+   "id": "f8",
+   "statement": "As of the manuscript submission, 30 participants had been enrolled, with 15 in each group.",
+   "subject": "humans"
+  },
+  {
+   "id": "f9",
+   "statement": "The statistical analysis has not started yet, and the final results are expected to be published by March 2028.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "statement copies the source wording"
+ ]
+}

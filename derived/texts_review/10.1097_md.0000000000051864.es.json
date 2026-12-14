@@ -1,0 +1,50 @@
+{
+ "study_id": "10.1097/md.0000000000051864",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "63dfb3fe5962148b",
+ "generated_at": "2026-12-14T02:42:42+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 3: words not in the Spanish dictionary ['plaquetario']"
+ ],
+ "sentences": [
+  {
+   "text": "Un análisis observacional retrospectivo comparó los resultados de análisis de sangre con la gravedad del síndrome de apnea obstructiva del sueño en 279 participantes, que incluían a 38 personas sin la afección y 241 pacientes diagnosticados.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Los investigadores registraron el índice de apnea-hipopnea, una medida de las interrupciones de la respiración, junto con las mediciones de sangre de hemoglobina, plaquetas y glóbulos blancos, y observaron que estos resultados eran similares entre los dos grupos.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Entre los pacientes, los niveles de plaquetas y hematocrito plaquetario fueron más altos en aquellos con enfermedad leve, mientras que se observó una débil asociación positiva entre la gravedad de la enfermedad y los niveles de hemoglobina.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Aunque un modelo estadístico que utilizaba la edad, el sexo y la relación neutrófilos-linfocitos se asoció con la distinción entre los grupos con un área bajo la curva de 0,744, los marcadores sanguíneos tenían una capacidad limitada para identificar la presencia o la gravedad del síndrome.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  },
+  {
+   "text": "Los autores señalan que estos resultados son exploratorios y deben confirmarse en grupos de participantes más grandes e independientes.",
+   "fact_ids": [
+    "f9"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-14T02:50:55+00:00"
+}

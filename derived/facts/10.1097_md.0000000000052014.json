@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1097/md.0000000000052014",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "1252fbdbabe71415",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-14T02:22:54+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study aimed to create and test a tool that estimates the chance a patient with bleeding around the brain will need a surgical airway during recovery.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The researchers reviewed records of 740 patients treated for this type of brain bleed at one hospital from 2020 to 2022.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The patient group was split into two parts: 518 people used to build the prediction model and 222 people used to check if it worked.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The final prediction tool used five factors: the patient's level of consciousness, the amount of blood seen on a brain scan, their sex, the severity of their symptoms, and a score for lung problems.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The model correctly identified who needed a surgical airway with a high accuracy score of 0.961 in the group used to build it and 0.965 in the group used to test it.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "A combined score higher than 51 from the five factors suggests a higher chance that the patient will need a surgical airway.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1007/s10456-026-10105-0",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "f2940dc4e7ef9f5e",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-14T02:15:30+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used single-cell RNA sequencing on human brain arteriovenous malformation tissue to examine the diversity of neutrophils and their surrounding environment.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Mouse models were used to study the disease mechanisms within living animals.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Neutrophil extracellular traps were found in high amounts in the malformation lesions, along with higher levels of two enzymes, damage to the vessel lining, and increased leakiness of the blood vessels.",
+   "subject": "other"
+  },
+  {
+   "id": "f4",
+   "statement": "Analysis of the genetic activity in individual cells showed that neutrophils shifted toward a state where they are more likely to release these traps, driven by inflammation and stress signals.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "Treating the mice with the drug Cl-amidine reduced the formation of these traps and improved the damage to the blood vessels in both mouse models used.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "The treatment also lowered the activity of a specific immune signaling pathway, helped restore the protective layer on the vessel walls, and reduced bleeding and vessel leakage.",
+   "subject": "animals"
+  },
+  {
+   "id": "f7",
+   "statement": "In one specific mouse model, the physical and molecular improvements were linked to a noticeable recovery in neurological function, as shown by behavioral tests.",
+   "subject": "animals"
+  },
+  {
+   "id": "f8",
+   "statement": "The findings suggest that the buildup of these immune cell traps is linked to the weakening of the blood vessel lining and the breakdown of its protective coating in these brain malformations.",
+   "subject": "other"
+  }
+ ],
+ "rejected": []
+}

@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1097/md.0000000000051790",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "1c1931a9e8aa4f1c",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-14T02:18:42+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study included 83 patients who had never received prior treatment for craniopharyngioma.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Bioelectrical impedance analysis was conducted on the patients before their surgical procedures.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Patients with a body mass index of 28 or higher or those with metabolic syndrome showed significant changes in preoperative body fat measurements.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Most of the participants experienced a notable rise in their body weight and body mass index during the follow-up period.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The amount of fat mass measured before surgery was identified as a positive predictor of weight gain after the operation.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "Combining preoperative fat mass with fat percentage, body mass index, body weight, and high-density lipoprotein cholesterol improved the ability to predict postoperative weight gain.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

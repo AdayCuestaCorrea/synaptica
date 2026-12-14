@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1007/s10484-026-09820-7",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "c2861d16202ebcfb",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-14T02:16:35+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The research investigated how different types of comparative feedback during a one-time EEG neurofeedback session affected behavior, psychology, and brain activity in a golf task.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Thirty-six participants with low golfing skill were randomly placed into one of three groups: one receiving feedback that they were above average, one receiving feedback that they were below average, and one receiving no training.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Participants in the two feedback groups were told their performance was either in the top 20% of their peers or 20% below the group mean.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The researchers measured golf performance, self-reported attention and confidence, and a specific range of brain wave activity (8-13 Hz) before and after the training session.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "Both groups that received feedback improved their golf performance, reported better attention and competence, and showed a decrease in frontal and central brain wave power compared to the group that received no training.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "Participants who were told they were performing better than average showed more improvement in performance and confidence, and needed fewer practice attempts to reach their goal than those told they were performing worse than average.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "There was no significant difference in how the brain wave power changed between the group told they were above average and the group told they were below average.",
+   "subject": "humans"
+  },
+  {
+   "id": "f8",
+   "statement": "The results suggest that the type of feedback given influences performance and psychological outcomes, but does not change the specific brain wave patterns measured in the frontal and central areas.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

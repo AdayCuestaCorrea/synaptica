@@ -1,0 +1,58 @@
+{
+ "study_id": "10.1007/s10456-026-10105-0",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "41e467504494155f",
+ "generated_at": "2026-12-14T02:30:16+00:00",
+ "word_count": 137,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers combined single-cell RNA sequencing of human brain arteriovenous malformation tissue with mouse models to investigate neutrophil diversity and disease mechanisms.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "High amounts of neutrophil extracellular traps, a web-like structure released by immune cells, were found in lesions, where inflammation and stress signals shifted neutrophils toward a state more likely to release these traps.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "In the mouse models, treatment with Cl-amidine reduced trap formation, lowered activity in a specific immune signaling pathway, and helped restore the protective layer on vessel walls.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "In one specific mouse model, these physical and molecular improvements were associated with a noticeable recovery in neurological function, as shown by behavioral tests.",
+   "fact_ids": [
+    "f7"
+   ]
+  },
+  {
+   "text": "The authors suggest that the buildup of these immune cell traps is linked to the weakening of the blood vessel lining and the breakdown of its protective coating in these brain malformations.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-14T02:50:57+00:00"
+ }
+}

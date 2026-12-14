@@ -1,0 +1,59 @@
+{
+ "study_id": "10.1097/md.0000000000051864",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "63dfb3fe5962148b",
+ "generated_at": "2026-12-14T02:42:42+00:00",
+ "word_count": 144,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "A retrospective observational analysis compared blood test results with the severity of obstructive sleep apnea syndrome in 279 participants, comprising 38 people without the condition and 241 diagnosed patients.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Researchers recorded the apnea hypopnea index, a measure of breathing interruptions, alongside blood measurements for hemoglobin, platelets, and white blood cells, finding these results were similar between the two groups.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Among patients, platelet and plateletcrit levels were highest in those with mild disease, while a weak positive link was observed between disease severity and hemoglobin levels.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Although a statistical model using age, gender, and the neutrophil-to-lymphocyte ratio was associated with distinguishing the groups with an area under the curve of 0.744, the blood markers had limited ability to identify the presence or severity of the syndrome.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  },
+  {
+   "text": "The authors state that these results are exploratory and need to be confirmed in larger, independent groups of participants.",
+   "fact_ids": [
+    "f9"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-14T02:51:57+00:00"
+ }
+}

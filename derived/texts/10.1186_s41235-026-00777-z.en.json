@@ -1,0 +1,59 @@
+{
+ "study_id": "10.1186/s41235-026-00777-z",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "9b99bc2acbb2ef83",
+ "generated_at": "2026-12-14T02:35:32+00:00",
+ "word_count": 138,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Two experiments involving 201 people examined whether a nearby phone impairs memory or increases distraction from background speech.",
+   "fact_ids": [
+    "f1",
+    "f3"
+   ]
+  },
+  {
+   "text": "In the first study, participants kept their phones on and visible in one condition and turned off and hidden in the other, yet performance on memory tasks and speech distraction remained unchanged.",
+   "fact_ids": [
+    "f2",
+    "f4"
+   ]
+  },
+  {
+   "text": "A second experiment with 200 participants exposed to ringtones found that memory performance was worse when the phone was hidden away compared to when it was visible.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "The authors suggest this pattern may occur because ringtones prompt thoughts about the phone, and the conflict between wanting and being unable to use it affects performance.",
+   "fact_ids": [
+    "f7"
+   ]
+  },
+  {
+   "text": "Although phone visibility did not alter the distracting nature of ringtones, higher phone addiction was associated with more distraction, implying rules might focus on blocking specific noises rather than just banning phones from view.",
+   "fact_ids": [
+    "f8",
+    "f9"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-14T02:50:58+00:00"
+ }
+}

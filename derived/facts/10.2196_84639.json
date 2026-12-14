@@ -1,0 +1,52 @@
+{
+ "study_id": "10.2196/84639",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "c75852a6ffc6f4c1",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-14T02:26:06+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study analyzed data from 3326 pairs of caregivers and the older adults they care for, collected in Beijing in 2018.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Nearly three-quarters of the caregivers in the survey reported experiencing stress.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The researchers built and compared nine different machine learning models to see which one best identified stress.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "A simple statistical model called L2-regularized logistic regression was chosen because it is easy to understand and interpret.",
+   "subject": "computational"
+  },
+  {
+   "id": "f5",
+   "statement": "The model used the caregiver's age, health rating, and hours spent on care, along with the recipient's age, health rating, daily living abilities, and whether they lived in the central city.",
+   "subject": "computational"
+  },
+  {
+   "id": "f6",
+   "statement": "Spending more hours on daily care and having a recipient who is severely dependent in daily activities were linked to a higher chance of caregiver stress.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "Better self-rated health for both the caregiver and the recipient, as well as living in the central city, were associated with lower odds of stress.",
+   "subject": "humans"
+  },
+  {
+   "id": "f8",
+   "statement": "The authors state that the model needs to be tested in other regions and care settings before it can be used routinely.",
+   "subject": "computational"
+  }
+ ],
+ "rejected": []
+}

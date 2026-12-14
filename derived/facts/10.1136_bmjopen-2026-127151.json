@@ -1,0 +1,54 @@
+{
+ "study_id": "10.1136/bmjopen-2026-127151",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "3a31ffce546c1ff1",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-14T02:23:59+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study analyzed data from a multicentre, single-blinded randomised controlled trial that compared an 18-month intervention against standard care.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The trial involved 301 stroke patients in Norway, with an average age of 71.3 years, who were assigned to either the intervention or control group.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The intervention began three months after the stroke and involved monthly meetings with a coordinator for assessments and goal setting.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The analysis found no statistically significant difference in total healthcare costs between the intervention and control groups.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "Average total costs were 28,663 EUR for the intervention group and 25,191 EUR for the control group.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "The average weekly caregiving time was 5.7 hours in the intervention group and 4.1 hours in the control group, a difference that was not statistically significant.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "Stress levels reported by caregivers were similar between the two groups, with a small estimated difference of 0.75 points.",
+   "subject": "humans"
+  },
+  {
+   "id": "f8",
+   "statement": "The study concluded that the long-term follow-up intervention did not reduce healthcare costs or significantly change caregiver time or stress compared to standard care.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote"
+ ]
+}

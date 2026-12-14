@@ -1,0 +1,44 @@
+{
+ "study_id": "10.1093/cercor/bhag202",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "5499fefead926c3e",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-14T02:29:15+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study examined brain tissue from seven African savanna elephants and five Asian elephants using MRI and cell-counting techniques.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "African elephants have smaller brains than Asian elephants, but their cortex packs more neurons and other cells into each cubic millimeter.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "The fourth layer of the elephant cortex is very thin and has few neurons, which suggests it does not serve as a main relay for sensory input like it does in primates and rodents.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "The total number of neurons in the cortex is not significantly different between African and Asian elephants.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "Imaging with synchrotron light showed that the myelinated nerve fibers in the elephant cortex have unusually large diameters.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "The large size of elephant brains does not appear to be driven by the need to fit a maximum number of cortical neurons.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": [
+  "statement copies the source wording"
+ ]
+}

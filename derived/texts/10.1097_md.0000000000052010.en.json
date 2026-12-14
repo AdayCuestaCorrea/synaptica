@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1097/md.0000000000052010",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "3f1ac4ce35c1b5a6",
+ "generated_at": "2026-12-14T02:48:52+00:00",
+ "word_count": 123,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers analyzed data from 1,706 stroke survivors in the National Health and Nutrition Examination Survey, tracking 761 deaths from any cause and 296 from heart or cerebrovascular conditions.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Participants were divided into four groups based on median nutritional and inflammatory scores, with those having low nutrition and high inflammation showing the highest risk of death compared to the opposite group.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Although the association with overall mortality remained robust, the link to cardiovascular death lost statistical significance in specific analyses, and adding the combined score to standard factors only slightly improved prediction accuracy for five- or ten-year mortality.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "The authors conclude that while the combined score has potential for long-term prognosis, its small improvement in prediction accuracy requires further testing for real-world clinical use.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-14T02:51:59+00:00"
+ }
+}

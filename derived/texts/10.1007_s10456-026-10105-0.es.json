@@ -1,0 +1,58 @@
+{
+ "study_id": "10.1007/s10456-026-10105-0",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "41e467504494155f",
+ "generated_at": "2026-12-14T02:30:16+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores combinaron la secuenciación de ARN de células individuales de tejido de malformaciones arteriovenosas cerebrales humanas con modelos murinos para estudiar la diversidad de los neutrófilos y los mecanismos de la enfermedad.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Se detectaron grandes cantidades de trampas extracelulares de neutrófilos, una estructura en forma de red liberada por células inmunitarias, en las lesiones, donde las señales de inflamación y estrés desplazaron a los neutrófilos hacia un estado con mayor probabilidad de liberar estas trampas.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "En los modelos murinos, el tratamiento con Cl-amidina redujo la formación de trampas, disminuyó la actividad en una vía de señalización inmunitaria específica y ayudó a restaurar la capa protectora de las paredes vasculares.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "En un modelo murino concreto, estas mejoras físicas y moleculares se asociaron con una recuperación notable de la función neurológica, como lo demostraron las pruebas conductuales.",
+   "fact_ids": [
+    "f7"
+   ]
+  },
+  {
+   "text": "Los autores sugieren que la acumulación de estas trampas de células inmunitarias está vinculada al debilitamiento del revestimiento de los vasos sanguíneos y a la degradación de su recubrimiento protector en estas malformaciones cerebrales.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-14T02:50:57+00:00"
+ }
+}

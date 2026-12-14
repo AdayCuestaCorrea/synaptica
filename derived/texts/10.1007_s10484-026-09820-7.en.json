@@ -1,0 +1,58 @@
+{
+ "study_id": "10.1007/s10484-026-09820-7",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "5449e552f847d2dd",
+ "generated_at": "2026-12-14T02:32:27+00:00",
+ "word_count": 155,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "This study examined how comparative feedback during a single EEG neurofeedback session influenced behavior and brain activity in thirty-six participants with low golfing skill.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Participants were randomly assigned to receive feedback indicating they were in the top 20% of peers, 20% below the group mean, or no training, while researchers measured golf performance, self-reported attention, and 8-13 Hz brain wave activity.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Both feedback groups improved their golf performance and reported better attention and competence, alongside a decrease in frontal and central brain wave power compared to the no-training group.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "Those told they were performing better than average showed more improvement in performance and confidence and required fewer practice attempts, yet there was no significant difference in brain wave power changes between the two feedback groups.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "The authors suggest that the type of feedback influences performance and psychological outcomes, but does not change the specific brain wave patterns measured in the frontal and central areas.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-14T02:50:57+00:00"
+ }
+}

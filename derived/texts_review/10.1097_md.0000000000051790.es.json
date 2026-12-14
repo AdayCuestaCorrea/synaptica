@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1097/md.0000000000051790",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "a52d0d1a2c2abb2e",
+ "generated_at": "2026-12-14T02:39:39+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 1: words not in the Spanish dictionary ['craneofaringioma']"
+ ],
+ "sentences": [
+  {
+   "text": "Los investigadores examinaron a 83 pacientes con craneofaringioma que no habían recibido tratamiento previo, midiendo su composición corporal mediante análisis de impedancia bioeléctrica antes de la cirugía.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Se observaron cambios significativos en las medidas preoperatorias de grasa corporal en pacientes con un índice de masa corporal de 28 o superior o con síndrome metabólico.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Durante el período de seguimiento, la mayoría de los participantes experimentó un aumento notable en su peso corporal e índice de masa corporal.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "La masa grasa preoperatoria se identificó como un predictor positivo del aumento de peso postoperatorio, y combinar esta medida con el porcentaje de grasa, el índice de masa corporal, el peso corporal y el colesterol de lipoproteínas de alta densidad mejoró la capacidad de predecir este resultado.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-14T02:50:55+00:00"
+}

@@ -1,0 +1,50 @@
+{
+ "study_id": "10.1186/s41235-026-00777-z",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "9b99bc2acbb2ef83",
+ "generated_at": "2026-12-14T02:35:32+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 4: 'causal' is not in the English sentence"
+ ],
+ "sentences": [
+  {
+   "text": "Dos experimentos con 201 personas examinaron si un teléfono cercano deteriora la memoria o aumenta la distracción por el habla de fondo.",
+   "fact_ids": [
+    "f1",
+    "f3"
+   ]
+  },
+  {
+   "text": "En el primer estudio, los participantes mantuvieron sus teléfonos encendidos y visibles en una condición y apagados y ocultos en la otra, pero el rendimiento en las tareas de memoria y la distracción por el habla no cambiaron.",
+   "fact_ids": [
+    "f2",
+    "f4"
+   ]
+  },
+  {
+   "text": "Un segundo experimento con 200 participantes expuestos a tonos de llamada reveló que el rendimiento en memoria era peor cuando el teléfono estaba oculto que cuando era visible.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Los autores sugieren que este patrón podría deberse a que los tonos de llamada provocan pensamientos sobre el teléfono, y el conflicto entre el deseo de usarlo y la imposibilidad de hacerlo afecta al rendimiento.",
+   "fact_ids": [
+    "f7"
+   ]
+  },
+  {
+   "text": "Aunque la visibilidad del teléfono no alteró la naturaleza distractora de los tonos de llamada, una mayor adicción al teléfono se asoció con más distracción, lo que implica que las normas podrían centrarse en bloquear ruidos específicos en lugar de solo prohibir los teléfonos de la vista.",
+   "fact_ids": [
+    "f8",
+    "f9"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-14T02:50:55+00:00"
+}

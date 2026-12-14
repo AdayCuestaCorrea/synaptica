@@ -1,0 +1,126 @@
+{
+ "week": "2026-W50",
+ "studies": [
+  "10.1002/glia.70301",
+  "10.1002/glia.70292",
+  "epmc:PMC:PMC13855882",
+  "10.1007/978-1-0716-5679-2_10",
+  "10.1007/s00429-026-03251-0",
+  "10.1007/978-1-0716-5679-2_14",
+  "epmc:PMC:PMC13855883",
+  "10.1007/978-1-0716-5679-2_11"
+ ],
+ "input_hash": "75f4b44b409e79e0",
+ "prompt_version": "weekly-en-v1 (from s5-write-en-v2, for the weekly summary of plan step 25)+s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)+s5-judge-v2 (v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-14T02:51:59+00:00",
+ "lang": "en",
+ "status": "failed",
+ "problems": [
+  "too long: 265 words (max 250)",
+  "sentence 12: numbers not in the cited facts: ['44']"
+ ],
+ "sentences": [
+  {
+   "text": "In ferrets, stronger sonic hedgehog signaling than in mice increased radial glial cells and specific oligodendrocyte precursors, which then matured.",
+   "fact_ids": [
+    "s1-f1",
+    "s1-f2",
+    "s1-f3"
+   ]
+  },
+  {
+   "text": "Blocking this pathway reduced precursor numbers, suggesting the signal may have driven evolutionary increases in mature oligodendrocytes.",
+   "fact_ids": [
+    "s1-f4",
+    "s1-f5"
+   ]
+  },
+  {
+   "text": "Mice lacking HSPB4 showed higher Fgf2 levels in Müller glial cells, a link confirmed in cultured cells.",
+   "fact_ids": [
+    "s2-f1",
+    "s2-f2",
+    "s2-f3"
+   ]
+  },
+  {
+   "text": "Diabetic mice without HSPB4 displayed more glial activation, while human retinas with diabetic retinopathy showed elevated NF-κB protein.",
+   "fact_ids": [
+    "s2-f4",
+    "s2-f5",
+    "s2-f6"
+   ]
+  },
+  {
+   "text": "An observational study tracked self-reported lifestyle habits in older adults, with respondents dropping from 1,188 to 96 over one year.",
+   "fact_ids": [
+    "s3-f1",
+    "s3-f2",
+    "s3-f5"
+   ]
+  },
+  {
+   "text": "Lifestyle scores improved at six and twelve months, but no difference emerged between group and individual formats, and causality cannot be proven.",
+   "fact_ids": [
+    "s3-f6",
+    "s3-f7",
+    "s3-f9"
+   ]
+  },
+  {
+   "text": "A new method measures gene activity and DNA accessibility in single neural crest cells to link regulatory regions with active genes.",
+   "fact_ids": [
+    "s4-f1",
+    "s4-f2",
+    "s4-f5"
+   ]
+  },
+  {
+   "text": "Brain scans from 100 healthy adults revealed that right amygdala resting patterns resembled those from a face-matching task more than a shape task.",
+   "fact_ids": [
+    "s5-f1",
+    "s5-f2",
+    "s5-f3"
+   ]
+  },
+  {
+   "text": "This similarity was confirmed in a separate group of 377 people, showing resting layouts match face-task layouts in the right amygdala.",
+   "fact_ids": [
+    "s5-f4",
+    "s5-f7"
+   ]
+  },
+  {
+   "text": "CRISPR/Cas9 technology now allows efficient creation of mice carrying human neurocristopathy mutations, overcoming previous technical difficulties.",
+   "fact_ids": [
+    "s6-f1",
+    "s6-f2",
+    "s6-f3"
+   ]
+  },
+  {
+   "text": "A crossover trial with 41 Parkinson's patients found that real vagus nerve stimulation, unlike sham, increased heart rate variability and changed brain activity.",
+   "fact_ids": [
+    "s7-f1",
+    "s7-f2",
+    "s7-f7"
+   ]
+  },
+  {
+   "text": "Patients showed lower heart rate variability and widespread brain differences compared to 44 healthy controls, indicating simultaneous autonomic and brain abnormalities.",
+   "fact_ids": [
+    "s7-f5",
+    "s7-f8"
+   ]
+  },
+  {
+   "text": "Computational analysis of mouse cranial tissues using Scanpy identified two distinct groups of premigratory neural crest cells matching earlier lineage states.",
+   "fact_ids": [
+    "s8-f1",
+    "s8-f2",
+    "s8-f4"
+   ]
+  }
+ ]
+}

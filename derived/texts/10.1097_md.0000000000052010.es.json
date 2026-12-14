@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1097/md.0000000000052010",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "3f1ac4ce35c1b5a6",
+ "generated_at": "2026-12-14T02:48:52+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores analizaron datos de 1706 supervivientes de ictus procedentes de la Encuesta Nacional de Salud y Nutrición, siguiendo 761 defunciones por cualquier causa y 296 debidas a enfermedades cardíacas o cerebrovasculares.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Los participantes se dividieron en cuatro grupos según las medianas de sus puntuaciones nutricionales e inflamatorias, observándose que quienes presentaban baja nutrición y alta inflamación tenían el mayor riesgo de muerte en comparación con el grupo opuesto.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Aunque la asociación con la mortalidad global se mantuvo sólida, la relación con la muerte cardiovascular perdió significación estadística en análisis específicos, y añadir la puntuación combinada a los factores estándar solo mejoró ligeramente la precisión predictiva de la mortalidad a cinco o diez años.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Los autores concluyen que, si bien la puntuación combinada tiene potencial para el pronóstico a largo plazo, su modesta mejora en la precisión predictiva requiere más pruebas para su uso clínico real.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-14T02:51:59+00:00"
+ }
+}

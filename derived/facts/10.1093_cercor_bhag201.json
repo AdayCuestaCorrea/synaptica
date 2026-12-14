@@ -1,0 +1,40 @@
+{
+ "study_id": "10.1093/cercor/bhag201",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "1ea6f4acc1ae8ed1",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-14T02:28:12+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study examined brain connectivity in people with schizophrenia by recording brain activity with both MRI and EEG at the same time.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The researchers collected data from 30 individuals diagnosed with schizophrenia and 30 healthy control participants.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Brain connectivity was measured using a software tool called CONN for MRI data and a method called sLORETA for EEG data.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Only the patient group showed significant correlations, either positive or negative, between the different clusters of brain connectivity.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The observed changes in connectivity and their correlations may indicate a decrease in how distinct the brain's networks are from one another.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "statement copies the source wording",
+  "statement copies the source wording"
+ ]
+}

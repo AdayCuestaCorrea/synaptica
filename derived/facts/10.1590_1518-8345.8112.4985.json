@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1590/1518-8345.8112.4985",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "089d01e4e573343e",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-14T02:27:09+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The research was a prospective cohort study of 427 adults aged 60 or older who did not have delirium when they were admitted to a hospital in Southern Brazil.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Participants were divided into two groups based on how long they stayed in the hospital: one group stayed for three days or less, and the other stayed for more than three days.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Delirium occurred in 25.82% of patients who stayed in the hospital for more than three days, compared with 5.32% of those who stayed for three days or less.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The rate of delirium was higher for patients who were already frail before admission than for those who were pre-frail or non-frail, in both hospital stay groups.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "More patients who stayed in the hospital for more than three days experienced a decline in their physical frailty status, but this difference was not statistically significant compared with the shorter-stay group.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "The authors concluded that a longer hospital stay is associated with a higher chance of developing delirium and a worsening of physical frailty.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

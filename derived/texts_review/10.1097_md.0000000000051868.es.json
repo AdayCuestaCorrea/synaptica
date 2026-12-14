@@ -1,0 +1,44 @@
+{
+ "study_id": "10.1097/md.0000000000051868",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "0933180e45c9f827",
+ "generated_at": "2026-12-14T02:45:48+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 2: words not in the Spanish dictionary ['hiperactiva']",
+  "sentence 4: words not in the Spanish dictionary ['hiperactiva']"
+ ],
+ "sentences": [
+  {
+   "text": "Mediante un diseño transversal con datos de cuestionarios de la Encuesta Nacional de Salud y Nutrición, los investigadores analizaron a 6051 mujeres de al menos 20 años.",
+   "fact_ids": [
+    "f1",
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "Los resultados indicaron que el síndrome de apnea obstructiva del sueño se asociaba con un mayor riesgo de vejiga hiperactiva en todos los modelos estadísticos, siendo el modelo más detallado el que mostraba 1,43 veces más probabilidades en las mujeres afectadas.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Esta asociación persistió en la mayoría de los subgrupos, excepto en los definidos por los hábitos de consumo de alcohol.",
+   "fact_ids": [
+    "f6"
+   ]
+  },
+  {
+   "text": "Los autores concluyen que la apnea obstructiva del sueño se asocia con una mayor prevalencia de vejiga hiperactiva en las mujeres.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-14T02:50:55+00:00"
+}

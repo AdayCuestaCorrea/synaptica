@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1186/s41235-026-00777-z",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "77163a5b338a72fb",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-14T02:17:39+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The research consisted of two experiments designed to check if having a phone nearby hurts memory or makes it harder to ignore background sounds.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "In the visible condition, participants kept their own phones turned on with sound in front of them, while in the control condition the phones were turned off and locked away.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The first experiment involved 201 people who listened to speech as a background distraction.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "In the first experiment, having the phone visible did not change how well people performed on memory tasks or how much they were distracted by speech.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The second experiment included 200 participants who were exposed to ringtones as the distracting sound.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "In the second experiment, memory performance was actually worse when the phone was hidden away compared to when it was visible.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "The authors suggest this happens because ringtones make people think about their phone, and the mix of wanting the phone but not being able to use it hurts performance.",
+   "subject": "humans"
+  },
+  {
+   "id": "f8",
+   "statement": "While phone visibility did not change how distracting ringtones were, people who were more addicted to their phones reported more distraction.",
+   "subject": "humans"
+  },
+  {
+   "id": "f9",
+   "statement": "The results imply that rules should focus on blocking specific noises like ringtones rather than just banning phones from view.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

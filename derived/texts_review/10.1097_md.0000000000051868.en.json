@@ -1,0 +1,54 @@
+{
+ "study_id": "10.1097/md.0000000000051868",
+ "lang": "en",
+ "status": "rejected_by_judge",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "0933180e45c9f827",
+ "generated_at": "2026-12-14T02:45:48+00:00",
+ "word_count": 89,
+ "problems": [
+  "judge: Provides a medical recommendation to screen women with OSAS for OAB."
+ ],
+ "sentences": [
+  {
+   "text": "Using a cross-sectional design with questionnaire data from the National Health and Nutrition Examination Survey, researchers analyzed 6,051 women aged at least 20 years.",
+   "fact_ids": [
+    "f1",
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "The results indicated that obstructive sleep apnea syndrome was linked to a higher risk of overactive bladder in all statistical models, with the most detailed model showing 1.43 times the odds for affected women.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "This association persisted in most subgroups, except for those defined by drinking habits.",
+   "fact_ids": [
+    "f6"
+   ]
+  },
+  {
+   "text": "The authors conclude that obstructive sleep apnea is associated with a higher prevalence of overactive bladder in women.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": false,
+  "spanish_matches": true,
+  "passed": false,
+  "reason": "Provides a medical recommendation to screen women with OSAS for OAB.",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-14T02:51:58+00:00"
+ }
+}

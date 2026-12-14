@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1097/md.0000000000051864",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "53e9f6217df15c67",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-14T02:19:43+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study was a retrospective observational analysis designed to compare blood test results with the severity of obstructive sleep apnea syndrome.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The research included 279 participants, consisting of 38 people without the condition and 241 patients diagnosed with obstructive sleep apnea syndrome.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Researchers recorded the apnea hypopnea index along with blood measurements for hemoglobin, platelets, white blood cells, neutrophils, lymphocytes, and specific cell ratios.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The blood test results were found to be similar between the group without the condition and the group with obstructive sleep apnea syndrome.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "Among patients with the condition, platelet and plateletcrit levels were highest in those with mild disease, while other blood markers did not differ by severity.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "A weak positive link was observed between disease severity and hemoglobin levels, and a weak inverse link was seen between platelet count and plateletcrit.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "A statistical model using age, gender, and the neutrophil-to-lymphocyte ratio was associated with distinguishing people without the condition from those with it, achieving an area under the curve of 0.744.",
+   "subject": "humans"
+  },
+  {
+   "id": "f8",
+   "statement": "The blood markers tested had limited ability to identify the presence or severity of obstructive sleep apnea syndrome.",
+   "subject": "humans"
+  },
+  {
+   "id": "f9",
+   "statement": "The authors state that the results are exploratory and need to be confirmed in larger, independent groups of participants.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}
