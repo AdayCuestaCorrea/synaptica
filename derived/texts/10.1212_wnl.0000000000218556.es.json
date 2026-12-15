@@ -1,0 +1,60 @@
+{
+ "study_id": "10.1212/wnl.0000000000218556",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "f6cbdbf9e47875c3",
+ "generated_at": "2026-12-15T02:26:37+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Un subanálisis retrospectivo de un proyecto multicéntrico de precisión diagnóstica examinó las resonancias magnéticas cerebrales de adultos de 50 años o más que se sometieron a un examen post mortem del tejido cerebral.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "De los 341 participantes, 38 presentaban marcadores de hemorragia tanto en áreas lobares como profundas del cerebro, y el 42 % de estas personas padecía angiopatía amiloide cerebral, una condición confirmada mediante el examen microscópico del tejido cerebral.",
+   "fact_ids": [
+    "f3",
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "La presencia de siderosis cortical superficial, un signo de productos de descomposición de la sangre en la superficie cerebral, y una relación de microhemorragias lobares a profundas de 4 o superior se asociaron con la angiopatía amiloide cerebral confirmada, con sensibilidades del 62,5 % y del 68,8 %, respectivamente.",
+   "fact_ids": [
+    "f6",
+    "f7",
+    "f8"
+   ]
+  },
+  {
+   "text": "La combinación de cualquiera de estos marcadores aumentó la sensibilidad al 81,3 %, aunque este enfoque redujo la especificidad.",
+   "fact_ids": [
+    "f9"
+   ]
+  },
+  {
+   "text": "Los autores describen el marco diagnóstico propuesto como provisional, señalando que requiere una mayor validación debido al pequeño tamaño de la muestra y al umbral derivado de los datos.",
+   "fact_ids": [
+    "f10"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-15T02:34:50+00:00"
+ }
+}

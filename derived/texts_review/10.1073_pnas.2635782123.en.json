@@ -1,0 +1,48 @@
+{
+ "study_id": "10.1073/pnas.2635782123",
+ "lang": "en",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "375603d8580a3c68",
+ "generated_at": "2026-12-15T02:19:26+00:00",
+ "word_count": 118,
+ "problems": [
+  "sentence 5: says 'causal' but no cited fact does"
+ ],
+ "sentences": [
+  {
+   "text": "Researchers investigated mice in which all neurexins except for one specific type were removed.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Using electrical recording, calcium imaging, and antibody staining, they examined specific excitatory and inhibitory connections in the cerebellum, hippocampus, and prefrontal cortex.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "The removal of these proteins caused varying degrees of problems with how certain synapses were built, while in another type of synapse it led to a sharp drop in calcium signals triggered by nerve impulses.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "These findings suggest the proteins have different jobs depending on the specific type of synapse they are in.",
+   "fact_ids": [
+    "f6"
+   ]
+  },
+  {
+   "text": "This work re-examined original data and added new experiments to verify results, following a previous paper's withdrawal due to image errors that authors said did not change main conclusions.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  }
+ ]
+}

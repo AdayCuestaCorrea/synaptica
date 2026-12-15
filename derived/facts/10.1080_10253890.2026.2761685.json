@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1080/10253890.2026.2761685",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "32e429c88e39ad35",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-15T02:01:38+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used adult male Sprague-Dawley rats that were either kept as controls or exposed to chronic unpredictable mild stress for three weeks.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Researchers measured body weight, behavior in mazes, heart-rate variability, blood pressure, vagus nerve activity, and brain cell markers in seven rats from each group.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Rats exposed to chronic stress showed a different pattern of body weight changes over time compared to the control group.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Stressed rats spent less time in the open arms of an elevated plus maze than the control rats.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "Stressed rats traveled a shorter distance in an open-field test compared to controls.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "The chronic stress group had lower short-term heart-rate variability and higher mean arterial blood pressure than the control group.",
+   "subject": "animals"
+  },
+  {
+   "id": "f7",
+   "statement": "Activity in the cervical vagus nerve was lower in the stressed rats than in the controls.",
+   "subject": "animals"
+  },
+  {
+   "id": "f8",
+   "statement": "There was less overlap of specific cell markers in the nucleus tractus solitarius and dorsal motor nucleus of the vagus in stressed rats.",
+   "subject": "animals"
+  },
+  {
+   "id": "f9",
+   "statement": "The authors note that their measurements show a linked set of changes but do not prove which factor causes the others or identify specific nerve fibers involved.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

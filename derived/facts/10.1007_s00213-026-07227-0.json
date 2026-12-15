@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1007/s00213-026-07227-0",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "c9c7513759f92dd4",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-15T02:06:50+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used a mouse model with a specific genetic reporter to test the effects of two different opioid drugs.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Researchers used a microscopy technique to count active cells in 198 specific brain areas and map how these areas work together.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Giving the mice either drug increased brain activity compared to a control group that received no drug, with the effect being statistically clear for males given morphine.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "A single dose of morphine activated the largest number of brain regions, and activity went up in every one of them.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "The difference between male and female mice was only in how strong the brain activity was, not in which parts of the brain were affected.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "The second drug, Ro 64-6198, caused a much weaker overall increase in brain activity, and no specific brain region showed a statistically significant change.",
+   "subject": "animals"
+  },
+  {
+   "id": "f7",
+   "statement": "Mice that had become dependent on morphine showed activity in fewer brain regions than mice given a single dose, but no specific region was unique to one condition over the other.",
+   "subject": "animals"
+  },
+  {
+   "id": "f8",
+   "statement": "Opioid dependence changed how different brain regions coordinated with each other and which areas acted as main hubs, but the overall structure of the brain network stayed the same.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

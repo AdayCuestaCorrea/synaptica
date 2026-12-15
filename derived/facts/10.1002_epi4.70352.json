@@ -1,0 +1,37 @@
+{
+ "study_id": "10.1002/epi4.70352",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "c258f6569adc61e9",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-15T02:05:48+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The research analyzed data from a mouse model of epilepsy to see if specific sound-like changes in brain signals could mark different stages of the disease.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "The specific brain signal patterns were found in more than 81.6% of seizure events, appearing in both triggered and spontaneous attacks.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Although the main recordings came from the hippocampus, the signal patterns were also seen in the piriform cortex.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Changes in the length and pitch of these signals as seizures progressed suggest they could be used to track how the condition develops.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "The study also examined how the drug Lorazepam, which boosts brain inhibition, altered these signal patterns.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

@@ -1,0 +1,37 @@
+{
+ "study_id": "10.1073/pnas.2622878123",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "ef7123a9acd634bb",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-15T01:59:35+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used neural recordings from the caudal prefrontal cortex of macaque monkeys.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "The monkeys had to complete a specific eye movement task before they could finish a visual categorization task.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "A distinct pattern of brain activity in the caudal prefrontal cortex consistently represented the visual categorization goal.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "The brain activity changed its behavior based on the current goal, allowing the monkeys to choose different locations for the same visual targets.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "The authors suggest this process may be a general way the prefrontal cortex turns abstract goals into specific actions.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

@@ -1,0 +1,50 @@
+{
+ "study_id": "10.1007/s11571-026-10624-y",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "ba95a856e389bbc3",
+ "generated_at": "2026-12-15T02:15:23+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores presentaron NeuroArch Studio, una herramienta de software que utiliza una interfaz visual para construir y ejecutar modelos de actividad cerebral basados en redes de neuronas artificiales que imitan a las células cerebrales biológicas.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Al combinar la configuración gráfica con capacidades de simulación compleja, la herramienta está diseñada para ser más fácil de usar que los métodos tradicionales basados en programación.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Al aplicarse para modelar los patrones de actividad cerebral observados en la enfermedad de Parkinson, el software logró recrear dichos patrones y probar diferentes enfoques de estimulación.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "El marco de trabajo también se probó en funciones cerebrales generales, como la toma de decisiones y la detección de errores, lo que demuestra que puede utilizarse con fines distintos a la modelización de enfermedades.",
+   "fact_ids": [
+    "f5"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-15T02:33:48+00:00"
+ }
+}

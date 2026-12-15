@@ -1,0 +1,60 @@
+{
+ "study_id": "10.1212/wnl.0000000000218556",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "f6cbdbf9e47875c3",
+ "generated_at": "2026-12-15T02:26:37+00:00",
+ "word_count": 137,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "A retrospective subanalysis of a multicenter diagnostic accuracy project examined brain MRI scans from adults aged 50 or older who underwent post-mortem brain tissue examination.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Among 341 participants, 38 had bleeding markers in both lobar and deep brain areas, and 42% of these individuals had cerebral amyloid angiopathy, a condition confirmed by microscopic examination of brain tissue.",
+   "fact_ids": [
+    "f3",
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "The presence of cortical superficial siderosis, a sign of blood breakdown products on the brain surface, and a lobar-to-deep microbleed ratio of 4 or higher were associated with confirmed cerebral amyloid angiopathy, with sensitivities of 62.5% and 68.8%, respectively.",
+   "fact_ids": [
+    "f6",
+    "f7",
+    "f8"
+   ]
+  },
+  {
+   "text": "Combining either of these markers increased the sensitivity to 81.3%, although this approach lowered the specificity.",
+   "fact_ids": [
+    "f9"
+   ]
+  },
+  {
+   "text": "The authors describe the proposed diagnostic framework as provisional, noting that it requires further validation due to the small sample size and the data-derived threshold.",
+   "fact_ids": [
+    "f10"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-15T02:34:50+00:00"
+ }
+}

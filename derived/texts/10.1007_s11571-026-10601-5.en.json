@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1007/s11571-026-10601-5",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "6310b0177fa99b05",
+ "generated_at": "2026-12-15T02:13:02+00:00",
+ "word_count": 151,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers constructed a computational model integrating two types of artificial neural networks to manage multiple situation-dependent tasks.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "The system was trained to match images by location or category, guided by specific signals that indicated which rule to apply, sometimes including a pause to test memory.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Visualization methods revealed that the network's memory units formed a layered structure, with main activity groups corresponding to specific combinations of rules and features, such as three locations for spatial tasks and three categories for categorical ones.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Within these groups, smaller patterns encoded details like the specific signal and whether memory was required, while measurements from ten trained models indicated that activity patterns were more distinct for relevant features than for irrelevant ones just before the test image appeared.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "The results suggest that grouping by the rule and its relevant feature is the primary way the network organizes information, with other details stored in finer layers.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-15T02:33:47+00:00"
+ }
+}

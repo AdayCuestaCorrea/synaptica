@@ -1,0 +1,59 @@
+{
+ "study_id": "10.1080/10253890.2026.2761685",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "e60230beea73378c",
+ "generated_at": "2026-12-15T02:21:29+00:00",
+ "word_count": 141,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers examined adult male Sprague-Dawley rats, comparing controls with those exposed to chronic unpredictable mild stress for three weeks by measuring body weight, behavior, heart-rate variability, blood pressure, vagus nerve activity, and brain cell markers.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "The stressed rats displayed distinct physiological and behavioral shifts, including altered body weight trajectories, reduced time in open maze arms, and shorter distances traveled in open-field tests.",
+   "fact_ids": [
+    "f3",
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Cardiovascular assessments revealed that the chronic stress group had lower short-term heart-rate variability and higher mean arterial blood pressure, alongside decreased activity in the cervical vagus nerve.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "Additionally, there was less overlap of specific cell markers in the nucleus tractus solitarius and dorsal motor nucleus of the vagus in the stressed animals.",
+   "fact_ids": [
+    "f8"
+   ]
+  },
+  {
+   "text": "The authors conclude that these measurements indicate a linked set of changes but do not prove which factor causes the others or identify specific nerve fibers involved.",
+   "fact_ids": [
+    "f9"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-15T02:33:50+00:00"
+ }
+}

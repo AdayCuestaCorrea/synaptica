@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1007/s10827-026-00963-4",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "dd7d59d4346e0c25",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-15T02:09:55+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The researchers built a computer simulation of the brain's thalamocortical and basal ganglia circuits to investigate how gamma oscillations start and are regulated.",
+   "subject": "computational"
+  },
+  {
+   "id": "f2",
+   "statement": "The simulated network included three specific excitatory connections: one from the parafascicular nucleus to the subthalamic nucleus, and two from the cortex to the substantia nigra and globus pallidus.",
+   "subject": "computational"
+  },
+  {
+   "id": "f3",
+   "statement": "The model showed that the interplay between excitatory and inhibitory circuits within the network is capable of generating gamma oscillations.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "The mathematical analysis identified specific types of dynamic transitions, known as Hopf bifurcations, as the mechanism behind the start and change of these oscillations.",
+   "subject": "computational"
+  },
+  {
+   "id": "f5",
+   "statement": "The simulation demonstrated that the four main inhibitory output routes of the basal ganglia are able to regulate gamma oscillations in the cortex.",
+   "subject": "computational"
+  },
+  {
+   "id": "f6",
+   "statement": "The connection from the parafascicular nucleus to the subthalamic nucleus was found to have a two-way influence on gamma oscillations across the entire modeled circuit.",
+   "subject": "computational"
+  },
+  {
+   "id": "f7",
+   "statement": "The authors suggest that the subthalamic nucleus could be a useful target for electrical stimulation therapies aimed at adjusting gamma oscillations.",
+   "subject": "computational"
+  },
+  {
+   "id": "f8",
+   "statement": "The direct excitatory links from the cortex to the globus pallidus were also shown to be important for controlling oscillations in both the cortex and the basal ganglia.",
+   "subject": "computational"
+  }
+ ],
+ "rejected": []
+}

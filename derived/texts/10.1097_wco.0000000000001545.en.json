@@ -1,0 +1,58 @@
+{
+ "study_id": "10.1097/wco.0000000000001545",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "091f0280c72edba6",
+ "generated_at": "2026-12-15T02:23:32+00:00",
+ "word_count": 156,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "A recent review summarizes advances in magnetic resonance imaging for assessing stroke tissue viability, blood flow, clot details, and artery health.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Quantitative analysis of diffusion images provides a more precise estimate of dead brain tissue size than visual inspection, while a specific dye-free MRI technique measures backup blood flow and detects stroke mimics.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "Imaging that reveals the magnetic properties of blood clots indicates their makeup, which is linked to blood flow restoration after clot-busting drugs, and measures of brain oxygen use and blood vessel leakiness are associated with whether stroke damage will spread or bleed.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Scans of artery walls distinguish inflammation from clogged arteries and spot specific plaque likely to cause another stroke, while new computer tools and smaller MRI machines help make these scans faster and easier to obtain.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "The authors conclude that these new MRI measures need to be tested across many hospitals with consistent methods before doctors can use them to choose treatments.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-15T02:34:48+00:00"
+ }
+}

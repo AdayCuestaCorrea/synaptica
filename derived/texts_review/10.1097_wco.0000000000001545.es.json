@@ -1,0 +1,50 @@
+{
+ "study_id": "10.1097/wco.0000000000001545",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "091f0280c72edba6",
+ "generated_at": "2026-12-15T02:23:32+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 4: the English sentence is cautious and this is not",
+  "sentence 3: words not in the Spanish dictionary ['trombolíticos']"
+ ],
+ "sentences": [
+  {
+   "text": "Una revisión reciente resume los avances en la resonancia magnética para evaluar la viabilidad del tejido tras un ictus, el flujo sanguíneo, los detalles del coágulo y la salud arterial.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "El análisis cuantitativo de las imágenes de difusión ofrece una estimación más precisa del tamaño del tejido cerebral muerto que la inspección visual, mientras que una técnica específica de resonancia magnética sin tinte mide el flujo sanguíneo estancado y detecta imitaciones del ictus.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "La imagenología que revela las propiedades magnéticas de los coágulos indica su composición, lo cual se vincula con la restauración del flujo sanguíneo tras la administración de fármacos trombolíticos, y las medidas del consumo de oxígeno cerebral y de la permeabilidad vascular se asocian con la posibilidad de que el daño del ictus se extienda o provoque hemorragias.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Las escaneos de las paredes arteriales distinguen la inflamación de las arterias obstruidas e identifican placas específicas con probabilidad de causar otro ictus, mientras que las nuevas herramientas informáticas y los equipos de resonancia magnética más pequeños facilitan que estas exploraciones sean más rápidas y accesibles.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "Los autores concluyen que estas nuevas medidas de resonancia magnética deben probarse en numerosos hospitales con métodos consistentes antes de que los médicos puedan utilizarlas para seleccionar tratamientos.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-15T02:33:47+00:00"
+}

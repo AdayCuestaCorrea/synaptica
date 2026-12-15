@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1007/s11655-026-3971-9",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "aaa09151a9f3bf75",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-15T02:13:02+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Stroke was created in the rats by blocking the middle cerebral artery.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Rats in the treatment groups received the herbal decoction by mouth at three different doses for three days, while the control groups were given saline.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "The researchers measured blood-brain barrier leakage using an IgG test and assessed damage to the endothelial glycocalyx by detecting specific shed molecules in the serum.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Compared to the untreated stroke group, the treatment improved neurological scores, reduced the size of the brain injury, and decreased cell death in the rats.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "The treatment helped maintain the structural integrity of the blood-brain barrier and reduced damage to the endothelial glycocalyx.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "Bioinformatics suggested the drug works by regulating inflammation, a finding supported by lab tests showing lower levels of pro-inflammatory proteins and higher levels of an anti-inflammatory protein in the treated rats.",
+   "subject": "animals"
+  },
+  {
+   "id": "f7",
+   "statement": "The authors conclude that the decoction reduces stroke-related damage to the glycocalyx and barrier, offering a potential basis for its use in treating ischemic stroke.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote"
+ ]
+}

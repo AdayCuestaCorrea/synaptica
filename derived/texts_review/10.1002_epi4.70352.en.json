@@ -1,0 +1,45 @@
+{
+ "study_id": "10.1002/epi4.70352",
+ "lang": "en",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "b83a42c3a016cb51",
+ "generated_at": "2026-12-15T02:31:44+00:00",
+ "word_count": 104,
+ "problems": [
+  "sentence 1: drops the caution of its facts (may, suggests, possibly…)"
+ ],
+ "sentences": [
+  {
+   "text": "This study examined data from a mouse model of epilepsy to determine if specific sound-like changes in brain signals could mark different stages of the disease.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "These specific brain signal patterns were found in more than 81.6% of seizure events, appearing in both triggered and spontaneous attacks.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Although the main recordings came from the hippocampus, the signal patterns were also seen in the piriform cortex.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Changes in the length and pitch of these signals as seizures progressed suggest they could be used to track how the condition develops.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "The study also examined how the drug Lorazepam, which boosts brain inhibition, altered these signal patterns.",
+   "fact_ids": [
+    "f5"
+   ]
+  }
+ ]
+}

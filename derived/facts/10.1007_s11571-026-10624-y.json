@@ -1,0 +1,37 @@
+{
+ "study_id": "10.1007/s11571-026-10624-y",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "7effb8feacb6e56b",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-15T01:58:33+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study introduces a new software tool called NeuroArch Studio that allows users to build, run, and examine models of brain activity with feedback-controlled stimulation.",
+   "subject": "computational"
+  },
+  {
+   "id": "f2",
+   "statement": "The software uses a visual interface to set up networks of artificial neurons that mimic biological brain cells, including their connections and how they are stimulated.",
+   "subject": "computational"
+  },
+  {
+   "id": "f3",
+   "statement": "The tool is designed to be easier to use than traditional programming-based methods by combining a graphical setup with the ability to run complex simulations.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "When used to model brain activity patterns seen in Parkinson's disease, the software successfully recreated these patterns and tested different stimulation approaches.",
+   "subject": "computational"
+  },
+  {
+   "id": "f5",
+   "statement": "The framework was also tested on general brain functions like making decisions and detecting errors, showing it can be used for purposes other than modeling diseases.",
+   "subject": "computational"
+  }
+ ],
+ "rejected": []
+}

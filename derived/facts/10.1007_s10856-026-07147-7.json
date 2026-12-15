@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1007/s10856-026-07147-7",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "0a84ff4b8bac39e3",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-15T02:10:56+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study examined how cochlear implant electrodes degrade by using electrochemical tests such as cyclic voltammetry, impedance, and polarization measurements.",
+   "subject": "other"
+  },
+  {
+   "id": "f2",
+   "statement": "An earlier investigation found that platinum corrosion was present in every one of the 44 removed cochlear implant samples it analyzed.",
+   "subject": "other"
+  },
+  {
+   "id": "f3",
+   "statement": "The findings indicate that the electrical resistance of the electrode and the conditions inside the body restrict the amount of current that can be sent, which leads to weaker stimulation signals.",
+   "subject": "other"
+  },
+  {
+   "id": "f4",
+   "statement": "Long-term electrical stimulation makes the electrode surface more porous and larger, which boosts chemical activity and corrosion, mainly by creating platinum oxide.",
+   "subject": "other"
+  },
+  {
+   "id": "f5",
+   "statement": "A chemical compound called sodium hexachloroplatinate was used as a stand-in for platinum in experiments that measure electrical currents in cells.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "The platinum compound caused the electrical charge across the cell membrane to change in HEI-OC1 cells, moving it to the level needed to trigger specific ion channels.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f7",
+   "statement": "After prolonged stimulation, the lowest point on the electrical current measurement curve moved from approximately 0.44 volts to 0.32 volts.",
+   "subject": "other"
+  },
+  {
+   "id": "f8",
+   "statement": "Microscopic images taken before and after stimulation showed that the electrode surface became more uneven or textured after the treatment.",
+   "subject": "other"
+  }
+ ],
+ "rejected": []
+}

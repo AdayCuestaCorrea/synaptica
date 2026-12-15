@@ -1,0 +1,61 @@
+{
+ "study_id": "10.1002/epi.70611",
+ "lang": "en",
+ "status": "rejected_by_judge",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "92e73d3b83433273",
+ "generated_at": "2026-12-15T02:29:41+00:00",
+ "word_count": 148,
+ "problems": [
+  "judge: Calls the study a systematic review, which is not stated in the abstract."
+ ],
+ "sentences": [
+  {
+   "text": "A systematic review of three major databases identified 168 individual cases of music-triggered seizures across 112 separate reports published up to late 2025.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Women were more frequently affected than men, with an average symptom onset age of about 27.5 years, and the triggering music was mostly singing or keyboard pieces that were often familiar or emotionally significant.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "A specific cause was identified in only 38 cases, split evenly between immune and structural origins, while the underlying cause remained unknown or unreported in the majority of instances.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Diagnostic tests and surgery indicated that seizures consistently started in the temporal lobe, specifically in auditory or limbic areas with a right-side tendency, and most patients also experienced non-music-triggered seizures that typically preceded the music-triggered events.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  },
+  {
+   "text": "The authors suggest this condition is a type of temporal lobe epilepsy where seizures arise from the interaction between focal epileptic activity and musical processing networks.",
+   "fact_ids": [
+    "f9"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": false,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": false,
+  "reason": "Calls the study a systematic review, which is not stated in the abstract.",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-15T02:34:51+00:00"
+ }
+}

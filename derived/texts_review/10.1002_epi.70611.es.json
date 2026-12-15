@@ -1,0 +1,61 @@
+{
+ "study_id": "10.1002/epi.70611",
+ "lang": "es",
+ "status": "rejected_by_judge",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "92e73d3b83433273",
+ "generated_at": "2026-12-15T02:29:41+00:00",
+ "word_count": null,
+ "problems": [
+  "judge: Calls the study a systematic review, which is not stated in the abstract."
+ ],
+ "sentences": [
+  {
+   "text": "Una revisión sistemática de tres bases de datos principales identificó 168 casos individuales de convulsiones desencadenadas por música en 112 informes distintos publicados hasta finales de 2025.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Las mujeres se vieron afectadas con mayor frecuencia que los hombres, con una edad media de inicio de los síntomas de unos 27,5 años, y la música que las provocaba solía ser canto o piezas para teclado, a menudo familiares o de gran significado emocional.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Solo en 38 casos se identificó una causa específica, repartida equitativamente entre orígenes inmunitarios y estructurales, mientras que en la mayoría de los casos la causa subyacente permaneció desconocida o no fue reportada.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Las pruebas diagnósticas y la cirugía indicaron que las convulsiones comenzaban de forma consistente en el lóbulo temporal, específicamente en áreas auditivas o límbicas con una tendencia al lado derecho, y la mayoría de los pacientes también experimentaba convulsiones no desencadenadas por música que, por lo general, precedían a los eventos provocados por la música.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  },
+  {
+   "text": "Los autores sugieren que esta condición es un tipo de epilepsia del lóbulo temporal en el que las convulsiones surgen de la interacción entre la actividad epiléptica focal y las redes de procesamiento musical.",
+   "fact_ids": [
+    "f9"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": false,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": false,
+  "reason": "Calls the study a systematic review, which is not stated in the abstract.",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-15T02:34:51+00:00"
+ }
+}

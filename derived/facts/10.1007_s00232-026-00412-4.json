@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1007/s00232-026-00412-4",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "42d5c87f9d712c0c",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-15T02:08:52+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used a rat model where tunicamycin was administered to create endoplasmic reticulum stress and neuropathic pain.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "The researchers tested 6-Bromoindirubin-3'-oxime, a compound that blocks the GSK-3β enzyme, to see if it could reduce pain.",
+   "subject": "other"
+  },
+  {
+   "id": "f3",
+   "statement": "The drug was found to influence how calcium moves within SH-SY5Y cell lines and dorsal root ganglion neurons.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "In rats treated with the drug, there was less activation of the p-NF-κB protein and lower blood vessel leakage, which was measured by how much Evans Blue dye entered the tissue.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "These changes suggest that the compound has properties that reduce inflammation in the nervous system.",
+   "subject": "other"
+  },
+  {
+   "id": "f6",
+   "statement": "The findings highlight the potential of this compound to treat neuropathic pain by addressing calcium imbalances and nerve-related inflammation.",
+   "subject": "other"
+  }
+ ],
+ "rejected": []
+}

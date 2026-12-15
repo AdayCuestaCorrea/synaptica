@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1007/s11571-026-10601-5",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "6310b0177fa99b05",
+ "generated_at": "2026-12-15T02:13:02+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores construyeron un modelo computacional que integra dos tipos de redes neuronales artificiales para gestionar múltiples tareas dependientes de la situación.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "El sistema se entrenó para asociar imágenes por ubicación o categoría, guiado por señales específicas que indicaban qué regla aplicar, e incluso incluyendo una pausa para poner a prueba la memoria.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Los métodos de visualización revelaron que las unidades de memoria de la red formaban una estructura en capas, donde los grupos principales de actividad correspondían a combinaciones específicas de reglas y características, como tres ubicaciones para las tareas espaciales y tres categorías para las categóricas.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Dentro de estos grupos, patrones más pequeños codificaban detalles como la señal específica y si se requería memoria, mientras que las mediciones de diez modelos entrenados indicaron que los patrones de actividad eran más distintivos para las características relevantes que para las irrelevantes justo antes de que apareciera la imagen de prueba.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Los resultados sugieren que agrupar por la regla y su característica relevante es la forma principal en que la red organiza la información, con otros detalles almacenados en capas más finas.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-15T02:33:47+00:00"
+ }
+}

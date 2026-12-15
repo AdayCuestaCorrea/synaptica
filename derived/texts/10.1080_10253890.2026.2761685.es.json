@@ -1,0 +1,59 @@
+{
+ "study_id": "10.1080/10253890.2026.2761685",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "e60230beea73378c",
+ "generated_at": "2026-12-15T02:21:29+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores examinaron ratas macho adultas de la cepa Sprague-Dawley, comparando a los controles con aquellas expuestas a estrés crónico leve e impredecible durante tres semanas, midiendo el peso corporal, el comportamiento, la variabilidad de la frecuencia cardíaca, la presión arterial, la actividad del nervio vago y los marcadores de células cerebrales.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Las ratas estresadas mostraron cambios fisiológicos y conductuales distintivos, como trayectorias alteradas del peso corporal, menos tiempo en los brazos abiertos del laberinto y distancias más cortas recorridas en las pruebas de campo abierto.",
+   "fact_ids": [
+    "f3",
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Las evaluaciones cardiovasculares revelaron que el grupo de estrés crónico presentaba una menor variabilidad de la frecuencia cardíaca a corto plazo y una presión arterial media más alta, junto con una disminución de la actividad en el nervio vago cervical.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "Además, se observó una menor superposición de marcadores celulares específicos en el núcleo del tracto solitario y el núcleo motor dorsal del vago en los animales estresados.",
+   "fact_ids": [
+    "f8"
+   ]
+  },
+  {
+   "text": "Los autores concluyen que estas mediciones indican un conjunto de cambios vinculados, pero no demuestran qué factor causa a los demás ni identifican las fibras nerviosas específicas implicadas.",
+   "fact_ids": [
+    "f9"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-15T02:33:50+00:00"
+ }
+}

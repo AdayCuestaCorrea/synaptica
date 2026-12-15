@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1007/s00221-026-07451-2",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "11d6631395cb5c38",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-15T02:07:51+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used a computer-based experimental design to replicate and extend previous research on coercion.",
+   "subject": "computational"
+  },
+  {
+   "id": "f2",
+   "statement": "Participants followed instructions from a recorded voice and were either allowed to choose or compelled to decide whether to take money from a person shown on a screen.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The on-screen person's face changed from neutral to angry if money was taken, and to a happy expression if money was not taken.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "Auditory feedback was played alongside the changes in the person's facial expression.",
+   "subject": "computational"
+  },
+  {
+   "id": "f5",
+   "statement": "The results showed that being forced to act reduced the perceived time connection between the action and its outcome, matching earlier findings.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "Electrophysiological analyses indicated that the N100 and P200 brain signals were smaller when the action was forced, suggesting reduced neural processing of the outcome.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "The authors conclude that this specific experimental setup can reveal how coercion affects perceptual and neural markers of outcome processing.",
+   "subject": "computational"
+  }
+ ],
+ "rejected": []
+}

@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1007/s11571-026-10601-5",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "67ab21ed22f0f1c8",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-15T01:57:32+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The researchers built a computer model that combines two types of artificial neural networks to handle several tasks that depend on the situation.",
+   "subject": "computational"
+  },
+  {
+   "id": "f2",
+   "statement": "The model was trained to match images based on either location or category, using specific signals to show which rule to follow, sometimes with a pause to test memory.",
+   "subject": "computational"
+  },
+  {
+   "id": "f3",
+   "statement": "A visualization method showed that the activity of the network's memory units was organized in a layered structure, especially during the end of the waiting period and when the test image appeared.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "The main groups of activity matched the specific combinations of rules and features, such as three different locations for the spatial rule and three different categories for the categorical rule.",
+   "subject": "computational"
+  },
+  {
+   "id": "f5",
+   "statement": "Inside these main groups, smaller patterns of activity encoded details like which signal was shown, whether memory was required, and features that did not matter for the current rule.",
+   "subject": "computational"
+  },
+  {
+   "id": "f6",
+   "statement": "Measurements from ten different trained models showed that the activity patterns were more distinct for the features that mattered for the rule than for the features that did not, just before the test image was shown.",
+   "subject": "computational"
+  },
+  {
+   "id": "f7",
+   "statement": "The results suggest that grouping by the rule and its relevant feature is the main way the network organizes information for multiple tasks, with other details stored in finer layers.",
+   "subject": "computational"
+  }
+ ],
+ "rejected": []
+}
