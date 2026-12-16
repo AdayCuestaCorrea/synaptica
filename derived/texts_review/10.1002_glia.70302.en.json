@@ -1,0 +1,48 @@
+{
+ "study_id": "10.1002/glia.70302",
+ "lang": "en",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "06984a314d117bc6",
+ "generated_at": "2026-12-16T18:02:25+00:00",
+ "word_count": 116,
+ "problems": [
+  "sentence 5: drops the caution of its facts (may, suggests, possibly…)"
+ ],
+ "sentences": [
+  {
+   "text": "Researchers identified a novel microglial subtype, termed dual-phenotypic microglia, by integrating transcriptomic, spatial, and morphological data.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "This population splits into myelin-associated and neuron-associated subgroups, with the former appearing as sparse, highly branched cells that express Sox10, while the latter expresses Glis2.",
+   "fact_ids": [
+    "f2",
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "The presence of unprocessed St18 RNA indicates that the myelin-linked cells actively synthesize this gene rather than acquiring it externally.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "Computational models of human data suggest that the distribution of these cells is altered in Alzheimer's disease and multiple sclerosis, and that the neuron-linked profile shares genetic features with major depressive disorder and schizophrenia.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "These results provide a foundation for future research into the biological functions and disease associations of these cells.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "study_id": "10.1002/glia.70309",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "f4f0083337d7b7b8",
+ "generated_at": "2026-12-16T18:07:32+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores utilizaron un modelo de ratón en el que se eliminó específicamente el gen STAT3 de los astrocitos mediante un interruptor genético activado por tamoxifeno.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "En la corteza prefrontal medial de ambos sexos, los niveles de tres transcritos génicos específicos, entre ellos Gfap y Slc1a2, fueron inferiores a los normales, mientras que la proteína GLT-1 solo se redujo en los machos.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "Las grabaciones eléctricas de la corteza prelimbica de los ratones macho knockout revelaron señales excitatorias espontáneas más grandes, lo que sugiere un estado de actividad glutamatérgica excesiva debido a una eliminación astrocítica ineficaz.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Aunque los ratones no mostraron diferencias en la locomoción ni en comportamientos similares a la ansiedad en comparación con los controles, los machos carentes de STAT3 en astrocitos bebieron significativamente menos etanol durante las pruebas de ingesta excesiva.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "Los autores concluyen que el STAT3 de los astrocitos controla la expresión de Slc1a2 en un ciclo diario, fomenta la ingesta excesiva de alcohol y previene la expresión génica tras la exposición al etanol.",
+   "fact_ids": [
+    "f8",
+    "f9"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-16T18:14:45+00:00"
+ }
+}

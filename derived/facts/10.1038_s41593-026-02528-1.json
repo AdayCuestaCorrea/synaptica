@@ -1,0 +1,32 @@
+{
+ "study_id": "10.1038/s41593-026-02528-1",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "42d5105b3dcdcc96",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-16T17:36:35+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used functional magnetic resonance imaging to record brain activity while people performed a navigation task in a virtual reality environment.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The researchers applied a statistical method called banded ridge regression to fit encoding models with 28,134 features to the brain data.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The analysis identified a network of 11 distinct brain regions involved in navigation, consisting of 5 in the prefrontal area, 3 in the parietal area, and 3 in the visual cortex.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Each of the 11 identified regions encodes a unique set of navigation-related information and is arranged along broad functional gradients across the cortex.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

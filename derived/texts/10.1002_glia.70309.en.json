@@ -1,0 +1,59 @@
+{
+ "study_id": "10.1002/glia.70309",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "f4f0083337d7b7b8",
+ "generated_at": "2026-12-16T18:07:32+00:00",
+ "word_count": 134,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers employed a mouse model where the STAT3 gene was specifically removed from astrocytes using a tamoxifen-activated genetic switch.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "In the medial prefrontal cortex of both sexes, levels of three specific gene transcripts, including Gfap and Slc1a2, were lower than normal, while GLT-1 protein was reduced only in males.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "Electrical recordings from the prelimbic cortex of male knockout mice revealed larger spontaneous excitatory signals, suggesting a state of excess glutamate activity due to ineffective astrocytic clearance.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Although the mice showed no differences in movement or anxiety-like behaviors compared to controls, males lacking astrocyte STAT3 drank significantly less ethanol during binge testing.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "The authors conclude that astrocyte STAT3 controls Slc1a2 expression on a daily cycle, encourages binge drinking, and prevents gene expression after alcohol exposure.",
+   "fact_ids": [
+    "f8",
+    "f9"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-16T18:14:45+00:00"
+ }
+}

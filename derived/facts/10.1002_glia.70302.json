@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1002/glia.70302",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "9e0e3dc769269a8e",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-16T17:42:47+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used transcriptomic, spatial, and morphological data to identify a new type of microglial cell called dual-phenotypic microglia (DPM).",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "The DPM group consists of two separate subgroups: one linked to myelin (mDPM) and one linked to neurons (nDPM).",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "The myelin-associated DPM cells are found in low numbers across the brain and have a highly branched physical shape.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "The myelin-associated subgroup shows activity related to the Sox10 gene, while the neuron-associated subgroup shows activity related to the Glis2 gene.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "Analysis of RNA processing found unprocessed St18 RNA, indicating that the myelin-associated cells are actively producing this gene rather than just picking it up from outside.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "Computational analysis of human data suggests that the pattern of these DPM cells is changed in Alzheimer's disease and multiple sclerosis.",
+   "subject": "computational"
+  },
+  {
+   "id": "f7",
+   "statement": "The molecular profile of the neuron-associated DPM cells shares genes with those linked to major depressive disorder and schizophrenia.",
+   "subject": "computational"
+  },
+  {
+   "id": "f8",
+   "statement": "The findings offer a basis for future research into the biological role and disease connections of these cells.",
+   "subject": "other"
+  }
+ ],
+ "rejected": []
+}

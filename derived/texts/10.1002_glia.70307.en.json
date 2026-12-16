@@ -1,0 +1,54 @@
+{
+ "study_id": "10.1002/glia.70307",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "9b0a0c42d7a8d040",
+ "generated_at": "2026-12-16T18:04:28+00:00",
+ "word_count": 158,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers examined how a difficult prenatal environment affects brain cell structure in pigs that are small for their gestational age, comparing restricted-growth animals with normally grown pigs at 98 days of gestation, 114 days of gestation, the day of birth, and four days after birth.",
+   "fact_ids": [
+    "f1",
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "Using a staining technique to analyze white matter, gray matter, and support cells, the team observed that restricted-growth pigs had less myelin and less spread of nerve fibers starting at 114 days of gestation and continuing after birth.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Additionally, lower levels of a structural protein in neurons were found at 98 days, while changes in a neuron marker appeared from 114 days onward, accompanied by increased activity in microglia during late pregnancy and both microglia and astrocytes in the newborn period.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "The study concluded that damage to nerve cells started early in development and continued after birth, with changes in the white matter mostly happening during the newborn stage rather than before birth.",
+   "fact_ids": [
+    "f8",
+    "f9"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-16T18:14:44+00:00"
+ }
+}

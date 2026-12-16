@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1038/s41593-026-02528-1",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "123279dd36957431",
+ "generated_at": "2026-12-16T17:51:06+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores utilizaron la resonancia magnética funcional para registrar la actividad cerebral mientras las personas realizaban una tarea de navegación en un entorno de realidad virtual.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Para analizar estos datos, aplicaron la regresión ridge por bandas, un método estadístico, para ajustar modelos de codificación que contenían 28 134 características.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Este análisis identificó una red de 11 regiones cerebrales distintas implicadas en la navegación, compuesta por 5 en el área prefrontal, 3 en el área parietal y 3 en la corteza visual.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Cada una de estas 11 regiones codifica un conjunto único de información relacionada con la navegación y se organiza a lo largo de amplios gradientes funcionales en la corteza.",
+   "fact_ids": [
+    "f4"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-16T18:13:41+00:00"
+ }
+}

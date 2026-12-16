@@ -1,0 +1,54 @@
+{
+ "study_id": "10.1002/nau.70571",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "7bd55ce6be7dc7e0",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-16T17:46:56+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study was a randomized crossover trial involving 20 healthy people who listened to either running water sounds or pink noise.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Heart rate variability was measured continuously using electrocardiography to assess autonomic nervous system activity.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Participants reported their subjective feeling of urinary urgency during the experiment.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Listening to running water sounds was associated with increased low-frequency heart rate variability and decreased high-frequency heart rate variability compared to the baseline period.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The pink noise condition did not produce significant changes in heart rate variability.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "Heart rate variability measures were significantly higher during running water sound exposure than during pink noise exposure.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "The observed effects were not significantly affected by the order of the conditions, the participants' age, sex, or urine volume.",
+   "subject": "humans"
+  },
+  {
+   "id": "f8",
+   "statement": "The study did not determine the specific neural or bladder mechanisms behind the findings, which require further investigation with objective bladder measurements.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "statement copies the source wording"
+ ]
+}

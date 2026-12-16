@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1002/advs.79308",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "d62c1f9c0445ee68",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-16T17:38:39+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The method uses focused ultrasound to activate specific neurons that have been genetically modified to express the TRPV1 protein.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "The study used FDG-PET imaging to measure metabolic activity throughout the brain and body in response to stimulation.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Precisely targeting neurons in the dorsal striatum was shown to activate the basal ganglia circuit.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "The technique allowed researchers to map simultaneous activation in the brain and metabolic responses in peripheral tissues across the entire organism.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "Using acoustic holography allowed the researchers to target different brain regions within the same animal.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "The method enabled the concurrent mapping of the resulting network responses while targeting different regions.",
+   "subject": "animals"
+  },
+  {
+   "id": "f7",
+   "statement": "The study presents sonogenetic-PET as a noninvasive framework for linking specific cell-type circuit changes to brain-wide and peripheral metabolic responses.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

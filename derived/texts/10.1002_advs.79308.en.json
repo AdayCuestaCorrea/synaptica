@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1002/advs.79308",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "885647a158b20071",
+ "generated_at": "2026-12-16T17:54:17+00:00",
+ "word_count": 99,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "This animal study employed sonogenetic-PET, a technique using focused ultrasound to activate genetically modified neurons expressing the TRPV1 protein, while measuring metabolic activity via FDG-PET imaging.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "By precisely targeting neurons in the dorsal striatum, the researchers demonstrated activation of the basal ganglia circuit and mapped simultaneous brain activation alongside peripheral metabolic responses.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "The use of acoustic holography enabled the targeting of different brain regions within the same animal, allowing for the concurrent mapping of resulting network responses.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "The authors present this approach as a noninvasive framework for linking specific cell-type circuit changes to brain-wide and peripheral metabolic responses.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-16T18:13:42+00:00"
+ }
+}

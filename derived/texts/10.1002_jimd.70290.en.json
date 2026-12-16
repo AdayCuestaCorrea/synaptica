@@ -1,0 +1,55 @@
+{
+ "study_id": "10.1002/jimd.70290",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "1bc1e2e3b176ece9",
+ "generated_at": "2026-12-16T18:10:36+00:00",
+ "word_count": 146,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "This study examined emotional inhibitory control in adults with phenylketonuria, a rare genetic disorder causing phenylalanine accumulation, by comparing their behavior and brain activity against adults without the condition during an emotional Stroop task under functional magnetic resonance imaging.",
+   "fact_ids": [
+    "f1",
+    "f2",
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Participants with the disorder exhibited slower reaction times, where higher blood phenylalanine levels were linked to worse performance, and their scans revealed distinct activation patterns in the ventral striatum on both sides of the brain during emotional inhibition.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Furthermore, elevated phenylalanine concentrations were associated with reduced activity in regions responsible for conflict monitoring and visual processing, while the group displayed less suppression of the default mode network and altered use of task control areas.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  },
+  {
+   "text": "These atypical patterns in the default mode network and task control regions were associated with increased internalizing symptoms, impulsivity, and daily behavioral regulation difficulties, suggesting that brain network coordination is disrupted in phenylketonuria.",
+   "fact_ids": [
+    "f9",
+    "f10"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-16T18:15:43+00:00"
+ }
+}

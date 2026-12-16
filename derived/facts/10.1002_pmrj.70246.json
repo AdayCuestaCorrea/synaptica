@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1002/pmrj.70246",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "f26dc604bee36fb9",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-16T17:50:04+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used a cross-sectional design with data from a national group of U.S. Veterans who left the military in 2016.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The analysis included 7,654 Veterans who were part of the workforce.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Probable military TBI was identified by a self-reported screening tool based on symptoms like loss of consciousness or memory gaps after a military injury.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The main result measured was whether the Veterans currently had a paid job, either full-time or part-time.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "Veterans with probable military TBI were less likely to be employed compared to those without the injury.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "The study found no statistical evidence that social support or gender changed the relationship between TBI and employment.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "The ability to detect a gender effect was limited because only 113 female Veterans in the study had probable military TBI.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "quote not found verbatim in the source"
+ ]
+}

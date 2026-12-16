@@ -1,0 +1,56 @@
+{
+ "study_id": "10.1002/advs.79322",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "c312faf66e7906fa",
+ "generated_at": "2026-12-16T17:56:19+00:00",
+ "word_count": 111,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers analyzed 7-mer peptides from 41 whole organs, 39 capillary regions, and 125 parenchyma regions using phage selection, microdissection, and sequencing.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "The study found that peptides enriching in similar anatomical locations cluster together, with motif-defined sets in capillary and parenchyma data showing sequence variation from limited to nearly identical.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "Notably, the peptide EVGTARY, which was not prioritized in whole-organ rankings, is located near the center of a brain-associated peptide cluster.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "In a prior mouse experiment, a polyplex conjugated with EVGTARY was associated with higher cortical DsRed fluorescence than the polyplex alone.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "These findings suggest that the intact tissue context limits which peptide sequences can be recovered after systemic phage selection.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-16T18:13:43+00:00"
+ }
+}

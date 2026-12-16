@@ -1,0 +1,45 @@
+{
+ "study_id": "10.1002/adma.76157",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "7d3982013bfc55f8",
+ "generated_at": "2026-12-16T17:52:15+00:00",
+ "word_count": 88,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers introduced a sensor that detects weak electric fields from charges and converts them into light signals, using a rotating optical scanner, a mathematical model, and a dual neural network to map charge distribution.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "This method achieved a spatial resolution of 115.8 micrometers, a temporal resolution of 0.8 seconds, a reconstruction error of 2.26%, and a calculation time of 8.56 seconds.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "These performance metrics are significantly better than traditional surface charge measurement techniques, enabling super-resolution measurement of how surface charge changes over time while the object is charged.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-16T18:13:42+00:00"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "study_id": "10.1002/adma.76157",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "bcd369e4bef3ef2d",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-16T17:37:36+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study introduces a new sensor that detects weak electric fields from charges and converts them into light signals to map charge distribution.",
+   "subject": "other"
+  },
+  {
+   "id": "f2",
+   "statement": "The measurement process combines a rotating optical scanner, a mathematical model for initial calculations, and a dual neural network to improve accuracy.",
+   "subject": "computational"
+  },
+  {
+   "id": "f3",
+   "statement": "The new method reaches a spatial resolution of 115.8 micrometers, a temporal resolution of 0.8 seconds, a reconstruction error of 2.26%, and a calculation time of 8.56 seconds.",
+   "subject": "other"
+  },
+  {
+   "id": "f4",
+   "statement": "These performance metrics are significantly better than those of traditional surface charge measurement techniques.",
+   "subject": "other"
+  },
+  {
+   "id": "f5",
+   "statement": "The method enables super-resolution measurement of how surface charge changes over time while the object is charged.",
+   "subject": "other"
+  }
+ ],
+ "rejected": []
+}

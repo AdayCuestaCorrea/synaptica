@@ -1,0 +1,55 @@
+{
+ "study_id": "10.1002/advs.79387",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "8c1fccad0022d0b3",
+ "generated_at": "2026-12-16T17:58:22+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores probaron un dispositivo portátil, pequeño y ligero, que emite ultrasonido enfocado a 2 megahercios para estimular la corteza motora primaria en ratones en movimiento libre.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Las simulaciones por ordenador indicaron que esta configuración de 2 megahercios ofrecía un equilibrio superior entre precisión de diana y seguridad en comparación con las alternativas de 1 o 3 megahercios.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "La tinción de tejidos reveló que la estimulación de 0,5 megapascales aumentó el número de células activas en la corteza motora en 6,2 veces, activando principalmente un tipo específico de neurona excitadora.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Si bien el tratamiento repetido con ultrasonido mejoró la función motora en ratones con un bloqueo temporal de una arteria cerebral, no produjo beneficios similares en ratones con una hemorragia cerebral.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "Los autores sugieren que esta discrepancia entre los tipos de ictus podría estar relacionada con niveles variables de proteínas inflamatorias y marcadores de plasticidad sináptica.",
+   "fact_ids": [
+    "f5"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-16T18:14:42+00:00"
+ }
+}

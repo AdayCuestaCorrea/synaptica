@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1002/advs.79322",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "c9b48ac05d3eca5f",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-16T17:39:41+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used phage selection, microdissection, and sequencing to analyze 7-mer peptides from 41 whole organs, 39 capillary regions, and 125 parenchyma regions.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "Peptides that enrich in similar anatomical locations tend to cluster together, and the overall patterns vary depending on whether whole organs, capillaries, or parenchyma are analyzed.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "The analysis found motif-defined peptide sets in capillary and parenchyma data, with sequence variation ranging from limited to nearly identical sequences.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "The peptide EVGTARY, which was not prioritized in whole-organ rankings, is located near the center of a brain-associated peptide cluster.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "In a prior mouse experiment, a polyplex conjugated with EVGTARY was associated with higher cortical DsRed fluorescence than the polyplex alone.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "The findings suggest that the intact tissue context limits which peptide sequences can be recovered after systemic phage selection.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": []
+}

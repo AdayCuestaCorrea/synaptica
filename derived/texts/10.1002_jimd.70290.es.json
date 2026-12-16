@@ -1,0 +1,55 @@
+{
+ "study_id": "10.1002/jimd.70290",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "1bc1e2e3b176ece9",
+ "generated_at": "2026-12-16T18:10:36+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Este estudio analizó el control inhibitorio emocional en adultos con fenilcetonuria, un trastorno genético raro que provoca la acumulación de fenilalanina, comparando su comportamiento y actividad cerebral con el de adultos sanos durante una tarea de Stroop emocional bajo resonancia magnética funcional.",
+   "fact_ids": [
+    "f1",
+    "f2",
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Los participantes con el trastorno mostraron tiempos de reacción más lentos, donde niveles más altos de fenilalanina en sangre se asociaban con un peor rendimiento, y sus escaneos revelaron patrones de activación distintos en el estriado ventral de ambos hemisferios cerebrales durante la inhibición emocional.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Además, las concentraciones elevadas de fenilalanina se asociaron con una menor actividad en las regiones responsables de la monitorización de conflictos y el procesamiento visual, mientras que el grupo mostró una menor supresión de la red neuronal por defecto y un uso alterado de las áreas de control de la tarea.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  },
+  {
+   "text": "Estos patrones atípicos en la red neuronal por defecto y las regiones de control de la tarea se asociaron con un aumento de los síntomas internalizantes, la impulsividad y las dificultades en la regulación conductual diaria, lo que sugiere que la coordinación de las redes cerebrales está alterada en la fenilcetonuria.",
+   "fact_ids": [
+    "f9",
+    "f10"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-16T18:15:43+00:00"
+ }
+}

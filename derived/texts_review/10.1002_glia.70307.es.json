@@ -1,0 +1,45 @@
+{
+ "study_id": "10.1002/glia.70307",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "9b0a0c42d7a8d040",
+ "generated_at": "2026-12-16T18:04:28+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 1: words not in the Spanish dictionary ['gestacional']"
+ ],
+ "sentences": [
+  {
+   "text": "Los investigadores examinaron cómo un entorno prenatal adverso afecta a la estructura de las células cerebrales en cerdos pequeños para su edad gestacional, comparando animales con crecimiento restringido y cerdos de crecimiento normal a los 98 días de gestación, a los 114 días de gestación, el día del parto y cuatro días después del nacimiento.",
+   "fact_ids": [
+    "f1",
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "Utilizando una técnica de tinción para analizar la sustancia blanca, la sustancia gris y las células de soporte, el equipo observó que los cerdos con crecimiento restringido tenían menos mielina y una menor dispersión de las fibras nerviosas a partir de los 114 días de gestación, una situación que continuó tras el nacimiento.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Además, se encontraron niveles más bajos de una proteína estructural en las neuronas a los 98 días, mientras que los cambios en un marcador neuronal aparecieron a partir de los 114 días, acompañados de un aumento de la actividad de la microglía durante el final del embarazo y de la microglía y los astrocitos en el período neonatal.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "El estudio concluyó que el daño a las células nerviosas comenzó temprano en el desarrollo y continuó después del nacimiento, con los cambios en la sustancia blanca ocurriendo principalmente durante la etapa neonatal y no antes del parto.",
+   "fact_ids": [
+    "f8",
+    "f9"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-16T18:13:40+00:00"
+}

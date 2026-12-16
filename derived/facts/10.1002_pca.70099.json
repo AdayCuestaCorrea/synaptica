@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1002/pca.70099",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "499144adf8b63643",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-16T17:49:02+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study sought to identify the chemical components of the herbal formula Sanhuang Xiexin Decoction and test whether it protects against hepatic encephalopathy by affecting the PI3K/AKT/NF-κB signaling pathway.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Researchers used a high-performance liquid chromatography-mass spectrometry technique to analyze the herbal formula in rats that had been given a chemical to induce liver encephalopathy.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "A separate experiment involved six rats in each of five groups: a control group, a disease model group, two groups receiving different doses of the herbal formula, and a group receiving the drug LY294002.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Researchers tentatively identified 46 metabolites in the blood of healthy rats and 54 in the blood of rats with the liver condition.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "The herbal formula was associated with lower blood ammonia levels, reduced liver and brain damage, better neurological function, and decreased activity of specific inflammatory and signaling proteins.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "The drug LY294002 partially mimicked the protective effects seen with the herbal formula.",
+   "subject": "animals"
+  },
+  {
+   "id": "f7",
+   "statement": "The authors state that these results provide a preclinical foundation for further research into the formula.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote"
+ ]
+}

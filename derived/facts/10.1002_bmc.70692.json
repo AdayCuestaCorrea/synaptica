@@ -1,0 +1,32 @@
+{
+ "study_id": "10.1002/bmc.70692",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "f5dce3d73d53c77c",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-16T17:41:45+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study created a chemical testing method to measure 15 specific substances at the same time in blood and brain tissue from rats with nerve pain.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "The chemical separation process used a specific column and a liquid mixture of methanol and sodium acetate buffer at a temperature of 40 degrees Celsius.",
+   "subject": "other"
+  },
+  {
+   "id": "f3",
+   "statement": "The researchers adjusted the sample preparation and testing steps to work best and confirmed the method was reliable.",
+   "subject": "other"
+  },
+  {
+   "id": "f4",
+   "statement": "The new method was able to accurately detect the 15 substances in samples from three groups of rats: a control group, a group with induced nerve pain, and a group treated with the drug gabapentin.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

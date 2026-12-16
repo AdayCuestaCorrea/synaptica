@@ -1,0 +1,44 @@
+{
+ "study_id": "10.1002/bmc.70692",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "f5529d89516ba1b6",
+ "generated_at": "2026-12-16T18:00:24+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores desarrollaron un método de análisis químico para medir simultáneamente 15 sustancias específicas en sangre y tejido cerebral de ratas con dolor neuropático, empleando un proceso de separación que utiliza una columna específica y una mezcla líquida de metanol y tampón de acetato de sodio a 40 grados Celsius.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "El equipo ajustó los pasos de preparación de muestras y de análisis para optimizar el rendimiento y confirmó que el método era fiable.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Este nuevo método detectó con precisión las 15 sustancias en muestras de tres grupos de ratas: un grupo de control, un grupo con dolor neuropático inducido y un grupo tratado con el fármaco gabapentina.",
+   "fact_ids": [
+    "f4"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-16T18:14:43+00:00"
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "study_id": "10.1002/advs.79387",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "8c1fccad0022d0b3",
+ "generated_at": "2026-12-16T17:58:22+00:00",
+ "word_count": 127,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers tested a small, lightweight wearable device that delivers focused ultrasound at 2 megahertz to stimulate the primary motor cortex in freely moving mice.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Computer simulations indicated that this 2-megahertz setting provided a superior balance of targeting accuracy and safety compared to 1- or 3-megahertz alternatives.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Tissue staining revealed that 0.5-megapascal stimulation increased the number of active cells in the motor cortex by 6.2 times, primarily engaging a specific type of excitatory neuron.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "While repeated ultrasound treatment improved motor function in mice with a temporary blockage of a brain artery, it did not yield similar benefits in mice with a brain bleed.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "The authors suggest this discrepancy between stroke types may be linked to varying levels of inflammatory proteins and markers of synaptic plasticity.",
+   "fact_ids": [
+    "f5"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-16T18:14:42+00:00"
+ }
+}

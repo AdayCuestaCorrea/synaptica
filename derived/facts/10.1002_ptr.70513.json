@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1002/ptr.70513",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "722072fda5e9f05e",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-16T17:51:06+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used a mouse model of exertional heat stroke and a cell line model to investigate brain injury.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "After heat stroke, the protein HSP72 rose in the brain, and signals related to interleukin-17 appeared as a key inflammatory pathway.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Giving the compound baicalin before heat stroke improved survival, memory, and brain cell health while reducing inflammation.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Imaging showed that HSP72 and another protein, TRAF6, were found together inside healthy brain neurons.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "In lab tests, baicalin bound to HSP72, but this does not prove the drug reaches its target inside cells in the body.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "Blocking HSP72 or boosting interleukin-17 reduced the protective effects of baicalin.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

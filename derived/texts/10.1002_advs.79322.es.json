@@ -1,0 +1,56 @@
+{
+ "study_id": "10.1002/advs.79322",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "c312faf66e7906fa",
+ "generated_at": "2026-12-16T17:56:19+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores analizaron péptidos de 7-meros procedentes de 41 órganos completos, 39 regiones capilares y 125 regiones de parénquima, empleando selección con fagos, microdiseción y secuenciación.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "El estudio reveló que los péptidos que se acumulan en ubicaciones anatómicas similares tienden a agruparse, y los conjuntos definidos por motivos en los datos de capilares y parénquima mostraron una variación de secuencia que iba de limitada a casi idéntica.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "Cabe destacar que el péptido EVGTARY, que no fue priorizado en las clasificaciones de órganos completos, se sitúa cerca del centro de un clúster de péptidos asociados al cerebro.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "En un experimento previo con ratones, un poliplexo conjugado con EVGTARY se asoció con una mayor fluorescencia de DsRed en la corteza que el poliplexo por sí solo.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "Estos hallazgos sugieren que el contexto tisular intacto limita qué secuencias de péptidos pueden recuperarse tras una selección sistémica con fagos.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-16T18:13:43+00:00"
+ }
+}

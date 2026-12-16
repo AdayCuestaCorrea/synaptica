@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1002/glia.70309",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "2ca15abd40416188",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-16T17:44:52+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used a mouse model where the STAT3 gene was specifically removed from astrocytes using a tamoxifen-activated genetic switch.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "In the medial prefrontal cortex of both male and female mice lacking astrocyte STAT3, the levels of three specific gene transcripts, including Gfap and Slc1a2, were lower than normal.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "The amount of GLT-1 protein, which is made from the Slc1a2 gene, was lower in the prefrontal cortex of male knockout mice but not in females.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Electrical recordings from neurons in the prelimbic cortex of male knockout mice showed larger spontaneous excitatory signals compared to control mice.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "The increased electrical signals suggest that the knockout mice had a state of excess glutamate activity because the astrocytes were not clearing the chemical effectively.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "The mice with the astrocyte STAT3 deletion did not show any differences in how much they moved or in their anxiety-like behaviors compared to the control group.",
+   "subject": "animals"
+  },
+  {
+   "id": "f7",
+   "statement": "Male mice lacking astrocyte STAT3 drank significantly less ethanol during binge testing than the control mice.",
+   "subject": "animals"
+  },
+  {
+   "id": "f8",
+   "statement": "In male knockout mice, the expression of the Slc1a2 gene went up in the prefrontal cortex during the dark phase of the day and after they had binged on alcohol.",
+   "subject": "animals"
+  },
+  {
+   "id": "f9",
+   "statement": "The findings suggest that STAT3 in astrocytes controls the Slc1a2 gene on a daily cycle, encourages binge drinking, and stops the gene from being expressed after alcohol exposure.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}
