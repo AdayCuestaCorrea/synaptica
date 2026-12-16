@@ -1,0 +1,32 @@
+{
+ "study_id": "10.1021/acsnano.6c15078",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "7692d37285e5d7d4",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-16T02:55:54+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study presents a new device called an electronic epineurium that acts as an electrical connection to the outer layer of peripheral nerves.",
+   "subject": "other"
+  },
+  {
+   "id": "f2",
+   "statement": "The device is built from a hydrogel glue that reduces scar tissue and liquid metal electrodes that do not change shape when stretched.",
+   "subject": "other"
+  },
+  {
+   "id": "f3",
+   "statement": "Tissue examination revealed that the implant reduced fibrosis and kept a stable connection with high signal quality for 21 weeks.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Over the long term, the device allowed for the continuous decoding of nerve signals to predict natural behaviors in animals that were not restrained.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

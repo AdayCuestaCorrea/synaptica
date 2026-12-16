@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1073/pnas.2622280123",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "94dab4b2208eebfc",
+ "generated_at": "2026-12-16T03:01:11+00:00",
+ "word_count": 124,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers examined mice whose left cervical vagus nerve was severed prior to infection with a brain-targeting strain of mouse hepatitis virus.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "In these animals, the nerve injury resulted in higher viral loads and reduced activity of virus-fighting CD8+ T cells within the brain, despite lower levels of specific inflammatory signals.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "Gene activity analysis indicated that the vagus nerve cut impaired microglial capacity to present viral markers and recruit T cells, coinciding with elevated circulating catecholamines.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "When the β2-adrenergic receptor was inhibited by a drug, microglial function, T cell responses, and viral control were restored.",
+   "fact_ids": [
+    "f6"
+   ]
+  },
+  {
+   "text": "The authors suggest that vagus nerve signals may limit the immune-suppressing effects of β2-adrenergic pathways to aid in fighting viruses in the central nervous system.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-16T03:21:34+00:00"
+ }
+}

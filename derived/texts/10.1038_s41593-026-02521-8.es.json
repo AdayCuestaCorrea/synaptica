@@ -1,0 +1,51 @@
+{
+ "study_id": "10.1038/s41593-026-02521-8",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "8bf1b3880b815b65",
+ "generated_at": "2026-12-16T03:00:00+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "En el cerebelo, las interneuronas de la capa molecular, un tipo de neurona inhibitoria, envían señales químicas para detener la actividad de las células de Purkinje, al tiempo que transmiten señales eléctricas a otras interneuronas del mismo tipo.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Cuando dos de estas interneuronas están conectadas eléctricamente, tienden a dispararse al mismo tiempo exacto, en un intervalo de 1 milisegundo, en lugar de hacerlo con un desfase de 2 a 4 milisegundos, especialmente cuando la frecuencia de disparo es alta.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Este disparo casi simultáneo genera una pausa intensa en la actividad de las células de Purkinje seguida de una ráfaga rápida, lo que hace que el momento de la próxima señal de la célula de Purkinje sea más preciso.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Por el contrario, si las interneuronas disparan con un pequeño desfase, sus señales se cancelan parcialmente entre sí, mientras que la conexión eléctrica, en su conjunto, ayuda a crear un patrón de disparo que reduce la aleatoriedad en el momento de las señales.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-16T03:21:34+00:00"
+ }
+}

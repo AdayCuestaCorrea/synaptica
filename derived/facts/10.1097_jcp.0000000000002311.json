@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1097/jcp.0000000000002311",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "ef3795f1ebb24428",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-16T02:49:45+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study analyzed records from 769,468 patients who received a new prescription for an antimicrobial in 2018.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Researchers compared the rate of anxiety diagnoses in the six months before and after patients took antibiotics, using other drug types as comparison groups.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Taking antibiotics was not linked to a higher overall risk of developing a new anxiety disorder.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Antibiotic treatments that included fluoroquinolones were associated with a higher risk of anxiety, while broad-spectrum antibiotics without these drugs were not.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "Antibiotic use was associated with an increased risk of obsessive-compulsive disorder, but not with other specific types of anxiety disorders.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "The authors suggest the increased risk from fluoroquinolones is likely due to direct effects on the central nervous system rather than changes in gut bacteria.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "The link between antibiotics and obsessive-compulsive disorder is considered exploratory and requires more research to confirm.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

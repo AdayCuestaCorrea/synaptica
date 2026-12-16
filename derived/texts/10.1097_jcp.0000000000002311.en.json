@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1097/jcp.0000000000002311",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "8f7f28f0109ed665",
+ "generated_at": "2026-12-16T03:12:21+00:00",
+ "word_count": 112,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers analyzed records from 769,468 patients who received a new antimicrobial prescription in 2018, comparing anxiety diagnosis rates in the six months before and after antibiotic use against other drug types.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Overall, taking antibiotics was not linked to a higher risk of developing a new anxiety disorder.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "However, treatments including fluoroquinolones were associated with a higher risk of anxiety, whereas broad-spectrum antibiotics without these drugs were not.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "Antibiotic use was also associated with an increased risk of obsessive-compulsive disorder, a link the authors describe as exploratory and requiring further research.",
+   "fact_ids": [
+    "f5",
+    "f7"
+   ]
+  },
+  {
+   "text": "The authors suggest the fluoroquinolone-related risk likely stems from direct effects on the central nervous system rather than changes in gut bacteria.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-16T03:22:35+00:00"
+ }
+}

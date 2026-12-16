@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1097/mop.0000000000001649",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "2a61beaf25827153",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-16T02:50:47+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Diffuse midline glioma is a type of brain cancer that cannot currently be cured, even though scientists have learned more about how it works and how the immune system interacts with it.",
+   "subject": "other"
+  },
+  {
+   "id": "f2",
+   "statement": "This paper is a review that looks at new scientific findings about the disease and how they might be used to improve patient care.",
+   "subject": "other"
+  },
+  {
+   "id": "f3",
+   "statement": "Testing the genetic makeup of the tumors has shown that they are not all the same, which helps doctors find treatments that might work for specific patients.",
+   "subject": "other"
+  },
+  {
+   "id": "f4",
+   "statement": "Giving radiation therapy again when the cancer grows back is becoming more common and usually helps patients for a short time.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "A drug called dordaviprone is the first one approved by the FDA for a specific type of this cancer, but it is not yet clear if it works for all patients with that type.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "New treatments like modified immune cells, viruses that kill cancer, and vaccines have shown some effect in early tests, but they rarely keep working for a long time and the cancer often finds ways to resist them.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "New ways to get drugs into the brain can get past some of the body's natural barriers, but it is still hard to make sure the drug reaches enough of the tumor to work well.",
+   "subject": "other"
+  },
+  {
+   "id": "f8",
+   "statement": "Scientists now see that the variety within the tumor and the surrounding brain environment work together to make it harder for treatments to succeed.",
+   "subject": "other"
+  },
+  {
+   "id": "f9",
+   "statement": "The next big challenge for doctors treating children with brain tumors is figuring out the best way to mix and order these different treatments for each patient.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

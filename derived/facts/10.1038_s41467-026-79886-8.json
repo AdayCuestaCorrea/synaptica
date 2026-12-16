@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1038/s41467-026-79886-8",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "2f690d07ca37d41c",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-16T02:56:55+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "In fruit flies, a specific type of synaptic weakening is a primary mechanism for learning that depends on a chemical signal called cAMP.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "The research demonstrates that a protein named Rab3 is essential for the synaptic changes triggered by cAMP.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "When the Rab3 protein is reduced in the flies, their ability to form short-term memories of unpleasant experiences is damaged, and the expected synaptic weakening does not occur.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Using chemical and light-based methods to raise cAMP levels at the connection between nerves and muscles caused a lasting drop in triggered chemical release and a large increase in random release.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "The observed changes depended on Rab3 and were linked to tiny-scale shifts in the positions of calcium channels and a protein called Unc13A, with the process being supported by a specific enzyme pathway.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "The authors suggest that this specific form of synaptic weakening, which results from a shortage of storage vesicles, might be the physical basis for how memories are stored.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

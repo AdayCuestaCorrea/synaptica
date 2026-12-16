@@ -1,0 +1,54 @@
+{
+ "study_id": "10.1097/mop.0000000000001649",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "ebe7c79f2715423b",
+ "generated_at": "2026-12-16T03:14:22+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Una revisión de hallazgos recientes examina el glioma difuso de línea media, un cáncer cerebral actualmente incurable, para identificar cómo los nuevos conocimientos científicos podrían mejorar la atención a los pacientes.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Las pruebas genéticas revelan que estos tumores no son todos iguales, y los científicos reconocen ahora que la diversidad dentro del tumor y el entorno cerebral circundante actúan en conjunto para dificultar el éxito de los tratamientos.",
+   "fact_ids": [
+    "f3",
+    "f8"
+   ]
+  },
+  {
+   "text": "Si bien la radioterapia de rescate suele ayudar a los pacientes durante un breve período y la dordaviprona es el primer fármaco aprobado por la FDA para un tipo específico, nuevas terapias como células inmunitarias modificadas y vacunas han mostrado cierto efecto en pruebas iniciales, pero rara vez mantienen su eficacia a largo plazo.",
+   "fact_ids": [
+    "f4",
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Aunque los nuevos métodos de administración pueden superar algunas de las barreras naturales del organismo, sigue siendo difícil garantizar que el fármaco alcance una cantidad suficiente del tumor, lo que deja como gran desafío para los médicos determinar la mejor forma de combinar y ordenar estos tratamientos para cada paciente.",
+   "fact_ids": [
+    "f7",
+    "f9"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-16T03:22:36+00:00"
+ }
+}

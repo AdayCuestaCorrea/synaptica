@@ -1,0 +1,51 @@
+{
+ "study_id": "10.1038/s41593-026-02521-8",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "8bf1b3880b815b65",
+ "generated_at": "2026-12-16T03:00:00+00:00",
+ "word_count": 129,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "In the cerebellum, molecular layer interneurons, a type of inhibitory neuron, send chemical signals to stop Purkinje cells from firing while also transmitting electrical signals to other interneurons of the same type.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "When two of these interneurons are electrically connected, they tend to fire at the exact same time, within 1 millisecond, rather than a short time apart of 2 to 4 milliseconds, especially when firing rapidly.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "This near-simultaneous firing creates a strong pause in Purkinje cell activity followed by a quick burst, which makes the timing of the next signal from the Purkinje cell more precise.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Conversely, if the interneurons fire a short time apart, their signals partially cancel each other out, whereas the electrical connection overall helps create a firing pattern that reduces randomness in signal timing.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-16T03:21:34+00:00"
+ }
+}

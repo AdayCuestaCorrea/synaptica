@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1096/fj.202604426r",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "76979ae438e0b91b",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-16T02:48:44+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The research sought to map lipid abnormalities in different brain cell types to find targets for Alzheimer's disease.",
+   "subject": "other"
+  },
+  {
+   "id": "f2",
+   "statement": "The study combined genetic, blood, and single-cell data from Alzheimer's patients and healthy controls.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Genetic analysis was used to test links between lipids and proteins, followed by lab experiments.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "Genes involved in lipid processing were disrupted in the brain, and blood levels of specific lipids were higher in patients.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The strongest lipid-related gene activity was found in a specific group of myelin-producing cells.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "Analysis of these cells highlighted a protein called MAG as a key target.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f7",
+   "statement": "Higher predicted levels of a specific lipid were linked to lower levels of the MAG protein in the blood.",
+   "subject": "humans"
+  },
+  {
+   "id": "f8",
+   "statement": "In lab-grown cells exposed to a toxic protein, the lipid caused a drop in MAG production.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f9",
+   "statement": "The results suggest this lipid-protein interaction may connect lipid changes to myelin damage in Alzheimer's.",
+   "subject": "other"
+  }
+ ],
+ "rejected": []
+}

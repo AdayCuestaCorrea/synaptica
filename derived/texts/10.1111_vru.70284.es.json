@@ -1,0 +1,58 @@
+{
+ "study_id": "10.1111/vru.70284",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "737398ff0af6fa43",
+ "generated_at": "2026-12-16T03:17:28+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Un análisis transversal y retrospectivo examinó las resonancias magnéticas de ocho caballos de propiedad privada diagnosticados con mieloencefalitis protozoaria equina (EPM) mediante pruebas de fluidos o análisis de tejidos.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Un radiólogo y un cirujano revisaron las imágenes sin conocer los diagnósticos de los caballos para llegar a una conclusión conjunta.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Siete de los ocho caballos mostraron al menos dos áreas distintas de anomalía, ubicadas con mayor frecuencia en el bulbo raquídeo y el puente.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Cada lesión aparecía más brillante que la sustancia gris circundante en ciertas configuraciones de la resonancia magnética, seis de ellas en contacto con el cuarto ventrículo, mientras que solo una mostró una leve reacción al tinte de contraste.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "El estudio concluyó que la EPM se asocia con múltiples puntos brillantes en la resonancia magnética que generalmente no captan el tinte de contraste, situados en el tronco encefálico inferior.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-16T03:23:35+00:00"
+ }
+}

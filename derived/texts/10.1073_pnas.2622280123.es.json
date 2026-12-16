@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1073/pnas.2622280123",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "94dab4b2208eebfc",
+ "generated_at": "2026-12-16T03:01:11+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores examinaron ratones a los que se les había seccionado el nervio vago cervical izquierdo antes de infectarlos con una cepa de virus de la hepatitis murina que afecta al cerebro.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "En estos animales, la lesión nerviosa provocó cargas virales más altas y una menor actividad de los linfocitos T CD8+ que combaten el virus en el cerebro, a pesar de que los niveles de señales inflamatorias específicas eran más bajos.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "El análisis de la actividad génica indicó que la sección del nervio vago mermaba la capacidad de la microglía para presentar marcadores virales y reclutar linfocitos T, lo que coincidía con un aumento de las catecolaminas circulantes.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Cuando se inhibió el receptor adrenérgico β2 mediante un fármaco, se restauraron la función de la microglía, las respuestas de los linfocitos T y el control del virus.",
+   "fact_ids": [
+    "f6"
+   ]
+  },
+  {
+   "text": "Los autores sugieren que las señales del nervio vago podrían limitar los efectos inmunosupresores de las vías adrenérgicas β2 para ayudar a combatir los virus en el sistema nervioso central.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-16T03:21:34+00:00"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1073/pnas.2623699123",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "de5a158b73370a15",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-16T02:46:40+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used a mouse model where researchers temporarily blocked a small number of tiny blood vessels by injecting tiny beads, while leaving larger vessels open to prevent tissue death.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Standard methods for measuring how brain regions communicate failed to show any effect from the blocked vessels.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "A different analysis method, which looked at the start of large-scale brain activity waves, did detect a temporary disruption caused by the injection.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "The brain activity disruption lasted for up to 180 minutes, a time when about 2 to 3 percent of the small blood vessel segments were blocked.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "Brain activity patterns went back to normal within 24 hours, which is when most of the injected beads had been removed from the blood vessels.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "The results show that blocking just a small part of the brain's tiny blood vessel network is enough to disturb normal brain activity.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

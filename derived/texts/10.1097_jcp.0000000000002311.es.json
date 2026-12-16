@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1097/jcp.0000000000002311",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "8f7f28f0109ed665",
+ "generated_at": "2026-12-16T03:12:21+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores analizaron los registros de 769 468 pacientes que recibieron una nueva prescripción de antimicrobianos en 2018, comparando las tasas de diagnóstico de ansiedad en los seis meses anteriores y posteriores al uso de antibióticos frente a otros tipos de fármacos.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "En general, la toma de antibióticos no se asoció con un mayor riesgo de desarrollar un nuevo trastorno de ansiedad.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Sin embargo, los tratamientos que incluían fluoroquinolones se asociaron con un mayor riesgo de ansiedad, mientras que los antibióticos de amplio espectro sin estos fármacos no mostraron dicha asociación.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "El uso de antibióticos también se asoció con un aumento del riesgo de trastorno obsesivo-compulsivo, una relación que los autores describen como exploratoria y que requiere más investigación.",
+   "fact_ids": [
+    "f5",
+    "f7"
+   ]
+  },
+  {
+   "text": "Los autores sugieren que el riesgo relacionado con las fluoroquinolones probablemente se debe a efectos directos sobre el sistema nervioso central, en lugar de a cambios en las bacterias intestinales.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-16T03:22:35+00:00"
+ }
+}

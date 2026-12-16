@@ -1,0 +1,51 @@
+{
+ "study_id": "10.1073/pnas.2623699123",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "5b95450cb67729bd",
+ "generated_at": "2026-12-16T03:04:13+00:00",
+ "word_count": 124,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers used a mouse model to temporarily block a small number of tiny blood vessels by injecting tiny beads, while leaving larger vessels open to prevent tissue death.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Although standard methods for measuring how brain regions communicate failed to show any effect, a different analysis method that looked at the start of large-scale brain activity waves detected a temporary disruption.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "This brain activity disruption lasted for up to 180 minutes, a time when about 2 to 3 percent of the small blood vessel segments were blocked, before patterns went back to normal within 24 hours as most injected beads were removed.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "The results show that blocking just a small part of the brain's tiny blood vessel network is enough to disturb normal brain activity.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-16T03:21:35+00:00"
+ }
+}

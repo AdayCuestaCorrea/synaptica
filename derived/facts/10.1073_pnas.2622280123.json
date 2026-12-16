@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1073/pnas.2622280123",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "8fbe7289f8612c3b",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-16T02:45:39+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used mice that had their left cervical vagus nerve cut before being infected with a brain-targeting strain of mouse hepatitis virus.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Cutting the vagus nerve led to a higher amount of virus in the animals, even though the levels of certain inflammatory signals were lower.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "The number and activity of virus-fighting CD8+ T cells in the brain were reduced in the vagus-cut group.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Analysis of gene activity in brain tissue showed that the vagus nerve cut lowered the ability of microglia to present viral markers and recruit T cells.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "The levels of circulating catecholamines, a type of stress hormone, were higher in the infected mice that had their vagus nerve cut.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "Blocking the β2-adrenergic receptor with a drug restored microglial activity, T cell responses, and control of the virus.",
+   "subject": "animals"
+  },
+  {
+   "id": "f7",
+   "statement": "The results suggest that vagus nerve signals limit the immune-suppressing effects of β2-adrenergic pathways to help fight viruses in the central nervous system.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

@@ -1,0 +1,58 @@
+{
+ "study_id": "10.1111/vru.70284",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "737398ff0af6fa43",
+ "generated_at": "2026-12-16T03:17:28+00:00",
+ "word_count": 121,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "A cross-sectional, retrospective analysis examined MRI scans from eight privately owned horses diagnosed with equine protozoal myeloencephalitis (EPM) through fluid tests or tissue analysis.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "A radiologist and a surgeon reviewed the images without knowing the horses' diagnoses to reach a joint conclusion.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Seven of the eight horses showed at least two distinct areas of abnormality, most frequently located in the medulla oblongata and the pons.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Every lesion appeared brighter than the surrounding gray matter on specific MRI settings, with six touching the fourth ventricle, while only one showed a slight reaction to the contrast dye.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "The study concluded that EPM is linked to multiple bright spots on MRI that usually do not take up contrast dye, located in the lower brainstem.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-16T03:23:35+00:00"
+ }
+}

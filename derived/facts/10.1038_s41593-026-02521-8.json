@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1038/s41593-026-02521-8",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "883c5cd5460189e6",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-16T02:44:38+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "In the cerebellum, a type of inhibitory neuron called a molecular layer interneuron sends chemical signals to stop Purkinje cells from firing, but it also sends electrical signals to other interneurons of the same type.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "When two of these interneurons are electrically connected, they tend to fire at the exact same time (within 1 millisecond) rather than a short time apart (2 to 4 milliseconds), especially when they are firing rapidly.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "When two interneurons fire at almost the same time, their combined effect on the target Purkinje cell is a strong pause in activity followed by a quick burst of activity.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "This pattern of strong pause and quick burst makes the timing of the next signal from the Purkinje cell more precise.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "If the two interneurons fire a short time apart, their signals partially cancel each other out instead of combining.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "Overall, the electrical connection between these inhibitory neurons helps create a pattern of firing that reduces the randomness in the timing of signals sent to the next neuron in the chain.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": []
+}

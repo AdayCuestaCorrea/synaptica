@@ -1,0 +1,37 @@
+{
+ "study_id": "10.1073/pnas.2629485123",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "c1dc86d37ea9d62e",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-16T02:47:42+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "In a rat model of nerve injury, the protein Pdia4 was found to increase in spinal cord neurons due to a specific change in the DNA packaging around its gene.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Experiments showed that increasing this protein made spinal neurons more active and worsened pain, while reducing it lowered neuron activity and pain responses.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "The study suggests that Pdia4 keeps spinal neurons overactive by boosting a stress signal inside the cells.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Researchers used computer simulations and lab tests to find a group of plant-based molecules that block the function of Pdia4.",
+   "subject": "computational"
+  },
+  {
+   "id": "f5",
+   "statement": "Giving these blocking compounds to injured rats reduced their sensitivity to touch and heat without causing visible side effects.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

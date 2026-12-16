@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1212/nxi.0000000000200689",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "116e70eae3dfc29b",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-16T02:53:51+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study is a case report describing the immune profile of a single individual who carries two different harmful changes in the CSF1R gene.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The patient's blood immune cells were compared against those of their two carrier parents, healthy individuals, and people with other diseases.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Researchers used a technique called cytometry to count blood immune cells and test how monocytes react when stimulated.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The patient had fewer nonclassical monocytes and these cells showed less of the CSF1R protein on their surface than the parents or healthy controls.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The patient's monocytes did not respond normally to the growth factors M-CSF and IL-34.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "The patient's blood and spinal fluid contained lower amounts of soluble CSF1R and higher amounts of M-CSF and IL-34.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "The authors suggest this immune pattern might help diagnose or monitor this condition and similar disorders in the future.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

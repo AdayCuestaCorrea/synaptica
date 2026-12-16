@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1093/brain/awag358",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "fe9d8d10e2f0d7bd",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-16T03:00:00+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used brain organoids grown from the cells of people with a specific genetic mutation to explore the disease and find treatments.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "After four months of growth, the organoids showed signs of nerve cell damage, including cholesterol buildup in support cells, weaker energy production, and the loss of specific neurons.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "Chemical analysis showed that the organoids had less of a molecule called dolichol and more problems with adding sugar chains to proteins, indicating the genetic change disrupts these processes.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "A large-scale test using yeast cells with the same genetic defect found that a compound called nicotinamide mononucleotide (NMN) could help the cells grow better.",
+   "subject": "other"
+  },
+  {
+   "id": "f5",
+   "statement": "When the brain organoids were treated with NMN, they showed less cholesterol buildup, better energy production, and improved activity in their nerve cell networks.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "In six separate tests with individual patients, taking NMN led to better results on coordination tests and lower scores on a scale used to measure balance problems.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "The results suggest that NMN could be a possible treatment for the seizures and balance issues caused by this specific genetic condition.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

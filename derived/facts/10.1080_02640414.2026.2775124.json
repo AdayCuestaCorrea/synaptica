@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1080/02640414.2026.2775124",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "e71089ab9cb689db",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-16T02:58:58+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study examined if imagining movement could prepare trained athletes to perform better on a leg exercise.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Sixty people were randomly put into one of three groups that imagined a muscle shortening, a muscle lengthening, or a passive stretch before doing leg extension exercises.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The researchers measured how much power the participants produced, how long they could keep going, and the electrical activity of their leg muscles.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The group that imagined the muscle shortening showed the biggest improvement in performance, which went along with a higher ratio of activity in the working muscles compared to the opposing muscles.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The group that imagined the muscle lengthening saw small improvements, but the group that imagined a passive stretch actually performed worse and had lower activity in their working muscles.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "The results suggest that imagining a movement that matches the physical task can boost short-term performance during strength training.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

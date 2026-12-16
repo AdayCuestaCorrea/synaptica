@@ -1,0 +1,54 @@
+{
+ "study_id": "10.1096/fj.202604426r",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "0cfa98446cdc258b",
+ "generated_at": "2026-12-16T03:10:18+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Para cartografiar las anomalías lipídicas en distintos tipos de células cerebrales en la enfermedad de Alzheimer, los investigadores combinaron datos genéticos, sanguíneos y de células individuales de pacientes y controles sanos, utilizando el análisis genético para probar las relaciones entre lípidos y proteínas antes de realizar experimentos de laboratorio.",
+   "fact_ids": [
+    "f1",
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "Si bien los genes implicados en el procesamiento de lípidos estaban alterados en el cerebro y ciertos lípidos sanguíneos específicos eran más altos en los pacientes, la actividad génica relacionada con los lípidos más intensa se encontró en las células productoras de mielina, lo que destaca a una proteína llamada MAG como objetivo clave.",
+   "fact_ids": [
+    "f4",
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Niveles predichos más altos de un lípido específico se asociaron con niveles más bajos de la proteína MAG en la sangre, y en células cultivadas en laboratorio expuestas a una proteína tóxica, este lípido provocó una disminución en la producción de MAG.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  },
+  {
+   "text": "Los resultados sugieren que esta interacción lípido-proteína podría conectar los cambios lipídicos con el daño de la mielina en el Alzheimer.",
+   "fact_ids": [
+    "f9"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-16T03:22:34+00:00"
+ }
+}

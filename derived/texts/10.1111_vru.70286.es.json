@@ -1,0 +1,55 @@
+{
+ "study_id": "10.1111/vru.70286",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "64ebe65957b057f1",
+ "generated_at": "2026-12-16T03:19:29+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Este estudio comparó el rendimiento de imagen y la seguridad de dos agentes de contraste para la resonancia magnética en 179 perros, mientras que en 131 de ellos se monitorizaron los efectos adversos.",
+   "fact_ids": [
+    "f1",
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "Los investigadores midieron la intensidad de la señal en estructuras cerebrales normales y en lesiones, observando que la glándula pituitaria aparecía más brillante con un agente, mientras que el plexo coroideo, las lesiones y el tejido normal mostraban un brillo similar con ambos.",
+   "fact_ids": [
+    "f4",
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Aunque se observaron con frecuencia cambios en la frecuencia cardíaca y la presión arterial, y un perro requirió tratamiento por una reacción grave, no se atribuyeron reacciones de tipo alérgico a los agentes.",
+   "fact_ids": [
+    "f7",
+    "f8",
+    "f9"
+   ]
+  },
+  {
+   "text": "Los autores concluyeron que ambos agentes de contraste son eficaces y seguros para su uso a corto plazo en perros.",
+   "fact_ids": [
+    "f10"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-16T03:23:36+00:00"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "study_id": "10.1073/pnas.2623699123",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "5b95450cb67729bd",
+ "generated_at": "2026-12-16T03:04:13+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 1: words not in the Spanish dictionary ['microbilles']",
+  "sentence 3: words not in the Spanish dictionary ['microbilles']"
+ ],
+ "sentences": [
+  {
+   "text": "Los investigadores utilizaron un modelo de ratón para bloquear temporalmente un pequeño número de vasos sanguíneos diminutos inyectando microbilles, mientras dejaban abiertos los vasos más grandes para evitar la muerte del tejido.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Aunque los métodos estándar para medir cómo se comunican las regiones cerebrales no mostraron ningún efecto, un método de análisis diferente que examinaba el inicio de las ondas de actividad cerebral a gran escala detectó una interrupción temporal.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "Esta interrupción de la actividad cerebral duró hasta 180 minutos, un momento en el que aproximadamente el 2 al 3 por ciento de los segmentos de vasos sanguíneos pequeños estaban bloqueados, antes de que los patrones volvieran a la normalidad en 24 horas a medida que la mayoría de las microbilles inyectadas eran eliminadas.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Los resultados muestran que bloquear solo una pequeña parte de la red de vasos sanguíneos diminutos del cerebro es suficiente para perturbar la actividad cerebral normal.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-16T03:21:32+00:00"
+}

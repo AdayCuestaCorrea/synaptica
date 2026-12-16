@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1080/00140139.2026.2767603",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "9e02a329fec458d9",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-16T02:57:56+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The researchers tested how predictable movement feels by using sound cues that either had a set length or a random length.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The study measured brain activity with EEG in 10 people who were riding in a wheelchair that was driven by a remote control.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The analysis found different brain activity patterns when the participants were waiting for the ride to start versus when they were actually moving.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "During the waiting period, the random-length sound cue was linked to more brain activity in the default mode network and less in the attention network compared to the fixed-length cue.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "While moving, the unpredictable condition was associated with higher activity in brain states linked to basic sensory processing and lower activity in states linked to integrating senses and resolving conflicts.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "The authors suggest that these specific brain activity patterns are possible markers that correlate with how predictable a movement is.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}
