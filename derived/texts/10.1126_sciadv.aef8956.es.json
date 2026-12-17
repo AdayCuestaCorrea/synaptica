@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1126/sciadv.aef8956",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "5567a722c2c70e96",
+ "generated_at": "2026-12-17T13:53:27+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores aplicaron un método estadístico denominado modelos de bloques estocásticos anidados para mapear la estructura comunitaria del conectoma cerebral completo de la mosca de la fruta.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Este análisis identificó aproximadamente 1500 grupos pequeños y bien definidos de neuronas que estaban físicamente cercanas y conectadas de formas que coincidían con características biológicas conocidas.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "En cambio, algunos grupos de neuronas en las áreas de procesamiento visual no seguían el patrón típico de conectarse principalmente con neuronas cercanas.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Los investigadores agruparon estas comunidades neuronales en 45 tipos estándar, o arquetipos, basándose en su ubicación, función y marcadores moleculares para mostrar cómo se construyen los circuitos cerebrales más grandes.",
+   "fact_ids": [
+    "f4"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-17T14:07:47+00:00"
+ }
+}

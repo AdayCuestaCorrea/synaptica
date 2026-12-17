@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1126/sciadv.aef8321",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "ffda65ef6e5699b0",
+ "generated_at": "2026-12-17T13:49:22+00:00",
+ "word_count": 121,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Using a cross-species design, researchers examined brain activity in mice, rodents, and humans, including artificial stimulation of the locus coeruleus in anesthetized mice and natural fluctuations during sleep-wake transitions in rodents and awake humans at rest.",
+   "fact_ids": [
+    "f1",
+    "f2",
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "The resulting activity pattern was similar across species and situations, and it clearly affected the blood-oxygen-level-dependent signal, a measure of blood flow changes used in functional magnetic resonance imaging.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "In human scans, the strength of this locus coeruleus pattern was associated with estimated connections between brain regions, a metric known as functional connectivity.",
+   "fact_ids": [
+    "f6"
+   ]
+  },
+  {
+   "text": "The authors suggest that locus coeruleus activity may be a source of variation in resting-state scans, which implies that fMRI markers for arousal disorders should be understood with this factor in mind.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-17T14:07:47+00:00"
+ }
+}

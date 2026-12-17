@@ -1,0 +1,39 @@
+{
+ "study_id": "10.1126/sciadv.aeh2174",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "f90b17fd7e917e56",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-17T13:42:09+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "A statistical method identified three main patterns of brain activity that accounted for more than half of the variation and remained consistent across different groups and body states.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Two of the activity patterns found in macaques match similar patterns seen in humans, suggesting these features are shared across primate species.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Macaque brain activity patterns begin to look like adult patterns during infancy, which supports the idea that human brain development is slowed down compared to other primates.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "The paths of brain activity aligned with gradients in how fast synapses work and the balance between excitation and inhibition in the brain.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "The results suggest that the delayed development of brain activity patterns in humans may be a possible basis for their extended period of brain plasticity.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "statement copies the source wording"
+ ]
+}

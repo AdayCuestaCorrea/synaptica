@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1126/sciadv.aed1983",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "95895d856e97d789",
+ "generated_at": "2026-12-17T13:46:17+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores exploraron si los cambios en la mielina, la capa aislante que rodea a las fibras nerviosas, influyen en la sincronización de las señales neuronales durante el aprendizaje en modelos animales.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Mediante imagen en vivo, registros eléctricos y tinción con anticuerpos, observaron que aprender a moverse provoca que los huecos en este aislamiento se acorten, lo que acelera la transmisión de las señales y aumenta su sincronía.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Al bloquear la producción de la proteína básica de mielina en las células que generan este aislamiento, el equipo demostró que esta proteína específica es necesaria para los cambios estructurales y temporales observados.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Estos hallazgos sugieren que las células encargadas de aislar los nervios ajustan el timing de las señales eléctricas para respaldar la sincronización cerebral durante el proceso de aprendizaje.",
+   "fact_ids": [
+    "f4"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-17T14:07:46+00:00"
+ }
+}

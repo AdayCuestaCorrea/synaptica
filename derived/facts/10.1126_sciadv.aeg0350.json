@@ -1,0 +1,32 @@
+{
+ "study_id": "10.1126/sciadv.aeg0350",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "5218e2e3553f4b11",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-17T13:41:06+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used simultaneous resting-state fMRI and wide-field optical imaging to compare brain connectivity patterns based on neural calcium signals and blood flow signals.",
+   "subject": "other"
+  },
+  {
+   "id": "f2",
+   "statement": "The large-scale spatial organization of brain connectivity remained consistent across the different imaging methods, time scales, and frequency bands.",
+   "subject": "other"
+  },
+  {
+   "id": "f3",
+   "statement": "While resting-state fMRI reliably reflects average neural activity over time, its estimates of moment-to-moment connectivity are more variable due to limits in sensitivity.",
+   "subject": "other"
+  },
+  {
+   "id": "f4",
+   "statement": "Blood flow signals measured by wide-field optical imaging were more similar to neural calcium activity than fMRI signals, for both average and time-specific measures.",
+   "subject": "other"
+  }
+ ],
+ "rejected": []
+}

@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1126/sciadv.aef9922",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "683bd55244b607b8",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-17T13:40:05+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study built a map of chemical signals between 31 different cell types in 109 areas of the adult human brain using single-nucleus transcriptomics.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The patterns of these cell-to-cell signals were able to predict both the physical wiring and the functional activity of the brain network.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The physical connections between brain regions were most closely linked to molecular programs that guide the growth of nerve fibers.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The functional activity of the brain was most closely linked to inhibitory signals and neuropeptides that help synchronize neural activity.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The researchers applied this mapping method to 111 people at various stages of Alzheimer's disease.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "In Alzheimer's disease, the breakdown of molecular communication was specific to certain pathways rather than affecting the entire brain uniformly.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "The disruptions in Alzheimer's disease centered on excitatory neurons in the thalamus, cells that produce myelin, and the coordination between the prefrontal and medial temporal brain regions.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

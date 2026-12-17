@@ -1,0 +1,32 @@
+{
+ "study_id": "10.1126/sciadv.aeh3375",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "d6898c09dfa23d18",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-17T13:43:12+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used a combination of brain scans, gene expression data from dead tissue, and computer simulations to study how the thalamus matures in relation to the formation of brain networks in the womb.",
+   "subject": "computational"
+  },
+  {
+   "id": "f2",
+   "statement": "Measurements of gene activity in the thalamus during the middle of pregnancy matched the known patterns of how thalamic nerves connect to the cortex.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "Parts of the thalamus that mature later connect to a broader range of the cortex but do not specifically target the most connected areas of the brain.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "The results suggest that the physical distance of nerve connections and the timing of thalamic development together help determine where highly connected brain hubs form in newborns.",
+   "subject": "computational"
+  }
+ ],
+ "rejected": []
+}

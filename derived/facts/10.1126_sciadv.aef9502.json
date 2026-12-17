@@ -1,0 +1,37 @@
+{
+ "study_id": "10.1126/sciadv.aef9502",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "14c7c8578943b416",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-17T13:37:00+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study developed a non-invasive ultrasound imaging method and a data processing system to map brain connections in mice while they were at rest.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "The ultrasound images showed brain networks that matched the locations of networks seen in magnetic resonance imaging, including a default-mode network and a side-cortical network.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "The functional brain networks found by ultrasound were strongly linked to the physical structure of the brain, a relationship that could be explained by four main patterns connecting function to anatomy.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "The ultrasound method also captured the changing patterns of brain activity over time, including specific patterns of opposing activity and transitions between three stable states, similar to what is seen in magnetic resonance imaging.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "The researchers conclude that this ultrasound technique is a portable and scalable alternative to magnetic resonance imaging for mapping brain networks in mice.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

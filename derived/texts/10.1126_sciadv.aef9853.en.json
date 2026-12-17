@@ -1,0 +1,51 @@
+{
+ "study_id": "10.1126/sciadv.aef9853",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "f16eef1c5351c6c0",
+ "generated_at": "2026-12-17T14:01:37+00:00",
+ "word_count": 115,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "A computational study investigated how the physical shapes of axons and dendrites influence connection patterns in small brain circuits, using a method that assumes nerve fiber geometry limits where cells can connect.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Networks constructed from the shapes of human neurons displayed more complex structures than those based on other species, according to metrics known to matter for brain function.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "The work explains how specific neuron shapes lead to the clumped, non-random connection patterns seen in real brain tissue, with human neuronal shapes shown to enhance the formation of these clustered patterns.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "A connection-building rule based on the principle that neurons that fire together wire together produced the most complex networks that best fit real data.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-17T14:08:48+00:00"
+ }
+}

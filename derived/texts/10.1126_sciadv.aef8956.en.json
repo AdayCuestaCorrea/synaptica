@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1126/sciadv.aef8956",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "5567a722c2c70e96",
+ "generated_at": "2026-12-17T13:53:27+00:00",
+ "word_count": 93,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers applied a statistical method called nested stochastic blockmodels to map the community structure of a whole-brain fruit fly connectome.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "This analysis identified about 1500 small, well-resolved groups of neurons that were physically close together and connected in ways matching known biological features.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "In contrast, some groups of neurons in the eye-processing areas did not follow the typical pattern of connecting mostly to nearby neurons.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "The researchers grouped these neuron communities into 45 standard types, or archetypes, based on their location, function, and molecular markers to show how larger brain circuits are built.",
+   "fact_ids": [
+    "f4"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-17T14:07:47+00:00"
+ }
+}

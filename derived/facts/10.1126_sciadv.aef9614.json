@@ -1,0 +1,37 @@
+{
+ "study_id": "10.1126/sciadv.aef9614",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "d913ee9fc38c50e7",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-17T13:38:01+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study addresses a gap in research by examining the direction of connections in large-scale brain networks, an area that has received little attention in the past twenty years.",
+   "subject": "other"
+  },
+  {
+   "id": "f2",
+   "statement": "The researchers created a model of the brain that links its physical structure with its function, then grouped the brain regions into clusters based on which areas send and receive signals.",
+   "subject": "computational"
+  },
+  {
+   "id": "f3",
+   "statement": "The analysis showed a main pattern of information flow moving from sensory areas of the brain to association areas, suggesting a bottom-up processing style.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "The findings were checked using invasive electrical measurements, which showed that the identified clusters represent a middle level of brain organization where the direction of signals matches across different measurement types.",
+   "subject": "other"
+  },
+  {
+   "id": "f5",
+   "statement": "The method successfully identified specific groups of known physical nerve fibers and their related functional roles as distinct clusters within the model.",
+   "subject": "computational"
+  }
+ ],
+ "rejected": []
+}

@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1126/sciadv.aef9922",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "57e65237f625dc31",
+ "generated_at": "2026-12-17T14:04:40+00:00",
+ "word_count": 128,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers constructed a map of chemical signals between 31 distinct cell types across 109 areas of the adult human brain using single-nucleus transcriptomics.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "The patterns of these intercellular signals were associated with both the physical wiring and the functional activity of the brain network.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Physical connections were most closely linked to molecular programs guiding nerve fiber growth, while functional activity was most closely linked to inhibitory signals and neuropeptides that synchronize neural activity.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Applying this method to 111 people at various stages of Alzheimer's disease revealed that the breakdown of molecular communication was specific to certain pathways rather than affecting the entire brain uniformly.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "These disruptions centered on excitatory neurons in the thalamus, cells that produce myelin, and the coordination between the prefrontal and medial temporal brain regions.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-17T14:09:46+00:00"
+ }
+}

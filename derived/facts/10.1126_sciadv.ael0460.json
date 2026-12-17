@@ -1,0 +1,32 @@
+{
+ "study_id": "10.1126/sciadv.ael0460",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "f7f4e10228200be4",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-17T13:44:13+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study introduces a method to create 3D neural circuits with a specific, planned structure by using 3D supports and chemical patterns on surfaces to direct where neurons sit and how their connections grow.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "The approach creates a precise, multi-layered connection pattern that limits how signals travel and results in activity that depends on the circuit's specific layout.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "When connected to tiny electrodes for sending and receiving signals, the engineered circuits with input, hidden, and output layers performed logic tasks with 82 to 98% accuracy while keeping normal neuron characteristics.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "The findings show that a fixed 3D connection structure directly influences how the neural circuit computes and offers a useful tool for researching information processing and developing mixed biological-electronic systems.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": []
+}

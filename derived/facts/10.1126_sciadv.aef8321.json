@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1126/sciadv.aef8321",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "3bc3e5184cb1b986",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-17T13:33:55+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used a cross-species approach to find a specific brain activity pattern linked to the locus coeruleus during state changes in mice, rodents, and humans.",
+   "subject": "other"
+  },
+  {
+   "id": "f2",
+   "statement": "In mice, the researchers examined brain activity while the locus coeruleus was artificially stimulated or fluctuating naturally under anesthesia.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "The study also looked at brain activity during the switch between sleep and wakefulness in rodents and people.",
+   "subject": "other"
+  },
+  {
+   "id": "f4",
+   "statement": "Brain activity was measured in awake humans while they were at rest.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The brain activity pattern linked to the locus coeruleus was found to be similar across different species and situations, and it clearly affected the blood-oxygen-level-dependent signal measured by fMRI.",
+   "subject": "other"
+  },
+  {
+   "id": "f6",
+   "statement": "In human fMRI scans, how strongly the locus coeruleus pattern appeared was associated with the estimated connections between brain regions.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "The results suggest that activity from the locus coeruleus is a source of variation in resting-state brain scans, which affects how fMRI markers for arousal disorders should be understood.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

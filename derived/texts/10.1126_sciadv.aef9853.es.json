@@ -1,0 +1,51 @@
+{
+ "study_id": "10.1126/sciadv.aef9853",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "f16eef1c5351c6c0",
+ "generated_at": "2026-12-17T14:01:37+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Un estudio computacional investigó cómo las formas físicas de los axones y las dendritas influyen en los patrones de conexión en circuitos cerebrales pequeños, utilizando un método que asume que la geometría de las fibras nerviosas limita dónde pueden conectarse las células.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Según métricas que se sabe que importan para la función cerebral, las redes construidas a partir de las formas de las neuronas humanas mostraron estructuras más complejas que las basadas en otras especies.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "El trabajo explica cómo formas específicas de las neuronas conducen a los patrones de conexión agrupados y no aleatorios observados en el tejido cerebral real, mostrando que las formas de las neuronas humanas favorecen la formación de estos patrones agrupados.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Una regla de construcción de conexiones basada en el principio de que las neuronas que se activan juntas se conectan juntas produjo las redes más complejas que mejor se ajustaban a los datos reales.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-17T14:08:48+00:00"
+ }
+}

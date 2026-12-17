@@ -1,0 +1,32 @@
+{
+ "study_id": "10.1126/sciadv.aef9367",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "eb6ee7c00864e633",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-17T13:35:58+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used a type of brain scan that tracks glucose metabolism to map how different brain regions are connected by their energy use.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The researchers found four main patterns of metabolic connectivity, with the most important one running from higher-level processing areas to visual areas.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The ends of the main gradient, which handle complex information, used more energy, had thicker brain tissue, and were more tied to genes for energy production than the ends handling basic senses.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Weaker metabolic gradients, especially at the complex processing ends, were linked to being older and to poorer cognitive performance.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

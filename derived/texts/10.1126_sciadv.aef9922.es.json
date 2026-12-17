@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1126/sciadv.aef9922",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "57e65237f625dc31",
+ "generated_at": "2026-12-17T14:04:40+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores construyeron un mapa de las señales químicas entre 31 tipos celulares distintos en 109 áreas del cerebro humano adulto, utilizando transcriptómica de núcleo único.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Los patrones de estas señales intercelulares se asociaban tanto con el cableado físico como con la actividad funcional de la red cerebral.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Las conexiones físicas estaban más estrechamente vinculadas a los programas moleculares que guían el crecimiento de las fibras nerviosas, mientras que la actividad funcional se relacionaba principalmente con señales inhibitorias y neuropéptidos que sincronizan la actividad neuronal.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "La aplicación de este método a 111 personas en distintas etapas de la enfermedad de Alzheimer reveló que el deterioro de la comunicación molecular era específico de ciertas vías, en lugar de afectar de manera uniforme a todo el cerebro.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Estas alteraciones se centraban en las neuronas excitadoras del tálamo, en las células que producen mielina y en la coordinación entre las regiones prefrontal y medial temporal del cerebro.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-17T14:09:46+00:00"
+ }
+}

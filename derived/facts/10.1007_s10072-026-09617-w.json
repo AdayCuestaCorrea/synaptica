@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1007/s10072-026-09617-w",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "422f3b0c278a1971",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-17T13:46:16+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study is a case report tracking a male child from 15 months to 6.5 years of age.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The condition is a rare genetic disorder caused by harmful changes in both copies of the CHKA gene, leading to severe developmental delays, small head size, and early-onset seizures.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Genetic testing found a new mutation in the CHKA gene that causes a specific part of the gene to be skipped during protein production.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Brain scans taken over six years showed that brain tissue loss started in the front and side areas at 15 months and progressed to severe shrinkage of the whole brain and cerebellum by 6.5 years.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "Brain wave monitoring revealed a continuous pattern of intense electrical activity followed by silence, known as burst-suppression.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "Medication reduced the child's seizures by about 70%, but this did not stop the physical shrinking of the brain.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "The findings suggest that ongoing brain cell loss is a previously under-recognized feature of this specific genetic disorder.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

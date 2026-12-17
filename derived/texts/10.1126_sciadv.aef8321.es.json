@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1126/sciadv.aef8321",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "ffda65ef6e5699b0",
+ "generated_at": "2026-12-17T13:49:22+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Mediante un diseño comparativo entre especies, los investigadores examinaron la actividad cerebral en ratones, roedores y humanos, incluyendo la estimulación artificial del locus coeruleus en ratones anestesiados y las fluctuaciones naturales durante las transiciones entre el sueño y la vigilia en roedores y humanos despiertos en reposo.",
+   "fact_ids": [
+    "f1",
+    "f2",
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "El patrón de actividad resultante fue similar entre las distintas especies y situaciones, y afectó claramente a la señal dependiente del nivel de oxígeno en la sangre, una medida de los cambios en el flujo sanguíneo utilizada en la resonancia magnética funcional.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "En las escaneos de humanos, la intensidad de este patrón del locus coeruleus se asoció con las conexiones estimadas entre regiones cerebrales, una métrica conocida como conectividad funcional.",
+   "fact_ids": [
+    "f6"
+   ]
+  },
+  {
+   "text": "Los autores sugieren que la actividad del locus coeruleus podría ser una fuente de variación en las escaneos de estado de reposo, lo que implica que las marcas de resonancia magnética funcional para los trastornos de la vigilia deben interpretarse teniendo en cuenta este factor.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-17T14:07:47+00:00"
+ }
+}

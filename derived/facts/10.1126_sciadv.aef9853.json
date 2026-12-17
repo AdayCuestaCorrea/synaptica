@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1126/sciadv.aef9853",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "d3ba0a352ba8516f",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-17T13:39:03+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study investigates how the shapes of axons and dendrites influence the pattern of connections in small brain circuits.",
+   "subject": "computational"
+  },
+  {
+   "id": "f2",
+   "statement": "The researchers used a method that assumes the physical shape of nerve fibers limits where they can connect with other cells.",
+   "subject": "computational"
+  },
+  {
+   "id": "f3",
+   "statement": "Networks built from the shapes of human neurons showed more complex structures than those based on other species, using metrics known to matter for brain function.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "The work explains how specific neuron shapes lead to the clumped, non-random connection patterns seen in real brain tissue.",
+   "subject": "computational"
+  },
+  {
+   "id": "f5",
+   "statement": "The particular shapes found in human neurons were shown to enhance the formation of these clustered connection patterns.",
+   "subject": "computational"
+  },
+  {
+   "id": "f6",
+   "statement": "A connection-building rule based on the principle that neurons that fire together wire together produced the most complex networks that best fit real data.",
+   "subject": "computational"
+  }
+ ],
+ "rejected": []
+}

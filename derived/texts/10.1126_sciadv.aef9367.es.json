@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1126/sciadv.aef9367",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "43f0fcd997c9447c",
+ "generated_at": "2026-12-17T13:55:30+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores emplearon una técnica de neuroimagen que rastrea el metabolismo de la glucosa para cartografiar cómo se conectan las distintas regiones cerebrales en función de su consumo energético.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Identificaron cuatro patrones principales de conectividad metabólica, siendo el más relevante aquel que discurre desde las áreas de procesamiento de alto nivel hasta las áreas visuales.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Los extremos de este gradiente principal, encargados de procesar información compleja, consumían más energía, presentaban un mayor grosor del tejido cerebral y estaban más asociados a genes de producción de energía que los extremos dedicados a los sentidos básicos.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Los gradientes metabólicos más débiles, especialmente en los extremos de procesamiento complejo, se asociaban con la edad avanzada y con un peor rendimiento cognitivo.",
+   "fact_ids": [
+    "f4"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-17T14:08:46+00:00"
+ }
+}

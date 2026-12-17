@@ -1,0 +1,32 @@
+{
+ "study_id": "10.1126/sciadv.aed1983",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "519714dfccfa8cb4",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-17T13:31:51+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study investigated whether changes in myelin in the brain's cortex affect how synchronized neural signals are during the process of learning.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Researchers used live imaging, electrical recordings, and antibody staining to show that learning to move causes the gaps in the nerve insulation to shorten, which speeds up signals and makes them arrive more in sync.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "By blocking the production of a specific protein called myelin basic protein in the cells that make nerve insulation, the team showed this protein is necessary for the observed changes in nerve structure and timing.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "The results suggest that the cells responsible for insulating nerves adjust the timing of electrical signals to help support the brain's synchronization during learning.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

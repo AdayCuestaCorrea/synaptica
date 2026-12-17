@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1038/s41593-026-02526-3",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "33b0be476efc9789",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-17T13:45:14+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Large language model representations are good at predicting brain activity measured by fMRI when people process language.",
+   "subject": "computational"
+  },
+  {
+   "id": "f2",
+   "statement": "The study introduces a method called generative causal testing that creates text-based explanations of brain language processing and checks them with new AI-made stimuli.",
+   "subject": "computational"
+  },
+  {
+   "id": "f3",
+   "statement": "The method was able to explain how specific brain spots and larger areas, including new small zones in the prefrontal cortex, react to language.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "The quality of the explanations depends on how well and how consistently the original prediction models work.",
+   "subject": "computational"
+  },
+  {
+   "id": "f5",
+   "statement": "The technique can reveal small differences between brain regions that seem to do similar jobs.",
+   "subject": "computational"
+  },
+  {
+   "id": "f6",
+   "statement": "The findings show that AI models can help connect data-based predictions with formal scientific theories.",
+   "subject": "computational"
+  }
+ ],
+ "rejected": []
+}

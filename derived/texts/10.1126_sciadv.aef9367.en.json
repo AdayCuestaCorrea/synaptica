@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1126/sciadv.aef9367",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "43f0fcd997c9447c",
+ "generated_at": "2026-12-17T13:55:30+00:00",
+ "word_count": 93,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers used a brain scan that tracks glucose metabolism to map how different brain regions are connected by their energy use.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "They identified four main patterns of metabolic connectivity, with the most important one running from higher-level processing areas to visual areas.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "The ends of this main gradient, which handle complex information, used more energy, had thicker brain tissue, and were more tied to genes for energy production than the ends handling basic senses.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Weaker metabolic gradients, especially at the complex processing ends, were linked to being older and to poorer cognitive performance.",
+   "fact_ids": [
+    "f4"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-17T14:08:46+00:00"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "study_id": "10.1126/sciadv.aef9614",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "eb27917096301f6f",
+ "generated_at": "2026-12-17T13:59:34+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Para cubrir una laguna en la investigación sobre la dirección de las conexiones en las redes cerebrales a gran escala, los investigadores crearon un modelo que vincula la estructura física con la función para agrupar las regiones cerebrales en clusters según el flujo de señales.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "El análisis reveló un patrón principal de flujo de información que se desplaza desde las áreas sensoriales hacia las áreas asociativas, lo que sugiere un estilo de procesamiento ascendente.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Estos hallazgos se contrastaron mediante medidas eléctricas invasivas, las cuales indicaron que los clusters identificados representan un nivel intermedio de organización cerebral en el que la dirección de la señal coincide entre distintos tipos de medición.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "El método identificó con éxito grupos específicos de fibras nerviosas físicas conocidas y sus funciones relacionadas como clusters distintos dentro del modelo.",
+   "fact_ids": [
+    "f5"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-17T14:08:48+00:00"
+ }
+}
