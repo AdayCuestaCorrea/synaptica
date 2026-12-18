@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1111/bdi.70242",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "171bc24cf15eee45",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-18T13:13:53+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The researchers developed a new index based on heart rate variability measured during auditory gamma stimulation to assess central autonomic activity.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The study involved 165 participants, comprising healthy individuals and people with major depressive, bipolar, or schizophrenia spectrum disorders.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Heart rate variability was measured while participants were at rest and while they listened to auditory stimuli at 20 and 40 Hertz.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Standard heart rate variability measures were significantly lower in individuals with major depressive disorder across all testing conditions.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The lower heart rate variability in clinical participants was associated with higher apathy scores and higher antidepressant dosages.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "A new metric based on the increase in heart rate variability during 40-Hz stimulation was strongly correlated with hypomanic symptoms in participants who were mostly in depressive states.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "The authors suggest that the heart rate variability response to gamma stimulation could serve as a new biomarker for detecting latent hypomania in mood and psychotic disorders.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote"
+ ]
+}

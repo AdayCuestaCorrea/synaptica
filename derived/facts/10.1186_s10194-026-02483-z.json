@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1186/s10194-026-02483-z",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "df3705cfea968b7b",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-18T13:14:56+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Researchers created a technique to watch spinal cord brain cells in live, moving mice by attaching a tiny camera to their spine.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "The method allowed the team to follow the same individual cells for several weeks while testing them with different sensations and a pain condition.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "In normal mice, specific spinal cells turned on quickly when touched but stopped firing if the touch lasted a long time.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "The way these spinal cells reacted to touch stayed mostly the same over the weeks of observation.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "After a nerve injury that causes chronic pain, the spinal cells took longer to calm down, reacted more strongly to mild cold, and became overly active in pain-sensing areas.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "The results indicate that healthy spinal systems keep a steady rhythm, while nerve pain is linked to noticeable changes in how the cells function.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

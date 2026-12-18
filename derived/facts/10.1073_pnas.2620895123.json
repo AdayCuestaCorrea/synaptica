@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1073/pnas.2620895123",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "4b1b00f377362e05",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-18T13:07:41+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used a dual-sensor fiber photometry method to measure adenosine and calcium levels in rodents with three different types of severe neurological conditions.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "In the traumatic brain injury model, levels of adenosine and calcium in the brainstem rose quickly and stayed high.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "In cases of non-fatal status epilepticus, calcium and adenosine increased in the forebrain, but brainstem adenosine did not rise significantly.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "In fatal status epilepticus, brainstem adenosine levels gradually increased for several minutes before death, without corresponding rises in calcium or forebrain adenosine.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "During acute seizures, brainstem adenosine levels increased in both brain regions studied, whether the animal survived or died.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "The duration of elevated brainstem adenosine was longer in fatal seizures than in non-fatal ones.",
+   "subject": "animals"
+  },
+  {
+   "id": "f7",
+   "statement": "The findings suggest that breathing failure is associated with higher brainstem adenosine across various neurological conditions, pointing to a possible shared mechanism.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

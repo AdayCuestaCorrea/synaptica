@@ -1,0 +1,56 @@
+{
+ "study_id": "10.1038/s41593-026-02526-3",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "99f6705f1df97a65",
+ "generated_at": "2026-12-18T13:32:56+00:00",
+ "word_count": 105,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers examined how large language model representations align with brain activity measured by fMRI during language processing.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "The study introduced generative causal testing, a method that creates text-based explanations of brain language processing and checks them with new AI-made stimuli.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "This approach explained how specific brain spots and larger areas, including new small zones in the prefrontal cortex, react to language.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "The quality of these explanations depends on the consistency of the original prediction models, which can also reveal small differences between brain regions that seem to do similar jobs.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "The findings show that AI models can help connect data-based predictions with formal scientific theories.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-18T13:40:07+00:00"
+ }
+}

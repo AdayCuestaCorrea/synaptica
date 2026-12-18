@@ -1,0 +1,44 @@
+{
+ "study_id": "10.1212/wnl.0000000000218690",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "70e3ed45e7132b9a",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-18T13:16:59+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study followed people with confirmed or likely Parkinson's disease over time to track changes in blood markers and brain scans.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Among participants with normal thinking skills, higher starting levels of the protein GFAP were linked to larger increases in free water in a specific brain region called the anterior limb of the internal capsule.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "In participants with cognitive issues, higher starting levels of the protein NfL were linked to larger decreases in intracellular volume fraction in the superior longitudinal fasciculus.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Computer models identified free water and GFAP as the top factors associated with cognitive decline over one year, particularly in the nucleus basalis of Meynert and the anterior limb of the internal capsule.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "Statistical modeling suggested a timeline where changes in free water in the nucleus basalis of Meynert occur before rises in the blood protein NfL.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "The authors note that the study's observational nature, small group size, and lack of Alzheimer's disease markers mean the results should be interpreted carefully.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote"
+ ]
+}

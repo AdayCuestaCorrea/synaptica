@@ -1,0 +1,55 @@
+{
+ "study_id": "10.1038/s41593-026-02494-8",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "a349e04c3a74ddd7",
+ "generated_at": "2026-12-18T13:20:42+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores emplearon la resonancia magnética funcional de alta precisión para cartografiar las conexiones cerebrales de 12 niños de entre 8 y 12 años, realizando entre 3 y 12 escaneos a cada participante.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Este método generó mediciones altamente fiables de los patrones de actividad cerebral, alcanzando una puntuación de fiabilidad de 0,9 con aproximadamente 45 minutos de datos, lo que supera a las duraciones estándar de escaneo.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Aunque los niños compartían disposiciones básicas similares de las redes cerebrales, las áreas responsables del pensamiento complejo mostraban las mayores diferencias individuales, un patrón también observado en adultos.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Al comparar ambos grupos, los investigadores observaron que los cerebros de los niños eran más parecidos entre sí que los de los adultos.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "Para respaldar futuras investigaciones sobre el desarrollo cerebral individual, los investigadores pusieron sus datos a disposición pública como referencia estándar.",
+   "fact_ids": [
+    "f5"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-18T13:39:06+00:00"
+ }
+}

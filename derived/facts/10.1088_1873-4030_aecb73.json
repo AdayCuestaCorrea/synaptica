@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1088/1873-4030/aecb73",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "cca61d5e555f2158",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-18T13:08:42+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study developed a new computer model that combines two types of sensor data to recognize walking patterns.",
+   "subject": "computational"
+  },
+  {
+   "id": "f2",
+   "statement": "The system was tested on four different walking styles using data from groups of five and ten people.",
+   "subject": "computational"
+  },
+  {
+   "id": "f3",
+   "statement": "In a group of five people, the new model improved the correct identification rate from 66.92% to 74.72%.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "Using a specific averaging method in a five-person test, accuracy rose from 82.45% to 90.85% and errors in switching labels dropped by 80.26%.",
+   "subject": "computational"
+  },
+  {
+   "id": "f5",
+   "statement": "In a group of ten people, the model reached an accuracy of 85.44%, which was 1.37 percentage points higher than a similar model without the new adaptation feature.",
+   "subject": "computational"
+  },
+  {
+   "id": "f6",
+   "statement": "The authors note that these results were obtained offline and suggest that combining several techniques helps with personalized recognition.",
+   "subject": "computational"
+  }
+ ],
+ "rejected": []
+}

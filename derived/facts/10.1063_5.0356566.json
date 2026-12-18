@@ -1,0 +1,62 @@
+{
+ "study_id": "10.1063/5.0356566",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "425ee3168d052c3a",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-18T13:05:36+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study analyzes the shift from stable to chaotic behavior in recurrent neural networks using concepts from nonequilibrium statistical physics.",
+   "subject": "computational"
+  },
+  {
+   "id": "f2",
+   "statement": "The researchers found that the network's activity can be split into two components: a gradient part linked to a potential landscape and a rotational part linked to probability flux.",
+   "subject": "computational"
+  },
+  {
+   "id": "f3",
+   "statement": "During the stable phase, the gradient component is the main force, guiding the system toward stable states, while the rotational component is weak.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "In the chaotic phase, the rotational component becomes dominant, causing the system to move away from stable descent and leading to sustained circulation and rapid divergence of similar states.",
+   "subject": "computational"
+  },
+  {
+   "id": "f5",
+   "statement": "The authors created a new measure called a time-reversal asymmetry coefficient, calculated from the cross-correlations of time-series data.",
+   "subject": "computational"
+  },
+  {
+   "id": "f6",
+   "statement": "This new coefficient is directly connected to the antisymmetric angular momentum tensor associated with the rotational flux.",
+   "subject": "computational"
+  },
+  {
+   "id": "f7",
+   "statement": "The rotational flux is identified as the source of time-reversal symmetry breaking and the primary driver of chaos.",
+   "subject": "computational"
+  },
+  {
+   "id": "f8",
+   "statement": "The value of the coefficient rises sharply as the system approaches the start of chaos and then increases more gradually as chaos progresses.",
+   "subject": "computational"
+  },
+  {
+   "id": "f9",
+   "statement": "A sudden rise in this coefficient might signal that the system is close to a critical transition point.",
+   "subject": "computational"
+  },
+  {
+   "id": "f10",
+   "statement": "The findings offer a new way to understand how chaos emerges in neural networks and provide a data-driven method for detecting critical transitions in complex systems without detailed theoretical models.",
+   "subject": "computational"
+  }
+ ],
+ "rejected": []
+}

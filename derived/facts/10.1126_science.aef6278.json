@@ -1,0 +1,32 @@
+{
+ "study_id": "10.1126/science.aef6278",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "932dbe427f7ff69d",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-18T13:03:30+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Epilepsy impacts more than 65 million people globally, with roughly 30% of patients experiencing seizures that are not controlled by medication.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The study found that changes in polyamine metabolism are a mechanism behind resistance to common antiseizure drugs that target sodium channels.",
+   "subject": "other"
+  },
+  {
+   "id": "f3",
+   "statement": "Lower levels of the enzyme spermine synthase led to a buildup of N1-acetylspermidine, which blocked drugs from binding to sodium channels and reduced their effectiveness.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "Bringing back normal levels of spermine synthase restored the drugs' ability to work in both human and mouse models.",
+   "subject": "other"
+  }
+ ],
+ "rejected": []
+}

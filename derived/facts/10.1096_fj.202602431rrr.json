@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1096/fj.202602431rrr",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "44d662cda55a2324",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-18T13:09:45+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used a rat model where circadian disruption was caused solely by changing the light and dark cycle from 12 hours each to 11 hours each.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Sixteen male Wistar rats were split into a control group and a group exposed to the disrupted light cycle for eight weeks.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Researchers tracked body weight, food consumption, and movement, and also analyzed blood chemistry and gene activity in white blood cells.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Rats with disrupted rhythms gained less weight, changed how they ate, had abnormal blood fats, and lost the daily patterns in their blood pressure and body temperature.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "Gene analysis found 46 genes with changed activity in the blood cells, many of which are linked to metabolism, inflammation, and brain function.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "Lower activity of the genes Tmpo and Cbx2 was linked to higher triglyceride levels, suggesting these genes might help control fat metabolism when rhythms are disrupted.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

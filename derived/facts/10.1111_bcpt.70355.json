@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1111/bcpt.70355",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "52c2af4de8264ec6",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-18T13:11:47+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used male Wistar-albino rats split into four groups: a control group, a group given sodium hydrosulfide, a group with diabetes, and a group with diabetes plus sodium hydrosulfide.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Diabetes was created in the rats by giving them a single injection of 60 mg/kg of the chemical streptozocin.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "After diabetes was confirmed, the treated rats received 5 mg/kg of sodium hydrosulfide every day for eight weeks.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Pieces of the vas deferens were placed in small baths to test how they contracted.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "Diabetes lowered the strength of the muscle contractions caused by electrical stimulation, especially in the part of the tube near the epididymis.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "Giving sodium hydrosulfide reduced the drop in contraction strength seen in the diabetic rats.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f7",
+   "statement": "The diabetic rats showed higher levels of three proteins linked to inflammation and tissue scarring.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f8",
+   "statement": "The treatment only partly fixed the muscle weakness, which points to a helpful but incomplete effect.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": []
+}

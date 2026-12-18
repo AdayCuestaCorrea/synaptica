@@ -1,0 +1,40 @@
+{
+ "study_id": "10.1126/sciadv.aeh3375",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "8b128d743ef5f930",
+ "generated_at": "2026-12-18T13:26:49+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 1: words not in the Spanish dictionary ['posmortem']"
+ ],
+ "sentences": [
+  {
+   "text": "Los investigadores combinaron escaneos cerebrales, datos de expresión génica de tejido posmortem y simulaciones por ordenador para investigar cómo madura el tálamo en relación con la formación de redes cerebrales en el útero.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Las mediciones de la actividad génica en el tálamo durante el segundo trimestre del embarazo coincidieron con los patrones establecidos de conexiones talámicas con la corteza.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Se observó que las regiones talámicas que maduran más tarde se conectan con un abanico más amplio de la corteza, aunque no se dirigen específicamente a las áreas más conectadas del cerebro.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Los autores sugieren que la distancia física de estas conexiones nerviosas y el momento del desarrollo talámico contribuyen conjuntamente a determinar dónde se forman los nodos cerebrales altamente conectados en los recién nacidos.",
+   "fact_ids": [
+    "f4"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-18T13:39:04+00:00"
+}

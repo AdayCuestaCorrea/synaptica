@@ -1,0 +1,56 @@
+{
+ "study_id": "10.1038/s41593-026-02526-3",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "99f6705f1df97a65",
+ "generated_at": "2026-12-18T13:32:56+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores analizaron cómo las representaciones de los grandes modelos de lenguaje se alinean con la actividad cerebral medida mediante resonancia magnética funcional (fMRI) durante el procesamiento del lenguaje.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "El estudio introdujo la prueba causal generativa, un método que crea explicaciones basadas en texto sobre el procesamiento del lenguaje en el cerebro y las verifica con nuevos estímulos generados por IA.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Este enfoque explicó cómo reaccionan al lenguaje zonas cerebrales específicas y áreas más amplias, incluidas nuevas regiones pequeñas de la corteza prefrontal.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "La calidad de estas explicaciones depende de la coherencia de los modelos de predicción originales, los cuales también pueden revelar pequeñas diferencias entre regiones cerebrales que parecen realizar funciones similares.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Los hallazgos muestran que los modelos de IA pueden ayudar a vincular las predicciones basadas en datos con las teorías científicas formales.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-18T13:40:07+00:00"
+ }
+}

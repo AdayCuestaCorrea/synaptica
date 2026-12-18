@@ -1,0 +1,50 @@
+{
+ "study_id": "10.1126/sciadv.aeh2174",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "457ea3d5c0d00c22",
+ "generated_at": "2026-12-18T13:24:46+00:00",
+ "word_count": 106,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "In macaques, a statistical method identified three main patterns of brain activity that accounted for more than half of the variation and aligned with gradients in synaptic speed and the balance between excitation and inhibition.",
+   "fact_ids": [
+    "f1",
+    "f4"
+   ]
+  },
+  {
+   "text": "Two of these activity patterns match similar patterns seen in humans, suggesting these features are shared across primate species.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Macaque brain activity patterns begin to look like adult patterns during infancy, which supports the idea that human brain development is slowed down compared to other primates.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "The results suggest that the delayed development of brain activity patterns in humans may be a possible basis for their extended period of brain plasticity.",
+   "fact_ids": [
+    "f5"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-18T13:39:07+00:00"
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "study_id": "10.1063/5.0356566",
+ "lang": "es",
+ "status": "rejected_by_judge",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "90d17ab9d55c87df",
+ "generated_at": "2026-12-18T13:35:59+00:00",
+ "word_count": null,
+ "problems": [
+  "judge: Spanish version mentions autocorrelations instead of cross-correlations, differing from the English summary."
+ ],
+ "sentences": [
+  {
+   "text": "Un estudio computacional analizó el paso de un comportamiento estable a uno caótico en redes neuronales recurrentes, utilizando conceptos de la física estadística fuera del equilibrio.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Los investigadores observaron que la actividad de la red se divide en una parte de gradiente, vinculada a un paisaje de potencial, y una parte de rotación, asociada al flujo de probabilidad, siendo esta última la que se vuelve dominante durante la fase caótica para impulsar la circulación sostenida.",
+   "fact_ids": [
+    "f2",
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Para cuantificar este fenómeno, los autores crearon un coeficiente de asimetría de inversión temporal, calculado a partir de autocorrelaciones de datos de series temporales, que está directamente conectado con el tensor de momento angular antisimétrico asociado al flujo de rotación.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Identificado como el principal impulsor del caos, el flujo de rotación provoca que el coeficiente aumente bruscamente a medida que el sistema se acerca al inicio del caos, antes de incrementarse de forma más gradual.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  },
+  {
+   "text": "Los autores concluyen que un aumento repentino de este coeficiente podría señalar la proximidad a un punto de transición crítica, ofreciendo un método basado en datos para detectar dichas transiciones sin necesidad de modelos teóricos detallados.",
+   "fact_ids": [
+    "f9",
+    "f10"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": false,
+  "passed": false,
+  "reason": "Spanish version mentions autocorrelations instead of cross-correlations, differing from the English summary.",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-18T13:40:09+00:00"
+ }
+}

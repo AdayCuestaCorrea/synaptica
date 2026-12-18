@@ -1,0 +1,41 @@
+{
+ "study_id": "10.1126/science.aef6278",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "f209291b74a36dfd",
+ "generated_at": "2026-12-18T13:18:02+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 3: words not in the Spanish dictionary ['espermina', 'acetilespermidina']",
+  "sentence 4: words not in the Spanish dictionary ['espermina']"
+ ],
+ "sentences": [
+  {
+   "text": "La epilepsia afecta a más de 65 millones de personas en todo el mundo, y aproximadamente el 30% de los pacientes sufre crisis que no se controlan con medicación.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Los investigadores identificaron que los cambios en el metabolismo de las poliaminas, una vía bioquímica que involucra pequeñas moléculas orgánicas, son un mecanismo detrás de la resistencia a los fármacos antiepilépticos comunes que actúan sobre los canales de sodio.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Específicamente, niveles más bajos de la enzima espermina sintasa provocaron una acumulación de N1-acetilespermidina, lo que impidió que los fármacos se unieran a los canales de sodio y redujo su eficacia.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Restaurar los niveles normales de espermina sintasa recuperó la capacidad de los fármacos para funcionar tanto en modelos humanos como en ratones.",
+   "fact_ids": [
+    "f4"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-18T13:39:04+00:00"
+}

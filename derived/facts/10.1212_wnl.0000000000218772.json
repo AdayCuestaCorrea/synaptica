@@ -1,0 +1,62 @@
+{
+ "study_id": "10.1212/wnl.0000000000218772",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "43b88c9547458e80",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-18T13:18:01+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study analyzed how the burden of multiple sclerosis changed over time, across different US states, between sexes, and by socioeconomic status from 1990 to 2021.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The analysis used data from the Global Burden of Disease Study 2021, which combines evidence from various epidemiological sources.",
+   "subject": "other"
+  },
+  {
+   "id": "f3",
+   "statement": "The researchers examined multiple sclerosis burden in every one of the 50 US states.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Between 1990 and 2021, the age-adjusted rate of disability-adjusted life years for multiple sclerosis rose by 11.35%.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "Northern and mountain states like Montana, Utah, and Wyoming had the highest disease burden, with disability-adjusted life year rates above 70 per 100,000 people.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "States such as Hawaii, Mississippi, and Texas had lower burdens, with rates dropping to 16.93 per 100,000 people.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "By 2021, the national prevalence of multiple sclerosis was 100 per 100,000 people, representing a 5.02% rise compared to 1990.",
+   "subject": "humans"
+  },
+  {
+   "id": "f8",
+   "statement": "The death rate from multiple sclerosis reached 0.81 per 100,000 people, which was a 43.84% increase from previous levels.",
+   "subject": "humans"
+  },
+  {
+   "id": "f9",
+   "statement": "Across all states, the burden of the disease was about twice as high for women as it was for men.",
+   "subject": "humans"
+  },
+  {
+   "id": "f10",
+   "statement": "States with high sociodemographic indices had the largest total burden, while states with low indices saw the sharpest relative increases in disability-adjusted life years.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

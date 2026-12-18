@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1126/sciadv.aeg0350",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "d44eba0af2c0b154",
+ "generated_at": "2026-12-18T13:22:45+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores compararon los patrones de conectividad cerebral mediante la combinación de resonancia magnética funcional (fMRI) en estado de reposo e imagen óptica de campo amplio, con el fin de analizar las señales de calcio neuronal y las señales de flujo sanguíneo.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "La organización espacial a gran escala de estas conexiones se mantuvo constante entre los distintos métodos de imagen, escalas temporales y bandas de frecuencia.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Aunque la fMRI en estado de reposo refleja de forma fiable la actividad neuronal media a lo largo del tiempo, sus estimaciones de la conectividad instantánea son más variables debido a las limitaciones de sensibilidad.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Las señales de flujo sanguíneo medidas mediante imagen óptica de campo amplio resultaron más similares a la actividad del calcio neuronal que las señales de la fMRI, tanto en las medidas medias como en las específicas de cada momento temporal.",
+   "fact_ids": [
+    "f4"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-18T13:39:07+00:00"
+ }
+}

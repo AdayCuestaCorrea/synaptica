@@ -1,0 +1,44 @@
+{
+ "study_id": "10.1111/bdi.70231",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "33c1a0a12a4938f1",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-18T13:12:51+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Adults aged 18 to 75 with major depression or bipolar depression with mixed features were assigned to receive either 42 mg of lumateperone or a placebo for six weeks.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Among 383 patients, a higher percentage of those taking lumateperone achieved a composite response compared to those on placebo across all three patient groups.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "A composite response was defined as at least a 50% drop in scores on both a depression scale and a mania scale.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The rate of achieving composite remission was also significantly higher for the lumateperone group than for the placebo group in all three populations.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "Complete composite remission, defined as very low scores on both depression and mania scales, was significantly more common in the lumateperone group for combined and bipolar depression patients.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "Symptoms of anhedonia, or the inability to feel pleasure, improved significantly more in the lumateperone group than in the placebo group across all patient groups.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "statement copies the source wording"
+ ]
+}

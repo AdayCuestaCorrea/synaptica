@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1126/science.aef6278",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "f209291b74a36dfd",
+ "generated_at": "2026-12-18T13:18:02+00:00",
+ "word_count": 94,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Epilepsy affects more than 65 million people globally, with roughly 30% of patients experiencing seizures that are not controlled by medication.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Researchers identified that changes in polyamine metabolism, a biochemical pathway involving small organic molecules, are a mechanism behind resistance to common antiseizure drugs that target sodium channels.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Specifically, lower levels of the enzyme spermine synthase led to a buildup of N1-acetylspermidine, which blocked drugs from binding to sodium channels and reduced their effectiveness.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Restoring normal levels of spermine synthase restored the drugs' ability to work in both human and mouse models.",
+   "fact_ids": [
+    "f4"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-18T13:39:05+00:00"
+ }
+}

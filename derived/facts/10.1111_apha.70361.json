@@ -1,0 +1,37 @@
+{
+ "study_id": "10.1111/apha.70361",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "a2ec9787a93058db",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-18T13:10:46+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used a mouse model to test how specific brain cells control wakefulness and recovery from anesthesia.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "The activity of these specific brain cells was higher when the animals were awake than when they were asleep.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Turning up the activity of these cells made the animals wake up, while turning it down made them sleep more.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Stimulating these cells helped the animals recover from being unconscious due to anesthesia, while blocking them had the opposite effect.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "The study found that a specific connection from the subthalamic nucleus to the parabrachial nucleus is involved in promoting arousal.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

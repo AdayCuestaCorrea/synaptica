@@ -1,0 +1,40 @@
+{
+ "study_id": "10.1126/sciadv.ael0460",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "82dc064fda96371d",
+ "generated_at": "2026-12-18T13:29:52+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 4: numbers differ (['3'] vs [])"
+ ],
+ "sentences": [
+  {
+   "text": "Los investigadores desarrollaron un método para construir circuitos neuronales tridimensionales con una estructura específica y planificada, utilizando soportes 3D y patrones químicos en las superficies para dirigir dónde se sitúan las neuronas y cómo crecen sus conexiones.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Este enfoque crea un patrón de conexión multicapa y preciso que limita el viaje de las señales y da lugar a una actividad que depende de la disposición específica del circuito.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Al conectarlos a microelectrodos para enviar y recibir señales, los circuitos diseñados con capas de entrada, ocultas y salida realizaron tareas lógicas con una precisión del 82 al 98 %, manteniendo las características normales de las neuronas.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Los resultados muestran que una estructura de conexión tridimensional fija influye directamente en cómo el circuito neuronal realiza cálculos y ofrece una herramienta útil para investigar el procesamiento de la información y desarrollar sistemas híbridos biológicos y electrónicos.",
+   "fact_ids": [
+    "f4"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-18T13:39:04+00:00"
+}

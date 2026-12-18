@@ -1,0 +1,62 @@
+{
+ "study_id": "10.1063/5.0356566",
+ "lang": "en",
+ "status": "rejected_by_judge",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "90d17ab9d55c87df",
+ "generated_at": "2026-12-18T13:35:59+00:00",
+ "word_count": 147,
+ "problems": [
+  "judge: Spanish version mentions autocorrelations instead of cross-correlations, differing from the English summary."
+ ],
+ "sentences": [
+  {
+   "text": "A computational study analyzed the shift from stable to chaotic behavior in recurrent neural networks using concepts from nonequilibrium statistical physics.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "The researchers found that network activity splits into a gradient part linked to a potential landscape and a rotational part linked to probability flux, with the latter becoming dominant during the chaotic phase to drive sustained circulation.",
+   "fact_ids": [
+    "f2",
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "To quantify this, the authors created a time-reversal asymmetry coefficient, calculated from cross-correlations of time-series data, which is directly connected to the antisymmetric angular momentum tensor associated with the rotational flux.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Identified as the primary driver of chaos, the rotational flux causes the coefficient to rise sharply as the system approaches the start of chaos before increasing more gradually.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  },
+  {
+   "text": "The authors conclude that a sudden rise in this coefficient might signal proximity to a critical transition point, offering a data-driven method for detecting such transitions without detailed theoretical models.",
+   "fact_ids": [
+    "f9",
+    "f10"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": false,
+  "passed": false,
+  "reason": "Spanish version mentions autocorrelations instead of cross-correlations, differing from the English summary.",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-18T13:40:09+00:00"
+ }
+}
