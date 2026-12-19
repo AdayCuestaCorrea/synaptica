@@ -1,0 +1,44 @@
+{
+ "study_id": "10.1073/pnas.2632265123",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "e1b5ed187fd32b6d",
+ "generated_at": "2026-12-19T12:47:13+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores presentaron SpaceExpress, una herramienta estadística que utiliza una red neuronal para situar múltiples muestras de tejido en un espacio matemático compartido, lo que permite compararlas incluso cuando presentan diferencias estructurales o técnicas.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "El método aplica una técnica estadística denominada regresión para probar las diferencias en la expresión génica entre condiciones, controlando los falsos descubrimientos y teniendo en cuenta las múltiples réplicas.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Los investigadores probaron la herramienta con datos tanto sintéticos como reales, obteniendo información sobre los cambios neurogenómicos relacionados con el comportamiento y el desarrollo en las abejas melíferas y los ratones.",
+   "fact_ids": [
+    "f4"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-19T13:04:31+00:00"
+ }
+}

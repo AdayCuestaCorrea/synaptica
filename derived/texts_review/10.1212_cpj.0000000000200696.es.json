@@ -1,0 +1,44 @@
+{
+ "study_id": "10.1212/cpj.0000000000200696",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "f966d40430962499",
+ "generated_at": "2026-12-19T13:00:24+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 1: words not in the Spanish dictionary ['autodiagnosticada']"
+ ],
+ "sentences": [
+  {
+   "text": "Un estudio de cohorte observacional retrospectivo analizó datos de encuestas de 1319 adultos con miastenia gravis autodiagnosticada, la mayoría de los cuales eran mujeres con una edad media de 59,1 años en su primera revisión.",
+   "fact_ids": [
+    "f1",
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "Los investigadores midieron las exacerbaciones de la enfermedad y los aumentos significativos en las puntuaciones de actividades de la vida diaria, ambos autoinformados, y luego utilizaron métodos estadísticos para identificar los factores asociados a estos episodios de empeoramiento.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Factores como la ansiedad, la depresión y el uso de corticosteroides se asociaron con una mayor probabilidad de sufrir una exacerbación, mientras que la edad avanzada y el mayor tiempo transcurrido desde el diagnóstico se vincularon con una menor probabilidad.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "Los autores sugirieron que los pacientes de esta muestra estadounidense experimentaron exacerbaciones de la enfermedad o empeoramientos en sus puntuaciones, a pesar de que existían tratamientos disponibles.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-19T13:04:29+00:00"
+}

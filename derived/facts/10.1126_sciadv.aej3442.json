@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1126/sciadv.aej3442",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "9a774ee39a9e0f2f",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-19T12:32:05+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The researchers examined measurements of NMDA and AMPA receptor levels taken from human brain tissue samples.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "Brain regions linked to working memory contained fewer NMDA receptors than areas responsible for basic sensory processing.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "The balance between NMDA and AMPA receptors shifted as one moved up the levels of the brain's cortical organization.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "The team created a computer simulation of the human brain that was limited by the real data they collected.",
+   "subject": "computational"
+  },
+  {
+   "id": "f5",
+   "statement": "The model indicated that long-distance connections between brain areas, rather than local NMDA-based loops, explain the activity seen during working memory tasks.",
+   "subject": "computational"
+  },
+  {
+   "id": "f6",
+   "statement": "The proposed framework also offers an explanation for how information held in working memory can be read from signals in the early visual cortex.",
+   "subject": "computational"
+  }
+ ],
+ "rejected": []
+}

@@ -1,0 +1,44 @@
+{
+ "study_id": "10.1073/pnas.2632265123",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "e1b5ed187fd32b6d",
+ "generated_at": "2026-12-19T12:47:13+00:00",
+ "word_count": 87,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers introduced SpaceExpress, a statistical tool that uses a neural network to place multiple tissue samples into a shared mathematical space, allowing for comparisons between samples even when they have structural or technical differences.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "The method applies a statistical technique called regression to test for differences in gene expression between conditions while controlling for false discoveries and accounting for multiple replicates.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "The researchers tested the tool on both synthetic and real data, finding insights into neurogenomic changes related to behavior and development in honey bees and mice.",
+   "fact_ids": [
+    "f4"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-19T13:04:31+00:00"
+ }
+}

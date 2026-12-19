@@ -1,0 +1,53 @@
+{
+ "study_id": "10.1177/21650799261512338",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "b561b576830ae8b9",
+ "generated_at": "2026-12-19T12:57:20+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Un estudio descriptivo-exploratorio examinó a 223 trabajadores de la industria textil que completaron cuestionarios para evaluar la calidad del sueño, los hábitos, la somnolencia diurna y los síntomas de depresión, ansiedad y estrés.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "El grupo dormía una media de 6,53 horas por noche, con una puntuación media en el índice de calidad del sueño de 12,33, mientras que quienes tenían estudios universitarios o padecían enfermedades crónicas informaban de una peor calidad del sueño.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Se observaron hábitos de sueño más deficientes entre los trabajadores de bajos ingresos, casados, fumadores y consumidores de alcohol, y una menor calidad del sueño se asoció con niveles más altos de depresión, ansiedad y estrés.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Prácticas de higiene del sueño más inadecuadas se vincularon con un aumento de los síntomas de depresión, ansiedad y estrés, lo que llevó a los autores a concluir que la mala calidad del sueño, los malos hábitos y una mayor somnolencia diurna estaban relacionados con un mayor malestar psicológico.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-19T13:05:32+00:00"
+ }
+}

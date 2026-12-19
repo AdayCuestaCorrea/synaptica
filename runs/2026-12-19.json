@@ -1,0 +1,161 @@
+[
+ {
+  "started_at": "2026-12-19T12:03:32Z",
+  "trigger": "schedule",
+  "changed": true,
+  "status": "ok",
+  "finished_at": "2026-12-19T13:07:27Z",
+  "steps": [
+   {
+    "name": "Set up job",
+    "conclusion": "success",
+    "seconds": 2
+   },
+   {
+    "name": "Run actions/checkout@v7.0.1",
+    "conclusion": "success",
+    "seconds": 1
+   },
+   {
+    "name": "Check out the data branch",
+    "conclusion": "success",
+    "seconds": 3
+   },
+   {
+    "name": "Restore the private cache",
+    "conclusion": "success",
+    "seconds": 3
+   },
+   {
+    "name": "Run astral-sh/setup-uv@v10.3.3",
+    "conclusion": "success",
+    "seconds": 7
+   },
+   {
+    "name": "Install",
+    "conclusion": "success",
+    "seconds": 2
+   },
+   {
+    "name": "Anything new?",
+    "conclusion": "success",
+    "seconds": 10
+   },
+   {
+    "name": "Ingest",
+    "conclusion": "success",
+    "seconds": 519
+   },
+   {
+    "name": "dbt build (for the classifier)",
+    "conclusion": "success",
+    "seconds": 12
+   },
+   {
+    "name": "Groq key accepted",
+    "conclusion": "success",
+    "seconds": 0
+   },
+   {
+    "name": "Judge pending texts (Groq)",
+    "conclusion": "success",
+    "seconds": 1
+   },
+   {
+    "name": "Checkpoint after judging",
+    "conclusion": "success",
+    "seconds": 2
+   },
+   {
+    "name": "Filter and classify (Groq)",
+    "conclusion": "success",
+    "seconds": 1049
+   },
+   {
+    "name": "Checkpoint after classifying",
+    "conclusion": "success",
+    "seconds": 2
+   },
+   {
+    "name": "Summarize (Groq)",
+    "conclusion": "success",
+    "seconds": 2135
+   },
+   {
+    "name": "Checkpoint the private cache",
+    "conclusion": "success",
+    "seconds": 3
+   },
+   {
+    "name": "dbt build",
+    "conclusion": "success",
+    "seconds": 8
+   },
+   {
+    "name": "Mirror due?",
+    "conclusion": "success",
+    "seconds": 0
+   },
+   {
+    "name": "Build the website",
+    "conclusion": "success",
+    "seconds": 55
+   },
+   {
+    "name": "Sofía's review queue",
+    "conclusion": "in_progress",
+    "seconds": 49,
+    "partial": true
+   }
+  ],
+  "sources_changed": {},
+  "summary": null,
+  "changes_since_previous": {},
+  "dbt": {
+   "counts": {
+    "pass": 73,
+    "success": 32,
+    "warn": 1
+   },
+   "tests": {
+    "data": {
+     "pass": 66,
+     "warn": 1
+    },
+    "unit": {
+     "pass": 7
+    }
+   },
+   "issues": [
+    {
+     "status": "warn",
+     "node": "accepted_values_stg_preprints_license__cc_by__cc_by_nc__cc_by_nd__cc_by_nc_nd__cc0__cc0_ng__cc_no",
+     "failures": 1
+    }
+   ]
+  },
+  "llm_tokens": {
+   "qwen/qwen3.8-27b": {
+    "requests": 54,
+    "tokens": 76162
+   },
+   "openai/gpt-oss-120b": {
+    "requests": 7,
+    "tokens": 12407
+   }
+  },
+  "texts": {
+   "written": {
+    "en_verified": 7,
+    "es_verified": 5,
+    "es_failed": 2
+   },
+   "judge": {
+    "passed": 7,
+    "rejected": 0,
+    "spanish_natural_mean": 4.57
+   }
+  },
+  "titles": {}
+ }
+]

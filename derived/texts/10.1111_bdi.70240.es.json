@@ -1,0 +1,54 @@
+{
+ "study_id": "10.1111/bdi.70240",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "6e36cf5fb1b71336",
+ "generated_at": "2026-12-19T12:52:15+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "En un estudio con 107 personas sanas, los investigadores emplearon métodos estadísticos para examinar las relaciones entre los rasgos de personalidad, los problemas de sueño y el estado de ánimo, midiendo este último mediante escalas de manía y depresión que excluían los ítems relacionados con el sueño.",
+   "fact_ids": [
+    "f1",
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "El análisis incluyó la edad, el sexo, las puntuaciones de temperamento y métricas específicas del sueño, como los despertares nocturnos, revelando que puntuaciones más altas de temperamento hipertímico y una edad avanzada se asociaban con menores puntuaciones de manía, mientras que despertarse por la noche se vinculaba con puntuaciones de manía más elevadas.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Un análisis más complejo confirmó que los despertares nocturnos se asociaban con mayores puntuaciones de manía, mientras que la edad y el temperamento hipertímico se asociaban con puntuaciones más bajas; además, se observó que el temperamento ansioso y la edad se relacionaban con mayores puntuaciones de depresión, en contraste con el temperamento hipertímico, que se asociaba con puntuaciones más bajas.",
+   "fact_ids": [
+    "f6",
+    "f7",
+    "f8"
+   ]
+  },
+  {
+   "text": "Los autores sugieren que un temperamento hipertímico podría proteger frente a las variaciones del estado de ánimo, mientras que los despertares nocturnos se vinculan con estados hipomaníacos y el temperamento ansioso con estados depresivos.",
+   "fact_ids": [
+    "f9"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-19T13:04:32+00:00"
+ }
+}

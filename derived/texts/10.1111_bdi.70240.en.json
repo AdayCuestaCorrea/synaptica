@@ -1,0 +1,54 @@
+{
+ "study_id": "10.1111/bdi.70240",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "6e36cf5fb1b71336",
+ "generated_at": "2026-12-19T12:52:15+00:00",
+ "word_count": 149,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "In a study of 107 healthy people, researchers used statistical methods to examine links between personality traits, sleep problems, and mood, measuring the latter with scales for mania and depression that excluded sleep-related items.",
+   "fact_ids": [
+    "f1",
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "The analysis included age, sex, temperament scores, and specific sleep metrics such as nighttime awakenings, revealing that higher hyperthymic temperament scores and older age were linked to lower mania scores, while waking up at night was linked to higher mania scores.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "A more complex analysis confirmed that waking at night was associated with higher mania scores, whereas age and hyperthymic temperament were associated with lower scores, and it found that anxious temperament and age were associated with higher depression scores, while hyperthymic temperament was associated with lower scores.",
+   "fact_ids": [
+    "f6",
+    "f7",
+    "f8"
+   ]
+  },
+  {
+   "text": "The authors suggest that a hyperthymic temperament might protect against mood swings, while waking at night is linked to hypomanic states and anxious temperament to depressive states.",
+   "fact_ids": [
+    "f9"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-19T13:04:32+00:00"
+ }
+}

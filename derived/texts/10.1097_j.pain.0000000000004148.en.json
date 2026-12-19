@@ -1,0 +1,55 @@
+{
+ "study_id": "10.1097/j.pain.0000000000004148",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "32945fa7126383aa",
+ "generated_at": "2026-12-19T12:50:14+00:00",
+ "word_count": 122,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "In a two-year longitudinal study of 177 community-dwelling adults with knee osteoarthritis, researchers used statistical methods to classify participants into four distinct pain types based on surveys, physical tests, and sensory assessments.",
+   "fact_ids": [
+    "f1",
+    "f2",
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Brain scans revealed that individuals with neuropathic or mixed pain exhibited weaker functional connectivity, a measure of how brain regions communicate, in specific networks compared to those with standard pain.",
+   "fact_ids": [
+    "f5",
+    "f8"
+   ]
+  },
+  {
+   "text": "The mixed pain group reported the most severe symptoms and daily activity difficulties, and all groups maintained distinct levels of depression, pain intensity, and disability at the two-year follow-up.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "The authors conclude that pain types involving nerve or central processing issues are associated with more complicated symptoms and worse long-term outcomes, suggesting the mixed pain group requires further long-term investigation.",
+   "fact_ids": [
+    "f9",
+    "f10"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-19T13:04:31+00:00"
+ }
+}

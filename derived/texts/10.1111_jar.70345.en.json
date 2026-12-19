@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1111/jar.70345",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "6028ed3cb6e31435",
+ "generated_at": "2026-12-19T12:54:18+00:00",
+ "word_count": 116,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Adolescents with mild-to-borderline intellectual disabilities face a higher risk of mental health issues, particularly anxiety and behavioral problems, than their peers without such disabilities.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "To address this, researchers developed a new exposure therapy called 'Brave in Action' and evaluated it using a pilot case series design that gathered information from both the teenagers and their parents.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "Thirteen teenagers participated in the study, eleven of whom also had a diagnosis of autism, and every participant finished the full course of treatment.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Most participants experienced a significant drop in their specific anxiety levels right after the treatment ended.",
+   "fact_ids": [
+    "f6"
+   ]
+  },
+  {
+   "text": "The results suggest that 'Brave in Action' could be an effective treatment for anxiety in this specific group of adolescents.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-19T13:05:31+00:00"
+ }
+}

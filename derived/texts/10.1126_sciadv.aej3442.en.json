@@ -1,0 +1,51 @@
+{
+ "study_id": "10.1126/sciadv.aej3442",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "0d7ac0b69c7e23bf",
+ "generated_at": "2026-12-19T12:44:28+00:00",
+ "word_count": 97,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers analyzed human brain tissue samples and found that regions associated with working memory contained fewer NMDA receptors than areas responsible for basic sensory processing.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "As the balance between NMDA and AMPA receptors shifted up the cortical hierarchy, the team built a computer simulation constrained by these real data.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "The model suggested that long-range connections between brain areas, rather than local NMDA-based loops, account for the activity observed during working memory tasks.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "Additionally, the proposed framework may offer an explanation for how information held in working memory can be read from signals in the early visual cortex.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-19T13:04:30+00:00"
+ }
+}

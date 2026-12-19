@@ -1,0 +1,53 @@
+{
+ "study_id": "10.1177/21650799261512338",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "b561b576830ae8b9",
+ "generated_at": "2026-12-19T12:57:20+00:00",
+ "word_count": 115,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "A descriptive-exploratory study examined 223 textile industry workers who completed question assessing sleep quality, habits, daytime sleepiness, and symptoms of depression, anxiety, and stress.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "The group averaged 6.53 hours of sleep per night with a mean sleep quality index score of 12.33, while those with university education or chronic illness reported worse sleep quality.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Poorer sleep habits were found among low-income, married, smoking, and alcohol-consuming workers, and lower sleep quality was associated with higher levels of depression, anxiety, and stress.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Worse sleep hygiene practices were linked to increased symptoms of depression, anxiety, and stress, leading the authors to conclude that bad sleep quality, poor habits, and more daytime sleepiness were connected to greater psychological distress.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-19T13:05:32+00:00"
+ }
+}

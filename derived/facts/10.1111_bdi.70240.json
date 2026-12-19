@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1111/bdi.70240",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "de9a2a6616564ee9",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-19T12:35:11+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The research involved 107 people who were described as healthy.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The researchers used a statistical method to check for links between personality traits, sleep problems, and mood.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The study measured mood using two scales: one for mania and one for depression, both with sleep-related items removed.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The analysis included age, sex, temperament scores, and specific sleep metrics like how often people woke up at night.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "Higher scores for a hyperthymic temperament and older age were linked to lower mania scores, while waking up at night was linked to higher mania scores.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "An anxious temperament was linked to higher depression scores.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "A more complex analysis confirmed that waking at night was associated with higher mania scores, while age and hyperthymic temperament were associated with lower scores.",
+   "subject": "humans"
+  },
+  {
+   "id": "f8",
+   "statement": "The same analysis found that anxious temperament and age were associated with higher depression scores, while hyperthymic temperament was associated with lower scores.",
+   "subject": "humans"
+  },
+  {
+   "id": "f9",
+   "statement": "The authors suggest that a hyperthymic temperament might protect against mood swings, while waking at night is linked to hypomanic states and anxious temperament to depressive states.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

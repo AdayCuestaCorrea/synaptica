@@ -1,0 +1,55 @@
+{
+ "study_id": "10.1097/j.pain.0000000000004148",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "32945fa7126383aa",
+ "generated_at": "2026-12-19T12:50:14+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "En un estudio longitudinal de dos años con 177 adultos que viven en la comunidad y padecen osteoartritis de rodilla, los investigadores emplearon métodos estadísticos para clasificar a los participantes en cuatro tipos de dolor distintos, basándose en cuestionarios, pruebas físicas y evaluaciones sensoriales.",
+   "fact_ids": [
+    "f1",
+    "f2",
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Las resonancias magnéticas revelaron que las personas con dolor neuropático o mixto presentaban una conectividad funcional más débil, una medida de cómo se comunican las regiones cerebrales, en redes específicas en comparación con quienes sufrían dolor estándar.",
+   "fact_ids": [
+    "f5",
+    "f8"
+   ]
+  },
+  {
+   "text": "El grupo con dolor mixto informó de los síntomas más graves y de mayores dificultades para realizar actividades diarias, y todos los grupos mantuvieron niveles distintos de depresión, intensidad del dolor y discapacidad en el seguimiento a los dos años.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "Los autores concluyen que los tipos de dolor que implican problemas de procesamiento nervioso o central se asocian con síntomas más complejos y peores resultados a largo plazo, lo que sugiere que el grupo con dolor mixto requiere una investigación prolongada adicional.",
+   "fact_ids": [
+    "f9",
+    "f10"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-19T13:04:31+00:00"
+ }
+}

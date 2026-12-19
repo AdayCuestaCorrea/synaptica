@@ -1,0 +1,48 @@
+{
+ "study_id": "10.1111/jar.70345",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "6028ed3cb6e31435",
+ "generated_at": "2026-12-19T12:54:18+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 5: words not in the Spanish dictionary ['tratamento']"
+ ],
+ "sentences": [
+  {
+   "text": "Los adolescentes con discapacidad intelectual leve o en el límite presentan un mayor riesgo de problemas de Salud mental, especialmente ansiedad y problemas de conducta, que sus compañeros sin dicha discapacidad.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Para abordar este problema, los investigadores desarrollaron una nueva terapia de exposición llamada «Brave in Action» y la evaluaron mediante un piloto de serie de casos que recopiló información tanto de los adolescentes como de sus padres.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "Trece adolescentes participaron en el trabajo, once de las cuales también tenían un diagnóstico de autismo, y todos los participantes completaron el curso completo de la terapia.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "La mayor parte de los participantes experimentó una disminución significativa de sus niveles de ansiedad específicos inmediatamente después de finalizar la terapia.",
+   "fact_ids": [
+    "f6"
+   ]
+  },
+  {
+   "text": "Los resultados sugieren que «Brave in Action» puede ser un tratamento eficaz para la ansiedad en este grupo específico de adolescentes.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-19T13:04:29+00:00"
+}

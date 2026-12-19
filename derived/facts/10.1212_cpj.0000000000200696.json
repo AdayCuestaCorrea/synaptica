@@ -1,0 +1,54 @@
+{
+ "study_id": "10.1212/cpj.0000000000200696",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "4ec04a1391e3a736",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-19T12:40:20+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The research was a retrospective observational cohort study using survey data from adults with self-reported myasthenia gravis who had follow-up information within a year of joining.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The study included 1,319 participants, of whom 1,187 reported on exacerbations and 1,232 provided daily living activity scores.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The majority of the participants were female, and their average age at the first follow-up was 59.1 years.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The researchers measured self-reported disease flare-ups in the previous six months and significant increases in a daily living activity score between the start and the first check-in.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "Statistical methods were used to identify which factors were linked to the reported disease worsening and flare-ups.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "Having anxiety or depression, living alone, taking corticosteroids, starting with a higher activity score, and recent symptom worsening were linked to a higher chance of a disease flare-up.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "Being older, having a longer time since diagnosis, having eye-only symptoms at first, and using nonsteroidal immunosuppressants were linked to a lower chance of a flare-up.",
+   "subject": "humans"
+  },
+  {
+   "id": "f8",
+   "statement": "The results suggest that patients in this US sample experienced disease flare-ups or worsening scores even though treatments were available.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "statement copies the source wording"
+ ]
+}

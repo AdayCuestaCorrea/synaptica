@@ -1,0 +1,53 @@
+{
+ "study_id": "10.1212/cpj.0000000000200696",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "f966d40430962499",
+ "generated_at": "2026-12-19T13:00:24+00:00",
+ "word_count": 109,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "A retrospective observational cohort study analyzed survey data from 1,319 adults with self-reported myasthenia gravis, a majority of whom were female with an average age of 59.1 years at their first follow-up.",
+   "fact_ids": [
+    "f1",
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "Researchers measured self-reported disease flare-ups and significant increases in daily living activity scores, then used statistical methods to identify factors linked to these reported worsening events.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Factors such as anxiety, depression, and corticosteroid use were linked to a higher chance of a flare-up, whereas older age and longer time since diagnosis were linked to a lower chance.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "The authors suggested that patients in this US sample experienced disease flare-ups or worsening scores even though treatments were available.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-19T13:05:32+00:00"
+ }
+}

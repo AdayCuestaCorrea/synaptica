@@ -1,0 +1,32 @@
+{
+ "study_id": "10.1073/pnas.2632265123",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "7979f0d8c57dcbf3",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-19T12:33:06+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study introduces a new statistical tool called SpaceExpress designed to find changes in how genes are expressed across different tissue locations based on different phenotypes.",
+   "subject": "computational"
+  },
+  {
+   "id": "f2",
+   "statement": "The tool uses a neural network to place multiple tissue samples into a shared mathematical space, allowing for comparisons between samples even when they have structural or technical differences.",
+   "subject": "computational"
+  },
+  {
+   "id": "f3",
+   "statement": "The method applies spline regression to test for differences in gene expression between conditions while controlling for false discoveries and accounting for multiple replicates.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "The researchers tested the tool on both synthetic and real data, finding insights into neurogenomic changes related to behavior and development in honey bees and mice.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

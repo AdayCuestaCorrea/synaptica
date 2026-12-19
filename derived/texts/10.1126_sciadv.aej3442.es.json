@@ -1,0 +1,51 @@
+{
+ "study_id": "10.1126/sciadv.aej3442",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "0d7ac0b69c7e23bf",
+ "generated_at": "2026-12-19T12:44:28+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores analizaron muestras de tejido cerebral humano y observaron que las regiones asociadas con la memoria de trabajo contenían menos receptores NMDA que las áreas encargadas del procesamiento sensorial básico.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "A medida que el equilibrio entre los receptores NMDA y AMPA cambiaba a lo largo de la jerarquía cortical, el equipo construyó una simulación por ordenador limitada por estos datos reales.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "El modelo sugiere que las conexiones de largo alcance entre áreas cerebrales, y no los bucles locales basados en NMDA, explican la actividad observada durante las tareas de memoria de trabajo.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "Además, el marco propuesto podría ofrecer una explicación de cómo se puede leer la información mantenida en la memoria de trabajo a partir de las señales en la corteza visual temprana.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-19T13:04:30+00:00"
+ }
+}
