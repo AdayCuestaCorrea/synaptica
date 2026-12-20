@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1007/s12011-026-05473-z",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "55310def8bd3173f",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-20T12:47:08+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used male Wistar rats to test whether zinc protects against sexual dysfunction caused by the flame retardant RDP.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "The rats were divided into four groups and treated for 28 days: a control group, a zinc-only group, an RDP-only group, and a group receiving both RDP and zinc.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Exposure to RDP lowered the frequency of sexual behaviors such as mounting and ejaculation, while increasing the time it took for these actions to occur.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "RDP exposure was associated with changes in brain chemicals, a suppression of the hormone system, and a disruption of the signaling pathways needed for erections.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "Brain tissue analysis showed significant damage and a loss of neurons in the ventral tegmental area of the RDP-treated rats.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "Examination of the penile tissue revealed severe structural damage in the rats exposed to RDP.",
+   "subject": "animals"
+  },
+  {
+   "id": "f7",
+   "statement": "Giving the rats zinc reduced the chemical and physical damage caused by RDP and helped restore their sexual behavior and erectile function.",
+   "subject": "animals"
+  },
+  {
+   "id": "f8",
+   "statement": "The results suggest that zinc may serve as a nutritional strategy to protect against reproductive toxicity from this type of flame retardant.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

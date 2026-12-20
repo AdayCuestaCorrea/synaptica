@@ -1,0 +1,51 @@
+{
+ "study_id": "10.1212/nxi.0000000000200695",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "44ce3ea00e8ec31c",
+ "generated_at": "2026-12-20T12:53:26+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Una revisión retrospectiva de las historias clínicas de cuatro centros de referencia en Corea analizó a 266 pacientes con NMOSD y 146 con MOGAD, con una edad media de inicio de 44,2 y 39,9 años, respectivamente.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Los investigadores aplicaron una lista predefinida de señales de alerta de la EM, clasificadas en fuertes e intermedias, para determinar qué pacientes podían seguir evaluándose según los criterios de McDonald de 2024.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Las señales de alerta fuertes, que excluyen de inmediato el diagnóstico, estuvieron presentes en el 75% del grupo de NMOSD y en el 51% del grupo de MOGAD, mientras que solo el 6,8% de los pacientes con NMOSD y el 18% de los de MOGAD seguían siendo elegibles para los criterios diagnósticos de la EM tras aplicar exclusiones adicionales por características intermedias.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Los autores concluyen que, aunque el riesgo de clasificación errónea es pequeño, no es cero, y subrayan la necesidad de descartar cuidadosamente otros diagnósticos.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-20T13:10:52+00:00"
+ }
+}

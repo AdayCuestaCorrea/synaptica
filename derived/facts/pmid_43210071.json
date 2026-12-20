@@ -1,0 +1,50 @@
+{
+ "study_id": "pmid:43210071",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "0937f32cc107c29f",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-20T12:41:58+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study followed pregnant women who did not have obstructive sleep apnea in early pregnancy and re-tested them in the third trimester.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "43% of the participants developed obstructive sleep apnea by the third trimester.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Researchers measured salivary cortisol levels throughout the day at two points during the pregnancy.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Placental tissue from a subset of women was analyzed to check the DNA methylation of two specific enzymes.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "The severity of sleep apnea and oxygen drops in the third trimester were associated with the total amount of cortisol produced.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "Women who developed sleep apnea had a significantly lower total cortisol output in the third trimester.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "The severity of sleep apnea was associated with the level of DNA methylation of the 11βHSD1 enzyme in the placenta.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote",
+  "statement copies the source wording"
+ ]
+}

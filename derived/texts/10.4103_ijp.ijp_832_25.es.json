@@ -1,0 +1,52 @@
+{
+ "study_id": "10.4103/ijp.ijp_832_25",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "c320cf94c876e4ab",
+ "generated_at": "2026-12-20T13:03:40+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Un estudio computacional aplicó la farmacología de redes y el acoplamiento molecular para investigar cómo los compuestos de la pimienta negra podrían interactuar con dianas relevantes para la enfermedad de Parkinson.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "El análisis vinculó ocho compuestos, entre ellos la piperina y la quercetina, con cuatro genes, identificando cuatro moléculas específicas como altamente activas en la regulación de su expresión.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Estos compuestos podrían influir en la vía PI3K-Akt para detener la muerte de las células nerviosas, lo que sugiere que la piperina tiene un efecto preventivo potencial sobre la enfermedad.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Los autores señalan que se necesitan ensayos clínicos en humanos para validar estos hallazgos.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-20T13:11:53+00:00"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1126/sciadv.aeh9050",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "f0223827969331a2",
+ "generated_at": "2026-12-20T12:49:12+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores desarrollaron un programa de aprendizaje profundo llamado D-LSNAR para mapear automáticamente la forma de neuronas individuales a partir de imágenes del cerebro completo.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Al probarlo con imágenes de cerebro de ratón, el software coincidió con los dibujos manuales de expertos con una puntuación de precisión de 0,85.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "El sistema automatizado procesó el tejido cerebral a una velocidad media de 14,21 milímetros por hora.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Con esta herramienta, los investigadores crearon mapas que muestran cómo las neuronas se proyectan en todo el cerebro e identificaron diferencias en la forma de las neuronas entre distintas regiones cerebrales.",
+   "fact_ids": [
+    "f4"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-20T13:10:51+00:00"
+ }
+}

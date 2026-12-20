@@ -1,0 +1,47 @@
+{
+ "study_id": "10.4103/ijp.ijp_832_25",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "7d14e145333c8fd0",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-20T12:40:54+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used a network pharmacology method to identify active ingredients, targets, and pathways of black pepper for Parkinson's disease.",
+   "subject": "computational"
+  },
+  {
+   "id": "f2",
+   "statement": "Molecular docking was performed to check if the identified molecules could bind to the predicted targets.",
+   "subject": "computational"
+  },
+  {
+   "id": "f3",
+   "statement": "The analysis found that eight compounds, including piperine and quercetin, were linked to four genes: AKT1, GAPDH, EGFR, and ALB.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "Four specific compounds were identified as highly active in regulating the expression of the four target genes.",
+   "subject": "computational"
+  },
+  {
+   "id": "f5",
+   "statement": "The compounds may affect the peripheral system and stop nerve cell death by influencing the PI3K-Akt pathway.",
+   "subject": "computational"
+  },
+  {
+   "id": "f6",
+   "statement": "The combined analysis suggests piperine has a potential preventative effect on Parkinson's disease.",
+   "subject": "computational"
+  },
+  {
+   "id": "f7",
+   "statement": "The authors note that clinical testing in humans is needed to validate the findings.",
+   "subject": "computational"
+  }
+ ],
+ "rejected": []
+}

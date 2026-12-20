@@ -1,0 +1,32 @@
+{
+ "study_id": "10.1126/sciadv.aeh9050",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "6df967064dabac7c",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-20T12:34:41+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study introduces a new computer program called D-LSNAR that uses deep learning to automatically map the shape of single neurons from whole-brain images.",
+   "subject": "computational"
+  },
+  {
+   "id": "f2",
+   "statement": "The software was tested on images of mouse brains and matched expert manual drawings with a precision score of 0.85.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "The automated system processed brain tissue at an average speed of 14.21 millimeters per hour.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Using this tool, researchers created maps showing how neurons project across the entire brain and identified differences in neuron shapes between different brain regions.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

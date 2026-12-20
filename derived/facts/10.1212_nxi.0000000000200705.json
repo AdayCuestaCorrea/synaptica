@@ -1,0 +1,45 @@
+{
+ "study_id": "10.1212/nxi.0000000000200705",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "e02eb7f0959c3bc7",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-20T12:37:48+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study tested a new blood test that uses live cells to detect specific antibodies.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "The researchers analyzed blood samples from 22 patients with a confirmed nerve disorder, 60 people with a positive result on an older test but no such disorder, and 130 other control samples.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The test measured how well antibodies in the blood stuck to lab-grown cells that were engineered to display a specific nerve receptor.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "The two patient samples that did not test positive on the new method had very low antibody levels, suggesting the test was accurate rather than broken.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "A specific index from the new test was moderately linked to how severe the patients' symptoms were, but the antibody titer was not.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "The new test removed the false positive results seen with the older method while still catching most true cases of the disorder.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote",
+  "numbers not in the quote"
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1007/s11060-026-05923-7",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "0b259963b907c49b",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-20T12:46:06+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study investigated whether a specific MRI signal in the tissue surrounding brain tumors is connected to a genetic marker or how long patients live.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The analysis used existing data from 259 patients diagnosed with glioblastoma.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Researchers automatically measured the size and average blood flow signal in different parts of the tumors, including the area of swelling around them.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The blood flow measurements were adjusted by comparing them to the blood flow in healthy-looking brain tissue.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "Tumors with a specific genetic change showed higher blood flow signals in the swollen area around the tumor and in the entire tumor mass.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "The blood flow signal was not accurate enough to reliably predict which patients had the genetic change.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "Longer survival was associated with smaller tumor cores and lower blood flow signals in the tumor core, the swollen area, and the whole tumor.",
+   "subject": "humans"
+  },
+  {
+   "id": "f8",
+   "statement": "Among the imaging measures tested, only the blood flow signal in the swollen area around the tumor was a significant predictor of survival.",
+   "subject": "humans"
+  },
+  {
+   "id": "f9",
+   "statement": "Higher blood flow in the tissue surrounding the tumor was linked to shorter survival times.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

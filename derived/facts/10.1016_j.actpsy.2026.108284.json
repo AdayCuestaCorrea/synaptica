@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1016/j.actpsy.2026.108284",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "0ce06106de731cb5",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-20T12:49:12+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The research used behavioral tests and brainwave recordings to look at how mental strain changes how older people judge if a face looks trustworthy.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "In the behavioral part of the test, the participants gave higher trust scores to faces that were actually trustworthy compared to those that were not.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "When the participants were under high mental load, they rated untrustworthy faces as more trustworthy than they did without that load.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Brainwave data showed that high mental load reduced the strength of early brain signals related to processing facial features and attention.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "Under high mental load, the brain's later-stage response was stronger for trustworthy faces than for untrustworthy ones.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "The results suggest that mental strain weakens the brain's early processing of faces and reduces the effort put into analyzing untrustworthy faces later on.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

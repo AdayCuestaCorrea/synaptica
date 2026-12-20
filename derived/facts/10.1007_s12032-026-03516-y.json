@@ -1,0 +1,37 @@
+{
+ "study_id": "10.1007/s12032-026-03516-y",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "65146101f3a0e0c2",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-20T12:48:10+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study tested whether fluoride causes mitochondrial calcium overload and cell damage through a specific protein complex called the VDAC1-GRP75-IP3R axis in SH-SY5Y cells.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "Exposure to fluoride increased the levels of proteins in this complex and strengthened the physical connection between the endoplasmic reticulum and mitochondria, which led to more calcium entering the mitochondria.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "This increase in calcium caused the mitochondria to malfunction, produced less energy (ATP), and resulted in more cell death in both lab cultures and living organisms.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "Removing the GRP75 protein from the SH-SY5Y cells reduced the calcium overload, helped restore energy production, and lowered the rate of cell death caused by fluoride.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "The findings suggest that reducing GRP75 levels can protect nerve cells from fluoride damage, making it a potential target for treating fluoride-related neurological issues.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": []
+}

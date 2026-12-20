@@ -1,0 +1,42 @@
+{
+ "study_id": "10.4103/ijp.ijp_319_26",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "c30311585e449f15",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-20T12:38:51+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Vanillin is a natural phenolic aldehyde that is being studied as a potential neuroprotective agent for Parkinson's disease.",
+   "subject": "other"
+  },
+  {
+   "id": "f2",
+   "statement": "Experimental studies found that vanillin reduces oxidative stress by scavenging reactive oxygen species and boosting antioxidant defenses, while also protecting mitochondrial function and blocking a specific form of cell death.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "Molecular docking simulations indicated that vanillin binds well to several inflammatory protein targets, showing the strongest affinity for the target labeled 1IO9.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "The study reports that vanillin suppresses neuroinflammation by modulating specific signaling pathways, which leads to a reduction in pro-inflammatory cytokines.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "In animal models of Parkinson's disease induced by toxins, vanillin treatment was associated with improved motor function, restored dopamine levels, and reduced oxidative and inflammatory damage.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "The authors conclude that vanillin is a potential dietary candidate for managing Parkinson's disease.",
+   "subject": "other"
+  }
+ ],
+ "rejected": []
+}

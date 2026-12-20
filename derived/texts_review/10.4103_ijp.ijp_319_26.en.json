@@ -1,0 +1,53 @@
+{
+ "study_id": "10.4103/ijp.ijp_319_26",
+ "lang": "en",
+ "status": "rejected_by_judge",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "95b887cf27670e78",
+ "generated_at": "2026-12-20T12:57:31+00:00",
+ "word_count": 104,
+ "problems": [
+  "judge: Calls vanillin … (vainilla), which is inaccurate."
+ ],
+ "sentences": [
+  {
+   "text": "In animal models of Parkinson's disease induced by toxins, vanillin, a natural phenolic aldehyde, was associated with improved motor function, restored dopamine levels, and reduced oxidative and inflammatory damage.",
+   "fact_ids": [
+    "f1",
+    "f5"
+   ]
+  },
+  {
+   "text": "Experimental studies found that vanillin reduces oxidative stress by scavenging reactive oxygen species and boosting antioxidant defenses, while also protecting mitochondrial function, blocking a specific form of cell death, and suppressing neuroinflammation by modulating specific signaling pathways.",
+   "fact_ids": [
+    "f2",
+    "f4"
+   ]
+  },
+  {
+   "text": "Molecular docking simulations indicated that vanillin binds well to several inflammatory protein targets, showing the strongest affinity for the target labeled 1IO9.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "The authors conclude that vanillin is a potential dietary candidate for managing Parkinson's disease.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": false,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": false,
+  "passed": false,
+  "reason": "Calls vanillin \"vanilla\" (vainilla), which is inaccurate.",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-20T13:11:52+00:00"
+ }
+}

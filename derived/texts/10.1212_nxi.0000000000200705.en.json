@@ -1,0 +1,51 @@
+{
+ "study_id": "10.1212/nxi.0000000000200705",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "962240b8d174e4fb",
+ "generated_at": "2026-12-20T12:55:29+00:00",
+ "word_count": 118,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers evaluated a novel blood test that uses live cells to detect specific antibodies in samples from 22 patients with a confirmed nerve disorder, 60 individuals with positive older test results but no such disorder, and 130 other control samples.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "The assay measured how well antibodies in the blood stuck to lab-grown cells engineered to display a specific nerve receptor.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "While the new method removed false positives seen with the older technique and caught most true cases, the two patient samples that did not test positive had very low antibody levels, suggesting the test was accurate rather than broken.",
+   "fact_ids": [
+    "f4",
+    "f6"
+   ]
+  },
+  {
+   "text": "A specific index from the new test was moderately linked to symptom severity, whereas the antibody titer was not.",
+   "fact_ids": [
+    "f5"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-20T13:11:52+00:00"
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "study_id": "10.1212/nxi.0000000000200695",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "44ce3ea00e8ec31c",
+ "generated_at": "2026-12-20T12:53:26+00:00",
+ "word_count": 129,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "A retrospective review of patient records from four Korean referral centers analyzed 266 patients with NMOSD and 146 with MOGAD, with mean ages at onset of 44.2 and 39.9 years respectively.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "The researchers applied a predefined list of MS red flags, categorized as strong and intermediate, to determine which patients could still be evaluated under the 2024 McDonald criteria.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Strong red flags that immediately exclude a diagnosis were present in 75% of the NMOSD group and 51% of the MOGAD group, while only 6.8% of NMOSD patients and 18% of MOGAD patients remained eligible for MS diagnostic criteria after applying additional exclusions for intermediate features.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "The authors conclude that although the risk of misclassification is small, it is not zero, emphasizing the need to carefully rule out other diagnoses.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-20T13:10:52+00:00"
+ }
+}

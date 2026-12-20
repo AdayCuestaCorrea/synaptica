@@ -1,0 +1,44 @@
+{
+ "study_id": "10.1016/j.afjem.2026.101325",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "7d4b35014e45f72a",
+ "generated_at": "2026-12-20T12:50:24+00:00",
+ "word_count": 75,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers analyzed medical records from 368 adults with traumatic brain injury treated at four public hospitals in Addis Ababa, Ethiopia, during 2022.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "In this observational review, death was associated with injuries outside the skull, complications during hospitalization, severe brain injury, low blood cell count, and a lack of medical care before arriving at the hospital.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "The authors suggest that future studies involving more hospitals and following patients over time are needed to confirm these results.",
+   "fact_ids": [
+    "f4"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-20T13:10:51+00:00"
+ }
+}

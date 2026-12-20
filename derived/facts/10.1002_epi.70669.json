@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1002/epi.70669",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "90e34e3ec7d42167",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-20T12:45:05+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study analyzed data from 105 people with drug-resistant epilepsy and 60 healthy controls using brain scans taken while they were resting.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The epilepsy patients were divided into two groups based on detailed psychological tests: one group had normal cognitive function and the other had cognitive impairment.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Researchers measured how the brain's key connection points, or hubs, were organized and used a specific index to summarize how much each person's brain network had reorganized.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The overall structure of the brain remained intact in both patient groups, but damage was concentrated in a specific network called the salience network to a similar extent in both.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "In deeper brain structures, the hippocampus showed weaker connections in both groups, while the thalamus showed stronger connections, which was more noticeable in patients with cognitive problems.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "Connections between different brain networks were selectively increased in the cognitively normal group but were broadly overactive in the cognitively impaired group.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "The cognitively normal group showed a significant shift of importance from standard brain hubs to alternative areas, while the cognitively impaired group showed very little of this reorganization.",
+   "subject": "humans"
+  },
+  {
+   "id": "f8",
+   "statement": "This pattern of greater brain reorganization was also seen in patients who maintained their language and memory abilities.",
+   "subject": "humans"
+  },
+  {
+   "id": "f9",
+   "statement": "The researchers suggest this index could serve as an imaging tool to help identify patients at risk for cognitive decline and guide surgical planning, though it is presented as a potential complement to existing tests.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

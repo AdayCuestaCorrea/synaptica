@@ -1,0 +1,35 @@
+{
+ "study_id": "10.1016/j.afjem.2026.101325",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "5e8fe4ffd828c13e",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-20T12:35:42+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The research reviewed medical records of adults with traumatic brain injury treated at four public hospitals in Addis Ababa, Ethiopia, during 2022.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Data from 368 patients with complete records were analyzed out of 375 sampled cases.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Death was associated with injuries outside the skull, complications during hospitalization, severe brain injury, low blood cell count, and a lack of medical care before arriving at the hospital.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The authors suggest that future studies involving more hospitals and following patients over time are needed to confirm these results.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote",
+  "numbers not in the quote"
+ ]
+}

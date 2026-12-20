@@ -1,0 +1,48 @@
+{
+ "study_id": "10.4103/ijp.ijp_399_26",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "5008b744f9b8dffb",
+ "generated_at": "2026-12-20T13:00:36+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 2: words not in the Spanish dictionary ['Medieron']"
+ ],
+ "sentences": [
+  {
+   "text": "Los investigadores probaron el fármaco empagliflozina en un modelo de rata de lesión cerebral traumática creado mediante un método de caída de peso.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Medieron el comportamiento semanalmente y analizaron muestras, observando que la lesión provocó niveles más altos de las proteínas inflamatorias TNF-α, IL-6 e IL-1β, debilitó las defensas antioxidantes y alteró el equilibrio de los neurotransmisores.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "El tratamiento con empagliflozina mejoró el comportamiento de las ratas, redujo los niveles de proteínas inflamatorias y restauró los niveles de neurotransmisores a la normalidad, siendo la dosis de 10 mg/kg la que produjo un efecto más fuerte que la de 5 mg/kg.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Sin embargo, administrar un fármaco que bloquea la vía Nrf2 redujo los beneficios protectores de la empagliflozina.",
+   "fact_ids": [
+    "f6"
+   ]
+  },
+  {
+   "text": "Los autores sugieren que la empagliflozina podría ser un tratamiento reutilizado para la inflamación causada por la lesión cerebral traumática.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-20T13:10:50+00:00"
+}

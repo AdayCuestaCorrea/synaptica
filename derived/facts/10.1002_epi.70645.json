@@ -1,0 +1,44 @@
+{
+ "study_id": "10.1002/epi.70645",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "a1d0ce58e7333abd",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-20T12:44:01+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The researchers compared tissue samples from the center of the brain abnormality with samples from the surrounding areas that showed reduced activity on scans.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "A total of 136 tissue samples were analyzed, consisting of 64 from the lesion center and 72 from the surrounding border regions.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Abnormal tissue was found in 75% of the samples taken from the center of the lesion, with 59% showing a specific type of cortical dysplasia and 16% showing only abnormal neurons.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "In the samples from the surrounding border areas, 62% contained abnormal tissue, split evenly between the specific cortical dysplasia type and abnormal neurons only.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The results suggest that the specific type of cortical dysplasia is mostly found in the center of the lesion, while abnormal neurons are present in both the center and the surrounding areas.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "One year after surgery, all patients were free of seizures and did not experience long-term neurological problems.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote"
+ ]
+}

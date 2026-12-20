@@ -1,0 +1,53 @@
+{
+ "study_id": "10.4103/ijp.ijp_319_26",
+ "lang": "es",
+ "status": "rejected_by_judge",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "95b887cf27670e78",
+ "generated_at": "2026-12-20T12:57:31+00:00",
+ "word_count": null,
+ "problems": [
+  "judge: Calls vanillin … (vainilla), which is inaccurate."
+ ],
+ "sentences": [
+  {
+   "text": "En modelos animales de la enfermedad de Parkinson inducidos por toxinas, la vainilla, un aldehído fenólico natural, se asoció con una mejoría de la función motora, la restauración de los niveles de dopamina y una reducción del daño oxidativo e inflamatorio.",
+   "fact_ids": [
+    "f1",
+    "f5"
+   ]
+  },
+  {
+   "text": "Los estudios experimentales revelaron que la vainilla reduce el estrés oxidativo al eliminar las especies reactivas de oxígeno y potenciar las defensas antioxidantes, al tiempo que protege la función mitocondrial, bloquea una forma específica de muerte celular y suprime la neuroinflamación mediante la modulación de vías de señalización concretas.",
+   "fact_ids": [
+    "f2",
+    "f4"
+   ]
+  },
+  {
+   "text": "Las simulaciones de acoplamiento molecular indicaron que la vainilla se une eficazmente a varios objetivos proteicos inflamatorios, mostrando la afinidad más fuerte por el objetivo etiquetado como 1IO9.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Los autores concluyen que la vainilla es un candidato dietético potencial para el manejo de la enfermedad de Parkinson.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": false,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": false,
+  "passed": false,
+  "reason": "Calls vanillin \"vanilla\" (vainilla), which is inaccurate.",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-20T13:11:52+00:00"
+ }
+}

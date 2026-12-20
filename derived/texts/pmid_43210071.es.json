@@ -1,0 +1,46 @@
+{
+ "study_id": "pmid:43210071",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "9ca039e568530608",
+ "generated_at": "2026-12-20T13:06:44+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores siguieron a mujeres embarazadas que no presentaban apnea obstructiva del sueño al inicio del embarazo, midiendo sus niveles de cortisol salival a lo largo del día en dos momentos de la gestación.",
+   "fact_ids": [
+    "f1",
+    "f3"
+   ]
+  },
+  {
+   "text": "Para el tercer trimestre, el 43% de las participantes desarrolló apnea obstructiva del sueño, y estas mujeres mostraron una producción total de cortisol significativamente menor en comparación con quienes no la desarrollaron.",
+   "fact_ids": [
+    "f2",
+    "f6"
+   ]
+  },
+  {
+   "text": "La gravedad de la apnea del sueño y las caídas de oxígeno se asociaron con la cantidad total de cortisol producido, mientras que la gravedad de la apnea también se asoció con el nivel de metilación del ADN, una modificación química del ADN, de la enzima 11βHSD1 en el tejido placentario.",
+   "fact_ids": [
+    "f5",
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-20T13:12:52+00:00"
+ }
+}

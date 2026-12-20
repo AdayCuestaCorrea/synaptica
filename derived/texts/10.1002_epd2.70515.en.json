@@ -1,0 +1,53 @@
+{
+ "study_id": "10.1002/epd2.70515",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "48863f1c51402c2d",
+ "generated_at": "2026-12-20T13:08:46+00:00",
+ "word_count": 119,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers analyzed electroencephalogram data from 23 patients with triphasic waves, 10 with generalized periodic discharges, and 13 with generalized spike-and-wave discharges to measure the strength and direction of brain network connections.",
+   "fact_ids": [
+    "f1",
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "While the spike-and-wave group exhibited increased synchronization and connection strength across the brain, patients with periodic discharges did not show consistent changes in these metrics compared to their own background activity.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Furthermore, the periodic discharge patterns lacked a clear direction of information flow, whereas the spike-and-wave patterns displayed distinct directional connections where frontal brain activity led posterior activity.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "The authors conclude that generalized periodic discharges are passive signs of widespread brain dysfunction rather than active causes of epilepsy, implying they may not be useful targets for drug treatment.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-20T13:12:53+00:00"
+ }
+}

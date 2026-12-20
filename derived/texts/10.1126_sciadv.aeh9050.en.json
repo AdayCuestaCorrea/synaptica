@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1126/sciadv.aeh9050",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "f0223827969331a2",
+ "generated_at": "2026-12-20T12:49:12+00:00",
+ "word_count": 76,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers developed a deep learning program named D-LSNAR to automatically map the shape of single neurons from whole-brain images.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "When tested on mouse brain images, the software matched expert manual drawings with a precision score of 0.85.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "The automated system processed brain tissue at an average speed of 14.21 millimeters per hour.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Using this tool, researchers created maps showing how neurons project across the entire brain and identified differences in neuron shapes between different brain regions.",
+   "fact_ids": [
+    "f4"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-20T13:10:51+00:00"
+ }
+}
