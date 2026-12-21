@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1002/ptr.70578",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "6e6411dda2933560",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-21T15:53:44+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used mice subjected to behavioral despair tests and a chronic stress model to test the effects of a plant extract.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Researchers isolated a specific compound called oligosaccharide esters from the root of the Polygala plant.",
+   "subject": "other"
+  },
+  {
+   "id": "f3",
+   "statement": "The plant extract reduced signs of depression and anxiety in the stressed mice.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Protein analysis suggested that the extract works by affecting the removal of damaged mitochondria and the strength of connections between brain cells.",
+   "subject": "computational"
+  },
+  {
+   "id": "f5",
+   "statement": "In stressed mice and stressed brain cells, the extract stopped the buildup of specific proteins and helped damaged mitochondria merge with lysosomes for cleanup.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "The extract activated a protein called TBK1, which moved a receptor named OPTN to damaged mitochondria to aid in their removal.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f7",
+   "statement": "Blocking the TBK1 protein stopped the extract from improving behavior and mitochondrial cleanup, showing this pathway is essential for the effect.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f8",
+   "statement": "The results suggest the extract acts as an antidepressant by boosting mitochondrial cleanup and synaptic function through the TBK1-OPTN pathway.",
+   "subject": "computational"
+  }
+ ],
+ "rejected": []
+}

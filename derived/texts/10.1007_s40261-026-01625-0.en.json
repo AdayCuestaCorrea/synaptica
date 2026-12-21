@@ -1,0 +1,59 @@
+{
+ "study_id": "10.1007/s40261-026-01625-0",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "1b45ada0f7a442a0",
+ "generated_at": "2026-12-21T16:03:03+00:00",
+ "word_count": 173,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "A clinical trial involving thirty men examined how co-administering tolebrutinib with either gemfibrozil or rifampicin affected the drug's pharmacokinetics, with participants following specific multi-day dosing schedules for each interaction cohort.",
+   "fact_ids": [
+    "f1",
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "Researchers measured the maximum plasma concentration and total exposure of tolebrutinib and its active metabolite M2, finding that gemfibrozil increased the parent drug's peak levels by about 5.4 times and total exposure by 8.4 times while drastically reducing M2 levels.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Conversely, rifampicin reduced the peak concentration and total exposure of tolebrutinib by a factor of 6, and decreased the metabolite M2 by factors of 1.9 and 2.4.",
+   "fact_ids": [
+    "f6"
+   ]
+  },
+  {
+   "text": "Adverse events occurred in 6.7% of participants taking tolebrutinib alone, 21.4% with gemfibrozil, and 20.0% with rifampicin, though all reported events were mild, mostly unrelated to the study drug, and no deaths or serious adverse events were recorded.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  },
+  {
+   "text": "Based on these findings, the authors recommend avoiding potent or moderate CYP2C8 inhibitors with tolebrutinib to keep drug exposure below the level seen at the highest tested safe dose of 240 mg.",
+   "fact_ids": [
+    "f9"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-21T16:14:26+00:00"
+ }
+}

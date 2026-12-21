@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1002/mp.70797",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "f5513a9b57d44284",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-21T15:39:07+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study introduces a method using a neural network to calculate the specific projection matrix needed for cone-beam CT scanners.",
+   "subject": "computational"
+  },
+  {
+   "id": "f2",
+   "statement": "This new approach is designed to be easier to scale than traditional methods because it does not need manual steps to identify markers or extract coordinates.",
+   "subject": "computational"
+  },
+  {
+   "id": "f3",
+   "statement": "The method adjusts the projection matrix by optimizing nine specific geometric parameters based on a starting estimate from the system's known configuration.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "The neural network is trained by comparing actual images of a calibration object with computer-generated simulations to reduce the difference between them.",
+   "subject": "computational"
+  },
+  {
+   "id": "f5",
+   "statement": "In computer simulations of circular and sineSpin scan paths, the new method estimated geometry parameters more accurately and had lower error than the standard analytic method.",
+   "subject": "computational"
+  },
+  {
+   "id": "f6",
+   "statement": "Tests on real physical scanners showed that the new method produced better image agreement and reconstruction quality compared to analytic calibration.",
+   "subject": "other"
+  },
+  {
+   "id": "f7",
+   "statement": "The calibration method worked effectively even when the markers on the dense test object overlapped.",
+   "subject": "other"
+  },
+  {
+   "id": "f8",
+   "statement": "The system can be set up for different scanner geometries, but it requires specific fitting for each individual device being calibrated.",
+   "subject": "computational"
+  }
+ ],
+ "rejected": []
+}

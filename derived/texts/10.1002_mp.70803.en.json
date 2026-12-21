@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1002/mp.70803",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "02ca56769ae79856",
+ "generated_at": "2026-12-21T15:57:57+00:00",
+ "word_count": 116,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers developed a deep learning framework to predict radiation doses for volumetric modulated arc therapy, training the model on data from 16 patients and validating it on 4 patients across head and neck, brain, lung, and prostate sites.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "The dataset comprised 2,411 training sub-arcs and 427 validation sub-arcs, each spanning 2 degrees and calculated using a Monte Carlo dose engine.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Performance was evaluated on 11 independent patients by comparing predicted doses against Monte Carlo calculations and AcurosXB algorithm results using gamma analysis.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Medium and large matrix sizes achieved 2%/2mm gamma passing rates between 96.1% and 96.8% relative to Monte Carlo data, while the complete calculation process took between 2.4 and 4.7 seconds per arc.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-21T16:13:26+00:00"
+ }
+}

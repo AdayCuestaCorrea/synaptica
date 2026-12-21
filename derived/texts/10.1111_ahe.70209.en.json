@@ -1,0 +1,53 @@
+{
+ "study_id": "10.1111/ahe.70209",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "b34642df5d188032",
+ "generated_at": "2026-12-21T16:08:10+00:00",
+ "word_count": 132,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers examined the chemosensory tissues of five juvenile male Horsfield's treeshrews using antibody-based staining to locate specific G protein components associated with smell and pheromone receptors.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "The primary olfactory tissue was situated in the upper inner nasal cavity, while the vomeronasal organ lay at the base of the nasal divider, corresponding to a brain region comprising a main and an accessory bulb.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Although the G protein part linked to main smell receptors appeared in the main olfactory bulb, the components linked to vomeronasal receptors were not detected in the vomeronasal organ or accessory bulb using these methods.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "These findings provide preliminary insights into the organization of the chemosensory system in young males, though further studies across different ages, sexes, and molecular tools are required to determine the functional roles of these proteins.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-21T16:15:26+00:00"
+ }
+}

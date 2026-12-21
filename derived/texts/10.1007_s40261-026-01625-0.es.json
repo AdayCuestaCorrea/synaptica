@@ -1,0 +1,59 @@
+{
+ "study_id": "10.1007/s40261-026-01625-0",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "1b45ada0f7a442a0",
+ "generated_at": "2026-12-21T16:03:03+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Un ensayo clínico con treinta hombres evaluó cómo la administración conjunta de tolebrutinib con gemfibrozilo o rifampicina afectaba a la farmacocinética del fármaco, siguiendo los participantes pautas de dosificación específicas de varios días para cada cohorte de interacción.",
+   "fact_ids": [
+    "f1",
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "Los investigadores midieron la concentración plasmática máxima y la exposición total de tolebrutinib y su metabolito activo M2, observando que el gemfibrozilo aumentaba los niveles pico del fármaco progenitor unas 5,4 veces y la exposición total 8,4 veces, mientras reducía drásticamente los niveles de M2.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "En cambio, la rifampicina reducía la concentración pico y la exposición total de tolebrutinib en un factor de 6, y disminuía el metabolito M2 en factores de 1,9 y 2,4.",
+   "fact_ids": [
+    "f6"
+   ]
+  },
+  {
+   "text": "Los eventos adversos se produjeron en el 6,7 % de los participantes que tomaban tolebrutinib solo, en el 21,4 % con gemfibrozilo y en el 20,0 % con rifampicina, aunque todos los eventos informados fueron leves, en su mayoría no relacionados con el fármaco del estudio, y no se registraron muertes ni eventos adversos graves.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  },
+  {
+   "text": "Basándose en estos hallazgos, los autores recomiendan evitar los inhibidores potentes o moderados de CYP2C8 con tolebrutinib para mantener la exposición al fármaco por debajo del nivel observado con la dosis segura más alta probada de 240 mg.",
+   "fact_ids": [
+    "f9"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-21T16:14:26+00:00"
+ }
+}

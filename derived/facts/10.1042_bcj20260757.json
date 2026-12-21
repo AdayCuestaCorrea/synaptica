@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1042/bcj20260757",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "f786e2279f22bdf0",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-21T15:43:20+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study examined seven specific mutations in the human neurofilament light chain protein to see how they affect the protein's ability to form filaments.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "Researchers used a combination of lab techniques, including electron microscopy and light scattering, to measure the physical properties of the mutated proteins.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "The mutations tested did not change the basic twisted shape of the individual protein strands.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "Specific mutations, including E90K and L268P/R, significantly blocked the initial steps of the protein strands joining together in low-salt conditions.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "Among the tested variants, the N272K mutation produced filaments that looked most like the normal, unmutated protein.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "Other mutations resulted in broken filaments, faulty connections, or large clumps of protein.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": []
+}

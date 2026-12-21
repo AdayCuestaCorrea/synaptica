@@ -1,0 +1,53 @@
+{
+ "study_id": "10.1002/mp.70797",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "377cff9dccedee58",
+ "generated_at": "2026-12-21T15:54:53+00:00",
+ "word_count": 162,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "A new computational method uses a neural network, trained by minimizing the difference between actual images of a calibration object and computer-generated simulations, to calculate the specific projection matrix required for cone-beam CT scanners.",
+   "fact_ids": [
+    "f1",
+    "f4"
+   ]
+  },
+  {
+   "text": "This approach is designed to be easier to scale than traditional methods because it avoids manual steps to identify markers or extract coordinates, instead adjusting the projection matrix by optimizing nine specific geometric parameters based on a starting estimate from the system's known configuration.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "In computer simulations of circular and sineSpin scan paths, the new method estimated geometry parameters more accurately and had lower error than the standard analytic method, while tests on real physical scanners showed that it produced better image agreement and reconstruction quality compared to analytic calibration.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "The calibration method worked effectively even when the markers on the dense test object overlapped, although the system requires specific fitting for each individual device being calibrated despite its ability to be set up for different scanner geometries.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-21T16:13:25+00:00"
+ }
+}

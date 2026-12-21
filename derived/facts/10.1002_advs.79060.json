@@ -1,0 +1,34 @@
+{
+ "study_id": "10.1002/advs.79060",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "b5b49db2080f5313",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-21T15:47:30+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study presents a new computational tool called DICE, which is a type of artificial intelligence model designed to analyze how immune cells change and develop.",
+   "subject": "computational"
+  },
+  {
+   "id": "f2",
+   "statement": "The model was built using detailed data from individual cells and organized based on existing scientific knowledge about how immune cells grow and change.",
+   "subject": "computational"
+  },
+  {
+   "id": "f3",
+   "statement": "The tool was tested on large groups of cancer patients from many different tumor types and performed better than other current advanced computer programs.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "The analysis showed different patterns of immune cell development depending on the specific type of cancer, and identified the genes involved in these changes.",
+   "subject": "computational"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote"
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "study_id": "10.1002/mp.70803",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "02ca56769ae79856",
+ "generated_at": "2026-12-21T15:57:57+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 2: words not in the Spanish dictionary ['subarcos', 'subarcos']"
+ ],
+ "sentences": [
+  {
+   "text": "Los investigadores desarrollaron un marco de aprendizaje profundo para predecir las dosis de radiación en la terapia de arco modulado volumétrico, entrenando el modelo con datos de 16 pacientes y validándolo en 4 pacientes de las zonas de cabeza y cuello, cerebro, pulmón y próstata.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "El conjunto de datos constaba de 2411 subarcos de entrenamiento y 427 subarcos de validación, cada uno de 2 grados de amplitud y calculados mediante un motor de dosis de Monte Carlo.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "El rendimiento se evaluó en 11 pacientes independientes comparando las dosis predichas con los cálculos de Monte Carlo y los resultados del algoritmo AcurosXB, utilizando un análisis gamma.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Los tamaños de matriz medianos y grandes alcanzaron tasas de superación gamma del 2%/2 mm entre el 96,1 % y el 96,8 % respecto a los datos de Monte Carlo, mientras que el proceso completo de cálculo tardaba entre 2,4 y 4,7 segundos por arco.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-21T16:13:23+00:00"
+}

@@ -1,0 +1,50 @@
+{
+ "study_id": "10.1002/mp.70803",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "a8a4e4e230d2edd8",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-21T15:40:10+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study developed a deep learning framework that uses sub-arc inputs to predict radiation doses for volumetric modulated arc therapy.",
+   "subject": "computational"
+  },
+  {
+   "id": "f2",
+   "statement": "The model was trained on dose data from 16 patients and validated on 4 patients, covering treatment sites including head and neck, brain, lung, and prostate.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The training data consisted of 2,411 sub-arcs and 427 validation sub-arcs, each spanning 2 degrees, calculated using a Monte Carlo dose engine.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "The performance of the model was tested on 11 patients who were not included in the training or validation sets.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The predicted doses were compared against Monte Carlo calculations and AcurosXB algorithm results using gamma analysis.",
+   "subject": "computational"
+  },
+  {
+   "id": "f6",
+   "statement": "Medium and large matrix sizes yielded the highest accuracy, with 2%/2mm gamma passing rates between 96.1% and 96.8% when compared to Monte Carlo data.",
+   "subject": "computational"
+  },
+  {
+   "id": "f7",
+   "statement": "The complete dose calculation process, including file input, took between 2.4 and 4.7 seconds per arc.",
+   "subject": "computational"
+  }
+ ],
+ "rejected": [
+  "statement copies the source wording",
+  "statement copies the source wording"
+ ]
+}

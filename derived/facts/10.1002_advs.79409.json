@@ -1,0 +1,37 @@
+{
+ "study_id": "10.1002/advs.79409",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "da2f4e6efecd6350",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-21T15:52:41+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used a rat model of acute spinal cord injury to test a new treatment.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Mesenchymal stem cells were genetically modified to produce more of a protein called clMagR, which helped them survive in environments with high iron levels.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "A non-invasive magnetic stimulation was applied to encourage the stem cells to send healthy mitochondria to damaged nerve cells.",
+   "subject": "other"
+  },
+  {
+   "id": "f4",
+   "statement": "The combination of the modified stem cells and magnetic stimulation led to better recovery of movement in the injured rats.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "The treatment worked by helping the stem cells transfer mitochondria to the injured neurons, which supported the neurons' energy production.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": []
+}

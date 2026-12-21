@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1002/advs.78632",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "0743f77741254175",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-21T15:46:28+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study presents a two-dimensional molybdenum disulfide device that shows memory effects dependent on its previous optical history and can be reset using light.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "Spectroscopic analysis confirmed the material was a single atomic layer and identified two competing types of light-emitting particle states within it.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "Shining light on a fresh area of the material increased its brightness and shifted the color toward the red end of the spectrum as one type of particle state became more dominant.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "Applying a stronger light pulse to an already activated area dimmed the emission and shifted the color toward the blue end by reducing the dominant particle state.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "A sequence of writing, reading, and erasing light pulses allowed the researchers to reversibly strengthen, weaken, and reset the device's memory state.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "Earlier similar devices mostly relied on the material naturally fading after being excited, offering little direct control over how the memory state changed.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": []
+}

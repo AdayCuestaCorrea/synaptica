@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1002/advs.79335",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "b91457cbecb24748",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-21T15:50:37+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The level of the protein SRSF10 went up in specific brain cells after a stroke-like injury in living animals and in lab-grown cells.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Removing the SRSF10 gene from these brain cells made the loss of nerve connections and long-term brain problems worse after the injury.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "The study found that a protein called ABCA1 acts as a tool for SRSF10 and helps drive the process of brain cells eating nerve connections.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "Turning off the ABCA1 gene fixed the abnormal eating of nerve connections that happened when SRSF10 was missing.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "SRSF10 works by changing how the genetic instructions for ABCA1 are processed, which keeps the amount of ABCA1 protein low.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "Putting SRSF10 back into the brain cells lowered the loss of nerve connections and led to better memory and thinking skills after the stroke.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

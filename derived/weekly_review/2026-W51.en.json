@@ -1,0 +1,102 @@
+{
+ "week": "2026-W51",
+ "studies": [
+  "pmid:43210071",
+  "10.1002/epd2.70515",
+  "10.1111/jar.70345",
+  "10.1212/nxi.0000000000200705",
+  "10.1111/bdi.70240",
+  "10.1016/j.afjem.2026.101325",
+  "10.1007/s10484-026-09820-7",
+  "10.1073/pnas.2632265123"
+ ],
+ "input_hash": "7baa4307d05701cb",
+ "prompt_version": "weekly-en-v1 (from s5-write-en-v2, for the weekly summary of plan step 25)+s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)+s5-judge-v2 (v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-21T16:15:27+00:00",
+ "lang": "en",
+ "status": "failed",
+ "problems": [
+  "sentence 8: numbers not in the cited facts: ['107']",
+  "sentence 9: numbers not in the cited facts: ['368']"
+ ],
+ "sentences": [
+  {
+   "text": "A peer-reviewed study tracked pregnant women without sleep apnea, finding that 43% developed the condition by the third trimester.",
+   "fact_ids": [
+    "s1-f1",
+    "s1-f2"
+   ]
+  },
+  {
+   "text": "In this group, lower total cortisol output was associated with the severity of sleep apnea and oxygen drops.",
+   "fact_ids": [
+    "s1-f5",
+    "s1-f6"
+   ]
+  },
+  {
+   "text": "Another analysis used EEG data from 23 patients with triphasic waves to measure brain network connection strength and direction.",
+   "fact_ids": [
+    "s2-f1",
+    "s2-f3"
+   ]
+  },
+  {
+   "text": "These patients showed no consistent changes in synchronization or clear directional information flow compared to their background activity.",
+   "fact_ids": [
+    "s2-f4",
+    "s2-f6"
+   ]
+  },
+  {
+   "text": "Researchers tested a new exposure therapy called 'Brave in Action' with thirteen teenagers, eleven of whom had autism.",
+   "fact_ids": [
+    "s3-f2",
+    "s3-f4"
+   ]
+  },
+  {
+   "text": "Most participants experienced a significant drop in specific anxiety levels, suggesting the therapy could be effective for this group.",
+   "fact_ids": [
+    "s3-f6",
+    "s3-f7"
+   ]
+  },
+  {
+   "text": "A new blood test using live cells detected specific antibodies, removing false positives seen with older methods while catching most true cases.",
+   "fact_ids": [
+    "s4-f1",
+    "s4-f6"
+   ]
+  },
+  {
+   "text": "In a study of 107 healthy people, waking up at night was associated with higher mania scores, while older age was linked to lower scores.",
+   "fact_ids": [
+    "s5-f5",
+    "s5-f7"
+   ]
+  },
+  {
+   "text": "A review of 368 patients in Ethiopia found that death was associated with severe brain injury and a lack of medical care before arrival.",
+   "fact_ids": [
+    "s6-f1",
+    "s6-f3"
+   ]
+  },
+  {
+   "text": "Thirty-six participants in a golf task showed that those told they were above average needed fewer practice attempts to reach their goal.",
+   "fact_ids": [
+    "s7-f2",
+    "s7-f6"
+   ]
+  },
+  {
+   "text": "Finally, a computational tool called SpaceExpress was tested on honey bees and mice to find gene expression changes across tissue locations.",
+   "fact_ids": [
+    "s8-f1",
+    "s8-f4"
+   ]
+  }
+ ]
+}

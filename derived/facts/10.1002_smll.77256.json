@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1002/smll.77256",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "273875fbcf841a48",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-21T15:41:12+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study developed a device that combines human stem cell-derived neurons with carbon nanotubes to detect dopamine directly in the culture.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "The carbon nanotubes in the device helped increase the sensing area, speed up the chemical reaction for detecting dopamine, and encouraged the cells to develop into a specific type of dopamine-producing neuron.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "The researchers used genetic, chemical, electrical, and imaging tests to confirm that the cells were functioning as dopamine neurons.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "Neurons grown on the carbon nanotube surface showed a higher percentage of cells expressing both a dopamine marker and a neuron marker compared to the control group.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "Electrochemical methods were used to measure dopamine levels in the fluid around the cells and to verify that the cells released dopamine when stimulated by specific chemicals.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "After the electrical measurements were taken, the neurons kept their normal shape and continued to express the dopamine marker.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": []
+}

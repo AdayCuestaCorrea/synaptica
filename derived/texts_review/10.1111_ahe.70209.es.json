@@ -1,0 +1,45 @@
+{
+ "study_id": "10.1111/ahe.70209",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "b34642df5d188032",
+ "generated_at": "2026-12-21T16:08:10+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 1: words not in the Spanish dictionary ['quimiosensoriales']",
+  "sentence 4: words not in the Spanish dictionary ['quimiosensorial']"
+ ],
+ "sentences": [
+  {
+   "text": "Los investigadores examinaron los tejidos quimiosensoriales de cinco machos jóvenes de treeshrew de Horsfield mediante tinciones basadas en anticuerpos para localizar componentes específicos de proteínas G asociados con los receptores del olfato y las feromonas.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "El tejido olfativo primario se situaba en la parte superior de la cavidad nasal interna, mientras que el órgano vomeronasal se encontraba en la base del tabique nasal, correspondiendo a una región cerebral compuesta por un bulbo principal y uno accesorio.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Aunque la parte de la proteína G vinculada a los receptores del olfato principal apareció en el bulbo olfativo principal, los componentes vinculados a los receptores vomeronasales no se detectaron en el órgano vomeronasal ni en el bulbo accesorio mediante estos métodos.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Estos hallazgos ofrecen una visión preliminar de la organización del sistema quimiosensorial en machos jóvenes, aunque se requieren más estudios en distintas edades, sexos y con herramientas moleculares para determinar las funciones de estas proteínas.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-21T16:13:24+00:00"
+}

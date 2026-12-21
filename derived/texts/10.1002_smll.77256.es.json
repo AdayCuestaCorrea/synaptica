@@ -1,0 +1,56 @@
+{
+ "study_id": "10.1002/smll.77256",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "5dbb79c1f0e129b6",
+ "generated_at": "2026-12-21T16:01:00+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores desarrollaron un dispositivo que combina neuronas derivadas de células madre humanas con nanotubos de carbono para detectar la dopamina directamente en el cultivo.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Los nanotubos de carbono aumentaron el área de detección, aceleraron la reacción química para identificar la dopamina y estimularon a las células a diferenciarse en un tipo específico de neurona productora de dopamina.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Mediante pruebas genéticas, químicas, eléctricas y de imagen, el equipo confirmó que las neuronas cultivadas sobre la superficie de los nanotubos mostraban un mayor porcentaje de células que expresaban tanto un marcador de dopamina como un marcador neuronal, en comparación con el grupo de control.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Los métodos electroquímicos midieron los niveles de dopamina en el fluido circundante y verificaron que las células liberaban dopamina al ser estimuladas por sustancias químicas específicas.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "Tras realizar las mediciones eléctricas, las neuronas conservaron su forma normal y siguieron expresando el marcador de dopamina.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-21T16:14:26+00:00"
+ }
+}

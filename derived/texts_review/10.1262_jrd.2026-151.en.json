@@ -1,0 +1,48 @@
+{
+ "study_id": "10.1262/jrd.2026-151",
+ "lang": "en",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "aeb5d810f2b4f38d",
+ "generated_at": "2026-12-21T16:11:17+00:00",
+ "word_count": 207,
+ "problems": [
+  "too long: 207 words (max 180)",
+  "sentence 1: drops the caution of its facts (may, suggests, possibly…)"
+ ],
+ "sentences": [
+  {
+   "text": "Using cell experiments, gene editing, and injections into mouse embryos, researchers compared how retinoic acid affects the growth of neural stem cells in humans and mice.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "A concentration of 50 nM retinoic acid strongly increased the division of human neural stem cells, but it did not significantly affect mouse neural stem cells unless the dose was much higher than normal.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Blocking the TWIST1 gene stopped the growth boost caused by retinoic acid in human cells, yet adding extra FOXM1 protein restored the growth, while in mouse neural stem cells, the TWIST1 gene also helped cells divide and triggered the production of the Foxm1 protein.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Although TWIST1 increased the number of dividing cells in living mouse embryos, the lack of response to normal retinoic acid levels suggests the difference between species happens before the TWIST1 step, and removing the HIF1A gene prevented retinoic acid from activating TWIST1 or causing cell growth, but forcing TWIST1 to be active brought the growth back.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "The research identifies a specific chain of genes (HIF1A, TWIST1, FOXM1) that drives human neural stem cell growth in response to retinoic acid, while noting that TWIST1 promotes growth in both species.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ]
+}

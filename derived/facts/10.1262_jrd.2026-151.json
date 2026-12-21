@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1262/jrd.2026-151",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "ae61aef5c2fd776e",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-21T15:45:25+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study compared how retinoic acid affects the growth of neural stem cells in humans and mice using cell experiments, gene editing, and injections into mouse embryos.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "A concentration of 50 nM retinoic acid strongly increased the division of human neural stem cells, but it did not significantly affect mouse neural stem cells unless the dose was much higher than normal.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "Blocking the TWIST1 gene stopped the growth boost caused by retinoic acid in human cells, but adding extra FOXM1 protein restored the growth.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "In mouse neural stem cells, the TWIST1 gene also helped cells divide and triggered the production of the Foxm1 protein.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "Although TWIST1 increased the number of dividing cells in living mouse embryos, the lack of response to normal retinoic acid levels suggests the difference between species happens before the TWIST1 step.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "Removing the HIF1A gene prevented retinoic acid from activating TWIST1 or causing cell growth, but forcing TWIST1 to be active brought the growth back.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f7",
+   "statement": "The research identifies a specific chain of genes (HIF1A, TWIST1, FOXM1) that drives human neural stem cell growth in response to retinoic acid, while noting that TWIST1 promotes growth in both species.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": []
+}

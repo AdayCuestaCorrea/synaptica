@@ -1,0 +1,56 @@
+{
+ "study_id": "10.1002/smll.77256",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "5dbb79c1f0e129b6",
+ "generated_at": "2026-12-21T16:01:00+00:00",
+ "word_count": 124,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers developed a device that combines human stem cell-derived neurons with carbon nanotubes to detect dopamine directly in the culture.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "The carbon nanotubes increased the sensing area, accelerated the chemical reaction for dopamine detection, and encouraged the cells to develop into a specific type of dopamine-producing neuron.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Using genetic, chemical, electrical, and imaging tests, the team confirmed that neurons grown on the nanotube surface showed a higher percentage of cells expressing both a dopamine marker and a neuron marker compared to the control group.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Electrochemical methods measured dopamine levels in the surrounding fluid and verified that the cells released dopamine when stimulated by specific chemicals.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "After the electrical measurements were taken, the neurons kept their normal shape and continued to express the dopamine marker.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-21T16:14:26+00:00"
+ }
+}

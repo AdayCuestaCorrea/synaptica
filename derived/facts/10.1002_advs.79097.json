@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1002/advs.79097",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "655ff81c8141f859",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-21T15:48:31+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study presents a new computational framework called PRIME that merges three techniques to align large datasets of gene activity.",
+   "subject": "computational"
+  },
+  {
+   "id": "f2",
+   "statement": "Previous tools for combining these datasets usually focus on either removing technical noise or keeping local patterns, and rarely use the physical location of cells.",
+   "subject": "computational"
+  },
+  {
+   "id": "f3",
+   "statement": "In various test scenarios, the new method performed better than current leading tools at fixing technical differences and keeping biological signals intact.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "The method successfully kept the natural progression of blood cell development clear in a dataset built from eight human donors.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The tool also maintained the layered structure of the brain's prefrontal cortex in spatial data.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "In a dataset of over one million cells, the method found known links between drugs and their targets while reducing unwanted technical variations.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f7",
+   "statement": "The authors conclude that their framework is capable of handling the large scale of modern genomic atlases.",
+   "subject": "computational"
+  }
+ ],
+ "rejected": []
+}

@@ -1,0 +1,59 @@
+{
+ "study_id": "10.1007/s40261-026-01625-0",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "3db2de22ad167e78",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-21T15:42:18+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Thirty men were enrolled in the trial, with 15 assigned to each of the two drug interaction cohorts, and 29 completed the study.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "In the gemfibrozil group, participants took a single 60 mg dose of tolebrutinib, then 600 mg of gemfibrozil twice daily for six days, ending with another 60 mg dose of tolebrutinib.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The rifampicin group followed a similar schedule, taking 600 mg of rifampicin once daily for eight days alongside tolebrutinib.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Researchers measured the maximum plasma concentration and total exposure (area under the curve) of tolebrutinib and its active metabolite M2.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "Taking gemfibrozil with tolebrutinib increased the drug's peak levels by about 5.4 times and total exposure by 8.4 times, while drastically reducing the levels of its active metabolite M2.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "Rifampicin reduced the peak concentration and total exposure of tolebrutinib by a factor of 6, and reduced the metabolite M2 by factors of 1.9 and 2.4.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "Adverse events occurred in 6.7% of participants taking tolebrutinib alone, 21.4% with gemfibrozil, and 20.0% with rifampicin.",
+   "subject": "humans"
+  },
+  {
+   "id": "f8",
+   "statement": "All reported adverse events were mild, mostly unrelated to the study drug, and no deaths or serious adverse events were recorded.",
+   "subject": "humans"
+  },
+  {
+   "id": "f9",
+   "statement": "The authors recommend avoiding potent or moderate CYP2C8 inhibitors with tolebrutinib to keep drug exposure below the level seen at the highest tested safe dose of 240 mg.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "quote not found verbatim in the source"
+ ]
+}

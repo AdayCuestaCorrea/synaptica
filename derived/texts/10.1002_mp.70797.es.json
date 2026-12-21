@@ -1,0 +1,53 @@
+{
+ "study_id": "10.1002/mp.70797",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "377cff9dccedee58",
+ "generated_at": "2026-12-21T15:54:53+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Un nuevo método computacional emplea una red neuronal, entrenada minimizando la diferencia entre las imágenes reales de un objeto de calibración y las simulaciones generadas por ordenador, para calcular la matriz de proyección específica necesaria para los escáneres de TC de haz cónico.",
+   "fact_ids": [
+    "f1",
+    "f4"
+   ]
+  },
+  {
+   "text": "Este enfoque está diseñado para ser más escalable que los métodos tradicionales, ya que evita los pasos manuales de identificación de marcadores o extracción de coordenadas, ajustando en su lugar la matriz de proyección optimizando nueve parámetros geométricos específicos a partir de una estimación inicial basada en la configuración conocida del sistema.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "En simulaciones informáticas de trayectorias de escaneo circulares y de tipo sineSpin, el nuevo método estimó los parámetros geométricos con mayor precisión y menor error que el método analítico estándar, mientras que las pruebas en escáneres físicos reales mostraron que producía una mejor concordancia de imagen y calidad de reconstrucción en comparación con la calibración analítica.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "El método de calibración funcionó de manera efectiva incluso cuando los marcadores del objeto de prueba denso se solapaban, aunque el sistema requiere un ajuste específico para cada dispositivo individual que se calibra, a pesar de su capacidad para configurarse para diferentes geometrías de escáner.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-21T16:13:25+00:00"
+ }
+}

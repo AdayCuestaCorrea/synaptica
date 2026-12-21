@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1002/ddr.70425",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "77b2cb3e8f467f63",
+ "generated_at": "2026-12-21T15:53:45+00:00",
+ "word_count": 106,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers investigated how Avenanthramide-C affects propofol-induced cognitive impairment using HT22 cells and aged C57BL/6 mice, measuring gene and protein levels via qRT-PCR, immunoblotting, and immunohistochemistry while assessing mouse cognition with the Morris water maze.",
+   "fact_ids": [
+    "f1",
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "In the cellular model, propofol triggered cuproptosis, a specific form of cell death, an effect that was reduced when the HT22 cells were treated with Avenanthramide-C.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "In the animal model, Avenanthramide-C lessened both the cuproptosis in hippocampal neurons and the cognitive problems caused by propofol.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "The authors conclude that Avenanthramide-C reduces neuronal cuproptosis and cognitive impairment by lowering PLIN4 levels and triggering the Nrf2 pathway.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-21T16:13:25+00:00"
+ }
+}

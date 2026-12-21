@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1002/advs.79228",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "31ea342a296345f8",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-21T15:49:33+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study analyzed brain scan data from 34,910 people in the UK Biobank to see how brain information processing changes with age.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Researchers used a mathematical method called Integrated Information Decomposition to measure specific types of information sharing, known as synergy and redundancy, in brain activity signals.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "In brain areas that process basic senses, the amount of overlapping information (redundancy) went down while the amount of unique, combined information (synergy) went up as people aged.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "In higher-level brain networks that combine different types of information, both redundancy and synergy increased with age.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The level of redundancy in basic sensory brain areas was linked to genetic differences related to brain development and to environmental and lifestyle factors.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "Lower levels of redundancy in these sensory areas were associated with signs of inflammation and worse mental health in older participants.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "Synergy in higher-order brain networks was associated with fluid intelligence, specific genetic variations, and metabolic conditions like high blood sugar and diabetes.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

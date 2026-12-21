@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1002/advs.79381",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "24270503a1d29e3b",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-21T15:51:39+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Mice with periodontitis caused by ligatures showed increased leakage in small blood vessels and higher levels of a specific protein fragment in the brain, pancreas, liver, and kidney.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "People with the condition had higher levels of mitochondrial DNA in their blood and more damage to that DNA compared to healthy individuals.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "After treatment, the levels of mitochondrial DNA and its damage decreased, and blood samples from treated patients caused less damage to human blood vessel cells grown in a lab.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "High amounts of mitochondrial DNA taken from patients' gum cells increased the production of harmful oxygen molecules and the breakdown of a specific protein in the cells.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "Blocking the activity of the gasdermin D protein or removing the harmful oxygen molecules reduced the damage to the cell barriers.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "Adding a specific amount of mitochondrial DNA to the cells restored the barrier damage, but adding the same amount of nuclear DNA did not have this effect.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f7",
+   "statement": "At the average level of mitochondrial DNA found in untreated patient blood, only the damaged form of the DNA partially caused injury, while the undamaged form did not.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f8",
+   "statement": "The results suggest that mitochondrial DNA moving through the blood is involved in the damage to small blood vessels in multiple organs associated with periodontitis.",
+   "subject": "other"
+  }
+ ],
+ "rejected": []
+}
