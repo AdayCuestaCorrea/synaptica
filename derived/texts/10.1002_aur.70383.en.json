@@ -1,0 +1,59 @@
+{
+ "study_id": "10.1002/aur.70383",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "77c8ba4e8e3e0247",
+ "generated_at": "2026-12-22T14:42:43+00:00",
+ "word_count": 169,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers used high-density EEG to examine how the brain adapts to repeated touch in fifty adults aged 18 to 44, split evenly between autistic and neurotypical groups, who felt four short vibrations on their index finger while watching silent videos.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "The study measured an early brain signal linked to basic touch recognition, which was similar in both groups and did not change much with repeated vibrations, alongside a later signal associated with attention and context.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "While the later brain signal was significantly stronger in the autistic group, both groups responded more strongly to the first vibration in a sequence than to subsequent ones, indicating a reset of sensitivity between sequences.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Autistic participants exhibited stronger responses to the first vibration, suggesting their brains become more sensitive again between sequences rather than failing to adapt, although the link between this activity and clinical scores for autistic traits or tactile sensitivity was weak.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  },
+  {
+   "text": "The authors conclude that autistic adults have stronger higher-level brain responses to touch while still showing normal short-term adaptation.",
+   "fact_ids": [
+    "f9"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-22T14:57:06+00:00"
+ }
+}

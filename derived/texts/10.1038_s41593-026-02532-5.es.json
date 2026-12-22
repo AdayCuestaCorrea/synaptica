@@ -1,0 +1,56 @@
+{
+ "study_id": "10.1038/s41593-026-02532-5",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "21446d29af79d9b8",
+ "generated_at": "2026-12-22T14:35:24+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores emplearon un modelo de ratón en el que se inyectaron células de cáncer de páncreas en los nervios para inducir una condición de invasión perineural.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "En células de Schwann de ratones y humanos, la activación de la proteína PIEZO1 provocó la entrada de calcio y aumentó la producción de la proteína FGF9, mientras que el bloqueo de esta proteína detuvo la sensibilidad al dolor en los animales.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "En muestras de personas con cáncer de páncreas, los nervios afectados por el tumor presentaban niveles más altos de FGF9 que los nervios no invadidos, y este nivel se asociaba con la intensidad del dolor que experimentaba el paciente.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "El análisis de los neuronas sensoriales sugirió que la señalización de FGF9 modifica la acidez interna de las células, lo que las hace más propensas a emitir señales de dolor a través de canales iónicos específicos.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "Los autores concluyen que los resultados señalan una vía de comunicación entre las células de Schwann y las neuronas sensoriales como un posible objetivo para tratar el dolor causado por este tipo de cáncer.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-22T14:56:06+00:00"
+ }
+}

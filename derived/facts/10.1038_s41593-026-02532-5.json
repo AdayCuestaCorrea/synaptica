@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1038/s41593-026-02532-5",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "7b21d9c24264ff97",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-22T14:20:48+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used a mouse model where pancreatic cancer cells were injected into nerves to create a condition of perineural invasion.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Activating the PIEZO1 protein in Schwann cells from mice and humans caused calcium to enter the cells, and blocking this protein stopped pain sensitivity in the animals.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "Gene expression analysis showed that turning on PIEZO1 in Schwann cells leads to increased production of a protein called FGF9.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "In samples from people with pancreatic cancer, nerves affected by the tumor had higher levels of FGF9 than nerves that were not invaded, and this level was linked to how much pain the patient felt.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "Analysis of sensory neurons suggested that FGF9 signaling changes the internal acidity of the cells, which makes them more likely to fire pain signals through specific ion channels.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "The results point to a communication pathway between Schwann cells and sensory neurons as a possible target for treating pain caused by this type of cancer.",
+   "subject": "other"
+  }
+ ],
+ "rejected": []
+}

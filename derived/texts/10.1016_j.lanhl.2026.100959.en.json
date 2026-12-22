@@ -1,0 +1,58 @@
+{
+ "study_id": "10.1016/j.lanhl.2026.100959",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "c5bcf91b88ff714a",
+ "generated_at": "2026-12-22T14:49:53+00:00",
+ "word_count": 121,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "A retrospective analysis of the Whitehall II cohort examined UK civil servants who were on average 52.6 years old at midlife assessment and 76.9 years old at follow-up.",
+   "fact_ids": [
+    "f1",
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "Researchers measured cerebrovascular reactivity, the brain's vascular response to increased carbon dioxide, using functional magnetic resonance imaging.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "A higher midlife dementia risk score was associated with lower cerebrovascular reactivity in the prefrontal cortex and both hippocampi, as well as smaller grey matter volume in the left hippocampus.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "This risk score was also linked to poorer executive function and episodic memory, with an indirect connection to left hippocampal volume mediated by cerebrovascular reactivity.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "Furthermore, cerebrovascular reactivity in the left hippocampus was indirectly associated with episodic and visuospatial memory through its relationship with hippocampal volume.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-22T14:58:07+00:00"
+ }
+}

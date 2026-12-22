@@ -1,0 +1,59 @@
+{
+ "study_id": "10.1002/aur.70383",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "77c8ba4e8e3e0247",
+ "generated_at": "2026-12-22T14:42:43+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores utilizaron electroencefalografía (EEG) de alta densidad para examinar cómo el cerebro se adapta al tacto repetido en cincuenta adultos de entre 18 y 44 años, divididos equitativamente en grupos autista y neurotípico, quienes sintieron cuatro vibraciones cortas en el dedo índice mientras veían vídeos sin sonido.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "El estudio midió una señal cerebral temprana vinculada al reconocimiento básico del tacto, que fue similar en ambos grupos y no cambió significativamente con las vibraciones repetidas, junto con una señal posterior asociada a la atención y al contexto.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Aunque la señal cerebral posterior fue significativamente más intensa en el grupo autista, ambos grupos respondieron con mayor fuerza a la primera vibración de una secuencia que a las siguientes, lo que indica un restablecimiento de la sensibilidad entre secuencias.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Los participantes autistas mostraron respuestas más fuertes a la primera vibración, lo que sugiere que sus cerebros vuelven a ser más sensibles entre secuencias en lugar de no adaptarse, aunque la relación entre esta actividad y las puntuaciones clínicas de rasgos autistas o sensibilidad táctil fue débil.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  },
+  {
+   "text": "Los autores concluyen que los adultos autistas presentan respuestas cerebrales de nivel superior más intensas al tacto, a pesar de mostrar una adaptación a corto plazo normal.",
+   "fact_ids": [
+    "f9"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-22T14:57:06+00:00"
+ }
+}

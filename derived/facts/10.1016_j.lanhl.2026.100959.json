@@ -1,0 +1,54 @@
+{
+ "study_id": "10.1016/j.lanhl.2026.100959",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "517557a7e6dc9d78",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-22T14:28:09+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study is a retrospective analysis of data from the Heart and Brain Study, which is part of the Whitehall II cohort of UK civil servants.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Participants were on average 52.6 years old when their midlife risk was assessed.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The later assessment took place when participants were on average 76.9 years old, roughly 24.3 years after the midlife check.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Cerebrovascular reactivity was measured using a type of brain scan (fMRI) while participants breathed air with extra carbon dioxide.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "A higher midlife dementia risk score was associated with lower cerebrovascular reactivity in the prefrontal cortex and both hippocampi, and with smaller grey matter volume in the left hippocampus.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "A higher midlife dementia risk score was also linked to poorer executive function and episodic memory in older age.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "The study found an indirect link between midlife dementia risk and left hippocampal volume that goes through cerebrovascular reactivity in that same brain region.",
+   "subject": "humans"
+  },
+  {
+   "id": "f8",
+   "statement": "Cerebrovascular reactivity in the left hippocampus was indirectly associated with episodic and visuospatial memory through its relationship with hippocampal volume.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote"
+ ]
+}

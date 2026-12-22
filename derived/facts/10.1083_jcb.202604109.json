@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1083/jcb.202604109",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "207f3e9aa0879d4f",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-22T14:34:21+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used live-cell imaging to track the timing of a specific type of cellular cleanup in rat brain cells exposed to mild stress.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "The researchers discovered that the cellular waste bags did not easily wrap around the damaged mitochondria, identifying a new bottleneck in the process.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "The damaged mitochondria stayed near the digestive compartments for much longer than earlier studies had suggested.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "The mitochondria targeted for removal showed higher levels of reactive oxygen species in their immediate vicinity.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "Treating the cells with an antioxidant that removes reactive oxygen species sped up the cleanup process and increased the interaction between mitochondria and lysosomes.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "The results suggest that chemical signals related to oxidation and reduction help explain why this cleanup mechanism is slow in neurons.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": []
+}

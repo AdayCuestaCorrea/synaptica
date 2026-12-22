@@ -1,0 +1,39 @@
+{
+ "study_id": "10.1073/pnas.2521801123",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "b2547528e5e89c14",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-22T14:32:17+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study uses a mathematical model to link animal movement with the neural dynamics of ring attractors, a structure found in navigation circuits.",
+   "subject": "computational"
+  },
+  {
+   "id": "f2",
+   "statement": "The researchers created a minimal model based on anatomical and functional assumptions to explore how neural activity and movement decisions influence each other.",
+   "subject": "computational"
+  },
+  {
+   "id": "f3",
+   "statement": "The model demonstrates that animals can switch to search behavior without sensory cues, move to decision-making when cues are present, and still search even with cues to explore more broadly.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "Spiral and expanding looping search patterns can result from a gradual weakening of goal-directed neural activity, caused by losing cues or active inhibition.",
+   "subject": "computational"
+  },
+  {
+   "id": "f5",
+   "statement": "The work offers a mathematical theory explaining how basic behavioral modes emerge from and affect underlying neural dynamics.",
+   "subject": "computational"
+  }
+ ],
+ "rejected": [
+  "quote not found verbatim in the source"
+ ]
+}

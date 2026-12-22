@@ -1,0 +1,32 @@
+{
+ "study_id": "10.1038/s41586-026-11434-2",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "715f738f12508438",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-22T14:22:52+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used a new method called qRIBOmap to measure 2,043 genes in brain tissue from young and old mice, finding changes in how genes are expressed and translated as the animals aged.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "The researchers found that the set of active proteins (translatome) changed more with age than the set of RNA messages (transcriptome), particularly in nerve cells, affecting genes like Sox4 and Ilf3 and processes related to synapses and immunity.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "In the cell bodies of neurons, the study observed a drop in protein production and a rise in signal recognition particles as the mice got older.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "The team developed a tool that allows scientists to look at both the RNA messages and the active proteins in the same individual cell at a very high level of detail.",
+   "subject": "other"
+  }
+ ],
+ "rejected": []
+}

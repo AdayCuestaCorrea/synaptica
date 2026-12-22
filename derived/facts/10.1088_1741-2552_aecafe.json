@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1088/1741-2552/aecafe",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "beda87cd8c83a4dc",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-22T14:35:24+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study examined 142 overnight recordings from 101 patients with focal drug-resistant epilepsy at nine different centers.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Sleep stages were labeled by certified neurophysiologists and also classified by an automated tool called SleepSEEG.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The automated tool matched human scoring 81% of the time for a 3-stage system and 68% of the time for a 5-stage system, while humans agreed with each other 88% and 78% of the time, respectively.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Recordings with more wakefulness and light sleep (N1) had lower agreement between the tool and humans, while sleep fragmentation and equipment type did not affect performance.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The number of brain areas covered by the electrodes was not significantly linked to how well the automated tool performed.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "The authors describe this as the largest multicenter validation to date, showing the tool works across different recording setups at nine centers.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

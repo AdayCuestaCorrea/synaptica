@@ -1,0 +1,39 @@
+{
+ "study_id": "10.1002/ejp.70485",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "6768ce112ce94f6f",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-22T14:25:59+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Participants received a 20-minute training on cognitive reappraisal at the beginning of the second session.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "People who received reappraisal training reported lower levels of pain and emotional distress than those in the control group.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "A measure of central sensitization called secondary hyperalgesia was lower in the second and third sessions, which occurred a week after the training.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The results showed that changing thoughts about pain or unrelated negative emotions can effectively lower pain sensitivity.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "This research offers the first experimental proof that this type of mental training can reduce central sensitization.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote"
+ ]
+}

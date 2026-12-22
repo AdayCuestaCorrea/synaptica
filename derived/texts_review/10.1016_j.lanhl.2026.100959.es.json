@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1016/j.lanhl.2026.100959",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "c5bcf91b88ff714a",
+ "generated_at": "2026-12-22T14:49:53+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 5: words not in the Spanish dictionary ['visuoespacial']"
+ ],
+ "sentences": [
+  {
+   "text": "Un análisis retrospectivo de la cohorte Whitehall II examinó a funcionarios civiles del Reino Unido que, en promedio, tenían 52,6 años en la evaluación de la edad media y 76,9 años en el seguimiento.",
+   "fact_ids": [
+    "f1",
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "Los investigadores midieron la reactividad cerebrovascular, es decir, la respuesta vascular del cerebro al aumento de dióxido de carbono, mediante resonancia magnética funcional.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "Una puntuación más alta de riesgo de demencia en la edad media se asoció con una menor reactividad cerebrovascular en la corteza prefrontal y en ambos hipocampos, así como con un menor volumen de materia gris en el hipocampo izquierdo.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "Esta puntuación de riesgo también se vinculó con un peor funcionamiento ejecutivo y memoria episódica, con una conexión indirecta con el volumen del hipocampo izquierdo mediada por la reactividad cerebrovascular.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "Además, la reactividad cerebrovascular en el hipocampo izquierdo se asoció indirectamente con la memoria episódica y visuoespacial a través de su relación con el volumen hipocampal.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-22T14:56:04+00:00"
+}

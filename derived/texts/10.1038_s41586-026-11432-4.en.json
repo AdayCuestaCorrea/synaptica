@@ -1,0 +1,55 @@
+{
+ "study_id": "10.1038/s41586-026-11432-4",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "c0bcf8793f333286",
+ "generated_at": "2026-12-22T14:36:37+00:00",
+ "word_count": 116,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers used a cell-based model combining human and chimpanzee DNA to compare how genes respond to activity in a controlled setting.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "In these neurons, more than half of the FOS binding sites, where the FOS protein attaches to DNA, were different between the two species, often due to a single letter change.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Genes that showed different activity levels between species often had nearby DNA regions where the FOS protein bound more or less strongly.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Blocking specific FOS binding sites that are unique to humans reduced the activity of nearby genes and changed how the neurons fired.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "The authors suggest that changes in FOS binding sites may help explain unique aspects of human brain development and plasticity.",
+   "fact_ids": [
+    "f5"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-22T14:56:06+00:00"
+ }
+}

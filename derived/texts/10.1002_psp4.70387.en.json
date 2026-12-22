@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1002/psp4.70387",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "80743998535b287c",
+ "generated_at": "2026-12-22T14:46:49+00:00",
+ "word_count": 121,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers constructed a population pharmacokinetic model for elinzanetant and its metabolites using data from three Phase 3 trials involving postmenopausal women with hot flashes to assess drug variability and receptor blocking.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "The analysis revealed that higher body mass index was associated with slower removal of the drug and one metabolite, while older age was linked to slower removal of that same metabolite.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "In contrast, race, liver or kidney function, and long-term use of certain weak enzyme inhibitors did not significantly affect the drug's pharmacokinetics or behavior in the body.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Computer simulations indicated that regular 120 mg dosing leads to sustained blocking of neurokinin-1 and neurokinin-3 receptors, and that missing one or two doses is unlikely to significantly reduce effectiveness.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-22T14:57:08+00:00"
+ }
+}

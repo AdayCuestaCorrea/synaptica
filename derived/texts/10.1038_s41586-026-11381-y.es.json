@@ -1,0 +1,43 @@
+{
+ "study_id": "10.1038/s41586-026-11381-y",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "4e7744fde7277850",
+ "generated_at": "2026-12-22T14:40:41+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "La Red de Censo Celular de la Iniciativa Cerebral ha elaborado un resumen exhaustivo de los datos y análisis sobre los circuitos neuronales del cerebro del ratón.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Esta investigación abarca todo el cerebro del ratón, detallando el mapeo de las proyecciones neuronales, la estructura de axones y dendritas individuales y la ubicación de los cuerpos celulares, todo ello clasificado por tipos celulares específicos.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Los conjuntos de datos generados se ponen a disposición de la comunidad científica y cuentan con el respaldo de atlas de referencia y análisis detallados que ofrecen una comprensión más precisa de la estructura del cerebro del ratón.",
+   "fact_ids": [
+    "f3"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-22T14:56:07+00:00"
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1038/s41421-026-00944-y",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "10457b868017cd84",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-22T14:31:16+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used a mouse model where chronic unpredictable mild stress was applied to trigger anxiety hyperarousal.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Stressed mice showed higher levels of the activity marker c-Fos in the laterodorsal tegmental nucleus.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Electrical recordings from isolated brain tissue revealed two different firing patterns in glutamatergic neurons of the laterodorsal tegmental nucleus.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "Neurons in the same brain region that release acetylcholine or GABA did not display the specific electrical pattern seen in glutamatergic cells.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "Stress exposure raised the share of glutamatergic neurons showing the long-lasting spiking pattern from 44% to 76%.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "Using light to trigger the specific firing pattern in unstressed mice resulted in behaviors similar to those seen in stressed animals.",
+   "subject": "animals"
+  },
+  {
+   "id": "f7",
+   "statement": "Signals from the lateral hypothalamus were shown to activate the specific neural circuit and cause anxiety-like behaviors.",
+   "subject": "animals"
+  },
+  {
+   "id": "f8",
+   "statement": "The stress protocol led to higher levels of the Cav3.1 protein in the targeted glutamatergic neurons.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f9",
+   "statement": "Blocking the specific calcium channels or reducing the Cav3.1 protein lessened the abnormal electrical activity and improved anxiety symptoms.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": []
+}

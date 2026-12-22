@@ -1,0 +1,43 @@
+{
+ "study_id": "10.1038/s41586-026-11381-y",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "4e7744fde7277850",
+ "generated_at": "2026-12-22T14:40:41+00:00",
+ "word_count": 85,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "The Brain Initiative Cell Census Network produced a comprehensive summary of data and analyses regarding the neural circuits of the mouse brain.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "This research covers the whole mouse brain, detailing the mapping of neural projections, the structure of individual axons and dendrites, and the location of cell bodies, all categorized by specific cell types.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "The generated data sets are made available to the scientific community and are supported by reference atlases and detailed analyses that provide a more detailed understanding of the mouse brain's structure.",
+   "fact_ids": [
+    "f3"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-22T14:56:07+00:00"
+ }
+}

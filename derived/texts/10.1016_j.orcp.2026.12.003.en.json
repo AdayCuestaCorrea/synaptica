@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1016/j.orcp.2026.12.003",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "86317691858fc6c9",
+ "generated_at": "2026-12-22T14:52:59+00:00",
+ "word_count": 129,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers investigated how pioglitazone, fenofibrate, and their combination affect leptin signaling in the brains of fifty-six adult male rats that were fed standard or high-fat diets for eight weeks before receiving oral drug treatments for four additional weeks.",
+   "fact_ids": [
+    "f1",
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "By measuring brain levels of leptin, specific receptors, and signaling proteins, the team found that a high-fat diet caused weight gain and altered brain chemistry, including higher leptin and lower activity of the JAK2/STAT3 signaling pathway.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Treating obese rats with pioglitazone or fenofibrate lowered body weight and improved blood lipids while restoring normal levels of key brain signaling proteins.",
+   "fact_ids": [
+    "f6"
+   ]
+  },
+  {
+   "text": "The authors note that because they did not measure food intake or energy use, the findings show molecular links rather than proof that the drugs fully restore leptin sensitivity.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-22T14:58:08+00:00"
+ }
+}
