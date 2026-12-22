@@ -591,6 +591,11 @@
   "basis": "openalex"
  },
  {
+  "key": "journals:10.1038/d41586-026-03477-2",
+  "is_neuro": false,
+  "basis": "openalex"
+ },
+ {
   "key": "journals:10.1038/d41586-026-03489-y",
   "is_neuro": false,
   "basis": "openalex"
@@ -1911,6 +1916,11 @@
   "basis": "openalex"
  },
  {
+  "key": "journals:10.1038/d41586-026-03968-2",
+  "is_neuro": false,
+  "basis": "openalex"
+ },
+ {
   "key": "journals:10.1038/d41586-026-03969-1",
   "is_neuro": false,
   "basis": "openalex"
@@ -2163,11 +2173,7 @@
  {
   "key": "journals:10.1038/d41586-026-04045-4",
   "is_neuro": false,
-  "basis": "llm",
-  "input_hash": "5e6c04615ac3",
-  "prompt_version": "neuro-v1",
-  "generator": "groq/qwen/qwen3.8-27b",
-  "decided_at": "2026-12-21T15:20:23+00:00"
+  "basis": "openalex"
  },
  {
   "key": "journals:10.1038/d41586-026-04046-3",
@@ -2192,11 +2198,7 @@
  {
   "key": "journals:10.1038/d41586-026-04053-4",
   "is_neuro": false,
-  "basis": "llm",
-  "input_hash": "d55094b61ce2",
-  "prompt_version": "neuro-v1",
-  "generator": "groq/qwen/qwen3.8-27b",
-  "decided_at": "2026-12-18T12:45:50+00:00"
+  "basis": "openalex"
  },
  {
   "key": "journals:10.1038/d41586-026-04061-4",
@@ -2301,11 +2303,16 @@
  {
   "key": "journals:10.1038/d41586-026-04094-9",
   "is_neuro": false,
+  "basis": "openalex"
+ },
+ {
+  "key": "journals:10.1038/d41586-026-04097-6",
+  "is_neuro": false,
   "basis": "llm",
-  "input_hash": "a3ae5caef380",
+  "input_hash": "afd0fa1793c0",
   "prompt_version": "neuro-v1",
   "generator": "groq/qwen/qwen3.8-27b",
-  "decided_at": "2026-12-19T12:12:26+00:00"
+  "decided_at": "2026-12-22T14:02:09+00:00"
  },
  {
   "key": "journals:10.1038/d41586-026-04102-y",
@@ -2354,11 +2361,7 @@
  {
   "key": "journals:10.1038/d41586-026-04133-5",
   "is_neuro": false,
-  "basis": "llm",
-  "input_hash": "c2bfbc52d933",
-  "prompt_version": "neuro-v1",
-  "generator": "groq/qwen/qwen3.8-27b",
-  "decided_at": "2026-12-21T15:20:23+00:00"
+  "basis": "openalex"
  },
  {
   "key": "journals:10.1038/d41586-026-04134-4",
@@ -2368,11 +2371,7 @@
  {
   "key": "journals:10.1038/d41586-026-04135-3",
   "is_neuro": false,
-  "basis": "llm",
-  "input_hash": "8632111a8d0e",
-  "prompt_version": "neuro-v1",
-  "generator": "groq/qwen/qwen3.8-27b",
-  "decided_at": "2026-12-21T15:20:23+00:00"
+  "basis": "openalex"
  },
  {
   "key": "journals:10.1038/d41586-026-04137-1",
@@ -2402,20 +2401,12 @@
  {
   "key": "journals:10.1038/d41586-026-04159-9",
   "is_neuro": false,
-  "basis": "llm",
-  "input_hash": "ccdaf12e0d08",
-  "prompt_version": "neuro-v1",
-  "generator": "groq/qwen/qwen3.8-27b",
-  "decided_at": "2026-12-18T12:45:50+00:00"
+  "basis": "openalex"
  },
  {
   "key": "journals:10.1038/d41586-026-04162-0",
   "is_neuro": false,
-  "basis": "llm",
-  "input_hash": "3d45b9c39a1c",
-  "prompt_version": "neuro-v1",
-  "generator": "groq/qwen/qwen3.8-27b",
-  "decided_at": "2026-12-19T12:12:26+00:00"
+  "basis": "openalex"
  },
  {
   "key": "journals:10.1038/d41586-026-04164-y",
@@ -2423,18 +2414,60 @@
   "basis": "openalex"
  },
  {
+  "key": "journals:10.1038/d41586-026-04166-w",
+  "is_neuro": false,
+  "basis": "openalex"
+ },
+ {
   "key": "journals:10.1038/d41586-026-04168-8",
   "is_neuro": false,
-  "basis": "llm",
-  "input_hash": "6b6e337efdc0",
-  "prompt_version": "neuro-v1",
-  "generator": "groq/qwen/qwen3.8-27b",
-  "decided_at": "2026-12-18T12:45:50+00:00"
+  "basis": "openalex"
  },
  {
   "key": "journals:10.1038/d41586-026-04172-y",
   "is_neuro": false,
   "basis": "openalex"
+ },
+ {
+  "key": "journals:10.1038/d41586-026-04177-7",
+  "is_neuro": false,
+  "basis": "openalex"
+ },
+ {
+  "key": "journals:10.1038/d41586-026-04182-w",
+  "is_neuro": false,
+  "basis": "llm",
+  "input_hash": "64ba69882ce2",
+  "prompt_version": "neuro-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "decided_at": "2026-12-22T14:02:09+00:00"
+ },
+ {
+  "key": "journals:10.1038/d41586-026-04183-9",
+  "is_neuro": false,
+  "basis": "llm",
+  "input_hash": "abf5de3c2478",
+  "prompt_version": "neuro-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "decided_at": "2026-12-22T14:02:09+00:00"
+ },
+ {
+  "key": "journals:10.1038/d41586-026-04184-8",
+  "is_neuro": false,
+  "basis": "llm",
+  "input_hash": "40da39f2ed13",
+  "prompt_version": "neuro-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "decided_at": "2026-12-22T14:02:09+00:00"
+ },
+ {
+  "key": "journals:10.1038/d41586-026-04185-7",
+  "is_neuro": false,
+  "basis": "llm",
+  "input_hash": "5d47bcb33f6c",
+  "prompt_version": "neuro-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "decided_at": "2026-12-22T14:02:09+00:00"
  },
  {
   "key": "journals:10.1038/s41586-026-10974-x",
@@ -3481,20 +3514,12 @@
  {
   "key": "journals:10.1038/s41586-026-11551-y",
   "is_neuro": false,
-  "basis": "llm",
-  "input_hash": "a978143d1a16",
-  "prompt_version": "neuro-v1",
-  "generator": "groq/qwen/qwen3.8-27b",
-  "decided_at": "2026-12-21T15:20:23+00:00"
+  "basis": "openalex"
  },
  {
   "key": "journals:10.1038/s41586-026-11555-8",
-  "is_neuro": true,
-  "basis": "llm",
-  "input_hash": "dcfacd5fd18b",
-  "prompt_version": "neuro-v1",
-  "generator": "groq/qwen/qwen3.8-27b",
-  "decided_at": "2026-12-21T15:20:23+00:00"
+  "is_neuro": false,
+  "basis": "openalex"
  },
  {
   "key": "journals:10.1126/sciadv.adw1292",
@@ -7944,6 +7969,15 @@
   "decided_at": "2026-12-08T00:05:20+00:00"
  },
  {
+  "key": "news:2b0f9741f0cdfa5a",
+  "is_neuro": false,
+  "basis": "llm",
+  "input_hash": "abc815b73061",
+  "prompt_version": "neuro-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "decided_at": "2026-12-22T14:02:09+00:00"
+ },
+ {
   "key": "news:2b6e88b6a122d495",
   "is_neuro": false,
   "basis": "llm",
@@ -9150,6 +9184,15 @@
   "decided_at": "2026-11-17T16:03:23+00:00"
  },
  {
+  "key": "news:a24670891df8a799",
+  "is_neuro": false,
+  "basis": "llm",
+  "input_hash": "6c6806ebb1e6",
+  "prompt_version": "neuro-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "decided_at": "2026-12-22T14:02:09+00:00"
+ },
+ {
   "key": "news:a33c22754ef96b59",
   "is_neuro": false,
   "basis": "llm",
@@ -9445,6 +9488,15 @@
   "prompt_version": "neuro-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "decided_at": "2026-11-14T16:35:26+00:00"
+ },
+ {
+  "key": "news:c5714da1f04c9af7",
+  "is_neuro": false,
+  "basis": "llm",
+  "input_hash": "03da974adf26",
+  "prompt_version": "neuro-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "decided_at": "2026-12-22T14:02:09+00:00"
  },
  {
   "key": "news:c78fc6e4ce985719",
@@ -9796,6 +9848,15 @@
   "prompt_version": "neuro-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "decided_at": "2026-11-14T16:35:26+00:00"
+ },
+ {
+  "key": "news:e7e59b8dfa9708b9",
+  "is_neuro": false,
+  "basis": "llm",
+  "input_hash": "2c38c6d7db2e",
+  "prompt_version": "neuro-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "decided_at": "2026-12-22T14:02:09+00:00"
  },
  {
   "key": "news:eb51a60521483b8f",
