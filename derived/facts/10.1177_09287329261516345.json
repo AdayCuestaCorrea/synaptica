@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1177/09287329261516345",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "0f01a1e23f90b432",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-23T14:15:19+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study retrospectively analyzed high-resolution CT scans from 86 patients, totaling 172 ears, all of whom had normal hearing.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Researchers built an automated tool to identify and measure the inner ear structure using a specific type of artificial intelligence called TransUNet.",
+   "subject": "computational"
+  },
+  {
+   "id": "f3",
+   "statement": "The accuracy of the automated tool was checked by comparing its results with manual measurements on a separate group of 13 patients (26 ears).",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The measurements produced by the automated tool were not significantly different from those taken manually by experts.",
+   "subject": "computational"
+  },
+  {
+   "id": "f5",
+   "statement": "The size and shape of the inner ear structures were strongly linked to the patient's gender, but had only a weak connection to age for most measurements.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "The study created preliminary normal ranges for inner ear measurements, but these are not official clinical standards and do not account for the relationship between the two ears in the same person.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "The authors note that it is still unknown if this tool improves patient outcomes for surgery, which needs to be tested in future studies.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

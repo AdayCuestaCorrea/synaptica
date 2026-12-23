@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1523/eneuro.0212-26.2026",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "2dd083054f2b8303",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-23T14:19:24+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used a technique that measures electrical activity in individual cells to examine how specific brainstem neurons function in mice of different ages.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "In both male and female mice, these neurons became more easily excited as they grew older, firing more electrical signals in response to the same input.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "The increase in excitability during development was caused by a decrease in one type of potassium current and an increase in another.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "In older mice, firing rates increased further due to a rise in the size and density of a fast-activating potassium current, a change not seen during early development.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "The electrical properties of the neurons in older mice did not revert to the pattern seen in immature animals.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "A genetic model designed to mimic accelerated aging and nerve rewiring did not produce the same electrical changes in the neurons as natural aging did.",
+   "subject": "animals"
+  },
+  {
+   "id": "f7",
+   "statement": "The findings indicate that the age-related changes in neuron excitability are not caused by problems in the hair cells' ability to transmit signals.",
+   "subject": "animals"
+  },
+  {
+   "id": "f8",
+   "statement": "The study notes that the groups of older and genetically modified mice used for testing were small in size.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1371/journal.pone.0364792",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "b9fb8a0e991656d1",
+ "generated_at": "2026-12-23T14:43:20+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores analizaron la actividad eléctrica, la estructura física y la expresión génica en ratones portadores de una mutación en Zfp719, un regulador génico cuyo defecto provoca pérdida auditiva.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Los ratones con dos copias de la mutación presentaban una audición normal a las dos semanas, pero perdían sensibilidad a las tres, un momento en el que las células ciliadas especializadas del oído ya estaban dañadas y muriendo.",
+   "fact_ids": [
+    "f3",
+    "f5"
+   ]
+  },
+  {
+   "text": "En cambio, los animales con una sola copia de la mutación mostraban un deterioro gradual de su capacidad para oír sonidos de alta frecuencia a medida que envejecían.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "Al analizar la actividad génica en tres edades distintas, el equipo identificó un gen específico del ratón, Gm15083, que se regulaba de forma incorrecta de manera consistente.",
+   "fact_ids": [
+    "f6"
+   ]
+  },
+  {
+   "text": "Los autores sugieren que comprender los genes regulados por Zfp719 podría ayudar a identificar factores importantes para el mantenimiento de la audición en las personas.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-23T14:47:25+00:00"
+ }
+}

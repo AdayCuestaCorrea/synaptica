@@ -1,0 +1,53 @@
+{
+ "study_id": "10.1371/journal.pone.0352128",
+ "lang": "en",
+ "status": "rejected_by_judge",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "e145955acff57767",
+ "generated_at": "2026-12-23T14:41:19+00:00",
+ "word_count": 82,
+ "problems": [
+  "judge: Summaries describe a 21.41% reduction in error rate, but the abstract reports a 21.41% drop in test loss, not error rate."
+ ],
+ "sentences": [
+  {
+   "text": "Researchers tested a computational method that transforms single-channel brain scans into multi-channel images by adjusting brightness and sharpness to aid in Alzheimer's disease identification.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "When applied to five different machine learning models, this preprocessing technique reduced the error rate by 21.41%.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Consequently, the accuracy of disease detection improved from 94.18% to 96.20% across all five computer models tested.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "Although the new technique required 14.95% more time for setup, the authors conclude that the enhanced accuracy makes it useful for classifying Alzheimer's disease.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": false,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": false,
+  "reason": "Summaries describe a 21.41% reduction in error rate, but the abstract reports a 21.41% drop in test loss, not error rate.",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-23T14:46:27+00:00"
+ }
+}

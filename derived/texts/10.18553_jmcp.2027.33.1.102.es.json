@@ -1,0 +1,53 @@
+{
+ "study_id": "10.18553/jmcp.2027.33.1.102",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "938cb4beedecee60",
+ "generated_at": "2026-12-23T14:27:07+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Un análisis retrospectivo de los datos de reclamaciones de Medicare entre 2016 y 2023 examinó los gastos sanitarios de 7752 pacientes con distrofia miotónica, una afección que afecta a múltiples sistemas del cuerpo, con una edad media de 57 años y un 51% de mujeres.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Al inicio del estudio, el 77% de estas personas ya presentaba complicaciones multisistémicas, y quienes no tenían tales problemas incurrieron en costes anuales medios de 15000 dólares, frente a los 46000 dólares de los pacientes con al menos una complicación.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Las personas que sufrían problemas en varios sistemas corporativos incurrieron en costes sanitarios anuales superiores a 170000 dólares, y presentar cualquier impacto multisistémico se asoció con costes sanitarios totales 2,8 veces más altos que los de los pacientes sin dichos impactos.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Los problemas respiratorios se vincularon con el mayor aumento de costes, con un total 7,6 veces superior al del grupo de referencia, mientras que la inmovilidad grave junto con problemas cardíacos, gastrointestinales o respiratorios elevó los costes totales en factores de 6,5, 8,5 y 9,7, respectivamente.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-23T14:45:25+00:00"
+ }
+}

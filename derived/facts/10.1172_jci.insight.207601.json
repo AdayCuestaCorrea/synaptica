@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1172/jci.insight.207601",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "36790888d725e155",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-23T14:14:15+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used mice that were made pre-obese or obese through their diet.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Giving the drug sodium oxybate lowered fat buildup and inflammation in the livers of the treated mice.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "In the obese mice, the drug also helped the body respond better to insulin and slowed down the increase in body weight.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "The treatment was linked to smaller fat cells and less inflammation in the white fat tissue of the mice.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "The brown fat tissue of the treated mice had less stored fat and more of a protein called UCP-1.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "The drug changed the mix of bacteria in the gut, which was connected to better liver function.",
+   "subject": "animals"
+  },
+  {
+   "id": "f7",
+   "statement": "Moving gut bacteria from the treated mice to untreated obese mice reproduced the health benefits.",
+   "subject": "animals"
+  },
+  {
+   "id": "f8",
+   "statement": "The mice that received the bacteria transplant showed less weight gain, lower blood sugar, and less liver fat.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

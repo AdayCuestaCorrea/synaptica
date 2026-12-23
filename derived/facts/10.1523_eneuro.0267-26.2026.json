@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1523/eneuro.0267-26.2026",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "661fb4d798c852c7",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-23T14:20:27+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used a rat model in which both female and male animals were trained to press a lever when a specific cue predicted a sucrose reward, and to stop pressing when a different cue signaled no reward.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "The researchers investigated how neural connections from the basolateral amygdala to two brain regions, the nucleus accumbens core and the prelimbic cortex, affect behavior driven by different types of reward cues.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "When the cue that signaled reward availability was shown, rats pressed the lever more, but using light to activate the amygdala connections to either target brain region did not change this specific increase in pressing.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "In a test where rats earned cues by pressing, they obtained both types of cues at similar rates, indicating that the cues had similar value as rewards for the action of pressing.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "Activating the neural pathway from the amygdala to the nucleus accumbens core with light did not change the rats' behavior in the cue-reinforced task.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "Light activation of the amygdala-to-prelimbic cortex pathway reduced responding for both cue types, whereas chemical inhibition of this same pathway specifically lowered responding for the cue that predicted reward delivery.",
+   "subject": "animals"
+  },
+  {
+   "id": "f7",
+   "statement": "The results suggest that the circuit connecting the basolateral amygdala to the prelimbic cortex helps regulate how the brain represents the value of cues, playing different roles in the reinforcing versus excitatory effects of those cues.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

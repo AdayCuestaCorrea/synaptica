@@ -1,0 +1,40 @@
+{
+ "study_id": "10.14336/ad.2026.1147",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "aa032a4cd825b585",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-23T14:25:50+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The brain's fluid-filled spaces, or ventricles, showed a change in signal that depended on the timing of the MRI scan, shifting from a positive to a negative response at longer scan times.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "After giving the rats a contrast agent called ferumoxytol, the brain's outer layer, or cortex, showed a negative signal response, which the authors say is consistent with changes in blood volume.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "The negative signal in the ventricles became stronger after the contrast agent was given, which the authors suggest means the effect is not simply due to blood being diverted away from the ventricles.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Older rats had a lower blood flow response to the carbon dioxide challenge, but their ventricle responses did not change with age.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "The authors say their method offers a practical way to measure how compressible the brain's fluid spaces are in a living animal.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote",
+  "numbers not in the quote"
+ ]
+}

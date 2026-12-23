@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1371/journal.pcbi.1014545",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "8d15a3d7e5067ff4",
+ "generated_at": "2026-12-23T14:39:17+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores analizaron un marco computacional denominado codificación predictiva temporal, que aplica la codificación predictiva a datos basados en el tiempo mediante reglas de aprendizaje locales, y lo compararon con modelos consolidados como la propagación hacia atrás a través del tiempo y la computación de reservorios.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "El estudio observó que las reglas de aprendizaje del marco son estructuralmente idénticas a una versión simplificada de la propagación hacia atrás que solo examina un paso atrás en el tiempo, mientras que su uso de dinámicas de reservorio ayuda a capturar patrones temporales de corto plazo y a moldear las trayectorias de la actividad neuronal.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Además, las estructuras de red jerárquicas permitieron al modelo aprender patrones temporales más complejos y resistir entradas distractoras, y la incorporación de trazas de elegibilidad inspiradas en la biología permitió a las redes resolver tareas que dependen del contexto durante períodos más largos.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Estos resultados sugieren que las redes simples que utilizan plasticidad local pueden manejar el aprendizaje temporal complejo mejor de lo que se pensaba anteriormente.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-23T14:46:26+00:00"
+ }
+}

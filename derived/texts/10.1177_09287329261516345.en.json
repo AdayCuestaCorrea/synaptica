@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1177/09287329261516345",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "82ed125e5d68bf08",
+ "generated_at": "2026-12-23T14:37:16+00:00",
+ "word_count": 158,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers retrospectively analyzed high-resolution CT scans from 86 patients with normal hearing, totaling 172 ears, to build an automated tool using TransUNet, a specific type of artificial intelligence, for identifying and measuring inner ear structures.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "The accuracy of this automated tool was checked by comparing its results with manual measurements on a separate group of 13 patients, and the measurements produced were not significantly different from those taken manually by experts.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "In this cohort, the size and shape of the inner ear structures were strongly linked to the patient's gender, but had only a weak connection to age for most measurements.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "The study created preliminary normal ranges for these inner ear measurements, but these are not official clinical standards and do not account for the relationship between the two ears in the same person.",
+   "fact_ids": [
+    "f6"
+   ]
+  },
+  {
+   "text": "The authors note that it is still unknown if this tool improves patient outcomes for surgery, which needs to be tested in future studies.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-23T14:46:26+00:00"
+ }
+}

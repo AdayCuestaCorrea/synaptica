@@ -1,0 +1,52 @@
+{
+ "study_id": "10.18553/jmcp.2027.33.1.102",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "be90003889d9c38b",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-23T14:11:10+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study analyzed Medicare claims data from 2016 to 2023 to track patient costs over time.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The analysis included 7,752 patients with myotonic dystrophy who had an average age of 57, with 51% being women.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "At the start of the study period, 77% of the patients already had complications affecting multiple body systems.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Patients with no multisystemic complications spent an average of $15,000 per year on healthcare, compared to $46,000 for those with at least one complication.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "Individuals suffering from problems in multiple body systems incurred annual healthcare costs exceeding $170,000.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "Having any multisystemic impact was associated with total healthcare costs that were 2.8 times higher than for patients without such impacts.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "Respiratory issues were linked to the highest cost increase, with total costs 7.6 times higher than the baseline group.",
+   "subject": "humans"
+  },
+  {
+   "id": "f8",
+   "statement": "When severe immobility occurred alongside cardiac, gastrointestinal, or respiratory problems, total costs rose by factors of 6.5, 8.5, and 9.7 respectively.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

@@ -1,0 +1,62 @@
+{
+ "study_id": "10.18553/jmcp.2027.33.1.32",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "3bdf87c12ea93ede",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-23T14:12:12+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The researchers analyzed data from a retrospective cohort study.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The study looked at people with Alzheimer's disease who had and did not have depression between 2017 and 2022.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The two groups were balanced using a statistical method based on demographic details.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The researchers tracked medical care use and costs for 12 months.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "People with Alzheimer's and depression had 0.72 more emergency or urgent care visits than those without depression.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "The group with depression had 2.21 more office visits.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "They also had 27.52 more prescription drug claims.",
+   "subject": "humans"
+  },
+  {
+   "id": "f8",
+   "statement": "The group with depression spent 1.83 more days as inpatients and had 0.19 more hospital admissions.",
+   "subject": "humans"
+  },
+  {
+   "id": "f9",
+   "statement": "Total health care costs were $13,719 higher for people with Alzheimer's and depression compared to those without depression.",
+   "subject": "humans"
+  },
+  {
+   "id": "f10",
+   "statement": "The authors conclude that having depression along with Alzheimer's is linked to a significant burden.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

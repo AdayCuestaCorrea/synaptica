@@ -1,0 +1,44 @@
+{
+ "study_id": "10.1172/jci.insight.207601",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "a6c10f925b36d077",
+ "generated_at": "2026-12-23T14:34:13+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 1: words not in the Spanish dictionary ['preobesos']"
+ ],
+ "sentences": [
+  {
+   "text": "Los investigadores examinaron los efectos de la oxibato sódico en ratones que se volvieron preobesos u obesos debido a su dieta.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "En estos animales, el fármaco se asoció con una menor acumulación de grasa e inflamación en los hígados, una mejor respuesta a la insulina y células de grasa más pequeñas en el tejido adiposo blanco.",
+   "fact_ids": [
+    "f2",
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "El tratamiento también alteró la mezcla de bacterias en el intestino, un cambio vinculado a una mejor función hepática y a niveles más altos de la proteína UCP-1 en la grasa parda.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Cuando se trasplantaron bacterias intestinales de los ratones tratados a ratones obesos no tratados, los receptores mostraron menos aumento de peso, menor glucosa en sangre y menos grasa en el hígado.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-23T14:45:24+00:00"
+}

@@ -1,0 +1,44 @@
+{
+ "study_id": "10.1136/pn-2026-005471",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "ce08940b59fdf17a",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-23T14:13:13+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study reports on a middle-aged man who was sent to a psychiatry department after being seen by internal medicine doctors who thought he had depression.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The patient experienced diarrhea and weight loss for six weeks, followed by four weeks of trouble with speech, attention, and alertness, and one week of needing help with daily tasks like eating and dressing.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "While his brain scan looked normal, tests of his spinal fluid and brain waves showed signs that pointed to a possible autoimmune encephalitis.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Doctors started treatment right away with an IV steroid called methylprednisolone, followed by a drug called rituximab.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The man recovered from his symptoms within four weeks of starting treatment.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "The authors say this case shows why it is important to diagnose and treat autoimmune encephalitis quickly with immune-modifying drugs.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "statement copies the source wording"
+ ]
+}

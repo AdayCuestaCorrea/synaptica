@@ -1,0 +1,44 @@
+{
+ "study_id": "epmc:PMC:PMC13889779",
+ "status": "ok",
+ "abstract_from": "europepmc",
+ "abstract_hash": "8233326dedd2eeed",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-23T14:21:28+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study identified two RNA-binding proteins, SLM1 and SAM68, as regulators of a specific splicing event in the Ank3 gene.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "Removing either of these proteins individually lowered the amount of a specific Ank3 protein variant by reducing the use of a minor splicing site.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "Removing both proteins together caused a much stronger drop in the splicing event in the cerebellum and cerebral cortex, suggesting the two proteins work together.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "The level of this specific Ank3 variant varied across different brain regions and increased as the cerebellum developed after birth.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "A technique that isolates specific cells showed that this Ank3 variant is found mainly in Purkinje cells of the cerebellum.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "Mice lacking both proteins showed physical abnormalities in the axon initial segment, a key part of the neuron.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote"
+ ]
+}

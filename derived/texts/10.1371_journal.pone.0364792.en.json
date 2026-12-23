@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1371/journal.pone.0364792",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "b9fb8a0e991656d1",
+ "generated_at": "2026-12-23T14:43:20+00:00",
+ "word_count": 126,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers investigated the electrical activity, physical structure, and gene expression in mice carrying a mutation in Zfp719, a gene regulator whose defect causes hearing loss.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Mice with two copies of the mutation exhibited normal hearing at two weeks but lost sensitivity by three weeks, a period when specialized hair cells in the ear were already damaged and dying.",
+   "fact_ids": [
+    "f3",
+    "f5"
+   ]
+  },
+  {
+   "text": "In contrast, animals with only one copy of the mutation displayed a gradual decline in their ability to hear high-pitched sounds as they aged.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "By analyzing gene activity at three different ages, the team identified one specific mouse gene, Gm15083, that was consistently controlled incorrectly.",
+   "fact_ids": [
+    "f6"
+   ]
+  },
+  {
+   "text": "The authors suggest that understanding the genes controlled by Zfp719 could help identify important factors for hearing maintenance in people.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-23T14:47:25+00:00"
+ }
+}

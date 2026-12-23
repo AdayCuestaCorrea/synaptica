@@ -1,0 +1,55 @@
+{
+ "study_id": "10.18553/jmcp.2027.33.1.32",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "ddcc8a056d9a0e90",
+ "generated_at": "2026-12-23T14:29:10+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "En un estudio de cohorte retrospectivo realizado entre 2017 y 2022 con personas con enfermedad de Alzheimer, los investigadores compararon a quienes presentaban depresión con quienes no la tenían, equilibrando los grupos mediante un método estadístico basado en datos demográficos.",
+   "fact_ids": [
+    "f1",
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "A lo largo de 12 meses, el grupo con depresión registró 0,72 visitas más a urgencias o atención urgente, 2,21 más a consulta externa, 27,52 más reclamaciones de medicamentos recetados, 1,83 más días de hospitalización y 0,19 más ingresos hospitalarios que los participantes sin depresión.",
+   "fact_ids": [
+    "f4",
+    "f5",
+    "f6",
+    "f7",
+    "f8"
+   ]
+  },
+  {
+   "text": "Además, los costes totales de atención sanitaria fueron 13 719 dólares superiores en los individuos que padecían ambas condiciones en comparación con quienes solo tenían Alzheimer.",
+   "fact_ids": [
+    "f9"
+   ]
+  },
+  {
+   "text": "Los autores concluyen que la presencia de depresión junto con la enfermedad de Alzheimer se asocia con una carga significativa.",
+   "fact_ids": [
+    "f10"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-23T14:45:25+00:00"
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1158/1535-7163.mct-26-0042",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "0eeb1f0ce45e883e",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-23T14:10:05+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study tested a new drug called brimarafenib, either by itself or with another drug called mirdametinib, in laboratory models of glioblastoma that had various genetic changes, including some that were already resistant to older treatments.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "The researchers compared the performance of brimarafenib against two other existing drugs, tovorafenib and plixorafenib, which work in different ways.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "In lab tests, brimarafenib strongly reduced the activity of a specific signaling pathway and slowed the growth of cancer cells with a specific BRAF mutation.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "When used together, the two drugs worked better than either alone to stop the signaling pathway and prevent cell growth in various cancer cell lines, including those that had become resistant to previous treatments.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "The drug combination did not harm normal human brain support cells, which suggests it might be safer for patients.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "In a mouse model where tumors were grown outside the brain, the combination therapy shrank tumors more effectively and blocked the signaling pathway better than using just one drug.",
+   "subject": "animals"
+  },
+  {
+   "id": "f7",
+   "statement": "However, the treatment was less effective when tumors were grown inside the mouse brain, indicating that the drug may not cross into the brain tissue well enough.",
+   "subject": "animals"
+  },
+  {
+   "id": "f8",
+   "statement": "The authors conclude that while this drug strategy can help overcome resistance, a version of the drug that can better enter the brain is needed for it to be useful in treating patients.",
+   "subject": "other"
+  }
+ ],
+ "rejected": []
+}

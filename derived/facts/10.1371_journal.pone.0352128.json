@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1371/journal.pone.0352128",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "987ea28a6c3909d6",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-23T14:17:21+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The research tested a new way to change how brain scan images are processed to help identify Alzheimer's disease.",
+   "subject": "computational"
+  },
+  {
+   "id": "f2",
+   "statement": "The method turns single-color brain images into multi-color versions by adjusting brightness and sharpness, rather than just flipping or rotating the pictures.",
+   "subject": "computational"
+  },
+  {
+   "id": "f3",
+   "statement": "The new image processing technique was tested using several different types of advanced computer programs designed to find patterns in data.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "Using the new method reduced the error rate of the computer programs by 21.41%.",
+   "subject": "computational"
+  },
+  {
+   "id": "f5",
+   "statement": "The accuracy of the disease detection improved from 94.18% to 96.20% across all five computer models tested.",
+   "subject": "computational"
+  },
+  {
+   "id": "f6",
+   "statement": "The new technique took 14.95% longer to set up, but the authors say the better accuracy makes it useful for classifying Alzheimer's disease.",
+   "subject": "computational"
+  }
+ ],
+ "rejected": []
+}

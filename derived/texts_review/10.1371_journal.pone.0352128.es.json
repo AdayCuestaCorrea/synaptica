@@ -1,0 +1,53 @@
+{
+ "study_id": "10.1371/journal.pone.0352128",
+ "lang": "es",
+ "status": "rejected_by_judge",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "e145955acff57767",
+ "generated_at": "2026-12-23T14:41:19+00:00",
+ "word_count": null,
+ "problems": [
+  "judge: Summaries describe a 21.41% reduction in error rate, but the abstract reports a 21.41% drop in test loss, not error rate."
+ ],
+ "sentences": [
+  {
+   "text": "Los investigadores probaron un método computacional que transforma las escaneos cerebrales de un solo canal en imágenes multicanal, ajustando el brillo y la nitidez para facilitar la identificación de la enfermedad de Alzheimer.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Al aplicarse a cinco modelos de aprendizaje automático distintos, esta técnica de preprocesamiento redujo la tasa de error en un 21,41%.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "En consecuencia, la precisión en la detección de la enfermedad mejoró del 94,18% al 96,20% en los cinco modelos informáticos evaluados.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "Aunque la nueva técnica requirió un 14,95% más de tiempo para su configuración, los autores concluyen que la mayor precisión la hace útil para clasificar la enfermedad de Alzheimer.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": false,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": false,
+  "reason": "Summaries describe a 21.41% reduction in error rate, but the abstract reports a 21.41% drop in test loss, not error rate.",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-23T14:46:27+00:00"
+ }
+}

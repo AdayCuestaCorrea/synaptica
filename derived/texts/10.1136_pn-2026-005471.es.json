@@ -1,0 +1,51 @@
+{
+ "study_id": "10.1136/pn-2026-005471",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "548b5b92a5a3caf9",
+ "generated_at": "2026-12-23T14:31:11+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Un hombre de mediana edad, derivado inicialmente por sospecha de depresión, presentó seis semanas de diarrea y pérdida de peso, seguidas de cuatro semanas con déficits del habla y la atención y una semana de deterioro funcional.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Aunque su resonancia magnética cerebral parecía normal, los análisis del líquido cefalorraquídeo y las pruebas de ondas cerebrales mostraban signos compatibles con una posible encefalitis autoinmune.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Los clínicos iniciaron de inmediato un tratamiento con metilprednisolona intravenosa y rituximab, tras lo cual el paciente recuperó la normalidad de sus síntomas en cuatro semanas.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Los autores concluyen que este caso subraya la importancia de un diagnóstico rápido y de un tratamiento inmunomodulador para la encefalitis autoinmune.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-23T14:45:26+00:00"
+ }
+}

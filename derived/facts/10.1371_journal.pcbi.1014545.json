@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1371/journal.pcbi.1014545",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "790748bdb7e4ca46",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-23T14:16:20+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study examines a computational framework called temporal predictive coding, which applies predictive coding to time-based data using local learning rules.",
+   "subject": "computational"
+  },
+  {
+   "id": "f2",
+   "statement": "The researchers analyzed and expanded the framework to compare it with other established models like backpropagation through time and reservoir computing.",
+   "subject": "computational"
+  },
+  {
+   "id": "f3",
+   "statement": "The study found that the learning rules of the new framework are structurally the same as a simplified version of backpropagation that only looks one step back in time.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "The framework was shown to use reservoir dynamics to capture short-term time patterns and shape neural activity paths to help with output.",
+   "subject": "computational"
+  },
+  {
+   "id": "f5",
+   "statement": "Using hierarchical network structures helped the model learn more complex time-based patterns and made it more resistant to distracting inputs.",
+   "subject": "computational"
+  },
+  {
+   "id": "f6",
+   "statement": "Adding biologically inspired eligibility traces allowed the networks to solve tasks that depend on context over longer periods.",
+   "subject": "computational"
+  },
+  {
+   "id": "f7",
+   "statement": "The results suggest that simple networks using local plasticity can handle complex temporal learning better than previously thought.",
+   "subject": "computational"
+  }
+ ],
+ "rejected": []
+}

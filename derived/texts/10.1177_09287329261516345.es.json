@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1177/09287329261516345",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "82ed125e5d68bf08",
+ "generated_at": "2026-12-23T14:37:16+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores analizaron retrospectivamente tomografías computarizadas de alta resolución de 86 pacientes con audición normal, un total de 172 oídos, para desarrollar una herramienta automatizada basada en TransUNet, un tipo específico de inteligencia artificial, destinada a identificar y medir las estructuras del oído interno.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "La precisión de esta herramienta se verificó comparando sus resultados con mediciones manuales realizadas en un grupo independiente de 13 pacientes, y los valores obtenidos no mostraron diferencias significativas respecto a los tomados manualmente por expertos.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "En esta cohorte, el tamaño y la forma de las estructuras del oído interno se asociaron fuertemente con el sexo del paciente, aunque su relación con la edad fue débil para la mayoría de las mediciones.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "El estudio estableció rangos normales preliminares para estas mediciones del oído interno, aunque no constituyen estándares clínicos oficiales y no tienen en cuenta la relación entre ambos oídos de la misma persona.",
+   "fact_ids": [
+    "f6"
+   ]
+  },
+  {
+   "text": "Los autores señalan que aún se desconoce si esta herramienta mejora los resultados quirúrgicos de los pacientes, algo que deberá evaluarse en estudios futuros.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-23T14:46:26+00:00"
+ }
+}

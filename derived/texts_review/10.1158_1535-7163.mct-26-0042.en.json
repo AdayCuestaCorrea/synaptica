@@ -1,0 +1,43 @@
+{
+ "study_id": "10.1158/1535-7163.mct-26-0042",
+ "lang": "en",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "db146cb8fc29677b",
+ "generated_at": "2026-12-23T14:25:50+00:00",
+ "word_count": 113,
+ "problems": [
+  "sentence 4: drops the caution of its facts (may, suggests, possibly…)"
+ ],
+ "sentences": [
+  {
+   "text": "Researchers tested brimarafenib, alone or with mirdametinib, in laboratory glioblastoma models and compared it against tovorafenib and plixorafenib.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "In these lab tests, the combination reduced signaling pathway activity and slowed cancer cell growth more effectively than either drug alone, including in resistant lines.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "The regimen did not harm normal human brain support cells, and in a mouse model with tumors grown outside the brain, it shrank tumors more effectively than single-agent therapy.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "However, the treatment was less effective when tumors were grown inside the mouse brain, leading the authors to conclude that a version of the drug that can better enter the brain is needed for it to be useful in treating patients.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1371/journal.pcbi.1014545",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "8d15a3d7e5067ff4",
+ "generated_at": "2026-12-23T14:39:17+00:00",
+ "word_count": 128,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers analyzed a computational framework called temporal predictive coding, which applies predictive coding to time-based data using local learning rules, and compared it with established models like backpropagation through time and reservoir computing.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "The study found that the framework's learning rules are structurally identical to a simplified version of backpropagation that only looks one step back in time, while its use of reservoir dynamics helps capture short-term time patterns and shape neural activity paths.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Furthermore, hierarchical network structures enabled the model to learn more complex time-based patterns and resist distracting inputs, and adding biologically inspired eligibility traces allowed the networks to solve tasks that depend on context over longer periods.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "These results suggest that simple networks using local plasticity can handle complex temporal learning better than previously thought.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-23T14:46:26+00:00"
+ }
+}

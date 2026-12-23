@@ -1,0 +1,53 @@
+{
+ "study_id": "10.1172/jci.insight.207601",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "a6c10f925b36d077",
+ "generated_at": "2026-12-23T14:34:13+00:00",
+ "word_count": 100,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers examined the effects of sodium oxybate on mice that were made pre-obese or obese through their diet.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "In these animals, the drug was associated with lowered fat buildup and inflammation in the livers, improved insulin response, and smaller fat cells in white fat tissue.",
+   "fact_ids": [
+    "f2",
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "The treatment also altered the mix of bacteria in the gut, a change connected to better liver function and increased levels of the protein UCP-1 in brown fat.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "When gut bacteria from the treated mice were transplanted into untreated obese mice, the recipients showed less weight gain, lower blood sugar, and reduced liver fat.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-23T14:46:25+00:00"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1371/journal.pone.0364792",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "6baf74bd2c5fbce4",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-23T14:18:23+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Zfp719 is a type of gene regulator that, when defective, causes hearing loss in mice.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "The study examined the electrical activity, physical structure, and gene activity in mice carrying a specific mutation in the Zfp719 gene.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Mice with two copies of the mutation had normal hearing at two weeks but quickly lost sensitivity by three weeks, indicating the gene is needed to keep hearing working rather than to build it.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Mice with only one copy of the mutation showed a gradual decline in their ability to hear high-pitched sounds as they got older.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "In mice with two copies of the mutation, the specialized hair cells in the ear were found to be damaged and dying as early as three weeks of age.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "By analyzing gene activity at three different ages, the researchers found one specific mouse gene, Gm15083, that was consistently controlled incorrectly.",
+   "subject": "animals"
+  },
+  {
+   "id": "f7",
+   "statement": "Learning more about the genes controlled by Zfp719 could help identify important factors for hearing maintenance in people.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

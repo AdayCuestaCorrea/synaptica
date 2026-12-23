@@ -1,0 +1,51 @@
+{
+ "study_id": "10.1136/pn-2026-005471",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "548b5b92a5a3caf9",
+ "generated_at": "2026-12-23T14:31:11+00:00",
+ "word_count": 89,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "A middle-aged man, initially referred for suspected depression, presented with six weeks of diarrhea and weight loss, followed by four weeks of speech and attention deficits and one week of functional decline.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Although his brain scan appeared normal, spinal fluid and brain wave tests indicated signs consistent with possible autoimmune encephalitis.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Clinicians initiated immediate treatment with intravenous methylprednisolone and rituximab, after which the patient recovered from his symptoms within four weeks.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "The authors conclude that this case highlights the importance of rapid diagnosis and immune-modifying treatment for autoimmune encephalitis.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-23T14:45:26+00:00"
+ }
+}
