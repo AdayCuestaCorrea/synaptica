@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1080/13696998.2026.2771096",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "73082cef8b2e0144",
+ "generated_at": "2026-12-25T14:33:28+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Un análisis retrospectivo de cohorte examinó a 3637 personas de 60 años o más, con un diagnóstico principal de demencia, tratadas en un gran hospital de Corea entre 2012 y 2022.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Los investigadores midieron el número de visitas ambulatorias y los costes médicos, utilizando minería de reglas de asociación y modelos de regresión para examinar cómo las enfermedades comunes se relacionaban con estas métricas.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "En el análisis principal, la presencia de enfermedad cerebrovascular se asoció con un mayor número de visitas ambulatorias, aunque la relación con los costes médicos fue débil y varió según cómo se calculara el período de seguimiento.",
+   "fact_ids": [
+    "f4",
+    "f6"
+   ]
+  },
+  {
+   "text": "Por el contrario, los pacientes con diabetes tenían menos probabilidades de incurrir en gastos no reembolsados y, cuando lo hacían, los importes eran inferiores.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "Los autores señalan que aún no está claro si estos patrones pueden utilizarse para guiar la atención de la demencia y que se necesita más investigación.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-25T14:42:41+00:00"
+ }
+}

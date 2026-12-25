@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1056/aioa2600421",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "c685e56fcd6692aa",
+ "generated_at": "2026-12-25T14:23:18+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 1: words not in the Spanish dictionary ['cuasiazarizado']"
+ ],
+ "sentences": [
+  {
+   "text": "Un ensayo controlado prospectivo, cuasiazarizado, evaluó una nueva herramienta de aprendizaje basada en inteligencia artificial en 121 residentes de primer año de patología, entrenados para identificar imágenes de biopsias de mama y próstata.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "El sistema facilitaba el aprendizaje generando planes de estudio que aumentaban en dificultad con el tiempo y resaltando detalles visuales clave dentro de las imágenes.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Si bien el grupo de IA obtuvo mejores puntuaciones en las pruebas inmediatas de próstata y en las pruebas posteriores de mama, no surgieron diferencias significativas para los tipos de imagen opuestos en esos respectivos momentos.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Además, los residentes que usaban la herramienta completaban el entrenamiento inicial para imágenes de próstata en menos tiempo y respondían más rápido a las preguntas de la prueba inmediata que el grupo de control.",
+   "fact_ids": [
+    "f7"
+   ]
+  },
+  {
+   "text": "Un análisis separado de 446 participantes no expertos indicó que los planes basados en la dificultad ayudaban en los casos más fáciles, mientras que el realce de características visuales asistía en los más difíciles.",
+   "fact_ids": [
+    "f4",
+    "f8"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-25T14:41:39+00:00"
+}

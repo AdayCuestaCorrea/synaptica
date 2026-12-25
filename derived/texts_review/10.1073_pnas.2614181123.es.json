@@ -1,0 +1,48 @@
+{
+ "study_id": "10.1073/pnas.2614181123",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "26bf0decff025d0f",
+ "generated_at": "2026-12-25T14:28:22+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 4: words not in the Spanish dictionary ['espectrometría']"
+ ],
+ "sentences": [
+  {
+   "text": "Los investigadores utilizaron la microscopía criogénica de electrones de partícula única para examinar las proteínas de prestina de delfín incrustadas en pequeños discos lipídicos definidos.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Cuando la membrana lipídica se hizo más delgada, la prestina del delfín cambió de una forma compacta a una expandida en presencia de iones de cloruro, expandiéndose y contrayéndose simétricamente a través de la membrana.",
+   "fact_ids": [
+    "f2",
+    "f5"
+   ]
+  },
+  {
+   "text": "En cambio, la prestina del pez cebra, que no actúa como motor, mostró patrones de movimiento típicos de transportadores que no dependen del entorno lipídico, con sus dos partes alternando entre orientaciones hacia dentro y hacia fuera independientemente del grosor de la membrana.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "La combinación de datos de estructuras mutantes, espectrometría de masas y mediciones eléctricas sugiere una red que vincula la unión de iones con los cambios dependientes del voltaje en la forma de la membrana y el movimiento mecánico.",
+   "fact_ids": [
+    "f6"
+   ]
+  },
+  {
+   "text": "Los autores concluyen que estos resultados muestran cómo una proteína transportadora evolucionó hasta convertirse en un motor de membrana e identifican la mecánica de la membrana como un factor clave en la forma en que los mamíferos ajustan las frecuencias y amplifican el sonido.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-25T14:41:39+00:00"
+}

@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1080/20008066.2026.2766102",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "d243299e77cd3af3",
+ "generated_at": "2026-12-25T14:35:31+00:00",
+ "word_count": 137,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "In a study comparing 65 people with PTSD to 25 healthy controls, participants performed a brain imaging task involving the recall of moral injury and neutral memories while viewing images of eyes looking directly at them or away.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Using a specific statistical method to assess functional connectivity, researchers found that individuals with PTSD exhibited weaker connections between the temporoparietal junction, a brain area linked to understanding others, and the front of the brain when recalling moral injury memories under direct gaze.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Conversely, the PTSD group showed stronger connections between the left temporoparietal junction and the back of the default mode network, while higher levels of dissociation and PTSD symptoms were associated with weaker frontal connections.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "The authors suggest that the temporoparietal junction could be a useful target for treatments designed to help people rebuild their personal stories.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-25T14:42:42+00:00"
+ }
+}

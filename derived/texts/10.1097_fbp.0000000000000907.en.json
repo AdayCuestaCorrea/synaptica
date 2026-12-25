@@ -1,0 +1,58 @@
+{
+ "study_id": "10.1097/fbp.0000000000000907",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "b2c27feb9176995c",
+ "generated_at": "2026-12-25T14:39:35+00:00",
+ "word_count": 151,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers examined how ketamine, methionine, and the bacteria Lactobacillus rhamnosus GG affect the behavior of adult zebrafish over seven days, administering daily doses of these substances or their combinations.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "The team measured the fish's behavior after every daily exposure and used mixed-effects models to analyze the resulting data.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "On day 4, fish in ketamine groups spent less time in the social area, while the highest ketamine dose caused an early increase in social entries on day 1 before dropping on day 6, with movement changes remaining short-lived and varying in direction.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Adding the bacteria did not significantly change the behavior of fish also treated with ketamine or methionine, although ketamine and methionine caused behavioral changes that depended on the time of exposure, with ketamine showing the most distinct early effects on movement.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "The results suggest that tracking zebrafish over time is useful for studying drug and gene-related changes linked to schizophrenia.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-25T14:43:41+00:00"
+ }
+}

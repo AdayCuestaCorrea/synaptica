@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1016/j.neuropharm.2026.111335",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "f7be1c378df7d4ee",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-25T14:20:39+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Oxaliplatin chemotherapy causes peripheral neuropathy in about half of the patients who receive it.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The study tested a compound called TZD-E1, which acts as a partial activator of the PPARγ protein, in mice with nerve damage caused by oxaliplatin.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Computer simulations and lab tests on cells were used to check how the compound binds to its target and to assess its safety.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "Mice were given oxaliplatin using both short-term and long-term treatment schedules to see how the new compound affected their nerves.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "Researchers measured immune cell activity, inflammation markers, and the function of energy-producing structures inside the cells.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "Computer models predicted the compound would bind to the PPARγ protein in a specific way, and lab tests confirmed this binding.",
+   "subject": "computational"
+  },
+  {
+   "id": "f7",
+   "statement": "Mice that received the compound along with oxaliplatin showed less sensitivity to touch and heat, and the treatment worked whether given before or after the nerve damage occurred.",
+   "subject": "animals"
+  },
+  {
+   "id": "f8",
+   "statement": "The results suggest the compound works by lowering stress and inflammation in the nerves and protecting the cells' energy systems.",
+   "subject": "animals"
+  },
+  {
+   "id": "f9",
+   "statement": "More safety tests are required, but the findings suggest this partial activation strategy could reduce nerve damage with fewer side effects than full activators.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

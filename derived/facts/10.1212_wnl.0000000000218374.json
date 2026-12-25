@@ -1,0 +1,44 @@
+{
+ "study_id": "10.1212/wnl.0000000000218374",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "5249760a1796fc5d",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-25T14:17:29+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used a cross-sectional case-control design to compare blood markers of insulin resistance in people with cryptogenic axonal polyneuropathy against a control group.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The analysis included 528 adults, consisting of 252 individuals diagnosed with cryptogenic axonal polyneuropathy and 276 controls.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Participants with the nerve condition had a median fasting insulin level of 10.0 mIU/L, which was higher than the 6.5 mIU/L median found in the control group.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Higher levels of insulin were associated with an adjusted odds ratio of 2.27 for having cryptogenic axonal polyneuropathy.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "Two specific insulin resistance scores, HOMA-IR and HOMA2, were independently associated with the condition, with adjusted odds ratios of 2.04 and 2.07 respectively.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "The triglyceride-glucose index did not show a significant association with the nerve condition, yielding an adjusted odds ratio of 1.02.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "statement copies the source wording"
+ ]
+}

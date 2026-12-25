@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1073/pnas.2614181123",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "0780923c9305ff23",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-25T14:09:08+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used single-particle cryo-electron microscopy to examine dolphin prestin proteins placed in small, defined lipid discs.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "When the lipid membrane was made thinner, the dolphin prestin protein changed from a compact shape to an expanded shape in the presence of chloride ions.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "Prestin from zebrafish, which does not act as a motor, showed movement patterns typical of transporters that do not depend on the lipid environment.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "The two parts of the zebrafish transporter protein switched between facing inward and outward independently of each other and of the membrane thickness.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "Dolphin prestin expanded and contracted symmetrically across the membrane when it was thinned, which fits with a mechanism where the lipid membrane provides the force.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "Combining data from mutant structures, mass spectrometry, and electrical measurements suggests a network that links ion binding to voltage-dependent changes in membrane shape and mechanical movement.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f7",
+   "statement": "The results show how a transporter protein evolved into a membrane motor and identify membrane mechanics as a key factor in how mammals tune frequencies and amplify sound.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

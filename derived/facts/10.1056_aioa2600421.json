@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1056/aioa2600421",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "fb957fb6b6b8453a",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-25T14:07:05+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study was a prospective, quasi-randomized controlled trial that compared a new AI-based learning tool against standard practice without assistance.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The main experiment involved 121 first-year pathology residents who were trained to identify breast and prostate biopsy images.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The AI system helped learning in two ways: it created study plans that got harder over time and it highlighted key visual details in the images.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "A separate analysis with 446 non-expert participants was used to test the specific effects of the two AI strategies.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "Residents using the AI tool scored higher on an immediate test for prostate images than those in the control group, but there was no significant difference for breast images.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "On a test taken two to three weeks later, the AI group performed better on breast images, while performance on prostate images did not differ significantly from the control group.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "For prostate images, the AI group took less time to complete initial training and answered the immediate test questions faster than the control group.",
+   "subject": "humans"
+  },
+  {
+   "id": "f8",
+   "statement": "The analysis showed that the difficulty-based study plans helped with easier cases, while the visual feature enhancement helped with harder cases.",
+   "subject": "computational"
+  }
+ ],
+ "rejected": []
+}

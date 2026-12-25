@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1097/fbp.0000000000000914",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "7360525800dc9fd4",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-25T14:15:23+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study tested the drug rapamycin in rats that had been given a specific form of amyloid protein to mimic Alzheimer's disease.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Rats treated with rapamycin showed better working memory in a maze test, with higher doses leading to greater improvements.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "After treatment, the rats had restored levels of a brain growth factor, higher levels of a specific protein marker, and less amyloid buildup in a part of the brain called the striatum.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Rapamycin normalized brain wave patterns linked to cognitive issues, but this effect disappeared when a specific receptor was blocked, suggesting the drug works through a particular signaling pathway.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "The drug also reversed the increase in a specific protein caused by the amyloid and slightly improved levels of a chemical messenger in the brain.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "The results show that rapamycin reduces cognitive problems and amyloid buildup in this specific rat model of the disease.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

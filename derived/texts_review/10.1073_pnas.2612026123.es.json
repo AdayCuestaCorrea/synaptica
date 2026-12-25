@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1073/pnas.2612026123",
+ "lang": "es",
+ "status": "rejected_by_judge",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "4a0b4f45d6736005",
+ "generated_at": "2026-12-25T14:26:21+00:00",
+ "word_count": null,
+ "problems": [
+  "judge: overclaims that the high-energy state enables faster communication, which is not stated in the abstract"
+ ],
+ "sentences": [
+  {
+   "text": "Mediante un marco computacional para estimar la influencia regional a partir de datos de resonancia magnética funcional, los investigadores identificaron estados de red que equilibran la alta eficiencia mediante numerosas conexiones con el ahorro de energía a través de menos enlaces.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Si bien el cerebro en reposo equilibra un bajo consumo de energía con una alta eficiencia, pasa a un estado de mayor energía durante las tareas mentales, lo que permite una comunicación más rápida y eficiente entre las áreas.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "En personas con trastorno depresivo mayor, la capacidad de cambiar a este estado eficiente y de alta energía era más débil, lo que sugiere un acceso reducido a estos modos de comunicación.",
+   "fact_ids": [
+    "f5"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": false,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": false,
+  "reason": "overclaims that the high-energy state enables faster communication, which is not stated in the abstract",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-25T14:41:41+00:00"
+ }
+}

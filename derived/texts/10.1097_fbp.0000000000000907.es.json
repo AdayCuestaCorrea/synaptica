@@ -1,0 +1,58 @@
+{
+ "study_id": "10.1097/fbp.0000000000000907",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "b2c27feb9176995c",
+ "generated_at": "2026-12-25T14:39:35+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores examinaron cómo la ketamina, la metionina y la bacteria Lactobacillus rhamnosus GG afectan el comportamiento de peces cebra adultos a lo largo de siete días, administrando dosis diarias de estas sustancias o de sus combinaciones.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "El equipo midió el comportamiento de los peces tras cada exposición diaria y utilizó modelos de efectos mixtos para analizar los datos resultantes.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "En el día 4, los peces de los grupos tratados con ketamina pasaron menos tiempo en la zona social, mientras que la dosis más alta de ketamina provocó un aumento temprano en las entradas sociales el día 1 antes de disminuir el día 6, con cambios en el movimiento que permanecieron breves y variaron en dirección.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "La adición de la bacteria no modificó significativamente el comportamiento de los peces también tratados con ketamina o metionina, aunque estas sustancias causaron cambios conductuales que dependían del tiempo de exposición, siendo la ketamina la que mostró los efectos tempranos más distintivos sobre el movimiento.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "Los resultados sugieren que el seguimiento temporal de los peces cebra es útil para estudiar los cambios relacionados con fármacos y genes vinculados a la esquizofrenia.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-25T14:43:41+00:00"
+ }
+}

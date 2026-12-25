@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1126/science.aee0655",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "1547ae4201273d12",
+ "generated_at": "2026-12-25T14:21:43+00:00",
+ "word_count": 86,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers used an implantable device in rats to record specific nerve signals related to the bladder and bowel, control organ activity, and apply machine learning to identify urination and skin-related signals.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "In rats with chronic spinal cord injury, the device continued to function and enabled a basic demonstration of automatically controlling bladder function.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "This work addresses pelvic organ dysfunction, a significant cause of disability following spinal cord injury.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "The authors suggest this technology is a promising approach for restoring pelvic organ function after spinal cord injury.",
+   "fact_ids": [
+    "f4"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-25T14:41:40+00:00"
+ }
+}

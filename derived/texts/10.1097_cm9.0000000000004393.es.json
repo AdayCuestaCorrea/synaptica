@@ -1,0 +1,58 @@
+{
+ "study_id": "10.1097/cm9.0000000000004393",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "387fe9da22dbf4b2",
+ "generated_at": "2026-12-25T14:37:33+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Esta revisión resume los avances científicos recientes sobre cómo interactúan el intestino y el cerebro para regular la ingesta de alimentos.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Las células intestinales detectan nutrientes mediante receptores y vías específicas, transmitiendo información al cerebro a través de conexiones nerviosas y señales químicas en la sangre.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "Distintas regiones cerebrales procesan estas señales para regular la ingesta, mientras que las alteraciones en la detección de nutrientes en el intestino se asocian con el inicio y el empeoramiento de la obesidad en humanos.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Los autores analizan los tratamientos médicos ensayados para la obesidad, los trastornos conocidos de este sistema y cómo cambia la detección de nutrientes en las personas obesas.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "Los autores sugieren que estos hallazgos podrían ayudar a explicar la relación entre el control de la ingesta y la obesidad, sirviendo como base para futuros estudios.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-25T14:43:41+00:00"
+ }
+}

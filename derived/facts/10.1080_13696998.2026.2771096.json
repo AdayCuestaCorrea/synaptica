@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1080/13696998.2026.2771096",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "7abb1d60af58e7ff",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-25T14:11:13+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study was a retrospective cohort analysis of 3,637 people aged 60 or older with a primary diagnosis of dementia, treated at one large hospital in Korea between 2012 and 2022.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The researchers measured the number of outpatient visits and various types of medical costs, including total expenses and out-of-pocket payments.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The analysis used association rule mining and several regression models to examine how common health conditions were linked to the frequency of visits and the amount of money spent.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "In the main analysis, having cerebrovascular disease was associated with a higher number of outpatient visits.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "Patients with diabetes were less likely to incur non-reimbursed expenses and, when they did, the amounts were lower.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "The study found a consistent link between cerebrovascular disease and more frequent visits, but the relationship with medical costs was weak and changed depending on how the follow-up period was calculated.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "The authors note that it is not yet clear if these patterns can be used to guide dementia care, and that more research is needed.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "statement copies the source wording"
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "study_id": "10.1080/13510002.2026.2779546",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "e83321b491a73974",
+ "generated_at": "2026-12-25T14:31:26+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores examinaron ratas de siete días de vida postnatal y neuronas hipocampales primarias expuestas a sevoflurano para medir el estrés oxidativo, la muerte celular y el daño sináptico.",
+   "fact_ids": [
+    "f1",
+    "f4"
+   ]
+  },
+  {
+   "text": "Para manipular funciones proteicas específicas, el equipo administró el fármaco lumacaftor y el inhibidor ML385, mientras utilizaba vectores virales para aumentar la expresión de CFTR o servir como control negativo.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "El sevoflurano redujo los niveles de CFTR en el hipocampo, pero la administración de lumacaftor restauró dichos niveles y disminuyó la muerte celular y los problemas cognitivos evaluados mediante pruebas conductuales.",
+   "fact_ids": [
+    "f6",
+    "f5"
+   ]
+  },
+  {
+   "text": "El análisis genético identificó a Nrf2 como el principal objetivo del efecto protector de lumacaftor, vinculando la reducción del estrés oxidativo y la disfunción cognitiva con la vía de señalización Nrf2/NQO1-SOD1.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-25T14:42:40+00:00"
+ }
+}

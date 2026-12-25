@@ -1,0 +1,58 @@
+{
+ "study_id": "10.1056/aioa2600421",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "c685e56fcd6692aa",
+ "generated_at": "2026-12-25T14:23:18+00:00",
+ "word_count": 121,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "A prospective, quasi-randomized controlled trial evaluated a new AI-based learning tool in 121 first-year pathology residents trained to identify breast and prostate biopsy images.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "The system supported learning by generating study plans that increased in difficulty over time and by highlighting key visual details within the images.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "While the AI group scored higher on immediate prostate tests and later breast tests, no significant differences emerged for the opposite image types at those respective time points.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Additionally, residents using the tool completed initial training for prostate images in less time and answered immediate test questions faster than the control group.",
+   "fact_ids": [
+    "f7"
+   ]
+  },
+  {
+   "text": "A separate analysis of 446 non-expert participants indicated that difficulty-based plans aided easier cases, whereas visual feature enhancement assisted with harder ones.",
+   "fact_ids": [
+    "f4",
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-25T14:41:40+00:00"
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1080/20008066.2026.2766102",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "d243299e77cd3af3",
+ "generated_at": "2026-12-25T14:35:31+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "En un estudio que comparó a 65 personas con TEPT con 25 controles sanos, los participantes realizaron una tarea de neuroimagen que implicaba recordar memorias de daño moral y memorias neutras mientras observaban imágenes de ojos que miraban directamente o hacia otro lado.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Utilizando un método estadístico específico para evaluar la conectividad funcional, los investigadores observaron que las personas con TEPT presentaban conexiones más débiles entre la unión temporoparietal, un área cerebral vinculada a la comprensión de los demás, y la parte frontal del cerebro al recordar memorias de daño moral bajo mirada directa.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Por el contrario, el grupo con TEPT mostró conexiones más fuertes entre la unión temporoparietal izquierda y la parte posterior de la red de modo por defecto, mientras que niveles más altos de disociación y síntomas de TEPT se asociaban con conexiones frontales más débiles.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Los autores sugieren que la unión temporoparietal podría ser un objetivo útil para tratamientos diseñados para ayudar a las personas a reconstruir sus historias personales.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-25T14:42:42+00:00"
+ }
+}

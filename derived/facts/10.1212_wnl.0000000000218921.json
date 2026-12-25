@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1212/wnl.0000000000218921",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "e63e1bb007ac0aa5",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-25T14:19:36+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study examined the link between two inflammatory proteins, IL-18 and IL-6, and epilepsy in a group of older adults living in the community.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The research used data from the Atherosclerosis Risk in Communities Study to look at both existing epilepsy cases and new cases that developed over a median follow-up period of 10.8 years.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Levels of IL-6 and IL-18 were measured in blood plasma samples collected between 2011 and 2013 using a sensitive laboratory test.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The study included 5,671 participants with an average age of 75 years, of whom 58% were women.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "In the cross-sectional analysis, higher levels of IL-6 were linked to a greater likelihood of having epilepsy, while IL-18 levels showed no such association.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "In the prospective analysis, only the second quartile of IL-18 levels was significantly associated with an increased risk of developing new epilepsy.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "The study found no association between IL-6 levels and the risk of developing new epilepsy.",
+   "subject": "humans"
+  },
+  {
+   "id": "f8",
+   "statement": "The authors note that because the study was observational, it cannot prove that these proteins cause epilepsy, and other unmeasured factors may have influenced the results.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

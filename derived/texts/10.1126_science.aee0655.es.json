@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1126/science.aee0655",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "1547ae4201273d12",
+ "generated_at": "2026-12-25T14:21:43+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores emplearon un dispositivo implantable en ratas para registrar señales nerviosas específicas relacionadas con la vejiga y el intestino, controlar la actividad de estos órganos y aplicar aprendizaje automático para identificar señales de micción y cutáneas.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "En ratas con lesión medular crónica, el dispositivo siguió funcionando y permitió demostrar de forma básica el control automático de la función vesical.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Este trabajo aborda la disfunción de los órganos pélvicos, una causa importante de discapacidad tras una lesión medular.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Los autores sugieren que esta tecnología es un enfoque prometedor para restaurar la función de los órganos pélvicos después de una lesión medular.",
+   "fact_ids": [
+    "f4"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-25T14:41:40+00:00"
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "study_id": "10.1097/cm9.0000000000004393",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "387fe9da22dbf4b2",
+ "generated_at": "2026-12-25T14:37:33+00:00",
+ "word_count": 109,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "This review summarizes recent scientific progress on how the gut and brain interact to control eating.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Intestinal cells detect nutrients using specific receptors and pathways, sending information to the brain via nerve connections and chemical signals in the blood.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "Different brain regions process these signals to regulate food intake, while problems with gut nutrient sensing are linked to the onset and worsening of obesity in humans.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "The authors discuss medical treatments tested for obesity, known disorders of this system, and how nutrient sensing changes in obese individuals.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "The authors suggest these findings could help explain the link between eating control and obesity, serving as a foundation for future studies.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-25T14:43:41+00:00"
+ }
+}

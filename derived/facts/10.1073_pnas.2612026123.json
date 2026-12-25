@@ -1,0 +1,37 @@
+{
+ "study_id": "10.1073/pnas.2612026123",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "1e0bdaa25d010460",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-25T14:08:07+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The researchers used a computational framework to estimate how brain regions influence each other based on functional magnetic resonance imaging data.",
+   "subject": "computational"
+  },
+  {
+   "id": "f2",
+   "statement": "The analysis showed a range of network states that trade off between using many brain connections for high efficiency and using fewer connections to save energy.",
+   "subject": "computational"
+  },
+  {
+   "id": "f3",
+   "statement": "When the brain is at rest, its communication pattern sits at a point that balances low energy use with high efficiency, potentially preparing it for complex tasks.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "When performing mental tasks, the brain moves to a state that uses more energy but allows for faster and more efficient communication between different brain areas.",
+   "subject": "computational"
+  },
+  {
+   "id": "f5",
+   "statement": "In people with major depressive disorder, the brain's ability to switch to this more efficient, high-energy state during tasks was weaker, suggesting they have less access to efficient communication modes.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

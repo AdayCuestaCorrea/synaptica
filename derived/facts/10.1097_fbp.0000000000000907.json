@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1097/fbp.0000000000000907",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "ee902a8d9fa22a7d",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-25T14:14:20+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study examined how ketamine, methionine, and the bacteria Lactobacillus rhamnosus GG affect the behavior of adult zebrafish over time.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "The fish received daily doses of ketamine at 20 or 40 mg/L, methionine at 4.5 or 6.0 mM, or combinations with the bacteria for seven days.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "The researchers measured the fish's behavior after every daily exposure and used mixed-effects models to analyze the data.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "On day 4, fish in ketamine groups spent less time in the social area, while the highest ketamine dose caused an early increase in social entries on day 1 before dropping on day 6.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "Changes in the fish's movement were short-lived and varied in direction.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "Adding the bacteria did not significantly change the behavior of fish that were also treated with ketamine or methionine.",
+   "subject": "animals"
+  },
+  {
+   "id": "f7",
+   "statement": "Ketamine and methionine caused behavioral changes that depended on the time of exposure, with ketamine showing the most distinct early effects on movement.",
+   "subject": "animals"
+  },
+  {
+   "id": "f8",
+   "statement": "The results suggest that tracking zebrafish over time is useful for studying drug and gene-related changes linked to schizophrenia.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}
