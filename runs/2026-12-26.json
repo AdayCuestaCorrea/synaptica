@@ -1,0 +1,95 @@
+[
+ {
+  "started_at": "2026-12-26T13:00:12Z",
+  "trigger": "schedule",
+  "changed": false,
+  "status": "ok",
+  "finished_at": "2026-12-26T13:01:34Z",
+  "steps": [
+   {
+    "name": "Set up job",
+    "conclusion": "success",
+    "seconds": 3
+   },
+   {
+    "name": "Run actions/checkout@v7.0.1",
+    "conclusion": "success",
+    "seconds": 2
+   },
+   {
+    "name": "Check out the data branch",
+    "conclusion": "success",
+    "seconds": 3
+   },
+   {
+    "name": "Restore the private cache",
+    "conclusion": "success",
+    "seconds": 1
+   },
+   {
+    "name": "Run astral-sh/setup-uv@v10.3.3",
+    "conclusion": "success",
+    "seconds": 4
+   },
+   {
+    "name": "Install",
+    "conclusion": "success",
+    "seconds": 1
+   },
+   {
+    "name": "Anything new?",
+    "conclusion": "success",
+    "seconds": 2
+   },
+   {
+    "name": "dbt build",
+    "conclusion": "success",
+    "seconds": 8
+   },
+   {
+    "name": "Mirror due?",
+    "conclusion": "success",
+    "seconds": 0
+   },
+   {
+    "name": "Build the website",
+    "conclusion": "success",
+    "seconds": 39
+   },
+   {
+    "name": "Sofía's review queue",
+    "conclusion": "success",
+    "seconds": 33
+   }
+  ],
+  "sources_changed": {},
+  "summary": null,
+  "changes_since_previous": {},
+  "dbt": {
+   "counts": {
+    "pass": 73,
+    "success": 32,
+    "warn": 1
+   },
+   "tests": {
+    "data": {
+     "pass": 66,
+     "warn": 1
+    },
+    "unit": {
+     "pass": 7
+    }
+   },
+   "issues": [
+    {
+     "status": "warn",
+     "node": "accepted_values_stg_preprints_license__cc_by__cc_by_nc__cc_by_nd__cc_by_nc_nd__cc0__cc0_ng__cc_no",
+     "failures": 1
+    }
+   ]
+  },
+  "llm_tokens": {},
+  "texts": {},
+  "titles": {}
+ }
+]
