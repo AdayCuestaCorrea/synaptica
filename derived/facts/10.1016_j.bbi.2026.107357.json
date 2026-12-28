@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1016/j.bbi.2026.107357",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "060471a80154a1b6",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-28T21:18:49+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The review analyzed 146 studies, consisting of 29 human randomized controlled trials and 117 preclinical experiments.",
+   "subject": "other"
+  },
+  {
+   "id": "f2",
+   "statement": "The human trials in this review involved only participants who were healthy or had non-psychiatric medical conditions.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "In the human trials, taking butyrate did not lead to significant improvements in anxiety, depression, or overall quality of life when compared to the control groups.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Butyrate consumption did not significantly change the levels of C-reactive protein or calprotectin, which are common markers of inflammation.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "However, butyrate did cause significant changes in less common biological markers such as zonulin, 8-isoprostanes, and erythrocyte sedimentation rate.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "In animal and other preclinical models, butyrate was associated with improvements in behaviors resembling anxiety and depression, as well as in cognitive and social performance.",
+   "subject": "animals"
+  },
+  {
+   "id": "f7",
+   "statement": "The authors noted that the preclinical results may be skewed by publication bias, meaning positive results are more likely to be published than negative ones.",
+   "subject": "other"
+  },
+  {
+   "id": "f8",
+   "statement": "The authors conclude that current clinical trial data do not support the idea that butyrate has beneficial effects on psychiatric conditions.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

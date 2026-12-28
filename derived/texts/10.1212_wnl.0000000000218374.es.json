@@ -1,0 +1,51 @@
+{
+ "study_id": "10.1212/wnl.0000000000218374",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "9fa34df3b55a81e1",
+ "generated_at": "2026-12-28T21:48:48+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Un estudio transversal de casos y controles comparó los marcadores sanguíneos de resistencia a la insulina en 528 adultos, entre los que se encontraban 252 personas con polineuropatía axonal criptogénica y 276 controles.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Los participantes con esta afección nerviosa mostraron un nivel mediano de insulina en ayunas de 10,0 mIU/L, una cifra superior a la mediana de 6,5 mIU/L observada en el grupo de control.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Niveles más altos de insulina se asociaron con una razón de momios ajustada de 2,27 para la enfermedad, mientras que las puntuaciones de resistencia a la insulina HOMA-IR y HOMA2 mostraron asociaciones independientes con razones de momios ajustadas de 2,04 y 2,07, respectivamente.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "En cambio, el índice de triglicéridos-glucosa no mostró una asociación significativa con la afección nerviosa, con una razón de momios ajustada de 1,02.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-28T21:55:57+00:00"
+ }
+}

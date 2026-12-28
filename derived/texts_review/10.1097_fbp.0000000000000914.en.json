@@ -1,0 +1,46 @@
+{
+ "study_id": "10.1097/fbp.0000000000000914",
+ "lang": "en",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "10fb2611cb1c5263",
+ "generated_at": "2026-12-28T21:44:42+00:00",
+ "word_count": 118,
+ "problems": [
+  "sentence 1 (\"In a rat model designed to mimic Alzheimer's disease, resear\"): drops the caution of its facts (may, suggests, possibly…)"
+ ],
+ "sentences": [
+  {
+   "text": "In a rat model designed to mimic Alzheimer's disease, researchers administered rapamycin to animals that had been exposed to a specific form of amyloid protein.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "These treated rats demonstrated improved working memory in a maze test, where higher doses of the drug were associated with greater cognitive enhancements.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Following treatment, the animals exhibited restored levels of a brain growth factor, increased specific protein markers, and reduced amyloid accumulation within the striatum.",
+   "fact_ids": [
+    "f3",
+    "f5"
+   ]
+  },
+  {
+   "text": "The drug also normalized brain wave patterns linked to cognitive issues, an effect that vanished when a specific receptor was blocked, suggesting a particular signaling pathway is involved.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "The authors conclude that rapamycin reduces cognitive problems and amyloid buildup in this specific rat model of the disease.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ]
+}

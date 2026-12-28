@@ -1,0 +1,54 @@
+{
+ "study_id": "10.1016/j.jes.2025.12.005",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "e866cc0807bde339",
+ "generated_at": "2026-12-28T21:35:31+00:00",
+ "word_count": 104,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "In a mouse model, long-term nasal inhalation of diesel exhaust particles was associated with increased activity and faster weight gain, changes that depended on the exposure dose.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "This exposure reduced the diversity of intestinal bacteria, specifically lowering levels of Clostridioides, Turicibacter, and several Bacteroides species while increasing Actinomycetes and Corynebacterium.",
+   "fact_ids": [
+    "f3",
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "The gut microbiome of exposed mice showed reduced metabolic activity in carbon breakdown and cell wall synthesis, alongside increased activity in branched-chain amino acid and pyrimidine nucleotide pathways.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "The authors suggested that the observed weight gain might be connected to decreased Bacteroides levels, while the increased activity might be linked to lower Turicibacter counts.",
+   "fact_ids": [
+    "f8",
+    "f9"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-28T21:53:57+00:00"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1016/j.cell.2026.11.037",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "a31738d17f92039e",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-28T21:25:03+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used a method combining nanobody-based immunoprecipitation with native mass spectrometry to analyze protein complexes from post-mortem mouse and human brain tissue.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "The researchers applied their method to examine the synaptic proteins VGLUT1 and mGluR2.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "Analysis of a single mouse brain revealed the presence of mGluR2/3 heterodimers in addition to mGluR2 homodimers.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "In human brain regions, mGluR2/3 heterodimers were highly abundant in the orbitofrontal cortex and subgenual anterior cingulate cortex, making up about 58% and 44% respectively, and interacted with other synaptic proteins.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "A small group of biobanked human tissues linked to depression and suicide showed slightly higher levels of mGluR2/3 in the orbitofrontal cortex.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "Mice showed a similar link between the levels of these heterodimers and susceptibility to stress.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

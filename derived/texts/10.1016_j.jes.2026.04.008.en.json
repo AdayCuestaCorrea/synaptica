@@ -1,0 +1,51 @@
+{
+ "study_id": "10.1016/j.jes.2026.04.008",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "4d3b7f2bddc68c61",
+ "generated_at": "2026-12-28T21:37:34+00:00",
+ "word_count": 96,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers examined zebrafish embryos exposed to five distinct concentrations of Bisphenol S over five days to assess the chemical's impact on ocular development.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "These exposures resulted in visible structural alterations to the eyes that impaired vision, alongside reduced locomotor activity and decreased expression of genes associated with neural maturation.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "The observed deficits were linked to disruptions in cellular energy generation, characterized by elevated levels of specific metabolic proteins and diminished overall energy output.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "The authors suggest that these mitochondrial dysfunctions may be a primary driver of the visual and neurological damage observed in the exposed fish.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-28T21:54:57+00:00"
+ }
+}

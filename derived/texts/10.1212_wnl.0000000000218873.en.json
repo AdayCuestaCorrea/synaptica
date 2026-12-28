@@ -1,0 +1,48 @@
+{
+ "study_id": "10.1212/wnl.0000000000218873",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "dd6a83973841bdab",
+ "generated_at": "2026-12-28T21:50:50+00:00",
+ "word_count": 92,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "A longitudinal observational cohort study tracked 167 young patients, aged from 28 days to 16 years, who had suffered an arterial ischemic stroke.",
+   "fact_ids": [
+    "f1",
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "Neurologic outcomes were assessed at discharge, six months, and two years, revealing that while sensorimotor functions improved significantly in the first six months, cognitive and behavioral scores worsened during that same period.",
+   "fact_ids": [
+    "f4",
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "From six months to two years, no significant changes occurred in any measured scores, and the severity of the stroke along with the size of the brain lesion were identified as significant predictors of the recovery path.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-28T21:55:59+00:00"
+ }
+}

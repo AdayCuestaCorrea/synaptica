@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1016/j.bbi.2026.107359",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "ef213c99700054ad",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-28T21:19:51+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "A combined analysis of existing gene and protein data found that a group of cell-sticking and structural proteins is commonly disrupted in autism spectrum disorder samples.",
+   "subject": "computational"
+  },
+  {
+   "id": "f2",
+   "statement": "Brain tissue taken after death from people with autism showed lower levels of the protein Kindlin-3 in microglia, the brain's immune cells.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Mice lacking the Kindlin-3 protein showed problems with social interaction, less interest in new social partners, and more repetitive actions.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "In these mice, the lack of Kindlin-3 messed up the internal structure of microglia, leading to poor cleanup of dying cells, reduced eating of debris, and a failure to trim down extra nerve connections.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "The brain cell problems did not appear in mice missing a different adhesion protein or in mice with a Kindlin-3 version that cannot attach to integrins.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "The results suggest that Kindlin-3 helps microglia work through mechanisms other than just activating integrin proteins.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

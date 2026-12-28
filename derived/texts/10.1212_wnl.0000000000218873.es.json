@@ -1,0 +1,48 @@
+{
+ "study_id": "10.1212/wnl.0000000000218873",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "dd6a83973841bdab",
+ "generated_at": "2026-12-28T21:50:50+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Un estudio de cohorte observacional longitudinal siguió a 167 pacientes jóvenes, de entre 28 días y 16 años de edad, que habían sufrido un ictus isquémico arterial.",
+   "fact_ids": [
+    "f1",
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "Los resultados neurológicos se evaluaron en el alta, a los seis meses y a los dos años, revelando que, si bien las funciones sensoriomotoras mejoraron significativamente durante los primeros seis meses, las puntuaciones cognitivas y conductuales empeoraron en ese mismo periodo.",
+   "fact_ids": [
+    "f4",
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Entre los seis meses y los dos años no se observaron cambios significativos en ninguna de las puntuaciones medidas, y la gravedad del ictus junto con el tamaño de la lesión cerebral se identificaron como predictores significativos de la trayectoria de recuperación.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-28T21:55:59+00:00"
+ }
+}

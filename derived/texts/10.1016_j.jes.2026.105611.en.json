@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1016/j.jes.2026.105611",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "d23abe6475e54d2f",
+ "generated_at": "2026-12-28T21:40:38+00:00",
+ "word_count": 119,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers measured blood levels of four related chemicals in people with Alzheimer's disease, finding that only BDE47 was present in the patient samples.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "The concentration of BDE47 was higher in these patients than in healthy controls, and elevated levels were associated with a greater risk of the disease.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Blood analysis indicated that the patients exhibited issues with fat processing and signs of damage to the connections between brain cells.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "Subsequent tests in living organisms confirmed that BDE47 causes the breakdown of these neural connections, while blocking the enzyme ALOX15 reduced this damage.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "The authors suggest that targeting this enzyme to address fat metabolism problems could be a useful approach for treating the chemical-induced brain damage.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-28T21:54:58+00:00"
+ }
+}

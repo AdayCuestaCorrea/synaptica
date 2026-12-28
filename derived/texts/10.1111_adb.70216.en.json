@@ -1,0 +1,58 @@
+{
+ "study_id": "10.1111/adb.70216",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "110b7249c6f68174",
+ "generated_at": "2026-12-28T21:46:44+00:00",
+ "word_count": 180,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers used electroencephalography to examine how people with internet gaming disorder process groups of faces showing threatening emotions.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Participants with internet gaming disorder showed stronger early brain responses to groups of angry faces than to groups of fearful faces, accompanied by more negative brain signals in a specific early stage compared to the control group.",
+   "fact_ids": [
+    "f2",
+    "f4"
+   ]
+  },
+  {
+   "text": "In the later stage of processing, the internet gaming disorder group reacted more strongly to angry face groups than fearful ones, a difference not seen in the control group, while the strength of the early brain response did not change based on the intensity of the distracting emotional faces.",
+   "fact_ids": [
+    "f5",
+    "f3"
+   ]
+  },
+  {
+   "text": "Brain network connections, which reflect how much the activity of two regions moves together, were weaker in the internet gaming disorder group than in the control group, specifically in low-frequency activity between 600 and 800 milliseconds.",
+   "fact_ids": [
+    "f6"
+   ]
+  },
+  {
+   "text": "The findings suggest that people with internet gaming disorder have a bias toward anger over fear when processing groups of threatening faces, indicating they had difficulty ignoring distractions early on and used more mental effort to control this interference later.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-28T21:54:58+00:00"
+ }
+}

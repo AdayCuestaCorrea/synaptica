@@ -1,0 +1,53 @@
+{
+ "study_id": "10.1016/j.ijtb.2026.03.008",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "2872c7a805be074c",
+ "generated_at": "2026-12-28T21:33:28+00:00",
+ "word_count": 126,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers evaluated consecutive adults with tuberculous meningitis using transcranial Doppler ultrasound, a technique that measures blood flow velocity, at admission and at one- and three-month intervals.",
+   "fact_ids": [
+    "f1",
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "At admission, 23 patients, representing 69% of the group, exhibited a high Lindegaard ratio greater than 3, a metric indicating vessel stenosis, which was associated with specific spinal fluid cell and protein levels.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "One month after treatment began, 21 patients, or 58% of the cohort, achieved a favorable modified Rankin Scale score between 0 and 2, a measure of functional disability, while this score correlated with the Lindegaard ratio at all follow-up visits.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "The authors conclude that repeated transcranial Doppler scans are a reliable method for early diagnosis of brain vessel disease and can predict stroke occurrence in these patients.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-28T21:53:57+00:00"
+ }
+}

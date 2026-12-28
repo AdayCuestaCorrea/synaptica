@@ -1,0 +1,51 @@
+{
+ "study_id": "10.1016/j.jes.2026.04.008",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "4d3b7f2bddc68c61",
+ "generated_at": "2026-12-28T21:37:34+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores examinaron embriones de pez cebra expuestos a cinco concentraciones distintas de bisfenol S durante cinco días para evaluar el impacto de esta sustancia química en el desarrollo ocular.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Estas exposiciones provocaron alteraciones estructurales visibles en los ojos que afectaron la visión, además de una reducción de la actividad locomotora y una disminución de la expresión de genes asociados con la maduración neuronal.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "Los déficits observados se vincularon con alteraciones en la generación de energía celular, caracterizadas por niveles elevados de proteínas metabólicas específicas y una reducción de la producción energética global.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Los autores sugieren que estas disfunciones mitocondriales podrían ser el principal impulsor del daño visual y neurológico observado en los peces expuestos.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-28T21:54:57+00:00"
+ }
+}

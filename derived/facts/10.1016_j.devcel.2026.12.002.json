@@ -1,0 +1,37 @@
+{
+ "study_id": "10.1016/j.devcel.2026.12.002",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "16283c265b2a254b",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-28T21:27:08+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study built a single-cell map of gene regulation in cynomolgus monkeys from early to late organ development by combining RNA sequencing and chromatin accessibility data.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "The analysis identified the changing diversity, developmental paths, and key transcription factor networks that control the growth of brain, macrophage, and trophoblast cells.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Comparing the monkey data with human data revealed features that are shared between the two species as well as features unique to each.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "The researchers used the atlas to connect genes linked to developmental disorders and disease-related genetic variants to the specific embryonic cell types they affect.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "The authors state that their data serve as a basic resource for studying how primate organs form at the single-cell level and how congenital diseases begin.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

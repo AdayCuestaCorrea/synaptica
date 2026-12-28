@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1016/j.brainresbull.2026.112288",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "228815797e5cde06",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-28T21:24:00+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used genetic tools, behavior tests, and brain recordings in male mice to see if restoring a specific protein in a certain brain layer fixes sensory issues.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Researchers created mice that could turn the Pcdh9 gene back on only in specific brain cells and then tested these animals on a wide range of developmental and sensory tasks.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Mice that completely lacked the Pcdh9 protein showed problems processing touch, smell, and sight.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Turning the Pcdh9 gene back on in the target brain cells partially fixed the sensory processing problems in the mice.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "The improvements mostly happened in how the mice got used to repeated stimuli, suggesting the brain cells help combine sensory information rather than just detecting it.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "Brain recordings showed that the strength of sleep spindles dropped significantly in mice without Pcdh9 but returned to normal levels when the protein was restored in the target cells.",
+   "subject": "animals"
+  },
+  {
+   "id": "f7",
+   "statement": "The results suggest that these specific neurons help the brain develop the ability to process multiple senses together by supporting the thalamo-cortico-thalamic circuit.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1016/j.jes.2026.105733",
+ "lang": "en",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "d43c0e9dfe6ba4a3",
+ "generated_at": "2026-12-28T21:42:40+00:00",
+ "word_count": 116,
+ "problems": [
+  "sentence 1: drops the caution of its facts (may, suggests, possibly…)"
+ ],
+ "sentences": [
+  {
+   "text": "In a mouse model, researchers investigated the impact of prolonged heat exposure on brain size and associated biological processes.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Mice subjected to chronic heat exhibited a marked reduction in total brain volume, particularly within the cortex, where gene activity analysis indicated the activation of inflammation and cell-death pathways.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "These heat-exposed brains contained elevated levels of specific proteins, including TNF-α and Caspase-3, which are markers for inflammation and cell death.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "A computational model, adjusted to distinguish heat-exposed cells from controls with 94.1% accuracy, was employed to identify genes that might potentially reverse these heat-induced cellular changes.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Administering the antibiotic minocycline to the mice partially mitigated the brain shrinkage and associated cell damage resulting from heat exposure.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ]
+}

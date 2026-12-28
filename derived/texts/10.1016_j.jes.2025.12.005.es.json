@@ -1,0 +1,54 @@
+{
+ "study_id": "10.1016/j.jes.2025.12.005",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "e866cc0807bde339",
+ "generated_at": "2026-12-28T21:35:31+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "En un modelo de ratón, la inhalación nasal prolongada de partículas de humo de diésel se asoció con un aumento de la actividad y una ganancia de peso más rápida, cambios que dependían de la dosis de exposición.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Esta exposición redujo la diversidad de las bacterias intestinales, disminuyendo específicamente los niveles de Clostridioides, Turicibacter y varias especies de Bacteroides, mientras que aumentaba Actinomycetes y Corynebacterium.",
+   "fact_ids": [
+    "f3",
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "El microbioma intestinal de los ratones expuestos mostró una menor actividad metabólica en la degradación del carbono y la síntesis de la pared celular, junto con un aumento de la actividad en las vías de los aminoácidos de cadena ramificada y los nucleótidos de pirimidina.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "Los autores sugirieron que la ganancia de peso observada podría estar relacionada con la disminución de los niveles de Bacteroides, mientras que el aumento de la actividad podría vincularse a los menores recuentos de Turicibacter.",
+   "fact_ids": [
+    "f8",
+    "f9"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-28T21:53:57+00:00"
+ }
+}

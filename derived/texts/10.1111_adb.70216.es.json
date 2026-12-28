@@ -1,0 +1,58 @@
+{
+ "study_id": "10.1111/adb.70216",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "110b7249c6f68174",
+ "generated_at": "2026-12-28T21:46:44+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores utilizaron la electroencefalografía para examinar cómo procesan las personas con trastorno por juego en internet los grupos de rostros que muestran emociones amenazantes.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Los participantes con trastorno por juego en internet mostraron respuestas cerebrales tempranas más intensas ante grupos de rostros enfadados que ante grupos de rostros con miedo, acompañadas de señales cerebrales más negativas en una etapa inicial específica en comparación con el grupo de control.",
+   "fact_ids": [
+    "f2",
+    "f4"
+   ]
+  },
+  {
+   "text": "En la etapa posterior del procesamiento, el grupo con trastorno por juego en internet reaccionó con mayor intensidad a los grupos de rostros enfadados que a los de miedo, una diferencia que no se observó en el grupo de control, mientras que la intensidad de la respuesta cerebral temprana no varió según la intensidad de los rostros emocionales distractores.",
+   "fact_ids": [
+    "f5",
+    "f3"
+   ]
+  },
+  {
+   "text": "Las conexiones de las redes cerebrales, que reflejan en qué medida la actividad de dos regiones se mueve de forma conjunta, fueron más débiles en el grupo con trastorno por juego en internet que en el grupo de control, específicamente en la actividad de baja frecuencia entre 600 y 800 milisegundos.",
+   "fact_ids": [
+    "f6"
+   ]
+  },
+  {
+   "text": "Los hallazgos sugieren que las personas con trastorno por juego en internet tienen un sesgo hacia la ira frente al miedo al procesar grupos de rostros amenazantes, lo que indica que tuvieron dificultades para ignorar las distracciones al principio y emplearon más esfuerzo mental para controlar esta interferencia posteriormente.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-28T21:54:58+00:00"
+ }
+}

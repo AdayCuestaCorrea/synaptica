@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1016/j.ejphar.2026.179721",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "7dfc635664229186",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-28T21:29:18+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used male Wistar Han rats that were given a daily dose of 12.5 mg/kg of oxycodone for five days, followed by a five-day drug-free period and later challenges with the drug.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Researchers compared two groups of rats: one that received a daily intracerebroventricular injection of a CYP2D enzyme inhibitor and another that received a vehicle control.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Rats that received the CYP2D inhibitor did not develop sensitization to oral oxycodone, suggesting that brain CYP2D activity is linked to the development of this response.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "When novelty-induced locomotor activity was categorized into groups, it predicted the expression of sensitization, but this relationship was not found when the activity was analyzed as a continuous variable.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "The initial analgesic response to oxycodone on the first day of treatment predicted the induction of sensitization, regardless of whether the data was analyzed as categories or a continuous scale.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "Categorizing the initial analgesic response predicted the development of initial tolerance, while the continuous analysis showed a trend toward this association.",
+   "subject": "animals"
+  },
+  {
+   "id": "f7",
+   "statement": "Novelty-induced locomotor activity and the first-day analgesic response were not correlated, indicating that these two predictors of opioid response are independent of each other.",
+   "subject": "animals"
+  },
+  {
+   "id": "f8",
+   "statement": "The authors conclude that low brain CYP2D activity might change how addictive-like behaviors develop, and that a strong initial analgesic response may increase the risk of problematic behaviors and predict initial tolerance.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

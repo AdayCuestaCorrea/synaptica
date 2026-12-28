@@ -1,0 +1,53 @@
+{
+ "study_id": "10.1016/j.foodres.2026.121417",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "9548abb3c10835a9",
+ "generated_at": "2026-12-28T21:32:26+00:00",
+ "word_count": 146,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers combined the genomic analysis of three lactic acid bacteria strains with a laboratory model of gut and nerve cells, adding the bacteria to intestinal cells at three levels before testing the resulting liquid on nerve cells with and without an inflammatory trigger.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "DNA sequencing revealed distinct functional features potentially important for gut-brain communication, while the bacterial liquid induced dose-dependent changes in nerve cell gene activity, with the highest dose producing the strongest effects.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Under normal conditions, the highest dose increased antioxidant and brain-derived neurotrophic factor gene activity and lowered a cell death ratio, whereas the presence of an inflammatory trigger boosted metabolic activity without significantly altering reactive oxygen species levels.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Protein analysis indicated that the liquid affected various stress and survival signaling pathways in a selective manner, supporting the authors' conclusion that these bacteria possess complementary genetic traits that drive specific responses in nerve cells.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-28T21:53:56+00:00"
+ }
+}

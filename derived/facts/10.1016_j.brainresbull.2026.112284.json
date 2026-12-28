@@ -1,0 +1,44 @@
+{
+ "study_id": "10.1016/j.brainresbull.2026.112284",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "4fcd64a486856904",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-28T21:22:59+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The main statistical model compared the volumes of the parasagittal dura mater and the choroid plexus after adjusting for age, sex, MRI acquisition type, and total brain size.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "A positive association was found between the two brain structures, with a correlation coefficient of 0.235, which remained positive at 0.250 when additional factors like ventricular size and white matter hyperintensities were included.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The measured volumes of the dura mater and choroid plexus did not show significant differences between the cognitively normal, mild cognitive impairment, and Alzheimer disease groups.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The volume of the choroid plexus was associated with the size of the lateral ventricles, with a correlation of 0.368, while the dura mater volume showed no such association.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The authors conclude that a modest link exists between the two structures that holds up even after considering head size, ventricle size, and white matter health.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "The authors note that further long-term and functional studies are needed to determine if this volume relationship reflects shared biological processes.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "statement copies the source wording"
+ ]
+}

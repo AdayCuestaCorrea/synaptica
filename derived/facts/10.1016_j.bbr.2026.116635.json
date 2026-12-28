@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1016/j.bbr.2026.116635",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "980ff728597f6437",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-28T21:21:55+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used a mouse model of Parkinson's disease created by injecting 10 micrograms of 6-OHDA into one side of the striatum.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Healthy mice ran on a treadmill for 21 days at either 40% or 60% of their maximum speed before receiving the chemical injection.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Running at 60% of maximum speed improved motor coordination, while both 40% and 60% speeds improved object recognition and smell-related behaviors.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "The exercise reduced cell shrinkage and loss in the striatum and increased the number of dendritic spines in two areas of the hippocampus.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "The levels of the protein IL-10 in the substantia nigra did not significantly increase after the exercise.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "The authors suggest the behavioral improvements are linked to preserved brain structure rather than direct protection of dopamine neurons or stronger synaptic connections.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

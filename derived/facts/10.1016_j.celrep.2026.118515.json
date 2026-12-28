@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1016/j.celrep.2026.118515",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "2c66cb6f37943106",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-28T21:26:05+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study measured the electrical and physical shape characteristics of GABAergic inhibitory neurons throughout the full depth of a cortical column.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "The measured properties of inhibitory neurons changed gradually as they moved deeper into the cortex, and this pattern held true for all cell types.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "Specific relationships between shape and electrical properties were able to tell the main molecular types of inhibitory neurons apart at any given depth.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "The study examined these neurons in the barrel cortex of rats and the primary visual cortex of mice.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "The researchers used electron microscopy to reconstruct neurons in the mouse visual cortex to support their findings.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "Similar gradual changes based on depth were also seen in the primary motor cortex of mice and the temporal cortex of humans.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "One source of variation in the neurons depended on the specific cell type but did not change with depth.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f8",
+   "statement": "A second source of variation depended on depth and affected all inhibitory neurons in a similar way, no matter their type.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": []
+}

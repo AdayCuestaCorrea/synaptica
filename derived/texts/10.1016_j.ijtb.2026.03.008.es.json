@@ -1,0 +1,53 @@
+{
+ "study_id": "10.1016/j.ijtb.2026.03.008",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "2872c7a805be074c",
+ "generated_at": "2026-12-28T21:33:28+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores evaluaron a adultos consecutivos con meningitis tuberculosa mediante ecografía Doppler transcraneal, una técnica que mide la velocidad del flujo sanguíneo, en el momento del ingreso y a intervalos de uno y tres meses.",
+   "fact_ids": [
+    "f1",
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "En el ingreso, 23 pacientes, lo que representa el 69% del grupo, presentaron una relación de Lindegaard elevada, superior a 3, una métrica que indica estenosis vascular, la cual se asoció con niveles específicos de células y proteínas en el líquido cefalorraquídeo.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Un mes después de iniciar el tratamiento, 21 pacientes, o el 58% de la cohorte, alcanzaron una puntuación favorable en la Escala de Rankin modificada, entre 0 y 2, una medida de la discapacidad funcional, mientras que esta puntuación se correlacionó con la relación de Lindegaard en todas las visitas de seguimiento.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "Los autores concluyen que las exploraciones repetidas con Doppler transcraneal son un método fiable para el diagnóstico precoz de la enfermedad de los vasos cerebrales y pueden predecir la aparición de accidentes cerebrovasculares en estos pacientes.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-28T21:53:57+00:00"
+ }
+}

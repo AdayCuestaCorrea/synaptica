@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1002/epd2.70512",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "bcd5f33552484046",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-28T21:17:47+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study reviewed clinical and research databases to find individuals with harmful changes in the COL2A1 gene and then examined their symptoms in detail.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The researchers identified two individuals with the genetic condition for their detailed analysis.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The first patient is an 8-year-old girl with mild intellectual disability and severe nearsightedness who has had focal seizures since infancy, often triggered by touching her feet or legs.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "This patient's seizures seem to start in the central part of the brain and happen daily despite trying four different anti-seizure drugs.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The second patient is a 5-year-old girl with a specific skeletal disorder who has sleep-related tonic seizures that are well-managed with the medication clobazam.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "Brain scans showed no visible abnormalities in either of the two patients.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "With these two cases, five patients with COL2A1-related disorders and epilepsy have been reported, which strengthens the link between this gene and a tendency for seizures.",
+   "subject": "humans"
+  },
+  {
+   "id": "f8",
+   "statement": "Most reported cases involve focal epilepsy that does not show up on brain scans and responds to medication, but the patient with reflex epilepsy is an exception to this pattern.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

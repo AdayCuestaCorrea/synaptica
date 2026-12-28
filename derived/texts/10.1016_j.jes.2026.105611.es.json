@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1016/j.jes.2026.105611",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "d23abe6475e54d2f",
+ "generated_at": "2026-12-28T21:40:38+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores midieron los niveles sanguíneos de cuatro compuestos relacionados en personas con enfermedad de Alzheimer y observaron que solo BDE47 estaba presente en las muestras de los pacientes.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "La concentración de BDE47 era mayor en estos pacientes que en los controles sanos, y los niveles elevados se asociaban con un mayor riesgo de padecer la enfermedad.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "El análisis de sangre indicó que los pacientes presentaban problemas en el procesamiento de grasas y signos de daño en las conexiones entre las células cerebrales.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "Pruebas posteriores en organismos vivos confirmaron que el BDE47 provoca la degradación de estas conexiones neuronales, mientras que el bloqueo de la enzima ALOX15 reducía este daño.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Los autores sugieren que dirigirse a esta enzima para abordar los problemas de metabolismo de las grasas podría ser un enfoque útil para tratar el daño cerebral inducido por este químico.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-28T21:54:58+00:00"
+ }
+}
