@@ -1,0 +1,55 @@
+{
+ "study_id": "10.1002/nbm.70475",
+ "lang": "en",
+ "status": "rejected_by_judge",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "dab0a3698b89b3d1",
+ "generated_at": "2026-12-28T17:31:06+00:00",
+ "word_count": 172,
+ "problems": [
+  "judge: Summary misstates group sizes (36 AD and 12 controls) not supported by abstract."
+ ],
+ "sentences": [
+  {
+   "text": "Researchers developed a new imaging method combining magnetic resonance spectroscopy and machine learning to measure the size and branching of brain cells, testing it on 36 mice with a genetic form of Alzheimer's disease and 12 control mice at 6 and 18 months of age.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "To validate the technique, the brain scan results were checked against tissue samples from 10 mice using chemical staining, revealing that the imaging data for glial cells matched the physical shape of astrocytes and neuron data matched nerve cell branching patterns.",
+   "fact_ids": [
+    "f3",
+    "f6"
+   ]
+  },
+  {
+   "text": "While standard measurements of brain chemicals did not show clear differences between the groups, new measures focused on glial cells indicated that mice with Alzheimer's disease showed more branching in these support cells at 6 months of age.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "The size and branching of glial cells were linked to the amount of amyloid protein in the mice's brains, leading the authors to suggest that these changes could serve as an early sign of the disease and that the technique is a useful non-invasive way to study it.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": false,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": false,
+  "reason": "Summary misstates group sizes (36 AD and 12 controls) not supported by abstract.",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-28T17:37:19+00:00"
+ }
+}

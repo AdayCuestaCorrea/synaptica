@@ -1,0 +1,54 @@
+{
+ "study_id": "10.1016/j.ijtb.2026.03.008",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "916e5415f4baeedb",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-28T17:11:28+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study aimed to use transcranial Doppler ultrasound to detect brain vessel disease in adults with tuberculous meningitis and to see if repeated scans could predict patient outcomes.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The researchers evaluated a group of consecutive patients with tuberculous meningitis who were admitted to a neurology department.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The ultrasound scans were performed when the patients were admitted, and then again after one month and three months.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "At the time of admission, 23 patients, which is 69% of the group, had a high Lindegaard ratio greater than 3.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The study found a statistically significant link between the number of cells and the level of protein in the spinal fluid and the Lindegaard ratio measured at admission.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "One month after starting treatment, 21 patients, or 58% of the group, had a favorable modified Rankin Scale score between 0 and 2.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "A positive correlation was observed between the modified Rankin Scale score and the Lindegaard ratio at admission, as well as at the one-month and three-month follow-up visits.",
+   "subject": "humans"
+  },
+  {
+   "id": "f8",
+   "statement": "The authors conclude that repeated transcranial Doppler scans are a reliable way to diagnose brain vessel disease early and can predict the occurrence of stroke in these patients.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote"
+ ]
+}

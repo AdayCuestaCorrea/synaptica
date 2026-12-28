@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1002/cmdc.70630",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "c04a59246984c5a4",
+ "generated_at": "2026-12-28T17:16:43+00:00",
+ "word_count": 93,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers developed PPB4, a deep neural network model trained on data from the ChEMBL 35 database to identify molecular targets.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Unlike previous versions that only identified likely active targets, this new tool also predicts targets that are likely inactive or potentially both active and inactive.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "The researchers used two forward-looking case studies to demonstrate how the tool works, showing that it provides a list of the most similar molecules from the training data for each predicted target.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "The software is available for free use by the public through a specific web address.",
+   "fact_ids": [
+    "f4"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-28T17:36:17+00:00"
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "study_id": "10.1002/hup.70077",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "5e8a4f6e68437720",
+ "generated_at": "2026-12-28T17:28:01+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Este estudio utilizó técnicas de neuroimagen para observar cómo 16 participantes que tomaron placebo, 16 que recibieron 150 mg de bupropión y 15 que tomaron 200 mg de modafinilo procesaban voces con contenido emocional.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "El análisis comparó estas tres condiciones ante sonidos neutros, felices, tristes y enfadados, examinando específicamente la actividad en el tálamo, la ínsula y la corteza cingulada posterior.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Si bien la actividad en las cortezas temporales superiores, la ínsula y el tálamo variaba según la emoción, la droga específica administrada se asociaba con patrones distintos en el tálamo y la ínsula.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "El impacto de la droga en la corteza cingulada posterior dependía de la emoción, y estos cambios neuronales ocurrieron a pesar de que no hubo diferencias significativas en la precisión o la rapidez con la que los participantes respondían.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  },
+  {
+   "text": "Los autores sugieren que el modafinilo y el bupropión podrían afectar de maneras diferentes a los sistemas cerebrales encargados de procesar las emociones y la atención.",
+   "fact_ids": [
+    "f9"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-28T17:37:18+00:00"
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "study_id": "10.1002/glia.70300",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "e2541ff3d828756a",
+ "generated_at": "2026-12-28T17:25:57+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "En un modelo de ratón, la exposición a monómeros de cristal líquido se asoció con un aumento de la permeabilidad de la barrera hematoencefálica, inflamación hipocampal y déficits en el aprendizaje y la memoria.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Esta exposición se vinculó con una disrupción de la barrera intestinal que implicaba una reducción de la bacteria Turicibacter, junto con alteraciones en los metabolitos plasmáticos y una disminución de la expresión del factor de transcripción Egr2 en el hipocampo.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "El análisis de knockout virtual predijo un papel potencial de Egr2 en la función cognitiva, mientras que los procesos observados se asociaron con un aumento de la actividad fagocítica de la microglía y una poda sináptica anormal.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Los autores caracterizan el eje Turicibacter-Egr2 como una vía intestino-cerebro que podría mediar el deterioro cognitivo causado por los monómeros de cristal líquido a través de una conectividad sináptica alterada.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-28T17:36:19+00:00"
+ }
+}

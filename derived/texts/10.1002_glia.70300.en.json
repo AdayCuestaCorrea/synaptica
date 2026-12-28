@@ -1,0 +1,51 @@
+{
+ "study_id": "10.1002/glia.70300",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "e2541ff3d828756a",
+ "generated_at": "2026-12-28T17:25:57+00:00",
+ "word_count": 108,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "In a mouse model, exposure to liquid crystal monomers was associated with increased blood-brain barrier permeability, hippocampal inflammation, and deficits in learning and memory.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "This exposure was linked to an intestinal barrier disruption involving a reduction in the bacterium Turicibacter, alongside disturbances in plasma metabolites and decreased expression of the hippocampal transcription factor Egr2.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "Virtual knockout analysis predicted a potential role for Egr2 in cognitive function, while the observed processes were associated with increased microglial phagocytic activity and abnormal synaptic pruning.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "The authors characterize the Turicibacter-Egr2 axis as a gut-brain pathway that may mediate cognitive impairment caused by liquid crystal monomers through disrupted synaptic connectivity.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-28T17:36:19+00:00"
+ }
+}

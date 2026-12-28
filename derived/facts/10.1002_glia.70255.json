@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1002/glia.70255",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "88222a56d1738f19",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-28T17:02:07+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "In the brains of adult fruit flies, a type of support cell called glia acts as the main cell that clears away dead material using a specific protein called Draper.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Reducing the activity of the Draper protein in these support cells does not stop them from clearing debris entirely, but it causes a lasting problem with processing that gets worse as the flies age.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "By using a special marker that changes with acidity to see inside the cells, researchers found that the affected cells still take in some debris but build up large amounts of material that has not been fully broken down.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "This ongoing problem with clearing debris is linked to more immune cells sticking to the barrier around the brain, even though the barrier itself does not appear to be physically broken.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "Immune cells located on the surface of the brain were observed eating material from the support cells, suggesting a secondary way of cleaning up at the brain's edge.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "The study shows that reducing the Draper protein in brain support cells is enough to change how the brain and immune system interact as the animal ages.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

@@ -1,0 +1,32 @@
+{
+ "study_id": "10.1002/cmdc.70630",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "1be78579ceba3fdf",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-28T17:01:06+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study introduces a tool called PPB4, which is a deep neural network model built using data from the ChEMBL 35 database.",
+   "subject": "computational"
+  },
+  {
+   "id": "f2",
+   "statement": "Unlike previous versions that only identified likely active targets, this new tool also predicts targets that are likely inactive or potentially both active and inactive.",
+   "subject": "computational"
+  },
+  {
+   "id": "f3",
+   "statement": "The researchers used two forward-looking case studies to demonstrate how the tool works, showing that it provides a list of the most similar molecules from the training data for each predicted target.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "The software is available for free use by the public through a specific web address.",
+   "subject": "computational"
+  }
+ ],
+ "rejected": []
+}

@@ -1,0 +1,39 @@
+{
+ "study_id": "10.1002/aur.70404",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "b0427f0cbc2ad8ca",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-28T17:16:43+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study was a population-based case-control investigation of children born in California between 2000 and 2003.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Thyroid-stimulating hormone levels were determined from stored blood samples collected at birth.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Diagnoses of autism spectrum disorder and intellectual disability were confirmed by experts reviewing state developmental services records.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Higher neonatal TSH levels were associated with increased odds of autism and intellectual disability in girls, but no such association was found in boys.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The authors suggest the results point to possible sex-specific links between neonatal TSH and neurodevelopmental disorders, but note that larger studies are needed to confirm these findings.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "statement copies the source wording"
+ ]
+}

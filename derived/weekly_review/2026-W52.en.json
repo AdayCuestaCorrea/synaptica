@@ -1,0 +1,101 @@
+{
+ "week": "2026-W52",
+ "studies": [
+  "10.1002/glia.70278",
+  "10.1002/glia.70300",
+  "10.1002/psp4.70387",
+  "10.1002/cmdc.70630",
+  "10.1002/glia.70283",
+  "10.1002/neu.70077",
+  "10.1007/s40261-026-01625-0",
+  "10.1056/aioa2600421"
+ ],
+ "input_hash": "5b53d0c58f72e816",
+ "prompt_version": "weekly-en-v1 (from s5-write-en-v2, for the weekly summary of plan step 25)+s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)+s5-judge-v2 (v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-28T17:37:20+00:00",
+ "lang": "en",
+ "status": "failed",
+ "problems": [
+  "too long: 292 words (max 250)"
+ ],
+ "sentences": [
+  {
+   "text": "In mouse retinal slices, Müller glia were found to possess cannabinoid type-1 receptors at their endfeet and to produce the endocannabinoid 2-AG when stimulated with ATP.",
+   "fact_ids": [
+    "s1-f1",
+    "s1-f3"
+   ]
+  },
+  {
+   "text": "When cultured with neurons, these cells maintained steady 2-AG levels, suggesting they play an active role in the retina's endocannabinoid signaling system.",
+   "fact_ids": [
+    "s1-f4",
+    "s1-f5"
+   ]
+  },
+  {
+   "text": "Mice exposed to liquid crystal monomers showed increased blood-brain barrier permeability and hippocampal inflammation, associated with a reduction in the gut bacterium Turicibacter.",
+   "fact_ids": [
+    "s2-f1",
+    "s2-f2"
+   ]
+  },
+  {
+   "text": "Multi-omics analysis revealed decreased expression of the transcription factor Egr2, characterizing a Turicibacter-Egr2 axis that may mediate cognitive impairment through disrupted synaptic connectivity.",
+   "fact_ids": [
+    "s2-f3",
+    "s2-f6"
+   ]
+  },
+  {
+   "text": "A population pharmacokinetic model for elinzanetant, built from Phase 3 trial data, showed that regular 120 mg doses lead to sustained blocking of neurokinin-1 and neurokinin-3 receptors.",
+   "fact_ids": [
+    "s3-f1",
+    "s3-f6"
+   ]
+  },
+  {
+   "text": "Higher body mass index was linked to slower drug removal, while simulations indicated that missing one or two doses is unlikely to significantly reduce effectiveness.",
+   "fact_ids": [
+    "s3-f3",
+    "s3-f7"
+   ]
+  },
+  {
+   "text": "The new deep neural network tool PPB4 predicts targets that are likely inactive or potentially both active and inactive, unlike previous versions that only identified likely active targets.",
+   "fact_ids": [
+    "s4-f1",
+    "s4-f2"
+   ]
+  },
+  {
+   "text": "Astrocyte generation in the adult midbrain proceeds from bottom to top, and results suggest that where an astrocyte starts its life is a key reason for regional differences.",
+   "fact_ids": [
+    "s5-f3",
+    "s5-f7"
+   ]
+  },
+  {
+   "text": "In a comparison of 50 children with ADHD and 30 healthy controls, blood levels of three specific compounds did not differ significantly between the groups.",
+   "fact_ids": [
+    "s6-f1",
+    "s6-f5"
+   ]
+  },
+  {
+   "text": "Taking gemfibrozil with tolebrutinib increased peak levels by about 5.4 times, leading authors to recommend avoiding potent CYP2C8 inhibitors to keep exposure below safe levels.",
+   "fact_ids": [
+    "s7-f5",
+    "s7-f9"
+   ]
+  },
+  {
+   "text": "In a trial of 121 first-year pathology residents, those using an AI-based learning tool scored higher on an immediate test for prostate images than those in the control group.",
+   "fact_ids": [
+    "s8-f2",
+    "s8-f5"
+   ]
+  }
+ ]
+}

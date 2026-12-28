@@ -1,0 +1,58 @@
+{
+ "study_id": "10.1002/neu.70077",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "5405071c5498eecd",
+ "generated_at": "2026-12-28T17:34:12+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores compararon a 50 niños con TDAH, de entre 7 y 13 años, con 30 niños sanos del grupo de control, confirmando los diagnósticos mediante una entrevista estructurada basada en los criterios del DSM-5 realizada por un psiquiatra.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Los participantes con TDAH se dividieron en dos grupos de 25 según presentaran o no problemas de sueño, y se midieron los niveles sanguíneos de tres compuestos específicos mediante una prueba de laboratorio conocida como ELISA.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Los niveles de estos compuestos no mostraron diferencias significativas entre el grupo de TDAH y el grupo de control, ni entre los niños con TDAH que tenían o no problemas de sueño.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "Aunque algunas asociaciones iniciales entre los compuestos y las puntuaciones de depresión desaparecieron al ajustar los datos para múltiples comparaciones, los resultados sugieren que estos marcadores sanguíneos no están directamente vinculados a los problemas de sueño ni al propio diagnóstico de TDAH en estos niños.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "Los autores señalan que se necesitan estudios más amplios con planes estadísticos específicos para investigar a fondo estas vías biológicas.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-28T17:37:20+00:00"
+ }
+}

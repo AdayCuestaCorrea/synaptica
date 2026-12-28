@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1016/j.jes.2026.105733",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "8ef287d2b8bc3099",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-28T17:15:40+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used mice to examine how long-term heat exposure affects brain size and related biological processes.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Mice kept in chronic heat showed a noticeable decrease in total brain volume, especially in the cortex.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Analysis of gene activity and chemicals in the brain cortex showed that inflammation and cell-death pathways were turned on.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "The heat-exposed brains had higher amounts of specific inflammation and cell-death proteins, such as TNF-α and Caspase-3.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "A computer model was adjusted to tell the difference between heat-exposed cells and control cells with 94.1% accuracy.",
+   "subject": "computational"
+  },
+  {
+   "id": "f6",
+   "statement": "The computer model was used to find genes that could potentially reverse the heat-induced changes in cells.",
+   "subject": "computational"
+  },
+  {
+   "id": "f7",
+   "statement": "Giving the antibiotic minocycline to the mice partially reduced the brain shrinkage and related cell damage caused by heat.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

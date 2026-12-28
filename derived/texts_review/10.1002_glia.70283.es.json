@@ -1,0 +1,44 @@
+{
+ "study_id": "10.1002/glia.70283",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "303386bc997c4825",
+ "generated_at": "2026-12-28T17:22:52+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 2: words not in the Spanish dictionary ['tegmental']",
+  "sentence 3: words not in the Spanish dictionary ['tegmental', 'tegmental']"
+ ],
+ "sentences": [
+  {
+   "text": "Los investigadores rastrearon los orígenes del desarrollo de los astrocitos en el mesencéfalo adulto, revelando que estas células varían en número y expresión de marcadores en diferentes regiones.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "El proceso de generación de astrocitos en el mesencéfalo avanza de abajo hacia arriba, con células que nacen, se desplazan, crecen y maduran en ese orden, mientras que las de la región ventromedial del área tegmental ventral se desarrollan más lentamente que en otras zonas.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "El seguimiento genético mostró que las células de la región ventromedial apenas contribuyen a los astrocitos del mesencéfalo, mientras que las de las regiones ventrolateral y lateral generan la mayoría de los astrocitos del área tegmental ventral y la pars compacta de la sustancia negra, con el área tegmental ventral ventromedial recibiendo aportes de varias áreas progenitoras distintas.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Los resultados sugieren que el lugar donde un astrocito inicia su vida es una razón clave de por qué los astrocitos del mesencéfalo son diferentes entre sí.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-28T17:36:16+00:00"
+}

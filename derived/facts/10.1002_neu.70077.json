@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1002/neu.70077",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "a323048788c59072",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-28T17:09:23+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study compared 50 children with ADHD, aged 7 to 13, against 30 healthy control children.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Diagnoses of ADHD were confirmed by a psychiatrist using a structured interview based on DSM-5 criteria.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Children with ADHD were split into two groups of 25 based on whether they had sleep problems, using a specific sleep scale.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Blood levels of three specific compounds were measured using a laboratory test called ELISA.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The levels of the measured compounds did not differ significantly between the ADHD group and the control group, nor between ADHD children with and without sleep issues.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "Some initial links between the compounds and depression scores disappeared when the data was adjusted for multiple comparisons.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "The results suggest that these blood markers are not directly linked to sleep problems or the ADHD diagnosis itself in these children.",
+   "subject": "humans"
+  },
+  {
+   "id": "f8",
+   "statement": "The authors state that larger studies with specific statistical plans are needed to further investigate these biological pathways.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

@@ -1,0 +1,59 @@
+{
+ "study_id": "10.1002/hup.70077",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "5e8a4f6e68437720",
+ "generated_at": "2026-12-28T17:28:01+00:00",
+ "word_count": 127,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "This study used brain imaging to observe how 16 participants on placebo, 16 on 150 mg of bupropion, and 15 on 200 mg of modafinil processed emotional voices.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "The analysis compared these three conditions across neutral, happy, sad, and angry sounds, specifically examining activity in the thalamus, insula, and posterior cingulate cortex.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "While activity in the superior temporal cortices, insula, and thalamus varied by emotion, the specific drug taken was associated with distinct patterns in the thalamus and insula.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "The drug's impact on the posterior cingulate cortex depended on the emotion, and these neural changes occurred despite no significant differences in how accurately or quickly participants answered.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  },
+  {
+   "text": "The authors suggest that modafinil and bupropion may affect the brain's systems for processing emotions and attention in different ways.",
+   "fact_ids": [
+    "f9"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-28T17:37:18+00:00"
+ }
+}

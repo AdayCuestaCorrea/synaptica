@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1002/cmdc.70630",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "c04a59246984c5a4",
+ "generated_at": "2026-12-28T17:16:43+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores desarrollaron PPB4, un modelo de red neuronal profunda entrenado con datos de la base de datos ChEMBL 35 para identificar dianas moleculares.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "A diferencia de las versiones anteriores, que solo identificaban dianas probablemente activas, esta nueva herramienta también predice dianas que podrían estar inactivas o ser potencialmente activas e inactivas a la vez.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Para demostrar el funcionamiento de la herramienta, los investigadores emplearon dos estudios de caso prospectivos, mostrando que esta proporciona una lista de las moléculas más similares de los datos de entrenamiento para cada diana predicha.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "El software está disponible para su uso gratuito por parte del público a través de una dirección web específica.",
+   "fact_ids": [
+    "f4"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-28T17:36:17+00:00"
+ }
+}

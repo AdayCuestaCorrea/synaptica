@@ -1,0 +1,37 @@
+{
+ "study_id": "10.1002/glia.70278",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "8587a2632b11d1fc",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-28T17:03:08+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "In slices of mouse retina, Müller glia cells were found to have cannabinoid type-1 receptors concentrated at their endfeet.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Purified cultures of Müller glia from mice showed high expression of genes for enzymes involved in endocannabinoid metabolism, specifically Mgll, Napepld, and Daglβ.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "Mass spectrometry and a genetic sensor confirmed that isolated Müller glia produce the endocannabinoid 2-AG when stimulated with ATP.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "When cultured with neurons, Müller glia produced small amounts of anandamide and maintained a steady level of 2-AG, with activity linked to cell contacts and glutamate signaling.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "The study concludes that Müller glia play an active role in the endocannabinoid signaling system of the retina.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": []
+}

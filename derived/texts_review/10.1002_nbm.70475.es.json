@@ -1,0 +1,44 @@
+{
+ "study_id": "10.1002/nbm.70475",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "dab0a3698b89b3d1",
+ "generated_at": "2026-12-28T17:31:06+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 1: words not in the Spanish dictionary ['espectroscopía']"
+ ],
+ "sentences": [
+  {
+   "text": "Los investigadores desarrollaron un nuevo método de imagen que combina la resonancia magnética por espectroscopía con el aprendizaje automático para medir el tamaño y la ramificación de las células cerebrales, probándolo en 36 ratones con una forma genética de la enfermedad de Alzheimer y 12 ratones de control a los 6 y 18 meses de edad.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Para validar la técnica, los resultados de la resonancia cerebral se contrastaron con muestras de tejido de 10 ratones mediante tinción química, lo que reveló que los datos de imagen de las células gliales coincidían con la forma física de los astrocitos y los datos de las neuronas coincidían con los patrones de ramificación de las células nerviosas.",
+   "fact_ids": [
+    "f3",
+    "f6"
+   ]
+  },
+  {
+   "text": "Si bien las mediciones estándar de los químicos cerebrales no mostraron diferencias claras entre los grupos, las nuevas medidas centradas en las células gliales indicaron que los ratones con la enfermedad de Alzheimer presentaban una mayor ramificación en estas células de soporte a los 6 meses de edad.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "El tamaño y la ramificación de las células gliales se asociaron con la cantidad de proteína amiloide en los cerebros de los ratones, lo que llevó a los autores a sugerir que estos cambios podrían servir como un signo temprano de la enfermedad y que la técnica es una forma no invasiva útil para estudiarla.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-28T17:36:16+00:00"
+}

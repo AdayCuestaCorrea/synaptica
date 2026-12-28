@@ -1,0 +1,45 @@
+{
+ "study_id": "10.1002/glia.70300",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "de92f94d8d51ea5e",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-28T17:05:12+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Mice exposed to liquid crystal monomers over time showed increased blood-brain barrier permeability, inflammation in the hippocampus, impaired synaptic plasticity, and deficits in learning and memory.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "The disruption of the intestinal barrier was associated with an imbalance in gut bacteria, specifically a reduction in the bacterium Turicibacter.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Multi-omics analysis revealed disturbances in plasma metabolites and a significant decrease in the expression of the hippocampal transcription factor Egr2.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Virtual knockout analysis predicted that the transcription factor Egr2 plays a potential role in cognitive function.",
+   "subject": "computational"
+  },
+  {
+   "id": "f5",
+   "statement": "These processes were associated with increased microglial phagocytic activity and abnormal synaptic pruning, which may contribute to cognitive impairment.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "The study characterizes the Turicibacter-Egr2 axis as a gut-brain pathway that may mediate cognitive impairment caused by liquid crystal monomers through disrupted synaptic connectivity.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": [
+  "statement copies the source wording",
+  "statement copies the source wording"
+ ]
+}

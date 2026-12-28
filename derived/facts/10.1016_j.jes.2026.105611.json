@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1016/j.jes.2026.105611",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "c03260733856c838",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-28T17:14:36+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study measured levels of a specific chemical in the blood of people with Alzheimer's disease to see if exposure was linked to the condition.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Out of four related chemicals tested, only one, called BDE47, was found in the blood samples of the patients.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The amount of BDE47 in the blood of people with Alzheimer's was greater than in healthy controls, and higher levels were associated with a greater risk of the disease.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Analysis of the blood showed that patients had problems with how their bodies process fats and signs of damage to the connections between brain cells.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "Tests on living organisms confirmed that BDE47 causes the breakdown of brain cell connections and disrupts fat metabolism.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "Experiments in living animals and in lab dishes showed that blocking a specific enzyme called ALOX15 reduced the damage to brain cell connections caused by the chemical.",
+   "subject": "animals"
+  },
+  {
+   "id": "f7",
+   "statement": "The authors suggest that fixing the fat metabolism problems by blocking this enzyme could be a useful way to treat the brain damage caused by the chemical.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1016/j.jes.2025.12.005",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "75ce87c613caa3df",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-28T17:12:31+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Mice that breathed diesel exhaust particles through their noses for a long time became more active and gained weight faster.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "The changes in activity and weight gain happened together and depended on how much diesel exhaust the mice were exposed to.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Exposure to diesel exhaust particles reduced the variety of bacteria living in the mice's intestines.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Mice exposed to diesel exhaust had higher levels of bacteria belonging to the Actinomycetes class and the Corynebacterium genus.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "Compared to the control group, exposed mice had lower levels of Clostridioides, Turicibacter, and several Bacteroides bacteria.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "The gut bacteria in exposed mice showed reduced activity in pathways for breaking down carbon sources, making cell walls, and processing purines.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f7",
+   "statement": "The gut bacteria in exposed mice showed increased activity in pathways for making branched-chain amino acids and pyrimidine nucleotides.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f8",
+   "statement": "The faster weight gain in the mice might be connected to a decrease in Bacteroides bacteria.",
+   "subject": "animals"
+  },
+  {
+   "id": "f9",
+   "statement": "The increased activity in the mice might be connected to a decrease in Turicibacter bacteria.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

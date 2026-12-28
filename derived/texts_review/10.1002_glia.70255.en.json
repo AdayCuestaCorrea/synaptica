@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1002/glia.70255",
+ "lang": "en",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "2c00b937e7056000",
+ "generated_at": "2026-12-28T17:17:47+00:00",
+ "word_count": 140,
+ "problems": [
+  "sentence 3: drops the caution of its facts (may, suggests, possibly…)",
+  "sentence 4: drops the caution of its facts (may, suggests, possibly…)"
+ ],
+ "sentences": [
+  {
+   "text": "In adult fruit flies, glial cells, which are support cells in the brain, serve as the primary agents for clearing dead material via a specific protein named Draper.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "When Draper activity is reduced, these cells do not stop clearing debris entirely, but they accumulate large amounts of material that has not been fully broken down, a defect that worsens with age.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "This persistent issue with debris clearance was associated with increased adhesion of immune cells to the brain barrier, even though the barrier itself did not appear physically broken.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "Additionally, immune cells on the brain surface were observed consuming material from the support cells, indicating a secondary cleanup mechanism at the brain's edge.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "The authors conclude that reducing Draper in these support cells is sufficient to alter the interaction between the brain and the immune system as the animal ages.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ]
+}

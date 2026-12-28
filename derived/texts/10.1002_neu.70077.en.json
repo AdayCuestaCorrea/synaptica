@@ -1,0 +1,58 @@
+{
+ "study_id": "10.1002/neu.70077",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "5405071c5498eecd",
+ "generated_at": "2026-12-28T17:34:12+00:00",
+ "word_count": 147,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers compared 50 children with ADHD, aged 7 to 13, against 30 healthy control children, with diagnoses confirmed by a psychiatrist using a structured interview based on DSM-5 criteria.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "The ADHD participants were split into two groups of 25 based on whether they had sleep problems, and blood levels of three specific compounds were measured using a laboratory test called ELISA.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "The levels of these compounds did not differ significantly between the ADHD group and the control group, nor between ADHD children with and without sleep issues.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "Although some initial links between the compounds and depression scores disappeared when the data was adjusted for multiple comparisons, the results suggest that these blood markers are not directly linked to sleep problems or the ADHD diagnosis itself in these children.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "The authors state that larger studies with specific statistical plans are needed to further investigate these biological pathways.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-28T17:37:20+00:00"
+ }
+}

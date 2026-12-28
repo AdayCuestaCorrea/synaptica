@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1002/glia.70283",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "303386bc997c4825",
+ "generated_at": "2026-12-28T17:22:52+00:00",
+ "word_count": 134,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers traced the developmental origins of astrocytes in the adult midbrain, revealing that these cells vary in number and marker expression across different regions.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "The process of making astrocytes in the midbrain moves from the bottom to the top, with cells being born, moving, growing, and maturing in that order, while those in the ventromedial VTA develop more slowly than in other areas.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Genetic tracking showed that cells from the medial ventral area barely contribute to midbrain astrocytes, whereas cells from the ventrolateral and lateral areas create most of the astrocytes in the VTA and substantia nigra pars compacta, with the ventromedial VTA receiving input from several different progenitor areas.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "The results suggest that where an astrocyte starts its life is a key reason why astrocytes in the midbrain are different from one another.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-28T17:36:18+00:00"
+ }
+}

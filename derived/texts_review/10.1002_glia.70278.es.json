@@ -1,0 +1,46 @@
+{
+ "study_id": "10.1002/glia.70278",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "4446b4d0bc15fb5d",
+ "generated_at": "2026-12-28T17:19:49+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 3: words not in the Spanish dictionary ['espectrometría']"
+ ],
+ "sentences": [
+  {
+   "text": "En cortes de retina de ratón, los investigadores identificaron receptores de cannabinoides tipo 1, que se unen a moléculas de señalización, concentrados en los pies terminales de las células gliales de Müller.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Las culturas purificadas de estas células procedentes de ratones mostraron una alta expresión de genes de enzimas implicadas en el metabolismo de los endocannabinoides, concretamente Mgll, Napepld y Daglβ.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "La espectrometría de masas y un sensor genético confirmaron que las células gliales de Müller aisladas producen el endocannabinoide 2-AG cuando se estimulan con ATP.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Cuando se cultivaban con neuronas, las células producían pequeñas cantidades de anandamida y mantenían un nivel estable de 2-AG, con una actividad vinculada a los contactos celulares y a la señalización de glutamato.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "El estudio concluye que las células gliales de Müller desempeñan un papel activo en el sistema de señalización de endocannabinoides de la retina.",
+   "fact_ids": [
+    "f5"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-28T17:36:16+00:00"
+}

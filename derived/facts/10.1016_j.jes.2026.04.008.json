@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1016/j.jes.2026.04.008",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "ee7b3729e14aa342",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-28T17:13:35+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used zebrafish embryos exposed to five different levels of Bisphenol S for five days to test how the chemical affects eye growth.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Exposure to the chemical caused clear physical changes in the eyes of the young fish, which led to problems with their vision.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "The fish showed worse behavior when moving between light and dark, swam slower and shorter distances, and had lower levels of genes involved in brain development.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "The physical and behavioral problems seen in the fish might be connected to issues with the cell's energy-producing parts, specifically higher levels of certain energy-related proteins.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "The chemical disrupted key processes for making energy in the cells, which reduced energy production and harmed the development of the eyes and nervous system.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "The results suggest that problems with the cell's energy system are a main cause of the damage to vision and brain development seen after exposure to the chemical.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": []
+}

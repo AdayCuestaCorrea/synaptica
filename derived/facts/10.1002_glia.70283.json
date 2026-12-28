@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1002/glia.70283",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "e4dfe3f2f69ed24d",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-28T17:04:10+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Astrocytes in different parts of the adult midbrain vary in how many there are and which markers they express, showing that these areas are specialized.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "The researchers traced where the astrocytes in the midbrain came from during development.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "The process of making astrocytes in the midbrain moves from the bottom to the top, with cells being born, moving, growing, and maturing in that order.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "Astrocytes in the midbrain region, especially in the ventromedial VTA, develop more slowly than in other areas.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "Genetic tracking showed that cells from the medial ventral area barely contribute to midbrain astrocytes, while cells from the ventrolateral and lateral areas create most of the astrocytes in the VTA and substantia nigra pars compacta.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "Astrocytes in the ventromedial VTA come from several different areas of progenitor cells.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f7",
+   "statement": "The results suggest that where an astrocyte starts its life is a key reason why astrocytes in the midbrain are different from one another.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": []
+}
