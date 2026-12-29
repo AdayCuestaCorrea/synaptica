@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1016/j.jocn.2026.112470",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "920095cc60117e81",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-29T15:11:40+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The research was a retrospective observational study involving 31 people with Parkinson's disease who had deep brain stimulation implants in both subthalamic nuclei.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Researchers compared scores from a questionnaire measuring autonomic nervous system function taken before surgery with scores taken one year after the implants were placed.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The overall score for autonomic symptoms dropped slightly from an average of 21.79 before surgery to 20.95 at the one-year mark, but this difference was not statistically significant.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "After adjusting for multiple comparisons, symptoms related to the urinary system and a specific subtotal score improved, while cardiovascular symptoms got worse.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "Improvements in gastrointestinal and body temperature regulation were not statistically significant after correction, and there were no significant changes in eye pupil control or sexual function.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "On average, patients experienced a 45.46% relative improvement in their motor symptoms.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "The study found no significant link between how much motor symptoms improved and how much autonomic symptoms changed.",
+   "subject": "humans"
+  },
+  {
+   "id": "f8",
+   "statement": "Because the study was observational, it could not separate the effects of the brain stimulation from changes in medication or other factors that occurred during the follow-up period.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

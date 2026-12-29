@@ -1,0 +1,45 @@
+{
+ "study_id": "10.1212/wnl.0000000000218921",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "cdf4190db4840884",
+ "generated_at": "2026-12-29T15:22:00+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 3: words not in the Spanish dictionary ['cuartil']"
+ ],
+ "sentences": [
+  {
+   "text": "Los investigadores analizaron datos del Estudio de Riesgo de Aterosclerosis en Comunidades para examinar la relación entre dos proteínas inflamatorias, IL-18 e IL-6, y la epilepsia en 5671 adultos mayores que vivían en la comunidad, con una edad media de 75 años.",
+   "fact_ids": [
+    "f1",
+    "f2",
+    "f4"
+   ]
+  },
+  {
+   "text": "Los niveles de estas proteínas se midieron en muestras de plasma sanguíneo recogidas entre 2011 y 2013, y los participantes fueron seguidos durante una mediana de 10,8 años para identificar tanto casos existentes como nuevos de epilepsia.",
+   "fact_ids": [
+    "f3",
+    "f2"
+   ]
+  },
+  {
+   "text": "En el análisis transversal, niveles más altos de IL-6 se asociaron con una mayor probabilidad de padecer epilepsia, mientras que la IL-18 no mostró dicha relación; por el contrario, el análisis prospectivo reveló que solo el segundo cuartil de niveles de IL-18 se asociaba con un mayor riesgo de desarrollar epilepsia nueva, sin que se encontrara asociación para la IL-6.",
+   "fact_ids": [
+    "f5",
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "Los autores concluyen que, dado que el estudio fue observacional, no puede demostrar que estas proteínas causen epilepsia, y señalan que otros factores no medidos podrían haber influido en los resultados.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-29T15:42:32+00:00"
+}

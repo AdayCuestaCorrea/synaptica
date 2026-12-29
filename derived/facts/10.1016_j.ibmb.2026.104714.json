@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1016/j.ibmb.2026.104714",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "f4f51f161b7ef6d5",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-29T15:08:32+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "A comparison of brain tissue from fed and starved honeybees found 7,317 circular RNAs, with 142 showing different expression levels depending on the feeding state.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "The study identified a specific circular RNA named novel_circ_002691 as a potential regulator of food motivation by interacting with a molecule called miR-375-3p.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "When the activity of this circular RNA was blocked in the bees, their response to sugar, their food intake, and their ability to learn about food were all significantly reduced.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Laboratory tests confirmed that the circular RNA directly binds to miR-375-3p in the same location, acting like a sponge to trap it.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "By trapping miR-375-3p, the circular RNA prevents it from suppressing the Ddc gene, which leads to higher dopamine levels in the brain and increased food motivation.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "Blocking the miR-375-3p molecule restored the normal behavior and dopamine levels that had been lost when the circular RNA was silenced.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

@@ -1,0 +1,45 @@
+{
+ "study_id": "10.1002/aur.70404",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "e65a3cc6b0f56b98",
+ "generated_at": "2026-12-29T15:24:13+00:00",
+ "word_count": 88,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "A population-based case-control study examined children born in California between 2000 and 2003, measuring thyroid-stimulating hormone levels from stored birth blood samples and confirming autism spectrum disorder and intellectual disability diagnoses through expert review of state records.",
+   "fact_ids": [
+    "f1",
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "Higher neonatal TSH levels were associated with increased odds of autism and intellectual disability in girls, whereas no such association was observed in boys.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "The authors suggest these results point to possible sex-specific links between neonatal TSH and neurodevelopmental disorders, but note that larger studies are needed to confirm these findings.",
+   "fact_ids": [
+    "f5"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-29T15:42:33+00:00"
+ }
+}

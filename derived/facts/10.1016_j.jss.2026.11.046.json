@@ -1,0 +1,44 @@
+{
+ "study_id": "10.1016/j.jss.2026.11.046",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "be8489a28fae5b34",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-29T15:12:42+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study is a systematic review that examines evidence on using lower tidal volume ventilation in patients with traumatic brain injury.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The review analyzed five studies involving a total of 1,239 patients with traumatic brain injury.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "One observational study found that using a lower tidal volume of 8 mL/kg reduced postoperative lung complications compared to 10 mL/kg, but the result had a high risk of bias due to patient dropout.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Short-term data indicated that lung-protective ventilation did not consistently cause harm to the brain when carbon dioxide levels were monitored.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The current evidence does not prove that lung-protective ventilation improves survival rates in traumatic brain injury patients.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "While limited data suggest fewer lung complications, the overall evidence is sparse, varied, and has significant risks of bias.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "quote not found verbatim in the source"
+ ]
+}

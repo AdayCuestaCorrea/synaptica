@@ -1,0 +1,60 @@
+{
+ "study_id": "10.1002/epd2.70512",
+ "lang": "en",
+ "status": "rejected_by_judge",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "80360b2d24c890c2",
+ "generated_at": "2026-12-29T15:26:14+00:00",
+ "word_count": 140,
+ "problems": [
+  "judge: Calls the study a systematic review, which is not stated in the abstract."
+ ],
+ "sentences": [
+  {
+   "text": "A systematic review of clinical and research databases identified two individuals with harmful changes in the COL2A1 gene for detailed symptom analysis.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "The first patient, an 8-year-old girl with mild intellectual disability and severe nearsightedness, experiences daily focal seizures that appear to originate in the central brain and persist despite four anti-seizure drugs.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "The second patient, a 5-year-old girl with a specific skeletal disorder, has sleep-related tonic seizures that are well-managed with clobazam.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "Brain scans revealed no visible abnormalities in either individual.",
+   "fact_ids": [
+    "f6"
+   ]
+  },
+  {
+   "text": "With these cases, five patients with COL2A1-related disorders and epilepsy have been reported, which strengthens the link between this gene and a tendency for seizures, though most involve focal epilepsy that does not show up on scans and responds to medication, with the reflex epilepsy case as an exception.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": false,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": false,
+  "reason": "Calls the study a systematic review, which is not stated in the abstract.",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-29T15:42:34+00:00"
+ }
+}

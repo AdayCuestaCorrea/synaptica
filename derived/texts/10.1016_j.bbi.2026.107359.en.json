@@ -1,0 +1,51 @@
+{
+ "study_id": "10.1016/j.bbi.2026.107359",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "0c89ebc916e92a4a",
+ "generated_at": "2026-12-29T15:32:20+00:00",
+ "word_count": 109,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "A combined analysis of existing gene and protein data identified a group of cell-sticking and structural proteins that are commonly disrupted in autism spectrum disorder samples.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Post-mortem brain tissue from people with autism showed lower levels of the protein Kindlin-3 in microglia, the brain's immune cells.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Mice lacking Kindlin-3 exhibited social interaction deficits and repetitive actions, alongside microglial structural issues that impaired the cleanup of dying cells and the trimming of extra nerve connections.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Because these problems did not appear in mice missing a different adhesion protein or with a non-integrin-binding Kindlin-3 variant, the authors suggest Kindlin-3 supports microglial function through mechanisms beyond integrin activation.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-29T15:43:34+00:00"
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "study_id": "10.1002/epd2.70512",
+ "lang": "es",
+ "status": "rejected_by_judge",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "80360b2d24c890c2",
+ "generated_at": "2026-12-29T15:26:14+00:00",
+ "word_count": null,
+ "problems": [
+  "judge: Calls the study a systematic review, which is not stated in the abstract."
+ ],
+ "sentences": [
+  {
+   "text": "Una revisión sistemática de bases de datos clínicas y de investigación identificó a dos personas con variantes perjudiciales en el gen COL2A1 para un análisis detallado de sus síntomas.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "La primera paciente, una niña de 8 años con discapacidad intelectual leve y miopía severa, presenta crisis focales diarias que parecen originarse en el cerebro central y que persisten a pesar del tratamiento con cuatro antiepilépticos.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "La segunda paciente, una niña de 5 años con un trastorno esquelético específico, sufre crisis tónicas relacionadas con el sueño que se controlan bien con clobazam.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "Las resonancias magnéticas cerebrales no revelaron anomalías visibles en ninguna de las dos personas.",
+   "fact_ids": [
+    "f6"
+   ]
+  },
+  {
+   "text": "Con estos casos, se han reportado cinco pacientes con trastornos relacionados con COL2A1 y epilepsia, lo que refuerza la asociación entre este gen y la predisposición a las crisis, aunque la mayoría presentan epilepsia focal que no se detecta en las pruebas de imagen y responde a la medicación, siendo la epilepsia refleja la excepción.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": false,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": false,
+  "reason": "Calls the study a systematic review, which is not stated in the abstract.",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-29T15:42:34+00:00"
+ }
+}

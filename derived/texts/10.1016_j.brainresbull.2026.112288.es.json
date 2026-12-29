@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1016/j.brainresbull.2026.112288",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "a4c97391d9692073",
+ "generated_at": "2026-12-29T15:40:28+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores emplearon herramientas genéticas, pruebas de comportamiento y registros cerebrales en ratones macho para determinar si la restauración de la proteína Pcdh9 en células cerebrales específicas corrige los problemas sensoriales.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Los ratones que carecían por completo de la proteína Pcdh9 mostraron dificultades para procesar el tacto, el olfato y la vista, pero reactivar el gen en las células diana corrigió parcialmente estos problemas de procesamiento sensorial.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Las mejoras se centraron principalmente en cómo los ratones se acostumbraban a estímulos repetidos, mientras que los registros cerebrales revelaron que la intensidad de los husos de sueño, un marcador de la actividad neuronal, disminuía significativamente sin la proteína, pero volvía a niveles normales al restaurarla.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Los resultados sugieren que estas neuronas específicas ayudan al cerebro a desarrollar la capacidad de procesar varios sentidos de forma conjunta, al apoyar el circuito talamo-cortico-talámico.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-29T15:44:35+00:00"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "study_id": "10.1016/j.bbi.2026.107361",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "b43a4a91a361702b",
+ "generated_at": "2026-12-29T15:34:22+00:00",
+ "word_count": 130,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "In a study of barrier cells from individuals with a specific genetic deletion, researchers found that cells from those who also had schizophrenia consumed oxygen at a much lower rate than cells from individuals with the deletion but no schizophrenia, while the latter group maintained barrier features similar to controls, such as blocking ion movement and having strong cell connections.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Gene expression analysis confirmed these differences by revealing changes in genes related to energy use, cell structure, and how cells stick together.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "The results suggest that the group without schizophrenia compensates by maintaining both energy production and physical structure in their barrier cells.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "The likelihood of developing schizophrenia in this genetic condition is strongly linked to the ability of the blood-brain barrier to keep its structure and energy functions intact.",
+   "fact_ids": [
+    "f5"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-29T15:43:34+00:00"
+ }
+}

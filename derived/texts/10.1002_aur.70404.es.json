@@ -1,0 +1,45 @@
+{
+ "study_id": "10.1002/aur.70404",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "e65a3cc6b0f56b98",
+ "generated_at": "2026-12-29T15:24:13+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Un estudio de casos y controles basado en la población analizó a niños nacidos en California entre 2000 y 2003, midiendo los niveles de hormona estimulante de la tiroides en muestras de sangre almacenadas del nacimiento y confirmando los diagnósticos de trastorno del espectro autista y discapacidad intelectual mediante la revisión experta de registros estatales.",
+   "fact_ids": [
+    "f1",
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "Niveles más altos de TSH neonatal se asociaron con un mayor riesgo de autismo y discapacidad intelectual en las niñas, mientras que no se observó dicha asociación en los niños.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "Los autores sugieren que estos resultados apuntan a posibles vínculos específicos por sexo entre la TSH neonatal y los trastornos del neurodesarrollo, aunque señalan que se necesitan estudios más amplios para confirmar estos hallazgos.",
+   "fact_ids": [
+    "f5"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-29T15:42:33+00:00"
+ }
+}

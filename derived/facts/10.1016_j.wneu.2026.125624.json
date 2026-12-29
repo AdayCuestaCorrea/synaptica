@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1016/j.wneu.2026.125624",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "bba70844b05a92ad",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-29T15:22:00+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study reports on the surgical removal of a specific spinal tumor in a 59-year-old female patient.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Imaging showed a tumor measuring 55 by 16 by 18 millimeters located outside the spinal cord but inside the protective covering, spanning from the second to fourth lumbar vertebrae.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The surgery involved removing bone on both sides of the spine while the patient lay face down.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Doctors used electrical tests to monitor nerve function during the operation to guide the removal of the tumor.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "Laboratory analysis of the removed tissue showed it was a benign tumor with no signs of cancer or immature cells.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "Six months after the surgery, the patient had better movement and bladder control, and the tumor had not returned.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

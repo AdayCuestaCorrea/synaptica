@@ -1,0 +1,58 @@
+{
+ "study_id": "10.1016/j.bbi.2026.107357",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "258af78a92d65663",
+ "generated_at": "2026-12-29T15:29:18+00:00",
+ "word_count": 113,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "A systematic review examined 146 studies, including 29 human randomized controlled trials involving participants who were healthy or had non-psychiatric medical conditions.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "In these human trials, butyrate intake did not produce significant improvements in anxiety, depression, or quality of life, nor did it alter common inflammation markers like C-reactive protein.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Conversely, the intervention was associated with significant shifts in less common biological indicators, specifically zonulin, 8-isoprostanes, and erythrocyte sedimentation rate.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "While preclinical models showed butyrate was associated with better anxiety-like behaviors and cognition, the authors cautioned that publication bias might skew these findings.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "Consequently, the authors conclude that existing clinical trial data do not support the notion that butyrate benefits psychiatric conditions.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-29T15:43:33+00:00"
+ }
+}

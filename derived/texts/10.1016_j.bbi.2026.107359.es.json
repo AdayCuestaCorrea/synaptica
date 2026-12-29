@@ -1,0 +1,51 @@
+{
+ "study_id": "10.1016/j.bbi.2026.107359",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "0c89ebc916e92a4a",
+ "generated_at": "2026-12-29T15:32:20+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Un análisis combinado de datos existentes de genes y proteínas identificó un grupo de proteínas de adhesión celular y estructurales que se alteran con frecuencia en muestras de trastorno del espectro autista.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "El tejido cerebral post mortem de personas con autismo mostró niveles más bajos de la proteína Kindlin-3 en la microglía, las células inmunitarias del cerebro.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Los ratones carentes de Kindlin-3 presentaron déficits en la interacción social y acciones repetitivas, junto con problemas estructurales en la microglía que impedían la limpieza de células en muerte y el recorte de conexiones nerviosas sobrantes.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Dado que estos problemas no aparecieron en ratones que carecían de otra proteína de adhesión o que tenían una variante de Kindlin-3 que no se une a la integrina, los autores sugieren que Kindlin-3 apoya la función microglial mediante mecanismos que van más allá de la activación de la integrina.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-29T15:43:34+00:00"
+ }
+}

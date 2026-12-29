@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1016/j.tjnut.2026.101997",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "ec11cb079c3cb9db",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-29T15:20:59+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study examined 134 babies who were born before 32 weeks of pregnancy.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Researchers analyzed the bacteria in the mothers' milk using a specific DNA sequencing method to categorize the microbial communities.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "The team measured the infants' physical growth, body composition, and brain size using scans when the babies reached the expected due date.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The analysis revealed six different types of bacterial communities in the milk.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "The type of bacteria found in the milk at two weeks old was not linked to the babies' growth or brain development.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "At 36 weeks, babies whose mothers' milk contained a specific mix of Staphylococcus and Streptococcus bacteria had more body fat than those with a Pseudomonas-Staphylococcus mix.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "Babies with a Staphylococcus-mixed bacterial profile in their mothers' milk had larger head circumferences compared to the reference group.",
+   "subject": "humans"
+  },
+  {
+   "id": "f8",
+   "statement": "The Staphylococcus-mixed profile was linked to larger brain gray matter volumes, but this result did not reach statistical significance.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

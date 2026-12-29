@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1016/j.jad.2026.122912",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "37f20e9c7bf16e82",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-29T15:09:33+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study analyzed data from 93 people with bipolar disorder and 34 healthy controls.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Researchers compared brain connectivity patterns across four groups using ten specific areas of the anterior cingulate cortex as starting points.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "People with bipolar disorder in a depressive state had lower connectivity between certain brain regions than the healthy control group.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Individuals in a manic state showed stronger connections between the left dorsal anterior cingulate cortex and other brain areas than those in a stable mood state.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "In the patient group, specific brain connection strengths were linked to the levels of anxiety and manic symptoms.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "A statistical model using connectivity from the left rostral anterior cingulate cortex provided a modest prediction of manic symptom severity.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "Genes associated with the observed brain connectivity differences were involved in chromatin regulation and neuronal signaling.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": []
+}

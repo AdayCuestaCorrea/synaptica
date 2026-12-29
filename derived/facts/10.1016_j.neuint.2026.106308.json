@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1016/j.neuint.2026.106308",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "b01fa5f82321cd0a",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-29T15:15:48+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used mice that were trained on treadmills or running wheels for extended periods.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Researchers used tracing, gene knockdown, and chemical activation techniques to test the function of specific brain circuits.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Long-term treadmill running led to a slower resting heart rate by strengthening a brain pathway that uses oxytocin to connect the hypothalamus to the vagal complex.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Blocking the oxytocin pathway prevented the maintenance of the slower heart rate, showing the circuit is necessary for this effect.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "Gene expression analysis showed that exercise increases the levels of a lactate receptor called Hcar1 in the paraventricular nucleus.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "Giving lactate to mice that did not exercise produced similar brain changes to those seen in exercised mice.",
+   "subject": "animals"
+  },
+  {
+   "id": "f7",
+   "statement": "Cell lineage tracking suggested lactate may signal the brain to convert specific neurons into oxytocin-producing cells that drive the parasympathetic nervous system.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f8",
+   "statement": "The findings suggest lactate acts as a signaling molecule that links body metabolism to central nervous system adaptation by reprogramming specific cells.",
+   "subject": "other"
+  }
+ ],
+ "rejected": []
+}

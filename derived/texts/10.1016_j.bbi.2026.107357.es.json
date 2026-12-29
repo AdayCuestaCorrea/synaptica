@@ -1,0 +1,58 @@
+{
+ "study_id": "10.1016/j.bbi.2026.107357",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "258af78a92d65663",
+ "generated_at": "2026-12-29T15:29:18+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Una revisión sistemática analizó 146 estudios, entre ellos 29 ensayos clínicos aleatorizados en humanos con participantes sanos o con afecciones médicas no psiquiátricas.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "En estos ensayos humanos, la ingesta de butirato no produjo mejoras significativas en la ansiedad, la depresión ni la calidad de vida, ni alteró marcadores de inflamación habituales como la proteína C reactiva.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "En cambio, la intervención se asoció con cambios significativos en indicadores biológicos menos frecuentes, concretamente la zonulina, los 8-isoprostanos y la velocidad de sedimentación globular.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "Si bien los modelos preclínicos mostraron que el butirato se asociaba con una mejoría en los comportamientos similares a la ansiedad y en la cognición, los autores advirtieron que el sesgo de publicación podría distorsionar estos hallazgos.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "Por consiguiente, los autores concluyen que los datos existentes de los ensayos clínicos no respaldan la idea de que el butirato beneficie a las afecciones psiquiátricas.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-29T15:43:33+00:00"
+ }
+}

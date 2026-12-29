@@ -1,0 +1,51 @@
+{
+ "study_id": "10.1016/j.bbr.2026.116635",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "eacb659f5718f964",
+ "generated_at": "2026-12-29T15:36:23+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "En un modelo murino de la enfermedad de Parkinson, creado mediante la inyección de 10 microgramos de 6-OHDA en un lado del estriado, los ratones sanos corrieron en una cinta de correr durante 21 días al 40% o al 60% de su velocidad máxima antes de recibir la inyección del compuesto químico.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Correr al 60% de la velocidad máxima mejoró la coordinación motora, mientras que ambas intensidades, el 40% y el 60%, mejoraron el reconocimiento de objetos y los comportamientos relacionados con el olfato.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "El ejercicio redujo la atrofia y la pérdida celular en el estriado e incrementó el número de espinas dendríticas en dos áreas del hipocampo, aunque los niveles de la proteína IL-10 en la sustancia negra no aumentaron de forma significativa.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Los autores sugieren que las mejoras conductuales se vinculan con la preservación de la estructura cerebral, más que con una protección directa de las neuronas dopaminérgicas o con conexiones sinápticas más fuertes.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-29T15:44:34+00:00"
+ }
+}

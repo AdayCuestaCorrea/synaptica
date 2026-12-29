@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1016/j.brainresbull.2026.112288",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "a4c97391d9692073",
+ "generated_at": "2026-12-29T15:40:28+00:00",
+ "word_count": 122,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers used genetic tools, behavior tests, and brain recordings in male mice to determine if restoring the Pcdh9 protein in specific brain cells fixes sensory issues.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Mice that completely lacked the Pcdh9 protein showed problems processing touch, smell, and sight, but turning the gene back on in target cells partially fixed these sensory processing problems.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "The improvements mostly occurred in how the mice got used to repeated stimuli, while brain recordings showed that the strength of sleep spindles, a marker of neural activity, dropped significantly without the protein but returned to normal levels when it was restored.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "The results suggest that these specific neurons help the brain develop the ability to process multiple senses together by supporting the thalamo-cortico-thalamic circuit.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-29T15:44:35+00:00"
+ }
+}

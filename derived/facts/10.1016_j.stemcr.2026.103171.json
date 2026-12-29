@@ -1,0 +1,37 @@
+{
+ "study_id": "10.1016/j.stemcr.2026.103171",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "2931fa15c83636ea",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-29T15:19:54+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study tested seven candidate reference genes at different times of day in neural progenitor cells grown from human stem cells of healthy people and people with Alzheimer's disease.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "Analysis using several different software tools found that RPLP0 and B2M were the most stable genes, even though two specific tools ranked RNA18S as the top choice.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "The genes ACTB and GAPDH showed large fluctuations in expression and changed how the daily rhythm of key clock genes appeared in the data.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "A statistical test with a value of 0.116 indicates that using the average of B2M and RPLP0 is enough to accurately adjust the gene expression measurements.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "The research offers a tested method for adjusting data that improves the consistency and reliability of studies on daily gene cycles in these stem cell models.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": []
+}

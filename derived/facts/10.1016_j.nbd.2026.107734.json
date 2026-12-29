@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1016/j.nbd.2026.107734",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "0a28a944ce1d0b86",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-29T15:14:47+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used the APPswe/PS1ΔE9 mouse model of Alzheimer's disease to test if specific histone marks were changed, using protein detection and microscopy.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "The researchers examined neurons in three specific regions of the hippocampus and stem cells that can become new neurons.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "The hippocampus of the disease-model mice had lower levels of two repressive histone marks inside the cell nuclei.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "The tissue also showed lower amounts of an enzyme that adds these marks and a protein that identifies mature neurons.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "In the three hippocampal regions, the specific histone mark was less visible overall, while a marker for DNA damage was more visible.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "The stem cells had a changed pattern of the histone mark and showed reduced ability to divide and turn into neurons.",
+   "subject": "animals"
+  },
+  {
+   "id": "f7",
+   "statement": "The authors suggest that the lower histone levels might help cause DNA damage and loss of cell identity in the disease model.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

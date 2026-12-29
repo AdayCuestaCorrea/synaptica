@@ -1,0 +1,51 @@
+{
+ "study_id": "10.1016/j.bbr.2026.116635",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "eacb659f5718f964",
+ "generated_at": "2026-12-29T15:36:23+00:00",
+ "word_count": 127,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "In a mouse model of Parkinson's disease created by injecting 10 micrograms of 6-OHDA into one side of the striatum, healthy mice ran on a treadmill for 21 days at either 40% or 60% of their maximum speed before receiving the chemical injection.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Running at 60% of maximum speed improved motor coordination, while both 40% and 60% speeds improved object recognition and smell-related behaviors.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "The exercise reduced cell shrinkage and loss in the striatum and increased the number of dendritic spines in two areas of the hippocampus, although the levels of the protein IL-10 in the substantia nigra did not significantly increase.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "The authors suggest the behavioral improvements are linked to preserved brain structure rather than direct protection of dopamine neurons or stronger synaptic connections.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-29T15:44:34+00:00"
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "study_id": "10.1212/wnl.0000000000218921",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "cdf4190db4840884",
+ "generated_at": "2026-12-29T15:22:00+00:00",
+ "word_count": 151,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers analyzed data from the Atherosclerosis Risk in Communities Study to examine the link between two inflammatory proteins, IL-18 and IL-6, and epilepsy in 5,671 community-dwelling older adults with an average age of 75 years.",
+   "fact_ids": [
+    "f1",
+    "f2",
+    "f4"
+   ]
+  },
+  {
+   "text": "Levels of these proteins were measured in blood plasma samples collected between 2011 and 2013, with participants followed for a median of 10.8 years to identify both existing and new epilepsy cases.",
+   "fact_ids": [
+    "f3",
+    "f2"
+   ]
+  },
+  {
+   "text": "In the cross-sectional analysis, higher IL-6 levels were associated with a greater likelihood of having epilepsy, whereas IL-18 showed no such link; conversely, the prospective analysis found that only the second quartile of IL-18 levels was associated with an increased risk of developing new epilepsy, with no association found for IL-6.",
+   "fact_ids": [
+    "f5",
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "The authors conclude that because the study was observational, it cannot prove that these proteins cause epilepsy, noting that other unmeasured factors may have influenced the results.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-29T15:42:33+00:00"
+ }
+}

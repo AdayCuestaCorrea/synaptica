@@ -1,0 +1,56 @@
+{
+ "study_id": "10.1016/j.brainresbull.2026.112284",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "e9b3c4de695b620e",
+ "generated_at": "2026-12-29T15:38:25+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores analizaron resonancias magnéticas cerebrales humanas para comparar los volúmenes de la duramadre parasagital y el plexo coroideo, ajustando por edad, sexo, tipo de adquisición de la resonancia y tamaño total del cerebro.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Se observó una asociación positiva entre estas dos estructuras, con un coeficiente de correlación de 0,235 que se mantuvo positivo en 0,250 tras incluir el tamaño ventricular y las hiperintensidades de la sustancia blanca.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Los volúmenes medidos no mostraron diferencias significativas entre los grupos de sujetos cognitivamente normales, con deterioro cognitivo leve y con enfermedad de Alzheimer.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Si bien el volumen del plexo coroideo se asoció con el tamaño de los ventrículos laterales, el volumen de la duramadre no mostró dicha asociación.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "Los autores concluyen que existe un vínculo modesto entre las estructuras, aunque se necesitan más estudios a largo plazo y funcionales para determinar si esta relación refleja procesos biológicos compartidos.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-29T15:44:35+00:00"
+ }
+}
