@@ -1,0 +1,58 @@
+{
+ "study_id": "10.34133/cbsystems.0746",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "bf42096fed6a2d33",
+ "generated_at": "2026-12-29T18:57:20+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores probaron una nueva interfaz cerebro-ordenador no invasiva en 26 personas que controlaron dispositivos como cursores y drones.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "El sistema empleó un algoritmo matemático para traducir las intenciones de movimiento en señales de EEG del cuero cabelludo, imitando la forma en que las neuronas cerebrales codifican la información.",
+   "fact_ids": [
+    "f6",
+    "f8"
+   ]
+  },
+  {
+   "text": "Los participantes obtuvieron una puntuación mediana de correlación de seguimiento de 0,51 durante estas tareas.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "El rendimiento fue un 400 % superior al de la mejor interfaz no invasiva existente para el control de cursores y similar al de los sistemas invasivos en el seguimiento continuo.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Los autores sugieren que este método reduce la diferencia de rendimiento entre los sistemas seguros y no invasivos y los invasivos, que conllevan riesgos.",
+   "fact_ids": [
+    "f9"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-29T19:05:31+00:00"
+ }
+}

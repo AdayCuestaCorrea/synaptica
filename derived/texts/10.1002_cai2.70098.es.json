@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1002/cai2.70098",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "109bcfae9fa84a31",
+ "generated_at": "2026-12-29T19:02:23+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Un análisis retrospectivo evaluó a 46 pacientes con metástasis cerebrales de cáncer de mama HER2-positivo o HER2-bajo que recibieron radioterapia cerebral, ya sea de forma aislada o combinada con un conjugado anticuerpo-fármaco.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Los pacientes que recibieron el conjugado anticuerpo-fármaco junto con radioterapia presentaron una supervivencia libre de progresión cerebral mediana de 14,4 meses, frente a los 9,0 meses de quienes solo recibieron radioterapia, una diferencia que no fue estadísticamente significativa.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Los pacientes con enfermedad HER2-positiva mostraron una supervivencia libre de progresión cerebral mediana significativamente mayor de 14,4 meses en comparación con los de enfermedad HER2-bajo, cuya mediana fue de 6,2 meses.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "La supervivencia mediana fue de 11,7 meses en los pacientes tratados con trastuzumab deruxtecan y de 17,4 meses en los que recibieron trastuzumab emtansine, aunque estos resultados son difíciles de interpretar debido al pequeño tamaño de los grupos y a las diferencias basales.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "El número de metástasis cerebrales fue un factor independiente asociado con la progresión temprana y, si bien se produjeron tres casos de necrosis por radiación, los autores concluyen que la combinación mostró una actividad prometedora sin un aumento claro de daños cerebrales relacionados con la radiación.",
+   "fact_ids": [
+    "f5",
+    "f6",
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-29T19:05:33+00:00"
+ }
+}

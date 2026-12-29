@@ -1,0 +1,52 @@
+{
+ "study_id": "epmc:PMC:PMC13916230",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "91fcd7105248f977",
+ "generated_at": "2026-12-29T18:51:13+00:00",
+ "word_count": 111,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "A hypothesis-driven review examined whether nerve fibers within human non-small-cell lung cancer tumors form synapse-like connections with cancer cells, potentially altering local immune responses.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "However, no electron microscopy or electrical recording data from human samples has confirmed these junctions, and observing nerve fibers or specific proteins in tissue is insufficient to prove functional connections exist.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "The authors suggest these potential links might help tumors resist immune checkpoint inhibitors by acting as physical barriers or releasing neurotransmitters, though they do not claim this is a primary cause of initial drug resistance.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Consequently, while nerve infiltration is common in this cancer type, the direct connection between these features and drug resistance remains unproven.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-29T19:04:31+00:00"
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "study_id": "epmc:PMC:PMC13917074",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "8c501d1b315abe0a",
+ "generated_at": "2026-12-29T18:54:15+00:00",
+ "word_count": 162,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "This retrospective review examined 354 intensive care unit patients who underwent clinical brain death exams and blood flow scans, categorizing them into 222 with no detectable flow and 132 with some remaining flow.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "A sodium spike, defined as a peak of at least 150 mmol/L that was at least 8 mmol/L above admission levels, occurred in 146 of the 222 patients without flow versus 68 of the 132 with flow.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "The spike remained linked to absent brain blood flow even after adjusting for age, injury cause, and kidney treatments, and it typically began about two days before the declaration of brain death.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Although the sodium measurements showed weak ability to separate the groups, the spike is associated with the lack of blood flow and fits a pattern seen in a specific type of diabetes insipidus, though it is not a definitive diagnostic test.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  },
+  {
+   "text": "The authors conclude that these initial findings require confirmation in future studies that are planned in advance.",
+   "fact_ids": [
+    "f9"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-29T19:04:32+00:00"
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "study_id": "epmc:PMC:PMC13917074",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "8c501d1b315abe0a",
+ "generated_at": "2026-12-29T18:54:15+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Esta revisión retrospectiva analizó a 354 pacientes de la unidad de cuidados intensivos que se sometieron a pruebas clínicas de muerte encefálica y a estudios de flujo sanguíneo, clasificándolos en 222 sin flujo detectable y 132 con algún flujo residual.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Un pico de sodio, definido como un valor máximo de al menos 150 mmol/L que superaba en al menos 8 mmol/L los niveles de ingreso, se produjo en 146 de los 222 pacientes sin flujo, frente a 68 de los 132 con flujo.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "El pico permaneció asociado a la ausencia de flujo sanguíneo cerebral incluso tras ajustar por edad, causa de la lesión y tratamientos renales, y generalmente comenzaba unos dos días antes de la declaración de la muerte encefálica.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Aunque las mediciones de sodio mostraron una capacidad débil para distinguir entre los grupos, el pico se asocia con la falta de flujo sanguíneo y encaja con un patrón observado en un tipo específico de diabetes insípida, aunque no constituye una prueba diagnóstica definitiva.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  },
+  {
+   "text": "Los autores concluyen que estos hallazgos iniciales requieren confirmación en futuros estudios planificados con antelación.",
+   "fact_ids": [
+    "f9"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-29T19:04:32+00:00"
+ }
+}

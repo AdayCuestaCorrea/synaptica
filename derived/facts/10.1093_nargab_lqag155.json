@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1093/nargab/lqag155",
+ "status": "ok",
+ "abstract_from": "europepmc",
+ "abstract_hash": "cd5b05f40f734922",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-29T18:37:59+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used a computational method called mutual information, along with neural network models, to measure how strongly gene expression depends on a cell's lineage history.",
+   "subject": "computational"
+  },
+  {
+   "id": "f2",
+   "statement": "The analysis covered three types of biological samples: human brain organoids, mouse blood cell precursors, and zebrafish larvae.",
+   "subject": "other"
+  },
+  {
+   "id": "f3",
+   "statement": "Genes involved in mitochondria, metabolism, and ribosome function were found to have a stronger connection to lineage identity across the different datasets.",
+   "subject": "other"
+  },
+  {
+   "id": "f4",
+   "statement": "While some of the signal comes from general properties of gene expression, metabolic and autophagy-related genes showed more consistent expression patterns within the same lineage.",
+   "subject": "other"
+  },
+  {
+   "id": "f5",
+   "statement": "In a separate dataset measuring chromatin accessibility, regions near gene promoters showed a link to lineage, but this effect was weaker than the signals seen in gene expression.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "The study provides a way to measure how much gene and chromatin features depend on lineage and identifies specific cellular programs linked to clonal identity.",
+   "subject": "computational"
+  }
+ ],
+ "rejected": []
+}

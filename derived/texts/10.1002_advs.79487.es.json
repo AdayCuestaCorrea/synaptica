@@ -1,0 +1,50 @@
+{
+ "study_id": "10.1002/advs.79487",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "403736ed517e592f",
+ "generated_at": "2026-12-29T19:00:22+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Mediante transcriptómica de células individuales y simulaciones informáticas, los investigadores identificaron un grupo específico de microglía positiva para CD44 en médulas espinales lesionadas.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Estas células mostraban altos niveles de proteínas asociadas a la necroptosis, un tipo de muerte celular programada, y señales inflamatorias que, según los autores, contribuyen a mantener la inflamación crónica.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Para abordar este problema, el equipo desarrolló CeT@CH, un tratamiento que combina vesículas derivadas de cúrcuma con partículas de dióxido de cerio para eliminar moléculas de oxígeno dañinas y dirigirse a las células positivas para CD44.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "En modelos animales de lesión medular, este enfoque redujo la muerte celular y la inflamación, lo que ayudó a preservar el tejido nervioso y mejoró el movimiento.",
+   "fact_ids": [
+    "f5"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-29T19:05:32+00:00"
+ }
+}

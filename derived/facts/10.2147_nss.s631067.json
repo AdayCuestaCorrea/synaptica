@@ -1,0 +1,37 @@
+{
+ "study_id": "10.2147/nss.s631067",
+ "status": "ok",
+ "abstract_from": "europepmc",
+ "abstract_hash": "10a6b7cd994e9039",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-29T18:42:10+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study is a secondary analysis of a public dataset containing 136 healthy young adults.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Participants were split into early and late chronotype groups using a questionnaire, and their subjective sleep quality was measured with the Pittsburgh Sleep Quality Index.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "A statistical interaction was found in the right superior temporal gyrus, where sleep quality was negatively associated with gyrification in the late chronotype group but not in the early chronotype group.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The observed interaction was not robust when sensitivity analyses were performed, so it should be considered exploratory.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "statement copies the source wording",
+  "statement copies the source wording",
+  "statement copies the source wording",
+  "statement copies the source wording"
+ ]
+}

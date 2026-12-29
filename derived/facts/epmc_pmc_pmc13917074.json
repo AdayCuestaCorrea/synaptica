@@ -1,0 +1,57 @@
+{
+ "study_id": "epmc:PMC:PMC13917074",
+ "status": "ok",
+ "abstract_from": "europepmc",
+ "abstract_hash": "3161b330256a9d2f",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-29T18:33:38+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study reviewed records from 354 consecutive intensive care unit patients who had clinical brain death exams and brain blood flow scans.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The patients were split into two groups: 222 with no detectable brain blood flow and 132 with some remaining blood flow.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "A specific sodium spike was defined as a peak level of at least 150 mmol/L that was at least 8 mmol/L higher than the level at hospital admission.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The sodium spike was seen in 146 of the 222 patients with no brain blood flow, compared with 68 of the 132 patients who had some blood flow.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "Even after accounting for factors like age, cause of injury, and kidney treatments, the sodium spike was still linked to the absence of brain blood flow.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "When the timing was recorded, the sodium spike usually started about two days before the doctors declared the patient brain-dead.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "The ability of the sodium measurements to correctly separate the two patient groups was weak.",
+   "subject": "humans"
+  },
+  {
+   "id": "f8",
+   "statement": "The sodium spike is associated with the lack of brain blood flow and fits a pattern seen in a specific type of diabetes insipidus, but it is not a definitive diagnostic test.",
+   "subject": "humans"
+  },
+  {
+   "id": "f9",
+   "statement": "The authors state that these initial findings need to be confirmed in future studies that are planned in advance.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

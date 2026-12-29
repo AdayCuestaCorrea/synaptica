@@ -1,0 +1,47 @@
+{
+ "study_id": "epmc:PMC:PMC13916230",
+ "status": "ok",
+ "abstract_from": "europepmc",
+ "abstract_hash": "c3772c525a077291",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-29T18:32:36+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study is a hypothesis-driven review that organizes evidence into three tiers to examine potential connections between nerves and cancer cells.",
+   "subject": "other"
+  },
+  {
+   "id": "f2",
+   "statement": "The review proposes that nerve fibers inside non-small-cell lung cancer tumors might form synapse-like connections with cancer cells, which could change the local immune response.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "No existing electron microscopy or electrical recording data from human non-small-cell lung cancer samples has confirmed the existence of these nerve-cancer junctions.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Seeing nerve fibers and certain proteins in human lung cancer tissue is not enough to prove that functional connections exist between the nerves and the cancer cells.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "These potential nerve-cancer connections might help tumors resist immune checkpoint inhibitor drugs by acting as a physical barrier or by releasing high levels of neurotransmitters locally.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "The authors do not suggest these junctions are a main cause of initial drug resistance, which is usually due to other known tumor and immune mechanisms.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "Although nerve infiltration and abnormal protein expression are common in human non-small-cell lung cancer, the direct link between these features and drug resistance has not been proven.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

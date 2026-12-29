@@ -1,0 +1,37 @@
+{
+ "study_id": "10.1038/s41586-026-11327-4",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "89909f44ac8ffe2a",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-29T18:29:31+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study examined layer 5 pyramidal neurons in the primary visual cortex of awake adult mice.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "These neurons showed frequent dendritic plateau potentials that caused immediate changes in how sensory information is represented.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "In brain slice preparations, these plateau potentials triggered specific synaptic changes after only a few repetitions over intervals of several seconds.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "Using light to control these plateau potentials interfered with the mice's ability to quickly learn a new connection between a sensory cue and a reward.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "The findings indicate that this type of plasticity leads to large, quick adjustments in synaptic strength and supports fast learning in the neocortex.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

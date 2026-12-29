@@ -1,0 +1,41 @@
+{
+ "study_id": "10.1038/s41586-026-11469-5",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "602baed3d5b65aff",
+ "generated_at": "2026-12-29T18:48:09+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 2: words not in the Spanish dictionary ['temporización']"
+ ],
+ "sentences": [
+  {
+   "text": "En un estudio sobre aves jóvenes, que aprenden a cantar memorizando la canción de un adulto y luego practicando para imitarla, los investigadores comprobaron si reducir la temperatura de la región HVC durante el aprendizaje aceleraría la memoria de la canción.",
+   "fact_ids": [
+    "f1",
+    "f3"
+   ]
+  },
+  {
+   "text": "El enfriamiento breve de la región HVC, un área cerebral que se ha propuesto como mecanismo de temporización para la memoria de la canción, provocó que las aves imitaran la canción a un ritmo más rápido.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "Las mediciones de las células cerebrales durante el aprendizaje mostraron que sus patrones de actividad se volvieron más específicos para la canción del tutor una vez finalizado el entrenamiento.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "Un modelo matemático demostró que un tipo específico de regla de aprendizaje explica los cambios causados por el enfriamiento de la región cerebral.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-29T19:04:29+00:00"
+}

@@ -1,0 +1,57 @@
+{
+ "study_id": "10.2147/jir.s650964",
+ "status": "ok",
+ "abstract_from": "europepmc",
+ "abstract_hash": "76aa7a9ace5e5304",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-29T18:44:53+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The research used a two-part approach, combining computer simulations with live animal tests, to see if a clove extract could reduce brain inflammation caused by mercury in mice.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Thirty-six male mice were divided into six groups and treated daily for 30 days with either a placebo, mercury, three different doses of the clove extract, or vitamin E.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Researchers measured the levels of two inflammatory proteins in the brain and examined brain tissue samples under a microscope to check for cell damage.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Exposure to mercury significantly raised the levels of inflammatory proteins in the brains of the mice.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "The clove extract lowered these inflammatory protein levels at all tested doses, with the strongest effect seen at the highest dose, and also reduced signs of cell damage in the brain tissue.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "Computer simulations suggested the extract's compounds could bind to specific inflammation targets, but the predicted binding strength was weaker than that of standard reference molecules.",
+   "subject": "computational"
+  },
+  {
+   "id": "f7",
+   "statement": "The authors state that the computer-based results are meant to generate new ideas for future research rather than provide definitive proof.",
+   "subject": "computational"
+  },
+  {
+   "id": "f8",
+   "statement": "The study did not directly measure whether the specific compounds actually interacted with their predicted targets inside the living animals.",
+   "subject": "animals"
+  },
+  {
+   "id": "f9",
+   "statement": "The authors note that further testing is needed to confirm which specific ingredients are active, how they reach the brain, and whether they are safe for long-term use.",
+   "subject": "other"
+  }
+ ],
+ "rejected": []
+}

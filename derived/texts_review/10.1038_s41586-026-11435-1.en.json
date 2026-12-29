@@ -1,0 +1,46 @@
+{
+ "study_id": "10.1038/s41586-026-11435-1",
+ "lang": "en",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "2f685ec5dd738432",
+ "generated_at": "2026-12-29T18:46:07+00:00",
+ "word_count": 111,
+ "problems": [
+  "sentence 1: drops the caution of its facts (may, suggests, possibly…)"
+ ],
+ "sentences": [
+  {
+   "text": "In a mouse model, researchers employed optical imaging and intracellular recordings to examine layer 5 neurons in the visual cortex during task learning.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Upon the introduction of a new reward, the neuronal population rapidly altered its activity, with individual cells abruptly shifting their response properties.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Dendritic plateau potentials, whether occurring naturally or experimentally induced, quickly modified neuronal firing and electrical activity for several seconds, whereas high-frequency signal bursts did not produce these effects.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Inhibiting the neuronal component that initiates these plateaus slowed the rate at which the entire group adapted.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "The authors suggest that deep visual cortex layers possess a fast learning mechanism driven by synaptic changes caused by these plateaus.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ]
+}

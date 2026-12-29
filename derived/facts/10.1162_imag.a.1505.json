@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1162/imag.a.1505",
+ "status": "ok",
+ "abstract_from": "europepmc",
+ "abstract_hash": "4f4f79ad03dab726",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-29T18:41:08+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Penetrating brain injuries in healthy people are useful for research because the shape of the damage is not limited by blood vessel paths and there are fewer other health problems to confuse the results.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The researchers created and tested a method to turn old film X-rays into digital maps of brain damage for analyzing the link between injury and symptoms.",
+   "subject": "computational"
+  },
+  {
+   "id": "f3",
+   "statement": "The study used medical records and images from a group of World War II veterans who survived head injuries.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The process involves aligning the images, outlining the damaged areas, and filling in gaps to create a standardized digital map of the lesion.",
+   "subject": "computational"
+  },
+  {
+   "id": "f5",
+   "statement": "The accuracy of the digital maps was checked by comparing them with images taken after death.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "The method was also tested by checking if the mapped damage matched known brain areas responsible for limb weakness and vision loss in specific patients.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "This technique allows researchers to use old film records and data from places that do not have digital X-ray machines.",
+   "subject": "other"
+  }
+ ],
+ "rejected": []
+}

@@ -1,0 +1,37 @@
+{
+ "study_id": "10.1162/imag.a.1496",
+ "status": "ok",
+ "abstract_from": "europepmc",
+ "abstract_hash": "ba0f9142ceb73452",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-29T18:39:02+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study explores combining a specific type of diffusion MRI scan with a machine learning method to estimate tissue properties.",
+   "subject": "computational"
+  },
+  {
+   "id": "f2",
+   "statement": "The method requires measuring tissue relaxation times and magnetic field variations to accurately model the signal.",
+   "subject": "computational"
+  },
+  {
+   "id": "f3",
+   "statement": "Tests using computer-generated data showed the method matched the expected results well, even when the signal was weak and noisy.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "When applied to scans of a whole human brain after death, the new method produced results similar to a standard statistical approach while generating 1,000 seconds worth of data samples in the same amount of time.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The authors conclude that their approach offers a way to quickly estimate tissue parameters and handle complex signal dependencies.",
+   "subject": "computational"
+  }
+ ],
+ "rejected": []
+}

@@ -1,0 +1,50 @@
+{
+ "study_id": "10.1002/advs.79487",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "403736ed517e592f",
+ "generated_at": "2026-12-29T19:00:22+00:00",
+ "word_count": 97,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Using single-cell transcriptomics and computer simulations, researchers identified a specific group of CD44-positive microglia within injured spinal cords.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "These cells exhibited high levels of proteins linked to necroptosis, a type of programmed cell death, and inflammatory signals that the authors say help drive ongoing inflammation.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "To address this, the team developed CeT@CH, a treatment combining turmeric-derived vesicles with cerium dioxide particles to clean up harmful oxygen molecules while targeting CD44-positive cells.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "In animal models of spinal cord injury, this approach reduced cell death and inflammation, helping preserve nerve tissue and improve movement.",
+   "fact_ids": [
+    "f5"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-29T19:05:32+00:00"
+ }
+}

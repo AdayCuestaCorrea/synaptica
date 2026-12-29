@@ -1,0 +1,43 @@
+{
+ "study_id": "epmc:PMC:PMC13916230",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "91fcd7105248f977",
+ "generated_at": "2026-12-29T18:51:13+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 1: words not in the Spanish dictionary ['microcítico']"
+ ],
+ "sentences": [
+  {
+   "text": "Una revisión basada en hipótesis examinó si las fibras nerviosas dentro de los tumores de cáncer de pulmón no microcítico humano forman conexiones similares a sinapsis con las células cancerosas, lo que podría alterar las respuestas inmunitarias locales.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Sin embargo, no hay datos de microscopía electrónica ni de registros eléctricos procedentes de muestras humanas que confirmen estas uniones, y observar fibras nerviosas o proteínas específicas en el tejido no es suficiente para demostrar que existen conexiones funcionales.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Los autores sugieren que estos posibles vínculos podrían ayudar a los tumores a resistir los inhibidores de puntos de control inmunitario actuando como barreras físicas o liberando neurotransmisores, aunque no afirman que esto sea la causa principal de la resistencia inicial a los fármacos.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "En consecuencia, aunque la infiltración nerviosa es común en este tipo de cáncer, la conexión directa entre estas características y la resistencia a los fármacos sigue sin demostrarse.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-29T19:04:30+00:00"
+}

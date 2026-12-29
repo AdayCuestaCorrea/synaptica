@@ -1,0 +1,44 @@
+{
+ "study_id": "10.1097/pr9.0000000000001519",
+ "status": "ok",
+ "abstract_from": "europepmc",
+ "abstract_hash": "f574fb7d63d862b5",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-29T18:43:51+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Participants reported their pain, mood, and stress at every prompt, and specifically rated their worry about pain interfering with their day each morning.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The level of worry in the morning was a moderate predictor of how much pain actually interfered with activities that evening.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "There was a weak, borderline statistical link between how wrong a person's worry was the day before and their worry level the next day.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The tendency for worry to stay the same from day to day and the influence of recent stress were both about twice as strong as any adjustment based on past prediction errors.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "In this exploratory study, changes in daily worry seemed to be driven more by emotional state than by learning from whether previous worries were accurate.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "The authors note that the effect of prediction errors on worry was small but not zero, and that this finding needs to be confirmed with a larger group of people.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote"
+ ]
+}

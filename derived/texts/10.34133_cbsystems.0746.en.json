@@ -1,0 +1,58 @@
+{
+ "study_id": "10.34133/cbsystems.0746",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "bf42096fed6a2d33",
+ "generated_at": "2026-12-29T18:57:20+00:00",
+ "word_count": 87,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers tested a new non-invasive brain-computer interface in 26 people who controlled devices like cursors and drones.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "The system used a mathematical algorithm to translate movement intentions into scalp EEG signals, mimicking how brain neurons code information.",
+   "fact_ids": [
+    "f6",
+    "f8"
+   ]
+  },
+  {
+   "text": "Participants achieved a median tracking correlation score of 0.51 during these tasks.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Performance was 400% higher than the best existing non-invasive interface for cursor control and similar to invasive systems in continuous tracking.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "The authors suggest this method reduces the performance difference between safe, non-invasive systems and risky, invasive ones.",
+   "fact_ids": [
+    "f9"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-29T19:05:31+00:00"
+ }
+}

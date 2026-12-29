@@ -1,0 +1,37 @@
+{
+ "study_id": "10.1002/advs.79487",
+ "status": "ok",
+ "abstract_from": "europepmc",
+ "abstract_hash": "cf946e4fb1dbc5c7",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-29T18:35:42+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used single-cell transcriptomics and computer simulations to find a specific group of CD44-positive microglia in injured spinal cords.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "These microglia showed high levels of proteins linked to a type of cell death called necroptosis and inflammatory signals, which the authors say helps drive ongoing inflammation after injury.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "The researchers created a treatment called CeT@CH that combines plant-derived vesicles with a nanozyme to target these specific cells.",
+   "subject": "other"
+  },
+  {
+   "id": "f4",
+   "statement": "The treatment uses vesicles from turmeric to carry cerium dioxide particles that clean up harmful oxygen molecules, with a coating that helps it stick to CD44-positive cells.",
+   "subject": "other"
+  },
+  {
+   "id": "f5",
+   "statement": "In animal models of spinal cord injury, the treatment targeted the specific microglia, reduced cell death and inflammation, and helped preserve nerve tissue and improve movement.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

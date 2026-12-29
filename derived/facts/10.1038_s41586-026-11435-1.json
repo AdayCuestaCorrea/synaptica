@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1038/s41586-026-11435-1",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "c6a860ad647c8b56",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-29T18:30:32+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used optical imaging and intracellular recordings to look at layer 5 neurons in the visual cortex of mice while they learned a task.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "When a new reward was introduced, the group of neurons changed their activity quickly, and individual neurons suddenly changed what they responded to.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Recordings showed that dendritic plateau potentials, whether they happened naturally or were triggered by the experiment, quickly changed how neurons fired and their electrical activity for several seconds, sometimes even into the next trial.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Bursts of high-frequency nerve signals did not cause these changes.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "Blocking the part of the neuron that starts these plateaus slowed down how quickly the whole group of neurons adapted.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "The results suggest that the deep layers of the visual cortex have a fast learning mechanism driven by changes in synapses caused by these plateaus.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

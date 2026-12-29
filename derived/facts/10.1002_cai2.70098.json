@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1002/cai2.70098",
+ "status": "ok",
+ "abstract_from": "europepmc",
+ "abstract_hash": "7ca2172b447288c8",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-29T18:36:48+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study is a retrospective analysis of 46 patients with HER2-positive or HER2-low breast cancer brain metastases who received brain radiotherapy, either alone or alongside an antibody-drug conjugate.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Patients who received the antibody-drug conjugate along with radiotherapy had a median brain progression-free survival of 14.4 months, compared to 9.0 months for those receiving radiotherapy alone, a difference that was not statistically significant.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Patients with HER2-positive breast cancer had a significantly longer median brain progression-free survival of 14.4 months than patients with HER2-low disease, who had a median of 6.2 months.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Median brain progression-free survival was 11.7 months for patients on trastuzumab deruxtecan and 17.4 months for those on trastuzumab emtansine, but these results are difficult to interpret due to small group sizes and differences between the groups at the start of treatment.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The number of brain metastases was found to be an independent factor associated with early progression of the cancer inside the brain.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "Three cases of radiation necrosis occurred, and there was no clear sign that adding the antibody-drug conjugate increased radiation-related brain injury.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "The authors conclude that combining the antibody-drug conjugate with brain radiotherapy showed promising activity against brain metastases without a clear rise in radiation-related brain damage.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote"
+ ]
+}

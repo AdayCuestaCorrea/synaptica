@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1002/cai2.70098",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "109bcfae9fa84a31",
+ "generated_at": "2026-12-29T19:02:23+00:00",
+ "word_count": 160,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "A retrospective analysis examined 46 patients with HER2-positive or HER2-low breast cancer brain metastases who received brain radiotherapy, either alone or alongside an antibody-drug conjugate.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Those receiving the antibody-drug conjugate with radiotherapy had a median brain progression-free survival of 14.4 months, compared to 9.0 months for radiotherapy alone, a difference that was not statistically significant.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Patients with HER2-positive disease showed a significantly longer median brain progression-free survival of 14.4 months than those with HER2-low disease, who had a median of 6.2 months.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Median survival was 11.7 months for patients on trastuzumab deruxtecan and 17.4 months for those on trastuzumab emtansine, though these results are difficult to interpret due to small group sizes and baseline differences.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "The number of brain metastases was an independent factor associated with early progression, and while three cases of radiation necrosis occurred, the authors conclude the combination showed promising activity without a clear rise in radiation-related brain damage.",
+   "fact_ids": [
+    "f5",
+    "f6",
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-29T19:05:33+00:00"
+ }
+}
