@@ -1,0 +1,40 @@
+{
+ "study_id": "10.1111/acel.70922",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "3398fe6c97f5b4e1",
+ "generated_at": "2026-12-30T14:53:56+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 2: words not in the Spanish dictionary ['Medieron']"
+ ],
+ "sentences": [
+  {
+   "text": "Los investigadores analizaron muestras de sangre de 2679 personas de entre 50 y 100 años, pertenecientes a cinco grupos poblacionales en Suecia, Escocia y Croacia.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Medieron las moléculas de azúcar unidas a los anticuerpos en la sangre y combinaron estas mediciones en una puntuación única denominada GlycoAge.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Los cambios específicos en la agalactosilación y la digalactosilación mostraron la asociación más fuerte con el riesgo de muerte.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "El estudio no encontró un vínculo estadístico claro entre la puntuación GlycoAge y el desarrollo de la demencia.",
+   "fact_ids": [
+    "f4"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-30T15:06:15+00:00"
+}

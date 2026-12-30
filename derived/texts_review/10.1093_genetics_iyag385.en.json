@@ -1,0 +1,48 @@
+{
+ "study_id": "10.1093/genetics/iyag385",
+ "lang": "en",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "c128c451d83fef0d",
+ "generated_at": "2026-12-30T14:46:43+00:00",
+ "word_count": 127,
+ "problems": [
+  "sentence 2: says 'proves' but no cited fact does"
+ ],
+ "sentences": [
+  {
+   "text": "Researchers examined specific genes active in sperm of outcrossing nematodes but absent in self-fertile lineages to investigate how sperm development is controlled.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Introducing these genes into self-fertile species demonstrated that those organisms retain the internal machinery required for the genes to function.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "A novel DNA pattern identified in the control regions of these genes was hypothesized to activate them in sperm, with reporter tests suggesting it boosts sperm-specific activity alongside other elements.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Mutant experiments indicated a known regulator does not directly bind these elements, while reporter systems in nerve cells revealed the pattern uniquely switched the reporter off without activating it elsewhere.",
+   "fact_ids": [
+    "f5",
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "These findings suggest the DNA pattern may exert opposite effects in sperm versus body cells, potentially facilitating the on/off switch characteristic of sex-specific genes.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ]
+}

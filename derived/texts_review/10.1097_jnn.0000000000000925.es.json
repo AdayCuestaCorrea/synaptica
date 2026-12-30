@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1097/jnn.0000000000000925",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "3860dac0a23d2b4f",
+ "generated_at": "2026-12-30T14:47:46+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 3: numbers differ (['158', '170', '195', '2', '28.7'] vs ['158', '170', '195', '28.7'])"
+ ],
+ "sentences": [
+  {
+   "text": "Una revisión descriptiva de las historias clínicas de una unidad de cuidados intensivos neurológicos de 22 camas analizó a 286 pacientes, de los cuales 227 participaron en 1425 sesiones de movilización.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "La cohorte, con una edad media de 55 años, ingresó principalmente por hemorragia subaracnoidea, que afectó a 103 pacientes, o por tumores intracraneales que provocaban hidrocefalia en 66 casos.",
+   "fact_ids": [
+    "f3",
+    "f6"
+   ]
+  },
+  {
+   "text": "La mayoría de los participantes eran mujeres, 158 en total, y de raza blanca, 170 en total, mientras que el índice de masa corporal medio fue de 28,7 kilogramos por metro cuadrado, lo que clasificó a 195 pacientes como sobrepeso u obesos.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Las enfermeras iniciaron 912 de las sesiones, lo que supuso el 64% de la actividad total de movilización.",
+   "fact_ids": [
+    "f7"
+   ]
+  },
+  {
+   "text": "Los autores concluyen que se necesita más investigación para determinar si los niveles de movilidad mejoran los resultados y para encontrar el momento y la intensidad óptimos para estas intervenciones.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-30T15:06:15+00:00"
+}

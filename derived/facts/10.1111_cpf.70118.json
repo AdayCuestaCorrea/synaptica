@@ -1,0 +1,44 @@
+{
+ "study_id": "10.1111/cpf.70118",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "91fa89b0a13076b4",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-30T14:45:37+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study prospectively compared two types of PET/CT scanners to detect inflammation in the blood vessels of people with newly diagnosed giant cell arteritis.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Seven patients with giant cell arteritis were scanned on both a long-axial-field-of-view and a short-axial-field-of-view PET/CT system on the same day.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Two independent readers assessed the scans by using visual scores and semi-quantitative measurements across 17 different areas of the vascular system.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The average score for vascular inflammation was slightly higher with the long-axial-field-of-view scanner, but this difference was not statistically significant.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The score for inflammation in the cranial arteries was 0.78 points higher with the long-axial-field-of-view scanner.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "In this small preliminary group of patients, the long-axial-field-of-view scanner did not show a clear advantage over the conventional short-axial-field-of-view scanner.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "statement copies the source wording"
+ ]
+}

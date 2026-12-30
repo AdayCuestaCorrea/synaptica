@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1016/j.cell.2026.11.037",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "7d5d5dc68b89ec9b",
+ "generated_at": "2026-12-30T14:59:03+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 1: words not in the Spanish dictionary ['nanocuerpos', 'espectrometría']"
+ ],
+ "sentences": [
+  {
+   "text": "Los investigadores combinaron la inmunoprecipitación basada en nanocuerpos con la espectrometría de masas nativa para analizar las proteínas sinápticas VGLUT1 y mGluR2 en tejido cerebral post mortem de ratones y humanos.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "El análisis de un solo cerebro de ratón reveló la presencia de heterodímeros de mGluR2/3 junto a homodímeros de mGluR2.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "En regiones cerebrales humanas, los heterodímeros de mGluR2/3 fueron muy abundantes en las cortezas orbitofrontal y del cíngulo anterior subgenual, representando aproximadamente el 58% y el 44% respectivamente, e interactuaron con otras proteínas sinápticas.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "Un pequeño grupo de tejidos humanos de biobancos vinculados a la depresión y al suicidio mostró niveles ligeramente más altos de mGluR2/3 en la corteza orbitofrontal, mientras que los ratones mostraron una relación similar entre estos heterodímeros y la susceptibilidad al estrés.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-30T15:06:15+00:00"
+}

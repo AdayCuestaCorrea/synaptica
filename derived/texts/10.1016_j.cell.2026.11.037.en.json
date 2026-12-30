@@ -1,0 +1,51 @@
+{
+ "study_id": "10.1016/j.cell.2026.11.037",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "7d5d5dc68b89ec9b",
+ "generated_at": "2026-12-30T14:59:03+00:00",
+ "word_count": 110,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers combined nanobody-based immunoprecipitation with native mass spectrometry to analyze synaptic proteins VGLUT1 and mGluR2 in post-mortem mouse and human brain tissue.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Analysis of a single mouse brain revealed the presence of mGluR2/3 heterodimers alongside mGluR2 homodimers.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "In human brain regions, mGluR2/3 heterodimers were highly abundant in the orbitofrontal and subgenual anterior cingulate cortices, comprising about 58% and 44% respectively, and interacted with other synaptic proteins.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "A small group of biobanked human tissues linked to depression and suicide showed slightly higher levels of mGluR2/3 in the orbitofrontal cortex, while mice displayed a similar link between these heterodimers and susceptibility to stress.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-30T15:07:17+00:00"
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "study_id": "10.1097/meg.0000000000003337",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "3f40c93e5a7a04d9",
+ "generated_at": "2026-12-30T14:50:51+00:00",
+ "word_count": 150,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "A retrospective observational analysis examined blood amino acids and cognitive test scores in people with chronic liver disease, excluding those taking branched-chain amino acid supplements or with severe liver disease.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Among the 59 participants, 25 scored abnormally on the number connection test A, yet levels of specific amino acids like valine, leucine, and isoleucine, as well as the Fischer ratio, were not significantly different between those with normal and abnormal scores.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Participants with abnormal test performance had lower overall levels of amino acids in their blood, and statistical analysis showed that lower total amino acid levels were independently associated with this abnormal performance.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "These lower total amino acid levels were also linked to higher levels of neutrophils and C-reactive protein, which are markers of inflammation.",
+   "fact_ids": [
+    "f7"
+   ]
+  },
+  {
+   "text": "The authors conclude that reduced total amino acid levels, rather than traditional branched-chain amino acid measures, are associated with subtle cognitive issues in this group.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-30T15:06:17+00:00"
+ }
+}

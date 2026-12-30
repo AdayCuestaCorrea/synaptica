@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1111/acel.70922",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "3398fe6c97f5b4e1",
+ "generated_at": "2026-12-30T14:53:56+00:00",
+ "word_count": 73,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers analyzed blood samples from 2,679 people aged 50 to 100 across five population groups in Sweden, Scotland, and Croatia.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "They measured sugar molecules attached to antibodies in the blood and combined these measurements into a single score called GlycoAge.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Specific changes in agalactosylation and digalactosylation showed the strongest association with the risk of death.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "The study did not find a clear statistical link between the GlycoAge score and the development of dementia.",
+   "fact_ids": [
+    "f4"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-30T15:06:17+00:00"
+ }
+}

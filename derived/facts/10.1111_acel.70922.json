@@ -1,0 +1,36 @@
+{
+ "study_id": "10.1111/acel.70922",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "8619c6c185e475d4",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-30T14:44:33+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study examined blood samples from 2,679 people between the ages of 50 and 100 who were part of five different population groups in Sweden, Scotland, and Croatia.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Researchers measured sugar molecules attached to antibodies in the blood and combined these measurements into a single score called GlycoAge.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The specific changes in agalactosylation and digalactosylation had the strongest link to the risk of death.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The study did not find a clear statistical link between the GlycoAge score and the development of dementia.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote",
+  "numbers not in the quote",
+  "numbers not in the quote"
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "study_id": "10.1016/j.devcel.2026.12.002",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "16bf16fde61f0d43",
+ "generated_at": "2026-12-30T15:04:11+00:00",
+ "word_count": 116,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers constructed a single-cell atlas of gene regulation in cynomolgus monkeys, tracking organ development from early to late stages by integrating RNA sequencing with chromatin accessibility data.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "This analysis revealed the shifting diversity, developmental trajectories, and transcription factor networks that govern the growth of brain, macrophage, and trophoblast cells.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "When compared with human data, the study identified features shared between the two species alongside characteristics unique to each.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "The team utilized this atlas to link genes associated with developmental disorders and disease-related variants to the specific embryonic cell types they impact.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "The authors conclude that their dataset provides a foundational resource for investigating primate organ formation and the origins of congenital diseases at the single-cell level.",
+   "fact_ids": [
+    "f5"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-30T15:07:17+00:00"
+ }
+}

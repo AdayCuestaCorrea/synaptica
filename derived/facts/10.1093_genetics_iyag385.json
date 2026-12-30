@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1093/genetics/iyag385",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "e59178ad3a51e6cc",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-30T14:41:27+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study investigated how sperm development is controlled by looking at specific genes that are active in sperm of outcrossing nematodes but missing in self-fertile lineages.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Putting these genes back into self-fertile species showed that those species still have the internal machinery needed to make the genes work.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Researchers found a new DNA pattern in the control regions of these genes in one nematode species and guessed it helps turn the genes on in sperm.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Tests using a reporter gene in another nematode species showed this pattern acts as a booster for sperm-specific gene activity, working together with other DNA elements.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "Experiments with mutants indicated that a known sperm development regulator does not directly attach to these new DNA elements.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "To understand how these elements control expression, the team put them into a reporter system designed to look at nerve cells.",
+   "subject": "animals"
+  },
+  {
+   "id": "f7",
+   "statement": "The new DNA pattern did not cause the gene to turn on in the wrong places, but it did uniquely turn the reporter off in nerve cells.",
+   "subject": "animals"
+  },
+  {
+   "id": "f8",
+   "statement": "This suggests the DNA pattern might have opposite effects in sperm cells versus body cells, helping create the on/off switch common in sex-specific genes.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

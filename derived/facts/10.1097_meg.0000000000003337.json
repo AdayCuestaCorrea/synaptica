@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1097/meg.0000000000003337",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "a8f765b7394cf78c",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-30T14:43:32+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study was a retrospective observational analysis of people with chronic liver disease who had their blood amino acids and cognitive test scores measured.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "People taking branched-chain amino acid supplements or those with more severe liver disease (Child-Pugh class B or C) were not included in the analysis.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Out of the 59 participants, 25 of them scored abnormally on the number connection test A.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The levels of specific amino acids like valine, leucine, and isoleucine, as well as the Fischer ratio, were not significantly different between those with normal and abnormal test scores.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "Participants with abnormal test performance had lower overall levels of amino acids in their blood, with decreases seen across many different types.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "Statistical analysis showed that lower total amino acid levels were independently associated with abnormal performance on the cognitive test.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "Lower total amino acid levels were linked to higher levels of neutrophils and C-reactive protein, which are markers of inflammation.",
+   "subject": "humans"
+  },
+  {
+   "id": "f8",
+   "statement": "The study concludes that reduced total amino acid levels, not the traditional branched-chain amino acid measures, are associated with subtle cognitive issues in this group.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

@@ -1,0 +1,51 @@
+{
+ "study_id": "10.1111/cpf.70118",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "6f65c851d0e398a4",
+ "generated_at": "2026-12-30T14:56:59+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores compararon de forma prospectiva escáneres PET/CT de campo de visión axial largo y corto para detectar inflamación vascular en siete pacientes con un diagnóstico reciente de arteritis de células gigantes.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Dos lectores independientes evaluaron las capturas realizadas el mismo día mediante puntuaciones visuales y mediciones semicuantitativas en 17 áreas distintas del sistema vascular.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Si bien la puntuación media de inflamación vascular fue ligeramente superior con el escáner de campo de visión axial largo, esta diferencia no fue estadísticamente significativa, aunque la puntuación de inflamación en las arterias craneales fue 0,78 puntos mayor.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "En este pequeño grupo preliminar, el escáner de campo de visión axial largo no mostró una ventaja clara frente al escáner convencional de campo de visión axial corto.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-30T15:06:18+00:00"
+ }
+}

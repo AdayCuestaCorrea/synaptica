@@ -1,0 +1,58 @@
+{
+ "study_id": "10.1097/jnn.0000000000000925",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "3860dac0a23d2b4f",
+ "generated_at": "2026-12-30T14:47:46+00:00",
+ "word_count": 123,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "A descriptive review of medical records from a single 22-bed neurological intensive care unit examined 286 patients, of whom 227 participated in 1,425 mobilization sessions.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "The cohort, with an average age of 55 years, was primarily admitted for subarachnoid hemorrhage, affecting 103 patients, or intracranial tumors causing hydrocephalus in 66 patients.",
+   "fact_ids": [
+    "f3",
+    "f6"
+   ]
+  },
+  {
+   "text": "Most participants were female, with 158 individuals, and white, with 170 individuals, while the average body mass index was 28.7 kg/m2, classifying 195 patients as overweight or obese.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Nurses initiated 912 of the sessions, which accounted for 64% of the total mobilization activities.",
+   "fact_ids": [
+    "f7"
+   ]
+  },
+  {
+   "text": "The authors conclude that more research is required to determine if mobility levels improve outcomes and to find the best timing and intensity for these interventions.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-30T15:06:16+00:00"
+ }
+}

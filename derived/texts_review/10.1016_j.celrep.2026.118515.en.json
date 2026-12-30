@@ -1,0 +1,43 @@
+{
+ "study_id": "10.1016/j.celrep.2026.118515",
+ "lang": "en",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "b14bb2fd787639d3",
+ "generated_at": "2026-12-30T15:02:08+00:00",
+ "word_count": 113,
+ "problems": [
+  "sentence 2: says 'causal' but no cited fact does"
+ ],
+ "sentences": [
+  {
+   "text": "Researchers measured the electrical and physical shape characteristics of GABAergic inhibitory neurons across the full depth of cortical columns in rat barrel cortex and mouse primary visual cortex.",
+   "fact_ids": [
+    "f1",
+    "f4"
+   ]
+  },
+  {
+   "text": "These properties shifted gradually as depth increased, a pattern driven by a second source of variation that affected all inhibitory neurons similarly regardless of their specific type.",
+   "fact_ids": [
+    "f2",
+    "f8"
+   ]
+  },
+  {
+   "text": "Conversely, distinct relationships between shape and electrical features distinguished the main molecular subtypes at any given depth, while a separate source of variation depended on cell type but remained constant across depths.",
+   "fact_ids": [
+    "f3",
+    "f7"
+   ]
+  },
+  {
+   "text": "Electron microscopy reconstructions in mouse visual cortex supported these findings, and similar depth-based gradual changes were also observed in mouse motor cortex and human temporal cortex.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  }
+ ]
+}
