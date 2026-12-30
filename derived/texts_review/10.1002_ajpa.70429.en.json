@@ -1,0 +1,41 @@
+{
+ "study_id": "10.1002/ajpa.70429",
+ "lang": "en",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "9044d6cbb27747b8",
+ "generated_at": "2026-12-30T18:37:36+00:00",
+ "word_count": 102,
+ "problems": [
+  "sentence 1: numbers not in the cited facts: ['3']"
+ ],
+ "sentences": [
+  {
+   "text": "Researchers analyzed 3D scans of 40 skulls from captive squirrel monkeys that were divided into control and protein-restricted groups.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "The analysis of the 40 brain cavity models showed that the main factors causing differences in size and shape were the animals' age and severe protein restriction after birth.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Monkeys that were given an extremely low-protein diet had brain cavities that were significantly smaller than those of the other groups, while the shapes of the adult groups with different diets partially overlapped.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "The authors suggest that old experimental materials can be useful for answering new questions about skull growth using modern techniques.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ]
+}

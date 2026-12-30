@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1002/cns.71348",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "08096bb760c60dc6",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-30T18:35:12+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used a mouse model where seizures were triggered by injecting kainic acid into the brain.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "The intensity of the seizures was graded using a modified version of the Racine scale.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "The compound amygdalin reduced the severity of the induced seizures, with higher doses producing a stronger effect.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "The treatment lowered abnormal electrical activity and lessened cell damage in the hippocampus region of the brain.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "The compound blocked the activation of immune cells called microglia and dampened a specific inflammatory signaling pathway in the hippocampus.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "The protective benefits of the treatment were reversed when the researchers added chemical agents that activate specific parts of the inflammatory pathway.",
+   "subject": "animals"
+  },
+  {
+   "id": "f7",
+   "statement": "The authors note that the exact step-by-step molecular process is not yet fully understood, but the compound shows potential as a future treatment for seizures.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

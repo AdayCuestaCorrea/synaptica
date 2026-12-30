@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1002/cns.71316",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "ffe7498eea76a046",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-30T18:31:04+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used a photothrombotic mouse model of stroke and plasma samples from human stroke patients to test how electroacupuncture affects brain inflammation.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "In the mouse model, electroacupuncture treatment improved neurological scores, shrank the area of dead brain tissue, and helped neurons survive near the stroke site.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Analysis of patient blood plasma showed that the protein CCL2 is a major circulating factor that responds to electroacupuncture treatment.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Giving mice extra CCL2 protein weakened the protective effects of electroacupuncture by increasing the number of microglia and the level of inflammation in the brain.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "Gene expression analysis found that the cGAS-STING signaling pathway is a key driver of inflammation after a stroke, and that electroacupuncture strongly suppresses this pathway.",
+   "subject": "computational"
+  },
+  {
+   "id": "f6",
+   "statement": "Further experiments confirmed that electroacupuncture lowers the activity of the cGAS-STING pathway in microglia and reduces the local production of CCL2 and other inflammatory chemicals.",
+   "subject": "animals"
+  },
+  {
+   "id": "f7",
+   "statement": "Activating the STING pathway directly in the brain or injecting CCL2 into the body reversed the brain-protecting benefits of electroacupuncture in the stroke model.",
+   "subject": "animals"
+  },
+  {
+   "id": "f8",
+   "statement": "The authors suggest that CCL2 might act as a messenger between the brain and the rest of the body and could serve as a potential biomarker for stroke.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

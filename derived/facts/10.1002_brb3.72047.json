@@ -1,0 +1,59 @@
+{
+ "study_id": "10.1002/brb3.72047",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "408af0abf53eb32a",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-30T18:25:50+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The research examined how the compound quercetin affects anxiety, memory, and brain changes in rats that were exposed to sodium salicylate.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "The rats had to pass a water T-maze auditory test to be included in the final study group.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "After six rats failed the initial test, 51 animals remained, split between a sham control group, two quercetin-only groups, and three groups that received sodium salicylate with or without quercetin.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Rats were given quercetin by mouth for seven days, beginning one day before they received sodium salicylate injections for six days.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "After the treatments ended, the rats were tested for anxiety in an open field and for spatial memory in a Barnes maze.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "The researchers measured stress hormone levels in the blood, specific protein levels in the hippocampus, and tissue damage in two parts of the hippocampus.",
+   "subject": "animals"
+  },
+  {
+   "id": "f7",
+   "statement": "The higher dose of quercetin raised brain-derived neurotrophic factor levels, lowered stress hormones, and reduced tissue disorganization in the CA1 region compared to rats that only received sodium salicylate.",
+   "subject": "animals"
+  },
+  {
+   "id": "f8",
+   "statement": "Neither dose of quercetin led to consistent improvements in the rats' performance on the Barnes maze memory test after salicylate exposure.",
+   "subject": "animals"
+  },
+  {
+   "id": "f9",
+   "statement": "The study concludes that quercetin had specific effects on brain chemistry and CA1 tissue structure but did not provide consistent benefits for cognitive function.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote"
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1002/cns.71346",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "26d18ff0f147b167",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-30T18:33:07+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study was a retrospective analysis of 191 people with epilepsy linked to Wilson's disease, split into a training group of 146 and a validation group of 45.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Researchers built a statistical model to find which clinical factors were linked to early remission and used specific mathematical tools to check if the length of time a person had epilepsy had a curved, rather than straight-line, effect on recovery.",
+   "subject": "computational"
+  },
+  {
+   "id": "f3",
+   "statement": "About half of the participants, specifically 49.2%, reached a state of early remission.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Having epilepsy for a longer time and having more seizures before diagnosis were linked to a lower chance of early remission, while having psychiatric conditions was linked to a higher chance.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The analysis indicated that the connection between how long someone has had epilepsy and their chance of remission is not a simple straight line.",
+   "subject": "computational"
+  },
+  {
+   "id": "f6",
+   "statement": "The model estimated that the odds of remission dropped to half of the reference level at about 1.82 years of epilepsy duration.",
+   "subject": "computational"
+  },
+  {
+   "id": "f7",
+   "statement": "The authors note that the 1.82-year finding is preliminary and needs to be checked in other groups of patients before it can be used in medical practice.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

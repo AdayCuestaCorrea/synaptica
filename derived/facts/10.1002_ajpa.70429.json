@@ -1,0 +1,45 @@
+{
+ "study_id": "10.1002/ajpa.70429",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "f9aa676170d7bd87",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-30T18:22:38+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The collection includes scans of 40 skulls from squirrel monkeys that were born in captivity in Argentina and subjected to studies on protein deficiency after birth.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "The animals were divided into a control group and groups that received diets with different levels and timings of protein restriction.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "The analysis of the 40 brain cavity models showed that the main factors causing differences in size and shape were the animals' age and severe protein restriction after birth.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Monkeys that were given an extremely low-protein diet had brain cavities that were significantly smaller than those of the other groups.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "The shape of the brain cavities was clearly different between young and adult monkeys, while the shapes of the adult groups with different diets partially overlapped.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "The authors suggest that old experimental materials can be useful for answering new questions about skull growth using modern techniques.",
+   "subject": "other"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote",
+  "numbers not in the quote"
+ ]
+}

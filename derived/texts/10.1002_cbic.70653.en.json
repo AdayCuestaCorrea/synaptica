@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1002/cbic.70653",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "d803fda075b63941",
+ "generated_at": "2026-12-30T18:50:51+00:00",
+ "word_count": 132,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers developed a new nanoparticle that integrates heat-based cancer treatment, MRI imaging, and brain-targeting properties derived from glioblastoma exosomes.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "In mice with brain tumors, these nanoparticles were injected through a vein and accumulated in tumor areas, generating stronger MRI and photoacoustic signals than standard nanoparticles and a common clinical contrast agent.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "When gadolinium was added to the nanoparticles, they converted laser light into heat more effectively, killing 59.1% of cells in the treated area and causing a 2.1-fold greater reduction in tumor size compared to standard nanoparticles.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Cell markers indicated that this heat treatment triggered early cell death, while tissue staining confirmed the structural integrity of the surrounding tissue.",
+   "fact_ids": [
+    "f7"
+   ]
+  },
+  {
+   "text": "The study suggests this nanoparticle could make laser surgery more precise and effective near sensitive brain areas by improving imaging and targeting.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-30T18:56:58+00:00"
+ }
+}

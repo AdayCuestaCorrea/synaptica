@@ -1,0 +1,56 @@
+{
+ "study_id": "10.1002/brb3.72047",
+ "lang": "en",
+ "status": "rejected_by_judge",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "1aab6592d7830709",
+ "generated_at": "2026-12-30T18:43:42+00:00",
+ "word_count": 136,
+ "problems": [
+  "judge: Summary omits the SS+quercetin combination groups present in the study."
+ ],
+ "sentences": [
+  {
+   "text": "This study examined how quercetin affects anxiety, memory, and brain changes in 51 rats that passed a water T-maze auditory test and were assigned to sham, quercetin-only, or sodium salicylate groups.",
+   "fact_ids": [
+    "f1",
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "The animals received oral quercetin for seven days starting one day before six days of sodium salicylate injections, after which researchers assessed anxiety in an open field, spatial memory in a Barnes maze, and measured blood stress hormones, hippocampal proteins, and tissue damage.",
+   "fact_ids": [
+    "f4",
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "The higher dose of quercetin raised brain-derived neurotrophic factor levels, lowered stress hormones, and reduced tissue disorganization in the CA1 region compared to rats that only received sodium salicylate.",
+   "fact_ids": [
+    "f7"
+   ]
+  },
+  {
+   "text": "However, neither dose of quercetin led to consistent improvements in Barnes maze performance, leading the authors to conclude that quercetin affected brain chemistry and CA1 structure without providing consistent cognitive benefits.",
+   "fact_ids": [
+    "f8",
+    "f9"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": false,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": false,
+  "reason": "Summary omits the SS+quercetin combination groups present in the study.",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-30T18:55:57+00:00"
+ }
+}

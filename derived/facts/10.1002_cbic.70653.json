@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1002/cbic.70653",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "3c1fc0e265e37536",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-30T18:29:00+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Glioblastoma is a common and aggressive brain cancer where patients typically live less than 15 months.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The researchers developed a new nanoparticle that combines heat-based cancer treatment, MRI imaging, and brain-targeting properties from glioblastoma exosomes.",
+   "subject": "other"
+  },
+  {
+   "id": "f3",
+   "statement": "In mice with brain tumors, the nanoparticles were injected through a vein and gathered in the tumor areas, which was confirmed by imaging.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "The new nanoparticles created stronger MRI and photoacoustic signals than standard nanoparticles and a common clinical MRI contrast agent.",
+   "subject": "other"
+  },
+  {
+   "id": "f5",
+   "statement": "Adding gadolinium to the nanoparticles made them better at converting laser light into heat, killing 59.1% of cells in the treated area.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "Heat treatment shrank tumors in mice, with the gadolinium-doped nanoparticles causing a 2.1-fold greater reduction in tumor size than the standard nanoparticles.",
+   "subject": "animals"
+  },
+  {
+   "id": "f7",
+   "statement": "Cell markers indicated that the heat treatment triggered early cell death, and tissue staining confirmed the structural integrity of the tissue.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f8",
+   "statement": "The study suggests this nanoparticle could make laser surgery more precise and effective near sensitive brain areas by improving imaging and targeting.",
+   "subject": "other"
+  }
+ ],
+ "rejected": []
+}

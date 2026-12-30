@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1002/cns.71355",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "8c30b2b458fa4d52",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-30T18:36:15+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study compared brain connectivity patterns in 82 people with autism spectrum disorder and 60 typically developing controls using data from the ABIDE-II dataset.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Researchers used a method that combines analysis of brain structure with functional activity to find specific differences in how brain networks are connected in autism.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "People with autism showed stronger links between brain structure and function in visual and subcortical areas, but weaker links in the default mode network compared to controls.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The strength of the connection in subcortical areas was associated with social symptoms, while the connection in visual areas was associated with the severity of repetitive behaviors.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The researchers tested their findings in a separate group of 22 people using machine learning to see if the patterns held up.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "The models were able to predict symptoms in the independent group of people with autism.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "The authors suggest that these connectivity patterns could be used as a biomarker to guide treatments for specific symptoms.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

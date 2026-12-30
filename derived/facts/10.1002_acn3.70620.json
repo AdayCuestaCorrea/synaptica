@@ -1,0 +1,34 @@
+{
+ "study_id": "10.1002/acn3.70620",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "d4f78c9175ff8bb6",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-30T18:21:34+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The results from the motor unit counting test matched the findings from a separate electrical test that tracks nerve damage and repair.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "In the shin muscle, having fewer motor units was linked to higher levels of a muscle enzyme and a specific tau protein in the blood.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Two specific forms of the tau protein were each linked to the loss of motor units in the shin muscle, even when patients with Alzheimer's disease were removed from the analysis.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The level of tau protein in the blood might serve as a marker for the degeneration of lower motor neurons in this condition.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote"
+ ]
+}

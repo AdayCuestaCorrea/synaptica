@@ -1,0 +1,59 @@
+{
+ "study_id": "10.1002/brb3.72025",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "0cf1636e9d7de045",
+ "generated_at": "2026-12-30T18:41:39+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores analizaron datos de 23 adultos jóvenes aparentemente sanos, de entre 18 y 30 años, midiendo la onda M máxima, la mayor respuesta eléctrica del músculo abductor corto del pulgar, mientras estimulaban el nervio mediano bajo cinco configuraciones aleatorizadas.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Estas condiciones implicaron el uso de sondas portátiles o electrodos de superficie colocados en paralelo o perpendicularmente al nervio, calculando la amplitud pico a pico y el coeficiente de variación a partir de cinco respuestas registradas para cada una.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Si bien la amplitud de la onda M máxima no mostró diferencias significativas según la condición de estimulación o el técnico, la variabilidad de la medición se vio afectada significativamente por el técnico que la realizó.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "El acuerdo entre los distintos técnicos osciló entre pobre y moderado, y ninguna de las configuraciones de estimulación probadas alcanzó una buena fiabilidad para las mediciones de la onda M máxima.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  },
+  {
+   "text": "En consecuencia, los autores recomiendan que los valores de la onda M máxima obtenidos por diferentes técnicos no se consideren directamente comparables, especialmente cuando se utilizan para normalizar otras señales de actividad muscular.",
+   "fact_ids": [
+    "f9"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-30T18:54:57+00:00"
+ }
+}

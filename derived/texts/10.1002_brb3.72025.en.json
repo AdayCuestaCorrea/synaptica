@@ -1,0 +1,59 @@
+{
+ "study_id": "10.1002/brb3.72025",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "0cf1636e9d7de045",
+ "generated_at": "2026-12-30T18:41:39+00:00",
+ "word_count": 149,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers analyzed data from 23 apparently healthy young adults, aged 18 to 30, by measuring the maximal M-wave, the largest electrical response from the abductor pollicis brevis muscle, while stimulating the median nerve under five randomized setups.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "These conditions involved handheld probes or surface electrodes placed parallel or perpendicular to the nerve, with peak-to-peak amplitude and coefficient of variation calculated from five recorded responses for each.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "While the amplitude of the maximal M-wave did not show significant differences based on the stimulation condition or the technician, the variability of the measurement was significantly affected by which technician performed it.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Agreement between different technicians ranged from poor to moderate, and none of the tested stimulation setups achieved good reliability for the maximal M-wave measurements.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  },
+  {
+   "text": "Consequently, the authors advise that maximal M-wave values from different technicians should not be considered directly comparable, especially when used to normalize other muscle activity signals.",
+   "fact_ids": [
+    "f9"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-30T18:54:57+00:00"
+ }
+}

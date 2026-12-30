@@ -1,0 +1,56 @@
+{
+ "study_id": "10.1002/brb3.72047",
+ "lang": "es",
+ "status": "rejected_by_judge",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "1aab6592d7830709",
+ "generated_at": "2026-12-30T18:43:42+00:00",
+ "word_count": null,
+ "problems": [
+  "judge: Summary omits the SS+quercetin combination groups present in the study."
+ ],
+ "sentences": [
+  {
+   "text": "Este estudio analizó cómo la quercetina afecta la ansiedad, la memoria y los cambios cerebrales en 51 ratas que superaron una prueba auditiva en un laberinto en T con agua y fueron asignadas a grupos de tratamiento simulado, solo quercetina o salicilato de sodio.",
+   "fact_ids": [
+    "f1",
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "Los animales recibieron quercetina por vía oral durante siete días, comenzando un día antes de las inyecciones de salicilato de sodio que duraron seis días; tras ello, los investigadores evaluaron la ansiedad en un campo abierto, la memoria espacial en un laberinto de Barnes y midieron las hormonas del estrés en sangre, las proteínas hipocampales y el daño tisular.",
+   "fact_ids": [
+    "f4",
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "La dosis más alta de quercetina aumentó los niveles de factor neurotrófico derivado del cerebro, redujo las hormonas del estrés y disminuyó la desorganización tisular en la región CA1 en comparación con las ratas que solo recibieron salicilato de sodio.",
+   "fact_ids": [
+    "f7"
+   ]
+  },
+  {
+   "text": "Sin embargo, ninguna de las dosis de quercetina produjo mejoras consistentes en el rendimiento en el laberinto de Barnes, lo que llevó a los autores a concluir que la quercetina afectó la bioquímica cerebral y la estructura de la CA1 sin ofrecer beneficios cognitivos consistentes.",
+   "fact_ids": [
+    "f8",
+    "f9"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": false,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": false,
+  "reason": "Summary omits the SS+quercetin combination groups present in the study.",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-30T18:55:57+00:00"
+ }
+}

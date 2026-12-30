@@ -1,0 +1,48 @@
+{
+ "study_id": "10.1002/cbic.70653",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "d803fda075b63941",
+ "generated_at": "2026-12-30T18:50:51+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 2: words not in the Spanish dictionary ['fotoacústicas']"
+ ],
+ "sentences": [
+  {
+   "text": "Los investigadores desarrollaron una nueva nanopartícula que integra el tratamiento del cáncer basado en calor, la imagen por resonancia magnética y propiedades de direccionamiento cerebral derivadas de los exosomas del glioblastoma.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "En ratones con tumores cerebrales, estas nanopartículas se inyectaron por vía intravenosa y se acumularon en las zonas tumorales, generando señales de resonancia magnética y fotoacústicas más intensas que las de las nanopartículas estándar y un agente de contraste clínico común.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Al añadir gadolinio a las nanopartículas, estas convirtieron la luz láser en calor con mayor eficacia, eliminando el 59,1 % de las células en la zona tratada y provocando una reducción del tamaño tumoral 2,1 veces mayor en comparación con las nanopartículas estándar.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Los marcadores celulares indicaron que este tratamiento térmico desencadenó una muerte celular temprana, mientras que la tinción de tejidos confirmó la integridad estructural del tejido circundante.",
+   "fact_ids": [
+    "f7"
+   ]
+  },
+  {
+   "text": "El estudio sugiere que esta nanopartícula podría hacer que la cirugía láser sea más precisa y eficaz cerca de áreas cerebrales sensibles, al mejorar la imagen y el direccionamiento.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-30T18:54:55+00:00"
+}

@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1002/brb3.72056",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "370eceeb8578ef1d",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-30T18:27:57+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used male C57BL/6J mice that were given injections of a chemical called 6-OHDA or a placebo solution into both sides of the dorsal striatum.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "After recovering from the injections, the mice received the drug L-DOPA for three weeks before undergoing tests for movement, drug preference, and brain tissue analysis in four specific regions.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Mice that received the 6-OHDA injection performed significantly worse on balance and coordination tests, indicating they developed motor problems similar to Parkinson's disease.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Mice with brain lesions showed a significantly stronger preference for the environment associated with L-DOPA compared to mice that received only the placebo solution.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "Brain tissue analysis revealed a large drop in dopamine-producing cells in the motor control areas, while the dopamine levels in the reward-related areas remained mostly unchanged.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "The strength of the drug preference tended to be higher in mice that had more severe loss of dopamine in the motor area and better preservation of dopamine in the reward area.",
+   "subject": "animals"
+  },
+  {
+   "id": "f7",
+   "statement": "The authors suggest that the observed drug preference may result from an imbalance between damaged motor circuits and intact reward circuits, though the test does not directly prove compulsive drug use.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

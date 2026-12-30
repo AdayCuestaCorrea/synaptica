@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1002/brb3.72056",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "3802d7b4be0d0012",
+ "generated_at": "2026-12-30T18:48:48+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores administraron inyecciones de 6-OHDA o placebo en el estriado dorsal de ratones macho C57BL/6J, seguidas de tres semanas de tratamiento con L-DOPA antes de evaluar el movimiento, la preferencia por la droga y el tejido cerebral.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Los ratones con lesiones por 6-OHDA mostraron déficits motores significativos y una reducción sustancial de las células productoras de dopamina en las áreas de control motor, mientras que los niveles de dopamina en las regiones relacionadas con la recompensa se mantuvieron en gran medida estables.",
+   "fact_ids": [
+    "f3",
+    "f5"
+   ]
+  },
+  {
+   "text": "Estos ratones lesionados manifestaron una preferencia significativamente mayor por el entorno asociado a la L-DOPA, una tendencia que se asoció con una pérdida más severa de dopamina en las áreas motoras y una mejor preservación en los circuitos de recompensa.",
+   "fact_ids": [
+    "f4",
+    "f6"
+   ]
+  },
+  {
+   "text": "Los autores proponen que esta preferencia podría derivarse de un desequilibrio entre los circuitos motores dañados y los circuitos de recompensa intactos, señalando que la prueba no demuestra directamente el uso compulsivo de la droga.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-30T18:55:58+00:00"
+ }
+}

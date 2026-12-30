@@ -1,0 +1,44 @@
+{
+ "study_id": "10.1002/acn3.70620",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "3d298205a8646828",
+ "generated_at": "2026-12-30T18:36:16+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "En un estudio en humanos, los investigadores observaron que un menor número de unidades motoras en el músculo de la espinilla se asociaba con niveles elevados de una enzima muscular y de una proteína tau específica en la sangre, un hallazgo que coincidía con los resultados de una prueba eléctrica independiente que rastreaba el daño nervioso.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Dos formas distintas de la proteína tau se vincularon cada una con la pérdida de estas unidades motoras, una asociación que persistió incluso cuando se excluyeron del análisis los pacientes con enfermedad de Alzheimer.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Los autores concluyeron que los niveles de tau en sangre podrían servir como marcador de la degeneración de las neuronas motoras inferiores en esta afección.",
+   "fact_ids": [
+    "f4"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-30T18:54:57+00:00"
+ }
+}

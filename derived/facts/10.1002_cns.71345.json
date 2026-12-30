@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1002/cns.71345",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "67574c1fd92010c3",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-30T18:32:06+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used male Wistar rats exposed to chronic unpredictable mild stress to create a model of depression.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Researchers measured depression-like behavior using open field, forced swim, and sucrose preference tests.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Protein levels and physical interactions in the ventral hippocampus were analyzed with Western blot and co-immunoprecipitation.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "Stress exposure was associated with higher levels of CaMKII proteins and lower membrane levels of GABAB receptors in the ventral hippocampus.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "Reducing CaMKIIα levels or activating GABAB receptors with baclofen improved depression-like behaviors and restored normal protein expression.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "The benefits of reducing CaMKIIα were blocked when the GABAB receptor antagonist CGP55845 was also given.",
+   "subject": "animals"
+  },
+  {
+   "id": "f7",
+   "statement": "The authors conclude that the interaction between CaMKII and GABAB receptors in the ventral hippocampus plays a key role in stress-induced depression.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote"
+ ]
+}

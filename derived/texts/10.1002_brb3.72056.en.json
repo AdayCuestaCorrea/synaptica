@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1002/brb3.72056",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "3802d7b4be0d0012",
+ "generated_at": "2026-12-30T18:48:48+00:00",
+ "word_count": 123,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers administered 6-OHDA or placebo injections to the dorsal striatum of male C57BL/6J mice, followed by three weeks of L-DOPA treatment before assessing movement, drug preference, and brain tissue.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Mice with 6-OHDA lesions exhibited significant motor deficits and a substantial reduction in dopamine-producing cells within motor control areas, whereas dopamine levels in reward-related regions remained largely stable.",
+   "fact_ids": [
+    "f3",
+    "f5"
+   ]
+  },
+  {
+   "text": "These lesioned mice displayed a significantly stronger preference for the L-DOPA-associated environment, a tendency that was associated with more severe dopamine loss in motor areas and better preservation in reward circuits.",
+   "fact_ids": [
+    "f4",
+    "f6"
+   ]
+  },
+  {
+   "text": "The authors propose that this preference may stem from an imbalance between damaged motor and intact reward circuits, noting that the test does not directly prove compulsive drug use.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-30T18:55:58+00:00"
+ }
+}

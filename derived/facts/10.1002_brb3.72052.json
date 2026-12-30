@@ -1,0 +1,39 @@
+{
+ "study_id": "10.1002/brb3.72052",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "743afa8f6e43e96e",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-30T18:26:54+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Researchers looked at how brain patterns changed during the stress test and how the babies' moods, temperament, and eye contact habits related to those changes.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The average brain activity did not change significantly across the whole test, but specific shifts were seen during certain parts of the procedure.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Babies who showed more negative emotions during the still-face part had different brain activity patterns depending on whether they were under high or low stress.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Babies with a calm temperament who looked away less often showed more activity on the right side of their brain compared to those who looked away more.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The results suggest that a baby's natural traits and how they react to social stress are linked to how their brain regulates itself in the moment.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote"
+ ]
+}

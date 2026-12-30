@@ -1,0 +1,40 @@
+{
+ "study_id": "10.1002/brb3.72017",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "1925df308820e4cb",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-30T18:23:40+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Participants listened to classical music and personal ASMR clips while their brains were scanned using functional magnetic resonance imaging.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Classical music was linked to a comfortable feeling and activity in specific brain areas, while ASMR sounds were linked to a tingling feeling and activity in the insula and right planum temporale.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The analysis found no significant link between the participants' age, their tingling ratings, and the measured brain activity levels.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Activity in both sides of the insula suggests a role for sensory and internal body awareness, though the study did not directly measure internal body awareness.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "It is not possible to determine if age affects these brain patterns because the study did not include a group of younger adults for comparison.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote",
+  "numbers not in the quote"
+ ]
+}

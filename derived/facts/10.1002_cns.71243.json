@@ -1,0 +1,62 @@
+{
+ "study_id": "10.1002/cns.71243",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "eff8d64072b4496d",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-30T18:30:03+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study was a secondary analysis of an existing dataset that included 86 people: 32 healthy controls, 35 with Alzheimer's disease, and 19 with behavioral variant frontotemporal dementia.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Researchers measured brain connectivity using two different mathematical methods (coherence and PLV) across three specific frequency ranges (delta, theta, and alpha) in the brain's electrical activity.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The average level of brain connectivity was generally lower in both dementia groups compared to the healthy controls, and there were no strong differences found between the Alzheimer's and frontotemporal dementia groups.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "A specific network analysis found widespread differences in connectivity between the healthy controls and each dementia group, but did not detect any distinct connectivity differences between the two dementia groups themselves.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "After statistically adjusting for age, sex, education, and overall brain connectivity, the specific connectivity differences found in the delta and theta frequency bands did not remain significant when accounting for the multiple tests performed.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "Measures of the overall structure and organization of the brain networks did not show significant differences between the groups after statistical adjustments.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "Analyses of short-lived brain activity patterns (microstates) and their relationship to cognitive performance did not yield statistically significant results after adjustments.",
+   "subject": "humans"
+  },
+  {
+   "id": "f8",
+   "statement": "The main conclusion is that Alzheimer's disease and behavioral variant frontotemporal dementia both show a widespread decrease in how different parts of the brain communicate with each other at rest.",
+   "subject": "humans"
+  },
+  {
+   "id": "f9",
+   "statement": "The study found little evidence that the two diseases cause specific, distinct changes in the detailed structure of brain networks or that they affect particular sub-networks in unique ways.",
+   "subject": "humans"
+  },
+  {
+   "id": "f10",
+   "statement": "The authors state that these results need to be verified in larger groups of people who were not part of this specific study.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}
