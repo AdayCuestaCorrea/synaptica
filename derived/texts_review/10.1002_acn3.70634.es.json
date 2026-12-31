@@ -1,0 +1,54 @@
+{
+ "study_id": "10.1002/acn3.70634",
+ "lang": "es",
+ "status": "rejected_by_judge",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "b8c9a84ed8d4d994",
+ "generated_at": "2026-12-31T15:10:39+00:00",
+ "word_count": null,
+ "problems": [
+  "judge: Misrepresents the direction of the antioxidant correlation with cognition."
+ ],
+ "sentences": [
+  {
+   "text": "En un estudio con pacientes lesionados, los investigadores recogieron muestras de sangre a su llegada al hospital para analizar marcadores de glóbulos blancos relacionados con la inflamación, los antioxidantes y la salud mitocondrial.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "La capacidad mental se evaluó el tercer día mediante dos pruebas cognitivas específicas, lo que reveló que aproximadamente dos tercios de los participantes presentaban signos de problemas cognitivos.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Las puntuaciones cognitivas más bajas se asociaban con una mayor inflamación y una menor función antioxidante y mitocondrial, mientras que los niveles de las proteínas S100B y GFAP no coincidían con el rendimiento.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Los autores concluyen que estos marcadores sanguíneos de inflamación y problemas mitocondriales podrían resultar útiles para predecir los resultados cognitivos tras una lesión cerebral.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": false,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": false,
+  "reason": "Misrepresents the direction of the antioxidant correlation with cognition.",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-31T15:27:04+00:00"
+ }
+}

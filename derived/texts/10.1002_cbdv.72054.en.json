@@ -1,0 +1,48 @@
+{
+ "study_id": "10.1002/cbdv.72054",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "6b9d22edb9d5e5cf",
+ "generated_at": "2026-12-31T15:15:46+00:00",
+ "word_count": 81,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers developed a rapid analytical method using mass spectrometry to simultaneously detect six specific chemicals from two traditional herbs in a lab-made model of the human blood-brain barrier.",
+   "fact_ids": [
+    "f1",
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "This model consisted of a tight layer of human brain blood vessel cells, where the activity of the protein pump P-glycoprotein was confirmed to be functional.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "When the herbs were combined, the movement of the chemicals across this barrier changed, with tanshinone I crossing four times more easily while cryptotanshinone showed decreased passage.",
+   "fact_ids": [
+    "f6",
+    "f7",
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-31T15:28:04+00:00"
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "study_id": "10.1002/cns.71363",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "4c2e3f5cde7de35b",
+ "generated_at": "2026-12-31T15:18:49+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "En un modelo de rata, los investigadores activaron con luz células específicas productoras de glutamato en el área tegmental ventral, mientras registraban señales eléctricas de seis regiones corticales durante el sueño sin movimientos rápidos de los ojos.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Esta estimulación aumentó la intensidad de las ondas cerebrales rápidas, superiores a 50 hercios, y redujo las ondas más lentas, situadas entre 0,5 y 25 hercios, lo que debilitó la conexión entre las ondas delta lentas y las ondas gamma rápidas, al tiempo que reforzaba el vínculo entre las ondas theta y beta.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "En comparación con el sueño profundo normal, la intervención modificó la estructura de la red, haciendo que el rango de frecuencia theta fuera más integrado y segregado, mientras que en el rango delta surgió el patrón opuesto.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "Estos patrones de red artificiales diferían de la vigilia natural, aparecieron de forma similar en ratas macho y hembra, e implicaron vías de conexión distintas que contribuyen a promover la vigilia.",
+   "fact_ids": [
+    "f6",
+    "f7",
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-31T15:28:04+00:00"
+ }
+}

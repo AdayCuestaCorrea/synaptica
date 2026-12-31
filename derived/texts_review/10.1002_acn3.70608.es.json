@@ -1,0 +1,54 @@
+{
+ "study_id": "10.1002/acn3.70608",
+ "lang": "es",
+ "status": "rejected_by_judge",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "4c3a1144654f32eb",
+ "generated_at": "2026-12-31T15:06:26+00:00",
+ "word_count": null,
+ "problems": [
+  "judge: Spanish version incorrectly describes the imaging method as MRI and the English summary misstates the scan type, violating faithfulness and matching."
+ ],
+ "sentences": [
+  {
+   "text": "Los investigadores emplearon una resonancia magnética cerebral especializada para rastrear cómo el fármaco natalizumab afectaba al consumo de energía en las células de soporte del cerebro en siete pacientes con esclerosis múltiple recurrente-remitente, a quienes se les realizó un escaneo antes y después de iniciar el tratamiento.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "En todos los participantes, el nivel de actividad metabólica medido, un indicador de cómo las células cerebrales procesan el combustible, disminuyó aproximadamente un cuarto tanto en la sustancia gris como en la blanca.",
+   "fact_ids": [
+    "f3",
+    "f5"
+   ]
+  },
+  {
+   "text": "Esta reducción se observó en numerosas áreas del cerebro, incluido el cerebelo, sin que ninguna mostrara un aumento significativo, mientras que las escaneos estándar no revelaron daños nuevos y las medidas físicas o cognitivas se mantuvieron estables o mejoraron.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "Dado que el estudio carecía de un grupo de control, los autores señalan que los cambios podrían reflejar en parte la recuperación natural tras una recaída, aunque la técnica de escaneo podría seguir siendo una herramienta útil para monitorizar la actividad de las células cerebrales.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": false,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": false,
+  "passed": false,
+  "reason": "Spanish version incorrectly describes the imaging method as MRI and the English summary misstates the scan type, violating faithfulness and matching.",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-31T15:27:03+00:00"
+ }
+}

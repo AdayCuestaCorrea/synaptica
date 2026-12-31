@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1002/mdc3.70959",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "10ca8d2e749747a8",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-31T15:03:18+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study looked at 1,012 people with early Parkinson's disease who had not yet started treatment.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Motor reserve was measured by comparing how severe a patient's motor symptoms were against what was expected based on their level of dopamine loss.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "During a follow-up period of up to 10 years, 167 of the participants developed motor complications.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "People with higher motor reserve had a lower risk of developing motor complications.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "A model based on motor reserve was slightly better at predicting motor complications than models based on motor scores or dopamine transporter imaging.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "Higher motor reserve was also linked to a lower risk of developing dyskinesia and motor fluctuations.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

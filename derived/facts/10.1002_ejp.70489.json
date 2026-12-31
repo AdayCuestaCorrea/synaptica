@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1002/ejp.70489",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "c3a8e47b837e6a04",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-31T15:00:10+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The research was a secondary analysis of a cross-sectional case-control study.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The study included adults with confirmed carpal tunnel syndrome and healthy controls who matched them in age and sex.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Pain modulation was measured using a cold-pressor test and repeated pinprick stimulations.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "There were no differences between the carpal tunnel syndrome group and the control group in pain modulation measures.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "Among patients with carpal tunnel syndrome, less efficient pain modulation was linked to symptoms spreading to more areas of the body.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "When the analysis was limited to patients with symptoms in only one hand, the link between pain modulation and symptom spread disappeared.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "The authors suggest the relationship may only apply to a specific subgroup of patients and should be viewed cautiously.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote"
+ ]
+}

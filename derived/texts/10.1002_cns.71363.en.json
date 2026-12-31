@@ -1,0 +1,53 @@
+{
+ "study_id": "10.1002/cns.71363",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "4c2e3f5cde7de35b",
+ "generated_at": "2026-12-31T15:18:49+00:00",
+ "word_count": 125,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "In a rat model, researchers used light to activate specific glutamate-producing cells in the ventral tegmental area while recording electrical signals from six cortical regions during non-rapid eye movement sleep.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "This stimulation increased the strength of fast brain waves above 50 hertz and decreased slower waves between 0.5 and 25 hertz, which weakened the connection between slow delta and faster gamma waves while strengthening the link between theta and beta waves.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Relative to normal deep sleep, the intervention altered network structure by making the theta frequency range more integrated and segregated, whereas the opposite pattern emerged in the delta range.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "These artificial network patterns differed from natural wakefulness, appeared similarly in male and female rats, and involved distinct connection pathways that contribute to promoting arousal.",
+   "fact_ids": [
+    "f6",
+    "f7",
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-31T15:28:04+00:00"
+ }
+}

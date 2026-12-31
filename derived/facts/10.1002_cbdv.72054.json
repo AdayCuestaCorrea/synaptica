@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1002/cbdv.72054",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "60c74ef45628faf1",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-31T14:56:00+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Researchers created a precise testing method to measure six specific chemicals from two traditional herbs in a lab-made model of the human blood-brain barrier.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "The chemicals were separated using a specific column and detected with a mass spectrometer set to monitor multiple reaction monitoring channels.",
+   "subject": "other"
+  },
+  {
+   "id": "f3",
+   "statement": "The testing method allowed all six chemicals to be detected at the same time in under four minutes.",
+   "subject": "other"
+  },
+  {
+   "id": "f4",
+   "statement": "The method was used to study how the chemicals moved in both directions across a layer of human brain blood vessel cells.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "The cell barrier was confirmed to be tight and functional, with signs that a specific protein pump called P-glycoprotein was active.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "When the two herbs were used together, they changed how easily the chemicals passed through the barrier compared to when each herb was used alone.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f7",
+   "statement": "The ability of a chemical called tanshinone I to cross the barrier increased by a factor of four when the herbs were combined.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f8",
+   "statement": "The ability of a chemical called cryptotanshinone to cross the barrier decreased when the herbs were combined.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": []
+}

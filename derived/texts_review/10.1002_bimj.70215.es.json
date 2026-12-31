@@ -1,0 +1,51 @@
+{
+ "study_id": "10.1002/bimj.70215",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "bbf3a871635237ce",
+ "generated_at": "2026-12-31T15:12:41+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 5: 'proves' is not in the English sentence",
+  "sentence 5: words not in the Spanish dictionary ['frecuentista']"
+ ],
+ "sentences": [
+  {
+   "text": "El mapeo de lesiones y síntomas basado en voxels, una técnica que vincula la estructura y la función cerebral en pacientes con lesiones, suele apoyarse en pruebas estadísticas que asumen distribuciones normales de los datos, una condición que rara vez se cumple.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Aunque los investigadores aplican con frecuencia estos métodos estándar pese a que no se cumplen las condiciones necesarias, este estudio introduce dos nuevos enfoques de inferencia bayesiana para sustituirlos.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "El primer enfoque modela los patrones de datos desconocidos mediante árboles de Pólya, una distribución de probabilidad a priori específica, y calcula un factor de Bayes para comparar hipótesis en competencia.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "El segundo método trata la tarea como la asignación de etiquetas binarias a los voxels cerebrales dentro de un sistema bayesiano, utilizando distribuciones a priori de Bernoulli independientes para mantener los mapas resultantes simples.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  },
+  {
+   "text": "Las pruebas con datos simulados y de pacientes reales demostraron que estos nuevos métodos funcionan bien con grupos pequeños y superan a los métodos tradicionales de estadística frecuentista.",
+   "fact_ids": [
+    "f9"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-31T15:27:02+00:00"
+}

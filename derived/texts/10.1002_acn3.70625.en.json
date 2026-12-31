@@ -1,0 +1,58 @@
+{
+ "study_id": "10.1002/acn3.70625",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "3f69ff1bf8ab45b7",
+ "generated_at": "2026-12-31T15:07:33+00:00",
+ "word_count": 157,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "In a study comparing 76 older adults with late-onset unexplained epilepsy to matched cognitively normal controls, researchers measured free water, a marker of extracellular space, in white matter across the whole brain and frontotemporal areas.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "The epilepsy group exhibited higher overall white matter free water levels than controls, with the strongest increase in the right frontotemporal region creating a rightward asymmetry, despite having less white matter hyperintensity.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Among patients, the seven with drug-resistant seizures showed a leftward shift in frontotemporal free water asymmetry, although their overall free water levels did not differ from other epilepsy patients.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "Higher free water in the left frontotemporal region was associated with poorer executive function and slower verbal recall in both groups, while a left-predominant asymmetry pattern was also linked to these cognitive deficits in the epilepsy group.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "The authors conclude that these findings suggest late-onset unexplained epilepsy involves a widespread white matter process rather than a localized or strongly one-sided one.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-31T15:27:04+00:00"
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "study_id": "10.1002/mdc3.70961",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "3d892b35f6af17f9",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-31T15:04:21+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Researchers measured the severity of motor problems like stiffness and lack of movement, as well as changes in mental and emotional state.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The time it took for symptoms to improve at different levels was analyzed to see if motor and mental changes happened at the same time.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The timing of motor improvements did not match the timing of mental state changes, suggesting the two types of responses may happen separately.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The findings suggest that motor and mental responses to the drug can vary widely between people, which supports the idea of developing personalized treatments.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote",
+  "numbers not in the quote"
+ ]
+}

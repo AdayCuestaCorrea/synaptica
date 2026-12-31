@@ -1,0 +1,59 @@
+{
+ "study_id": "10.1002/bimj.70215",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "bbf3a871635237ce",
+ "generated_at": "2026-12-31T15:12:41+00:00",
+ "word_count": 118,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Voxel-based lesion-symptom mapping, a technique linking brain structure and function in injury patients, typically relies on statistical tests assuming normal data distributions that are rarely met.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Although researchers frequently apply these standard methods despite unmet conditions, this study introduces two new Bayesian inference approaches to replace them.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "The first approach models unknown data patterns using Pólya trees, a specific prior probability distribution, and calculates a Bayes factor to compare competing hypotheses.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "The second method treats the task as assigning binary labels to brain voxels within a Bayesian system, using independent Bernoulli priors to keep resulting maps simple.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  },
+  {
+   "text": "Testing on simulated and real patient data showed these new methods work well with small groups and outperform traditional frequentist methods.",
+   "fact_ids": [
+    "f9"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-31T15:27:05+00:00"
+ }
+}

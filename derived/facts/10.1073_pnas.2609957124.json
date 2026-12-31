@@ -1,0 +1,44 @@
+{
+ "study_id": "10.1073/pnas.2609957124",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "ded3384c334fa864",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-31T15:06:26+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used deep artificial neural networks as a model system to examine the geometry of forgetting.",
+   "subject": "computational"
+  },
+  {
+   "id": "f2",
+   "statement": "In deep networks, new learning tends to disrupt the most vulnerable parts of previously learned memories.",
+   "subject": "computational"
+  },
+  {
+   "id": "f3",
+   "statement": "The low-rank structure of deep networks limits both old memory vulnerabilities and new learning updates to a shared low-dimensional space, causing interference.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "The interference between old and new memories occurs through two separate pathways that affect how information is read out and how inputs are represented.",
+   "subject": "computational"
+  },
+  {
+   "id": "f5",
+   "statement": "Blocking just one of the two interference pathways reduces but does not eliminate forgetting, whereas protecting both pathways fully stabilizes memory.",
+   "subject": "computational"
+  },
+  {
+   "id": "f6",
+   "statement": "The findings offer a theoretical reason why having metaplasticity at both presynaptic and postsynaptic sites might be beneficial in biological synapses.",
+   "subject": "computational"
+  }
+ ],
+ "rejected": [
+  "statement copies the source wording"
+ ]
+}

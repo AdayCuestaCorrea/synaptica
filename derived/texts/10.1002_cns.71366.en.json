@@ -1,0 +1,53 @@
+{
+ "study_id": "10.1002/cns.71366",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "0d7961d7d271f987",
+ "generated_at": "2026-12-31T15:21:53+00:00",
+ "word_count": 115,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "In a chronic social defeat stress model, researchers tracked the live activity of specific brain cells in the basolateral amygdala of mice during sleep and wakefulness.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Stressed mice exhibited increased rapid eye movement sleep and reduced preference for new social partners, with imaging revealing abnormal neuronal activity exclusively during rapid eye movement sleep.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Using chemical tools to manipulate these cells, the team found that silencing them in stressed mice lowered rapid eye movement sleep and improved social memory, whereas activating them in unstressed mice increased rapid eye movement sleep and impaired social memory.",
+   "fact_ids": [
+    "f3",
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "The authors suggest that communication between the basolateral amygdala and prefrontal cortex links chronic stress to concurrent sleep and social behavior problems.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-31T15:28:05+00:00"
+ }
+}

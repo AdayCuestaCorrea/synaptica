@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1002/cns.71363",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "c90efdb4d6ebe5ba",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-31T14:57:05+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study examined how turning on specific glutamate-producing cells in the rat brain's ventral tegmental area affects brain activity during the shift from deep sleep to wakefulness.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Researchers used light to stimulate these cells in rats while measuring electrical signals from six different areas of the cortex, including motor, sensory, and visual regions, during non-rapid eye movement sleep.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Stimulating the cells increased the strength of fast brain waves above 50 hertz and decreased the strength of slower waves between 0.5 and 25 hertz.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "The stimulation weakened the connection between slow delta waves and faster gamma waves, while strengthening the link between theta and beta waves.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "Compared to normal deep sleep, the stimulation made the brain network in the theta frequency range more integrated and segregated, while the opposite happened in the delta range.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "The brain network patterns created by the artificial stimulation were different from those seen when the rats woke up naturally.",
+   "subject": "animals"
+  },
+  {
+   "id": "f7",
+   "statement": "The observed changes in brain waves and network structure were similar in both male and female rats.",
+   "subject": "animals"
+  },
+  {
+   "id": "f8",
+   "statement": "Additional experiments indicated that different connection pathways from the stimulated cells contribute to the effect of promoting arousal.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

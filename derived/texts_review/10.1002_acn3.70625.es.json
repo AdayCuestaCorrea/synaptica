@@ -1,0 +1,51 @@
+{
+ "study_id": "10.1002/acn3.70625",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "3f69ff1bf8ab45b7",
+ "generated_at": "2026-12-31T15:07:33+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 1: 'causal' is not in the English sentence",
+  "sentence 5: 'causal' is not in the English sentence",
+  "sentence 1: words not in the Spanish dictionary ['demográficamente']"
+ ],
+ "sentences": [
+  {
+   "text": "En un estudio que comparaba a 76 adultos mayores con epilepsia de aparición tardía y sin causa explicada con controles cognitiva y demográficamente normales, los investigadores midieron el agua libre, un marcador del espacio extracelular, en la sustancia blanca de todo el cerebro y en las áreas frontotemporales.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "El grupo de epilepsia presentó niveles generales de agua libre en la sustancia blanca más altos que los controles, con el aumento más marcado en la región frontotemporal derecha, lo que generó una asimetría hacia la derecha, a pesar de tener menos hiperintensidad en la sustancia blanca.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Entre los pacientes, los siete con crisis resistentes a los fármacos mostraron un desplazamiento hacia la izquierda en la asimetría del agua libre frontotemporal, aunque sus niveles generales de agua libre no diferían de los de otros pacientes con epilepsia.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "Un mayor nivel de agua libre en la región frontotemporal izquierda se asoció con un peor funcionamiento ejecutivo y un recuerdo verbal más lento en ambos grupos, mientras que un patrón de asimetría predominante a la izquierda también se vinculó con estos déficits cognitivos en el grupo de epilepsia.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "Los autores concluyen que estos hallazgos sugieren que la epilepsia de aparición tardía sin causa explicada implica un proceso difuso de la sustancia blanca, en lugar de uno localizado o fuertemente unilateral.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-31T15:27:02+00:00"
+}

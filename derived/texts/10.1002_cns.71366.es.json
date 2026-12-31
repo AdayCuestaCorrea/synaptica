@@ -1,0 +1,53 @@
+{
+ "study_id": "10.1002/cns.71366",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "0d7961d7d271f987",
+ "generated_at": "2026-12-31T15:21:53+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "En un modelo de estrés social por derrota crónica, los investigadores monitorizaron la actividad en vivo de células cerebrales específicas de la amígdala basolateral en ratones, tanto durante el sueño como en vigilia.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Los ratones estresados mostraron un aumento del sueño de movimientos oculares rápidos (REM) y una menor preferencia por nuevos compañeros sociales, mientras que las imágenes revelaron una actividad neuronal anómala exclusivamente durante el sueño REM.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Al emplear herramientas químicas para manipular estas células, el equipo observó que silenciarlas en ratones estresados reducía el sueño REM y mejoraba la memoria social, mientras que activarlas en ratones no estresados incrementaba el sueño REM y deterioraba la memoria social.",
+   "fact_ids": [
+    "f3",
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "Los autores sugieren que la comunicación entre la amígdala basolateral y la corteza prefrontal vincula el estrés crónico con los problemas concurrentes de sueño y comportamiento social.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-31T15:28:05+00:00"
+ }
+}

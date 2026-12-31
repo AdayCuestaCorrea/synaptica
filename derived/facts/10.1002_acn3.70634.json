@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1002/acn3.70634",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "f984bd79b493dd1b",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-31T14:53:56+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Researchers took blood from the participants when they arrived at the hospital.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Genes in white blood cells were examined to measure markers for inflammation, antioxidants, and mitochondrial health.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "Mental ability was tested on the third day after admission using two specific cognitive tests.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "About two-thirds of the injured patients showed signs of cognitive problems.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "Lower scores on the cognitive tests were linked to higher levels of inflammation and lower levels of antioxidants and mitochondrial function in the blood.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "The levels of two specific proteins, S100B and GFAP, did not match the patients' cognitive performance.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "The results indicate that blood markers for inflammation and mitochondrial issues could be useful for forecasting cognitive outcomes after brain injury.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote"
+ ]
+}

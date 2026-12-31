@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1002/cns.71373",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "b7565cc0322da413",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-31T14:59:09+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study analyzed de-duplicated reports from the FDA Adverse Event Reporting System (FAERS) and the Japanese Adverse Drug Event Report (JADER) database to investigate safety signals.",
+   "subject": "other"
+  },
+  {
+   "id": "f2",
+   "statement": "Researchers evaluated whether specific central nervous system infections were reported more often than expected for each drug and drug class.",
+   "subject": "other"
+  },
+  {
+   "id": "f3",
+   "statement": "The FAERS database included 4700 reports of central nervous system opportunistic infections, while the JADER database included 209 such reports.",
+   "subject": "other"
+  },
+  {
+   "id": "f4",
+   "statement": "Both databases showed a higher-than-expected rate of infections other than progressive multifocal leukoencephalopathy (PML), with 26 strong links identified in the FAERS data.",
+   "subject": "other"
+  },
+  {
+   "id": "f5",
+   "statement": "The association between anti-CD20 therapies and herpes simplex virus (HSV) infections, and between C5 inhibitors and meningococcal infections, remained consistent even when specific drugs were removed from the analysis.",
+   "subject": "other"
+  },
+  {
+   "id": "f6",
+   "statement": "The link between S1P modulators and Cryptococcus infections was driven primarily by fingolimod, while the link between IRT/LD therapies and Listeria infections was driven by alemtuzumab.",
+   "subject": "other"
+  },
+  {
+   "id": "f7",
+   "statement": "The authors state that these reporting patterns do not measure how common these infections are or prove that the drugs cause them.",
+   "subject": "other"
+  }
+ ],
+ "rejected": []
+}

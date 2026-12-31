@@ -1,0 +1,54 @@
+{
+ "study_id": "10.1002/acn3.70608",
+ "lang": "en",
+ "status": "rejected_by_judge",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "4c3a1144654f32eb",
+ "generated_at": "2026-12-31T15:06:26+00:00",
+ "word_count": 138,
+ "problems": [
+  "judge: Spanish version incorrectly describes the imaging method as MRI and the English summary misstates the scan type, violating faithfulness and matching."
+ ],
+ "sentences": [
+  {
+   "text": "Researchers used a specialized brain scan to track how the drug natalizumab affected energy use in brain support cells among seven patients with relapsing-remitting multiple sclerosis who were scanned before and after starting treatment.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "In every participant, the measured level of metabolic activity, a marker of how brain cells process fuel, dropped by roughly a quarter in both the gray and white matter.",
+   "fact_ids": [
+    "f3",
+    "f5"
+   ]
+  },
+  {
+   "text": "This reduction was observed across many different areas of the brain, including the cerebellum, with no areas showing a significant rise, while standard scans showed no new damage and physical or cognitive measures either stayed the same or improved.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "Because the study lacked a comparison group, the authors note that the changes might partly reflect natural recovery after a flare-up, though the scan technique could still be a useful tool for monitoring brain cell activity.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": false,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": false,
+  "passed": false,
+  "reason": "Spanish version incorrectly describes the imaging method as MRI and the English summary misstates the scan type, violating faithfulness and matching.",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-31T15:27:03+00:00"
+ }
+}

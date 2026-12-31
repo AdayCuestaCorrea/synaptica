@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1002/jbt.71255",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "c550dc6166feaad8",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-31T15:02:17+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study tested whether the oat-derived compound avenanthramide C could reduce damage caused by the toxin rotenone in a specific line of human neuroblastoma cells.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "Researchers measured cell survival, leakage of the enzyme LDH, energy levels in mitochondria, levels of harmful oxygen molecules, cell death, cell division stages, and the activity of eight specific genes in the treated cells.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "Exposure to rotenone lowered cell survival, increased the release of LDH and harmful oxygen molecules, damaged mitochondrial energy systems, and triggered programmed cell death.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "Adding avenanthramide C to the cells reduced the harmful effects of rotenone, with the protective effect becoming stronger as the amount of the compound increased.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "The compound lowered oxidative stress, helped maintain mitochondrial function, reduced cell death, and normalized the expression of stress-related genes.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "The results suggest that avenanthramide C protects neurons from rotenone damage primarily by acting on the mitochondria.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": []
+}

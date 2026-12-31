@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1002/cns.71373",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "6178fe26256fc8fb",
+ "generated_at": "2026-12-31T15:23:57+00:00",
+ "word_count": 160,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers analyzed de-duplicated reports from the FDA Adverse Event Reporting System and the Japanese Adverse Drug Event Report database to evaluate whether specific central nervous system infections were reported more often than expected for each drug and drug class.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "The FAERS database included 4700 reports of central nervous system opportunistic infections, while the JADER database included 209 such reports.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Both databases showed a higher-than-expected rate of infections other than progressive multifocal leukoencephalopathy, with 26 strong links identified in the FAERS data.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "The association between anti-CD20 therapies and herpes simplex virus infections, and between C5 inhibitors and meningococcal infections, remained consistent even when specific drugs were removed, whereas the link between S1P modulators and Cryptococcus infections was driven primarily by fingolimod and the link between IRT/LD therapies and Listeria infections was driven by alemtuzumab.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "The authors state that these reporting patterns do not measure how common these infections are or prove that the drugs cause them.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-31T15:28:06+00:00"
+ }
+}

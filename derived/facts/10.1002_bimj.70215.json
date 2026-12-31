@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1002/bimj.70215",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "03571b38d139398f",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2026-12-31T14:54:59+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Voxel-based lesion-symptom mapping is a technique used to link brain structure and function in patients with brain injuries.",
+   "subject": "computational"
+  },
+  {
+   "id": "f2",
+   "statement": "The standard version of this mapping method uses a statistical test that assumes data follows a normal distribution, a condition that is rarely met in practice.",
+   "subject": "computational"
+  },
+  {
+   "id": "f3",
+   "statement": "Researchers frequently use these standard statistical methods in medical studies even when the necessary data conditions are not satisfied.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "The study introduces two new statistical approaches based on Bayesian inference to replace the traditional mapping methods.",
+   "subject": "computational"
+  },
+  {
+   "id": "f5",
+   "statement": "The first new method uses a specific type of prior probability distribution called Pólya trees to model the unknown data patterns.",
+   "subject": "computational"
+  },
+  {
+   "id": "f6",
+   "statement": "This first approach calculates a Bayes factor to determine which of two competing hypotheses is more likely.",
+   "subject": "computational"
+  },
+  {
+   "id": "f7",
+   "statement": "The second new method treats the mapping task as a problem of assigning binary labels to brain voxels within a Bayesian system.",
+   "subject": "computational"
+  },
+  {
+   "id": "f8",
+   "statement": "To keep the resulting maps simple, the second method uses independent Bernoulli priors for the labels related to language disorders.",
+   "subject": "computational"
+  },
+  {
+   "id": "f9",
+   "statement": "Testing on both simulated and real patient data showed that the new methods work well with small patient groups and perform better than the traditional frequentist methods.",
+   "subject": "computational"
+  }
+ ],
+ "rejected": []
+}

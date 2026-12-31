@@ -1,0 +1,48 @@
+{
+ "study_id": "10.1002/cns.71373",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "6178fe26256fc8fb",
+ "generated_at": "2026-12-31T15:23:57+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 1: words not in the Spanish dictionary ['deduplicados']"
+ ],
+ "sentences": [
+  {
+   "text": "Los investigadores analizaron informes deduplicados del Sistema de Reporte de Eventos Adversos de la FDA y de la base de datos japonesa de Eventos Adversos por Medicamentos para evaluar si se informaba de infecciones específicas del sistema nervioso central con mayor frecuencia de la esperada para cada fármaco y clase de fármaco.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "La base de datos FAERS incluyó 4700 informes de infecciones oportunistas del sistema nervioso central, mientras que la base de datos JADER incluyó 209 informes de este tipo.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Ambas bases de datos mostraron una tasa de infecciones superior a la esperada, excluyendo la leucoencefalopatía multifocal progresiva, con 26 asociaciones fuertes identificadas en los datos de FAERS.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "La asociación entre las terapias anti-CD20 y las infecciones por el virus del herpes simple, y entre los inhibidores de C5 y las infecciones meningocócicas, se mantuvo constante incluso al eliminar fármacos específicos, mientras que el vínculo entre los moduladores de S1P y las infecciones por Cryptococcus estaba impulsado principalmente por el fingolimod y el vínculo entre las terapias IRT/LD y las infecciones por Listeria lo estaba por el alemtuzumab.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Los autores señalan que estos patrones de notificación no miden la prevalencia de estas infecciones ni demuestran que los fármacos las causen.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "rechecked_at": "2026-12-31T15:27:02+00:00"
+}

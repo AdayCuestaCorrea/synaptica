@@ -1,0 +1,54 @@
+{
+ "study_id": "10.1002/acn3.70634",
+ "lang": "en",
+ "status": "rejected_by_judge",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "b8c9a84ed8d4d994",
+ "generated_at": "2026-12-31T15:10:39+00:00",
+ "word_count": 101,
+ "problems": [
+  "judge: Misrepresents the direction of the antioxidant correlation with cognition."
+ ],
+ "sentences": [
+  {
+   "text": "In a study of injured patients, researchers collected blood samples upon hospital arrival to analyze white blood cell markers for inflammation, antioxidants, and mitochondrial health.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Mental ability was assessed on the third day using two specific cognitive tests, revealing that about two-thirds of the participants exhibited signs of cognitive problems.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Lower cognitive scores were associated with higher inflammation and lower antioxidant and mitochondrial function, whereas levels of the proteins S100B and GFAP did not align with performance.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "The authors conclude that these blood markers for inflammation and mitochondrial issues could be useful for forecasting cognitive outcomes after brain injury.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": false,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": false,
+  "reason": "Misrepresents the direction of the antioxidant correlation with cognition.",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2026-12-31T15:27:04+00:00"
+ }
+}
