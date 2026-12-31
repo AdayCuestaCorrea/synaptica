@@ -232,12 +232,28 @@
   "classified_at": "2026-11-24T17:44:56+00:00"
  },
  {
+  "key": "journal:10.1038/d41586-026-03858-7",
+  "type": "disease",
+  "input_hash": "aed183f47487",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "journal:10.1038/d41586-026-03900-8",
   "type": "noise",
   "input_hash": "68591b8984d5",
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-11-29T15:36:05+00:00"
+ },
+ {
+  "key": "journal:10.1038/d41586-026-03943-x",
+  "type": "disease",
+  "input_hash": "aa4a836a0dfd",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "journal:10.1038/d41586-026-03955-7",
@@ -694,6 +710,14 @@
   "prompt_version": "types-v1",
   "generator": "ollama/paleo-qwen3.5-9b",
   "classified_at": "2026-11-13T12:13:03+00:00"
+ },
+ {
+  "key": "news:21d20f83d7836861",
+  "type": "disease",
+  "input_hash": "7b1de635900f",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "news:22eec10c22f0fc9b",
@@ -1464,6 +1488,14 @@
   "classified_at": "2026-12-11T03:56:26+00:00"
  },
  {
+  "key": "news:8cc3d0c2edb71ae3",
+  "type": "healthy_brain",
+  "input_hash": "1a1f83efd67b",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "news:8d0357812bd151e4",
   "type": "clinical_trial",
   "input_hash": "f61b286bfe18",
@@ -1624,12 +1656,28 @@
   "classified_at": "2026-11-13T12:13:03+00:00"
  },
  {
+  "key": "news:a43d9ad39ffcd24d",
+  "type": "noise",
+  "input_hash": "5e451d5b03a5",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "news:a6d83c2855bf8c6a",
   "type": "disease",
   "input_hash": "ae7c2f29c5fc",
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-15T01:44:03+00:00"
+ },
+ {
+  "key": "news:a82d9704fae20a57",
+  "type": "disease",
+  "input_hash": "4c5e98bb4ba0",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "news:aa4f67b2fc649c49",
@@ -2408,6 +2456,30 @@
   "classified_at": "2026-12-28T21:11:25+00:00"
  },
  {
+  "key": "study:10.1001/jamanetworkopen.2026.50714",
+  "type": "disease",
+  "input_hash": "7b20b9f75592",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:10.1001/jamanetworkopen.2026.50783",
+  "type": "disease",
+  "input_hash": "36b2a56e56e9",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:10.1001/jamanetworkopen.2026.51094",
+  "type": "noise",
+  "input_hash": "9a5b8542abc5",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1001/jamaneurol.2026.4017",
   "type": "disease",
   "input_hash": "bbfa39e6adb4",
@@ -2422,6 +2494,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-11-17T16:03:24+00:00"
+ },
+ {
+  "key": "study:10.1001/jamaneurol.2026.4884",
+  "type": "clinical_trial",
+  "input_hash": "50ab143b3e2c",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1001/jamapsychiatry.2026.4020",
@@ -2520,6 +2600,14 @@
   "classified_at": "2026-12-05T15:38:30+00:00"
  },
  {
+  "key": "study:10.1002/ab.70091",
+  "type": "healthy_brain",
+  "input_hash": "3973d7d8fc15",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1002/acm2.70902",
   "type": "technique",
   "input_hash": "fba5d596034a",
@@ -2568,6 +2656,14 @@
   "classified_at": "2026-12-21T15:20:24+00:00"
  },
  {
+  "key": "study:10.1002/acm2.70952",
+  "type": "noise",
+  "input_hash": "de6db05847ca",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1002/acn3.70576",
   "type": "disease",
   "input_hash": "cb145960a194",
@@ -2608,12 +2704,44 @@
   "classified_at": "2026-12-11T03:56:26+00:00"
  },
  {
+  "key": "study:10.1002/acn3.70608",
+  "type": "disease",
+  "input_hash": "fd4f785fd49e",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:10.1002/acn3.70610",
+  "type": "disease",
+  "input_hash": "af9241d8cddc",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1002/acn3.70620",
   "type": "disease",
   "input_hash": "a34c2c740a70",
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-30T18:03:53+00:00"
+ },
+ {
+  "key": "study:10.1002/acn3.70625",
+  "type": "disease",
+  "input_hash": "c5900a5304fb",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:10.1002/acn3.70634",
+  "type": "disease",
+  "input_hash": "f64c82669885",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1002/acr.80206",
@@ -3022,6 +3150,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-30T18:03:53+00:00"
+ },
+ {
+  "key": "study:10.1002/adma.76333",
+  "type": "noise",
+  "input_hash": "6d2fefeb4af0",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1002/advs.202517051",
@@ -3610,10 +3746,10 @@
  {
   "key": "study:10.1002/advs.79487",
   "type": "disease",
-  "input_hash": "07cd09ba4cc0",
+  "input_hash": "f680cd02d2b6",
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
-  "classified_at": "2026-12-29T18:20:09+00:00"
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1002/ajmg.a.70351",
@@ -31504,6 +31640,14 @@
   "classified_at": "2026-12-06T18:55:53+00:00"
  },
  {
+  "key": "study:10.1002/bimj.70215",
+  "type": "technique",
+  "input_hash": "a8fe0910827f",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1002/biof.70178",
   "type": "disease",
   "input_hash": "a954a8891858",
@@ -32366,6 +32510,30 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-22T14:02:10+00:00"
+ },
+ {
+  "key": "study:10.1002/cbdv.72054",
+  "type": "technique",
+  "input_hash": "a43dd5c39c4e",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:10.1002/cbdv.72066",
+  "type": "noise",
+  "input_hash": "021391325272",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:10.1002/cbdv.72127",
+  "type": "noise",
+  "input_hash": "911cc7f59a8d",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1002/cbic.70581",
@@ -33328,12 +33496,36 @@
   "classified_at": "2026-12-30T18:03:53+00:00"
  },
  {
+  "key": "study:10.1002/cns.71363",
+  "type": "healthy_brain",
+  "input_hash": "8500a55ec099",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1002/cns.71364",
   "type": "disease",
   "input_hash": "84ac89546eac",
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-30T18:03:53+00:00"
+ },
+ {
+  "key": "study:10.1002/cns.71366",
+  "type": "healthy_brain",
+  "input_hash": "da875fb95424",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:10.1002/cns.71373",
+  "type": "disease",
+  "input_hash": "03a48a8ec45d",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1002/cns3.70100",
@@ -33790,6 +33982,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-22T14:02:10+00:00"
+ },
+ {
+  "key": "study:10.1002/ejp.70489",
+  "type": "disease",
+  "input_hash": "de05f319e321",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1002/ejsc.70285",
@@ -34744,6 +34944,14 @@
   "classified_at": "2026-12-28T16:43:37+00:00"
  },
  {
+  "key": "study:10.1002/hbm.70729",
+  "type": "healthy_brain",
+  "input_hash": "28e5ea7b2f95",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1002/hipo.70146",
   "type": "healthy_brain",
   "input_hash": "2d9ae78f34cf",
@@ -35126,6 +35334,22 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-16T17:20:02+00:00"
+ },
+ {
+  "key": "study:10.1002/jbt.71236",
+  "type": "noise",
+  "input_hash": "342c3cea23c8",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:10.1002/jbt.71255",
+  "type": "disease",
+  "input_hash": "38613ffce4a6",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1002/jcb.70147",
@@ -35816,6 +36040,14 @@
   "classified_at": "2026-11-28T15:32:02+00:00"
  },
  {
+  "key": "study:10.1002/lary.71153",
+  "type": "noise",
+  "input_hash": "a1f326ac8d3d",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1002/mc.70213",
   "type": "noise",
   "input_hash": "fd50b7feede2",
@@ -35894,6 +36126,22 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-30T18:03:53+00:00"
+ },
+ {
+  "key": "study:10.1002/mdc3.70959",
+  "type": "disease",
+  "input_hash": "331b1381820b",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:10.1002/mdc3.70961",
+  "type": "disease",
+  "input_hash": "78a495adb633",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1002/mds.70597",
@@ -36264,6 +36512,14 @@
   "classified_at": "2026-11-24T17:44:56+00:00"
  },
  {
+  "key": "study:10.1002/mrm.70688",
+  "type": "technique",
+  "input_hash": "8ab191cc6d95",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1002/mrm.70689",
   "type": "technique",
   "input_hash": "8bf836a68036",
@@ -36630,6 +36886,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-30T18:03:53+00:00"
+ },
+ {
+  "key": "study:10.1002/nop2.71182",
+  "type": "disease",
+  "input_hash": "0072e81c46cd",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1002/oby.70341",
@@ -46952,6 +47216,14 @@
   "classified_at": "2026-12-06T18:55:53+00:00"
  },
  {
+  "key": "study:10.1016/j.aanat.2026.153435",
+  "type": "technique",
+  "input_hash": "5317343e84b8",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1016/j.aap.2026.108858",
   "type": "noise",
   "input_hash": "2df811c592cf",
@@ -47352,6 +47624,14 @@
   "classified_at": "2026-12-30T18:03:53+00:00"
  },
  {
+  "key": "study:10.1016/j.actpsy.2026.108459",
+  "type": "healthy_brain",
+  "input_hash": "36e76cf77ec9",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1016/j.addbeh.2026.108908",
   "type": "disease",
   "input_hash": "85e8c2e7fce7",
@@ -47376,6 +47656,14 @@
   "classified_at": "2026-12-08T18:30:02+00:00"
  },
  {
+  "key": "study:10.1016/j.addbeh.2026.108951",
+  "type": "disease",
+  "input_hash": "4926c0df9bd7",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1016/j.addicn.2026.100286",
   "type": "healthy_brain",
   "input_hash": "66dd548a0086",
@@ -47390,6 +47678,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-20T12:17:06+00:00"
+ },
+ {
+  "key": "study:10.1016/j.afos.2026.10.001",
+  "type": "noise",
+  "input_hash": "4e1fdded85cb",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1016/j.ajcnut.2026.101657",
@@ -47518,6 +47814,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-11-20T15:31:00+00:00"
+ },
+ {
+  "key": "study:10.1016/j.anireprosci.2026.108414",
+  "type": "healthy_brain",
+  "input_hash": "549b0604e19a",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1016/j.annepidem.2026.110294",
@@ -48888,6 +49192,14 @@
   "classified_at": "2026-12-30T18:03:53+00:00"
  },
  {
+  "key": "study:10.1016/j.bbrc.2026.155112",
+  "type": "disease",
+  "input_hash": "ef82df1c9c5b",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1016/j.bbrep.2026.102829",
   "type": "technique",
   "input_hash": "f8c82995c73b",
@@ -49736,6 +50048,22 @@
   "classified_at": "2026-12-30T18:03:53+00:00"
  },
  {
+  "key": "study:10.1016/j.biopsycho.2026.109458",
+  "type": "healthy_brain",
+  "input_hash": "a02bf6a0cc9d",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:10.1016/j.biopsycho.2026.109459",
+  "type": "healthy_brain",
+  "input_hash": "25ac614ca73d",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1016/j.biortech.2026.136180",
   "type": "noise",
   "input_hash": "992989ff510e",
@@ -49944,6 +50272,14 @@
   "classified_at": "2026-12-16T17:20:02+00:00"
  },
  {
+  "key": "study:10.1016/j.bja.2026.11.022",
+  "type": "disease",
+  "input_hash": "f9433d5a3485",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1016/j.bmc.2026.118841",
   "type": "disease",
   "input_hash": "b19ad0abe87e",
@@ -50078,6 +50414,14 @@
   "prompt_version": "types-v1",
   "generator": "ollama/paleo-qwen3.5-9b",
   "classified_at": "2026-11-13T12:13:03+00:00"
+ },
+ {
+  "key": "study:10.1016/j.braindev.2026.104636",
+  "type": "disease",
+  "input_hash": "7847065dec4d",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1016/j.brainres.2026.150623",
@@ -50302,6 +50646,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-21T15:20:24+00:00"
+ },
+ {
+  "key": "study:10.1016/j.brainres.2026.150708",
+  "type": "disease",
+  "input_hash": "b7b83117a8c9",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1016/j.brainres.2026.150711",
@@ -50888,6 +51240,14 @@
   "classified_at": "2026-12-28T21:11:25+00:00"
  },
  {
+  "key": "study:10.1016/j.cbi.2026.112486",
+  "type": "disease",
+  "input_hash": "050ae415320b",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1016/j.cbpa.2026.112098",
   "type": "healthy_brain",
   "input_hash": "739df049e993",
@@ -50982,6 +51342,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-16T17:20:02+00:00"
+ },
+ {
+  "key": "study:10.1016/j.ccell.2026.12.003",
+  "type": "disease",
+  "input_hash": "907f7bb69344",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1016/j.ccrj.2026.100235",
@@ -51326,6 +51694,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-28T16:43:37+00:00"
+ },
+ {
+  "key": "study:10.1016/j.cell.2026.11.039",
+  "type": "disease",
+  "input_hash": "1a3ad1accb89",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1016/j.cell.2026.11.042",
@@ -51760,6 +52136,14 @@
   "classified_at": "2026-12-13T21:36:00+00:00"
  },
  {
+  "key": "study:10.1016/j.celrep.2026.118503",
+  "type": "healthy_brain",
+  "input_hash": "356298f1f217",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1016/j.celrep.2026.118505",
   "type": "healthy_brain",
   "input_hash": "b771d9b6b105",
@@ -51854,6 +52238,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-30T18:03:53+00:00"
+ },
+ {
+  "key": "study:10.1016/j.celrep.2026.118565",
+  "type": "healthy_brain",
+  "input_hash": "2ada411fc936",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1016/j.cels.2026.101778",
@@ -51998,6 +52390,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-30T18:03:53+00:00"
+ },
+ {
+  "key": "study:10.1016/j.clindermatol.2026.12.025",
+  "type": "disease",
+  "input_hash": "6be1a44be2f7",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1016/j.clindermatol.2026.12.026",
@@ -52246,6 +52646,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-05T15:38:30+00:00"
+ },
+ {
+  "key": "study:10.1016/j.clnesp.2026.105312",
+  "type": "healthy_brain",
+  "input_hash": "dc80bfa65661",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1016/j.clnu.2026.106846",
@@ -52568,6 +52976,14 @@
   "classified_at": "2026-12-21T15:20:24+00:00"
  },
  {
+  "key": "study:10.1016/j.compbiolchem.2026.109689",
+  "type": "noise",
+  "input_hash": "31ae977b781c",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1016/j.compbiomed.2026.112076",
   "type": "noise",
   "input_hash": "55b0e95d7a40",
@@ -52622,6 +53038,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-28T16:43:37+00:00"
+ },
+ {
+  "key": "study:10.1016/j.compbiomed.2026.112183",
+  "type": "noise",
+  "input_hash": "bd5c95a00d0e",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1016/j.compmedimag.2026.102838",
@@ -52798,6 +53222,30 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-21T15:20:24+00:00"
+ },
+ {
+  "key": "study:10.1016/j.cortex.2026.12.004",
+  "type": "disease",
+  "input_hash": "c1c4370dfe97",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:10.1016/j.cortex.2026.12.007",
+  "type": "healthy_brain",
+  "input_hash": "7d2405f810b0",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:10.1016/j.cortex.2026.12.008",
+  "type": "healthy_brain",
+  "input_hash": "e0a9bfaa9ef4",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1016/j.cpblue.2026.100103",
@@ -53038,6 +53486,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-22T14:02:10+00:00"
+ },
+ {
+  "key": "study:10.1016/j.ctim.2026.103537",
+  "type": "healthy_brain",
+  "input_hash": "2ed8854367c0",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1016/j.cub.2026.08.060",
@@ -54008,6 +54464,14 @@
   "classified_at": "2026-12-30T18:03:53+00:00"
  },
  {
+  "key": "study:10.1016/j.ecoenv.2026.121240",
+  "type": "healthy_brain",
+  "input_hash": "d8dfe73b200c",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1016/j.ejmech.2026.119496",
   "type": "disease",
   "input_hash": "dc120665ce05",
@@ -54150,6 +54614,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-10T22:46:45+00:00"
+ },
+ {
+  "key": "study:10.1016/j.ejmp.2026.107345",
+  "type": "noise",
+  "input_hash": "fc396fbf6bda",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1016/j.ejpb.2026.115314",
@@ -54360,6 +54832,14 @@
   "classified_at": "2026-12-06T15:40:54+00:00"
  },
  {
+  "key": "study:10.1016/j.ejpn.2026.12.011",
+  "type": "clinical_trial",
+  "input_hash": "83eb34f8b5f0",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1016/j.ejps.2026.107715",
   "type": "disease",
   "input_hash": "a5a0ce97d519",
@@ -54382,6 +54862,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-21T15:20:24+00:00"
+ },
+ {
+  "key": "study:10.1016/j.ejps.2026.107767",
+  "type": "noise",
+  "input_hash": "ffe5de26c84f",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1016/j.ejrad.2026.113369",
@@ -54696,6 +55184,14 @@
   "classified_at": "2026-12-20T12:17:06+00:00"
  },
  {
+  "key": "study:10.1016/j.envres.2026.126545",
+  "type": "disease",
+  "input_hash": "0ed6c5597fb6",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1016/j.enzmictec.2026.111002",
   "type": "noise",
   "input_hash": "0c6781a59829",
@@ -54856,6 +55352,14 @@
   "classified_at": "2026-12-09T21:02:06+00:00"
  },
  {
+  "key": "study:10.1016/j.euroneuro.2026.113936",
+  "type": "disease",
+  "input_hash": "c4c71a42335e",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1016/j.exer.2026.111317",
   "type": "disease",
   "input_hash": "1b2b0949921e",
@@ -54950,6 +55454,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-28T16:43:37+00:00"
+ },
+ {
+  "key": "study:10.1016/j.exger.2026.113437",
+  "type": "noise",
+  "input_hash": "3f0e94e08d45",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1016/j.exphem.2026.105962",
@@ -55280,6 +55792,14 @@
   "classified_at": "2026-12-28T16:43:37+00:00"
  },
  {
+  "key": "study:10.1016/j.expneurol.2026.116187",
+  "type": "disease",
+  "input_hash": "58fdd2c763b2",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1016/j.expneurol.2026.116188",
   "type": "disease",
   "input_hash": "ba054e34a04b",
@@ -55288,12 +55808,52 @@
   "classified_at": "2026-12-30T18:03:53+00:00"
  },
  {
+  "key": "study:10.1016/j.expneurol.2026.116190",
+  "type": "disease",
+  "input_hash": "36e2f959ee92",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:10.1016/j.expneurol.2026.116192",
+  "type": "disease",
+  "input_hash": "895101451cfb",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1016/j.expneurol.2026.116193",
   "type": "disease",
   "input_hash": "488c24d5ef7b",
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-30T18:03:53+00:00"
+ },
+ {
+  "key": "study:10.1016/j.expneurol.2026.116194",
+  "type": "disease",
+  "input_hash": "6bc3bc08b4b9",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:10.1016/j.expneurol.2026.116197",
+  "type": "disease",
+  "input_hash": "b4889f61bbd2",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:10.1016/j.expneurol.2026.116198",
+  "type": "disease",
+  "input_hash": "b3786199d458",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1016/j.exppara.2026.109246",
@@ -55688,6 +56248,14 @@
   "classified_at": "2026-12-28T16:43:37+00:00"
  },
  {
+  "key": "study:10.1016/j.freeradbiomed.2026.12.036",
+  "type": "disease",
+  "input_hash": "9a062b951d92",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1016/j.fsi.2026.111821",
   "type": "noise",
   "input_hash": "5abab9dd894a",
@@ -55944,6 +56512,38 @@
   "classified_at": "2026-12-20T12:17:06+00:00"
  },
  {
+  "key": "study:10.1016/j.heares.2026.109905",
+  "type": "healthy_brain",
+  "input_hash": "55ed95eae069",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:10.1016/j.heares.2026.109913",
+  "type": "noise",
+  "input_hash": "154ecc181583",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:10.1016/j.heares.2026.109927",
+  "type": "healthy_brain",
+  "input_hash": "1a20a825c669",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:10.1016/j.heares.2026.109928",
+  "type": "healthy_brain",
+  "input_hash": "d09ff70c8cb6",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1016/j.hlc.2026.08.008",
   "type": "noise",
   "input_hash": "584af6167614",
@@ -56198,6 +56798,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-20T12:17:06+00:00"
+ },
+ {
+  "key": "study:10.1016/j.ijbiomac.2026.155826",
+  "type": "noise",
+  "input_hash": "1d1842be50ce",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1016/j.ijcard.2026.135046",
@@ -56552,12 +57160,36 @@
   "classified_at": "2026-12-28T16:43:37+00:00"
  },
  {
+  "key": "study:10.1016/j.injury.2026.114023",
+  "type": "disease",
+  "input_hash": "292af10903a7",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1016/j.injury.2026.114052",
   "type": "noise",
   "input_hash": "e0e65a343dbb",
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-30T18:03:53+00:00"
+ },
+ {
+  "key": "study:10.1016/j.injury.2026.114057",
+  "type": "disease",
+  "input_hash": "21b6de9a1802",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:10.1016/j.injury.2026.114067",
+  "type": "noise",
+  "input_hash": "ff7ae2882380",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1016/j.inpm.2026.100833",
@@ -56694,6 +57326,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-30T18:03:53+00:00"
+ },
+ {
+  "key": "study:10.1016/j.intimp.2026.117885",
+  "type": "disease",
+  "input_hash": "dcefa4c24279",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1016/j.isatra.2026.10.010",
@@ -57274,10 +57914,10 @@
  {
   "key": "study:10.1016/j.isci.2026.118271",
   "type": "healthy_brain",
-  "input_hash": "03a3f55ae65c",
+  "input_hash": "afa04092a214",
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
-  "classified_at": "2026-12-29T18:20:09+00:00"
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1016/j.isci.2026.118290",
@@ -57790,6 +58430,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-30T18:03:53+00:00"
+ },
+ {
+  "key": "study:10.1016/j.jad.2026.122940",
+  "type": "disease",
+  "input_hash": "d998e8a08bd8",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1016/j.jadohealth.2026.09.005",
@@ -58344,6 +58992,14 @@
   "classified_at": "2026-12-22T14:02:10+00:00"
  },
  {
+  "key": "study:10.1016/j.jconrel.2026.115673",
+  "type": "technique",
+  "input_hash": "1555a97efdbf",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1016/j.jcpa.2026.10.007",
   "type": "disease",
   "input_hash": "d3074b507e7d",
@@ -58744,6 +59400,14 @@
   "classified_at": "2026-12-28T16:43:37+00:00"
  },
  {
+  "key": "study:10.1016/j.jep.2026.122876",
+  "type": "disease",
+  "input_hash": "0644076b1a80",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1016/j.jes.2025.12.005",
   "type": "disease",
   "input_hash": "6075afc02c41",
@@ -58830,6 +59494,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-30T18:03:53+00:00"
+ },
+ {
+  "key": "study:10.1016/j.jfludis.2026.106299",
+  "type": "clinical_trial",
+  "input_hash": "6afff79fb073",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1016/j.jfma.2026.12.007",
@@ -58998,6 +59670,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-22T14:02:10+00:00"
+ },
+ {
+  "key": "study:10.1016/j.jhazmat.2026.144635",
+  "type": "disease",
+  "input_hash": "b52f6b9e8eef",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1016/j.jhep.2026.11.024",
@@ -60104,6 +60784,14 @@
   "classified_at": "2026-12-20T12:17:06+00:00"
  },
  {
+  "key": "study:10.1016/j.jsbmb.2026.107173",
+  "type": "healthy_brain",
+  "input_hash": "5bc2b22f60e7",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1016/j.jshs.2026.101207",
   "type": "healthy_brain",
   "input_hash": "a5a5dd3cebde",
@@ -60912,6 +61600,14 @@
   "classified_at": "2026-12-12T22:12:07+00:00"
  },
  {
+  "key": "study:10.1016/j.media.2026.104447",
+  "type": "technique",
+  "input_hash": "019735b75654",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1016/j.medj.2026.101394",
   "type": "clinical_trial",
   "input_hash": "9afaf3c888ff",
@@ -61390,6 +62086,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-28T16:43:37+00:00"
+ },
+ {
+  "key": "study:10.1016/j.msard.2026.108300",
+  "type": "disease",
+  "input_hash": "249c37540198",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1016/j.msard.2026.108301",
@@ -62864,12 +63568,28 @@
   "classified_at": "2026-12-30T18:03:53+00:00"
  },
  {
+  "key": "study:10.1016/j.neunet.2026.110074",
+  "type": "technique",
+  "input_hash": "d395a83894c8",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1016/j.neunet.2026.110076",
   "type": "noise",
   "input_hash": "a9425deb1ea0",
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-30T18:03:53+00:00"
+ },
+ {
+  "key": "study:10.1016/j.neunet.2026.110079",
+  "type": "noise",
+  "input_hash": "2a124db4fd5d",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1016/j.neunet.2026.110081",
@@ -63166,6 +63886,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-30T18:03:53+00:00"
+ },
+ {
+  "key": "study:10.1016/j.neurobiolaging.2026.12.008",
+  "type": "disease",
+  "input_hash": "685707b3fd53",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1016/j.neuroimage.2026.122333",
@@ -63630,6 +64358,22 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-28T16:43:37+00:00"
+ },
+ {
+  "key": "study:10.1016/j.neuroimage.2026.122420",
+  "type": "healthy_brain",
+  "input_hash": "8318f788b3ed",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:10.1016/j.neuroimage.2026.122421",
+  "type": "healthy_brain",
+  "input_hash": "714aec476789",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1016/j.neurol.2026.12.003",
@@ -64984,6 +65728,14 @@
   "classified_at": "2026-12-28T16:43:37+00:00"
  },
  {
+  "key": "study:10.1016/j.neurot.2026.e01146",
+  "type": "clinical_trial",
+  "input_hash": "d4e6ee520f7b",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1016/j.nicl.2026.104080",
   "type": "technique",
   "input_hash": "40f042d7abab",
@@ -65552,6 +66304,14 @@
   "classified_at": "2026-12-25T13:48:27+00:00"
  },
  {
+  "key": "study:10.1016/j.pediatrneurol.2026.12.001",
+  "type": "disease",
+  "input_hash": "18af5d39218b",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1016/j.pedn.2026.12.023",
   "type": "noise",
   "input_hash": "b7da4fe5135e",
@@ -65710,6 +66470,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-30T18:03:53+00:00"
+ },
+ {
+  "key": "study:10.1016/j.phrs.2026.109872",
+  "type": "disease",
+  "input_hash": "871538adb5c2",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1016/j.phymed.2026.158889",
@@ -65888,6 +66656,14 @@
   "classified_at": "2026-12-30T18:03:53+00:00"
  },
  {
+  "key": "study:10.1016/j.phymed.2026.159113",
+  "type": "disease",
+  "input_hash": "03354a7722d1",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1016/j.physbeh.2026.115563",
   "type": "disease",
   "input_hash": "2fe892d4f9dc",
@@ -66006,6 +66782,14 @@
   "prompt_version": "types-v1",
   "generator": "ollama/paleo-qwen3.5-9b",
   "classified_at": "2026-11-13T12:13:03+00:00"
+ },
+ {
+  "key": "study:10.1016/j.pneurobio.2026.102979",
+  "type": "disease",
+  "input_hash": "a800c9a50c04",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1016/j.pnpbp.2026.111999",
@@ -66864,6 +67648,14 @@
   "classified_at": "2026-12-20T12:17:06+00:00"
  },
  {
+  "key": "study:10.1016/j.psychres.2026.117732",
+  "type": "disease",
+  "input_hash": "2d09551a101d",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1016/j.psychsport.2026.103284",
   "type": "disease",
   "input_hash": "68c469c25e0d",
@@ -66934,6 +67726,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-22T14:02:10+00:00"
+ },
+ {
+  "key": "study:10.1016/j.psyneuen.2026.108138",
+  "type": "disease",
+  "input_hash": "ca217fee09bd",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1016/j.ptsp.2026.102019",
@@ -67070,6 +67870,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-30T18:03:53+00:00"
+ },
+ {
+  "key": "study:10.1016/j.redox.2026.104543",
+  "type": "disease",
+  "input_hash": "771e33064cf3",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1016/j.rehab.2026.102190",
@@ -67374,6 +68182,30 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-30T18:03:53+00:00"
+ },
+ {
+  "key": "study:10.1016/j.saa.2026.129436",
+  "type": "noise",
+  "input_hash": "66fcd3437fca",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:10.1016/j.saa.2026.129440",
+  "type": "noise",
+  "input_hash": "288da77aac45",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:10.1016/j.saa.2026.129443",
+  "type": "noise",
+  "input_hash": "ba31c71b1a7f",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1016/j.schres.2026.10.020",
@@ -68232,6 +69064,14 @@
   "classified_at": "2026-11-28T15:32:02+00:00"
  },
  {
+  "key": "study:10.1016/j.ultramic.2026.114492",
+  "type": "technique",
+  "input_hash": "765044606a76",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1016/j.ultras.2026.108339",
   "type": "noise",
   "input_hash": "66f03143d364",
@@ -68840,6 +69680,14 @@
   "classified_at": "2026-12-03T07:25:10+00:00"
  },
  {
+  "key": "study:10.1016/j.xgen.2026.101462",
+  "type": "technique",
+  "input_hash": "352f2f2e492c",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1016/j.xjmad.2026.100214",
   "type": "disease",
   "input_hash": "cdded9d92326",
@@ -69198,6 +70046,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-30T18:03:53+00:00"
+ },
+ {
+  "key": "study:10.1016/j.ymgme.2026.110782",
+  "type": "disease",
+  "input_hash": "e44b9443b34b",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1016/j.ymgmr.2026.101373",
@@ -71400,6 +72256,14 @@
   "classified_at": "2026-11-27T16:41:26+00:00"
  },
  {
+  "key": "study:10.1021/acs.jpca.6c05174",
+  "type": "noise",
+  "input_hash": "c3e4fed27af6",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1021/acs.jpca.6c05205",
   "type": "noise",
   "input_hash": "ae90f19894fb",
@@ -72038,6 +72902,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-02T02:28:31+00:00"
+ },
+ {
+  "key": "study:10.1021/acsami.6c19550",
+  "type": "noise",
+  "input_hash": "472520118148",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1021/acsami.6c19767",
@@ -77512,6 +78384,14 @@
   "classified_at": "2026-11-24T17:44:56+00:00"
  },
  {
+  "key": "study:10.1056/nejmoa2511031",
+  "type": "noise",
+  "input_hash": "b680ed2b3c4c",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1056/nejmoa2612603",
   "type": "noise",
   "input_hash": "e3d0dd21d070",
@@ -77984,12 +78864,28 @@
   "classified_at": "2026-12-30T18:03:53+00:00"
  },
  {
+  "key": "study:10.1073/pnas.2609957124",
+  "type": "healthy_brain",
+  "input_hash": "3fb5b30eabb5",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1073/pnas.2609991123",
   "type": "healthy_brain",
   "input_hash": "ffc5145f72de",
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-03T07:25:10+00:00"
+ },
+ {
+  "key": "study:10.1073/pnas.2611043124",
+  "type": "disease",
+  "input_hash": "3ff01268d2ae",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1073/pnas.2611266123",
@@ -78054,6 +78950,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-11-18T15:40:57+00:00"
+ },
+ {
+  "key": "study:10.1073/pnas.2613739124",
+  "type": "healthy_brain",
+  "input_hash": "25626764236c",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1073/pnas.2613902123",
@@ -78182,6 +79086,14 @@
   "prompt_version": "types-v1",
   "generator": "ollama/paleo-qwen3.5-9b",
   "classified_at": "2026-11-13T12:13:03+00:00"
+ },
+ {
+  "key": "study:10.1073/pnas.2619979124",
+  "type": "healthy_brain",
+  "input_hash": "3ec44e680c70",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1073/pnas.2620105123",
@@ -78496,6 +79408,14 @@
   "classified_at": "2026-12-19T12:12:27+00:00"
  },
  {
+  "key": "study:10.1073/pnas.2632830124",
+  "type": "healthy_brain",
+  "input_hash": "ff69c4b90f06",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1073/pnas.2633880123",
   "type": "noise",
   "input_hash": "cbd0257b5708",
@@ -78510,6 +79430,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-15T01:44:03+00:00"
+ },
+ {
+  "key": "study:10.1073/pnas.2636080124",
+  "type": "healthy_brain",
+  "input_hash": "08a4766f1505",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1080/00015458.2026.2778383",
@@ -80512,6 +81440,14 @@
   "classified_at": "2026-12-02T02:28:31+00:00"
  },
  {
+  "key": "study:10.1080/21678421.2026.2784615",
+  "type": "noise",
+  "input_hash": "d9aa974dd13d",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1080/21688370.2026.2762719",
   "type": "disease",
   "input_hash": "16b2167e82a0",
@@ -80630,6 +81566,14 @@
   "prompt_version": "types-v1",
   "generator": "ollama/paleo-qwen3.5-9b",
   "classified_at": "2026-11-13T12:13:03+00:00"
+ },
+ {
+  "key": "study:10.1083/jcb.202603109",
+  "type": "noise",
+  "input_hash": "8481287d299e",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1083/jcb.202604109",
@@ -84528,6 +85472,22 @@
   "classified_at": "2026-12-25T13:48:27+00:00"
  },
  {
+  "key": "study:10.1093/noajnl/vdag291",
+  "type": "disease",
+  "input_hash": "300422114762",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:10.1093/noajnl/vdag292",
+  "type": "disease",
+  "input_hash": "0cce2e6c61bc",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1093/noajnl/vdag293",
   "type": "disease",
   "input_hash": "d9b09fc37a79",
@@ -84848,6 +85808,14 @@
   "classified_at": "2026-12-25T13:48:27+00:00"
  },
  {
+  "key": "study:10.1093/scan/nsag104",
+  "type": "healthy_brain",
+  "input_hash": "2b4f1cf31ba8",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1093/schbul/sbag200",
   "type": "disease",
   "input_hash": "15b4535d698e",
@@ -84926,6 +85894,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-11-15T13:56:45+00:00"
+ },
+ {
+  "key": "study:10.1093/stmcls/sxag075",
+  "type": "technique",
+  "input_hash": "d229cf7472bb",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1093/toxsci/kfag145",
@@ -85294,6 +86270,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-11-28T15:32:02+00:00"
+ },
+ {
+  "key": "study:10.1097/bsd.0000000000002229",
+  "type": "disease",
+  "input_hash": "b24fb7c40987",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1097/cad.0000000000001859",
@@ -85870,6 +86854,22 @@
   "prompt_version": "types-v1",
   "generator": "ollama/paleo-qwen3.5-9b",
   "classified_at": "2026-11-13T12:13:03+00:00"
+ },
+ {
+  "key": "study:10.1097/mcc.0000000000001475",
+  "type": "disease",
+  "input_hash": "d8cb56621942",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:10.1097/mcc.0000000000001479",
+  "type": "disease",
+  "input_hash": "fd8271fe1077",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1097/mco.0000000000001270",
@@ -86672,6 +87672,14 @@
   "classified_at": "2026-12-19T12:12:27+00:00"
  },
  {
+  "key": "study:10.1097/med.0000000000000998",
+  "type": "disease",
+  "input_hash": "72a71e32bbea",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1097/meg.0000000000003337",
   "type": "disease",
   "input_hash": "6af9601d5616",
@@ -86950,6 +87958,22 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-30T14:23:49+00:00"
+ },
+ {
+  "key": "study:10.1097/rlu.0000000000006835",
+  "type": "disease",
+  "input_hash": "070168b649d3",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:10.1097/rlu.0000000000006871",
+  "type": "clinical_trial",
+  "input_hash": "1dabc87b4ee0",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1097/scs.0000000000013567",
@@ -88776,6 +89800,14 @@
   "classified_at": "2026-11-13T12:13:03+00:00"
  },
  {
+  "key": "study:10.1101/2025.10.19.683279",
+  "type": "healthy_brain",
+  "input_hash": "02fa3e59257d",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1101/2025.10.20.25338391",
   "type": "disease",
   "input_hash": "66de0f023eb6",
@@ -88790,6 +89822,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-21T15:20:24+00:00"
+ },
+ {
+  "key": "study:10.1101/2025.10.22.683926",
+  "type": "healthy_brain",
+  "input_hash": "566d6de24f15",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1101/2025.10.22.683936",
@@ -88950,6 +89990,14 @@
   "prompt_version": "types-v1",
   "generator": "ollama/paleo-qwen3.5-9b",
   "classified_at": "2026-11-13T12:13:03+00:00"
+ },
+ {
+  "key": "study:10.1101/2025.11.14.688399",
+  "type": "healthy_brain",
+  "input_hash": "9ed432b70414",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1101/2025.11.16.688726",
@@ -92336,6 +93384,14 @@
   "classified_at": "2026-11-13T12:13:03+00:00"
  },
  {
+  "key": "study:10.1111/gbb.70092",
+  "type": "disease",
+  "input_hash": "cb9e956e6356",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1111/gcb.71207",
   "type": "noise",
   "input_hash": "2a4193c1a7bd",
@@ -93792,6 +94848,14 @@
   "classified_at": "2026-11-20T15:31:00+00:00"
  },
  {
+  "key": "study:10.1111/odi.70605",
+  "type": "noise",
+  "input_hash": "91fdde22b7e9",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1111/os.70433",
   "type": "technique",
   "input_hash": "b998841fa447",
@@ -94272,6 +95336,14 @@
   "classified_at": "2026-12-18T12:45:52+00:00"
  },
  {
+  "key": "study:10.1111/sms.70421",
+  "type": "healthy_brain",
+  "input_hash": "b93a2638d961",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1111/tct.70562",
   "type": "noise",
   "input_hash": "8672b226a442",
@@ -94334,6 +95406,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-16T02:25:06+00:00"
+ },
+ {
+  "key": "study:10.1111/vec.70186",
+  "type": "noise",
+  "input_hash": "c6ce617a41af",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1111/vop.70316",
@@ -96070,6 +97150,14 @@
   "prompt_version": "types-v1",
   "generator": "ollama/paleo-qwen3.5-9b",
   "classified_at": "2026-11-13T12:13:03+00:00"
+ },
+ {
+  "key": "study:10.1136/bmjdrc-2026-006585",
+  "type": "noise",
+  "input_hash": "5ba0edf5a9d3",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1136/bmjmed-2025-002406",
@@ -99672,6 +100760,14 @@
   "classified_at": "2026-12-20T12:17:06+00:00"
  },
  {
+  "key": "study:10.1167/tvst.15.12.30",
+  "type": "healthy_brain",
+  "input_hash": "3366ed19f8e7",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1172/jci.insight.197501",
   "type": "disease",
   "input_hash": "b2edb7a0e451",
@@ -99776,6 +100872,14 @@
   "classified_at": "2026-11-20T15:31:00+00:00"
  },
  {
+  "key": "study:10.1172/jci205156",
+  "type": "disease",
+  "input_hash": "3577e77bc714",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1172/jci207142",
   "type": "disease",
   "input_hash": "eb7855e824b7",
@@ -99798,6 +100902,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-11-20T15:31:00+00:00"
+ },
+ {
+  "key": "study:10.1172/jci208776",
+  "type": "disease",
+  "input_hash": "8967d13a5ae0",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1172/jci211774",
@@ -100918,6 +102030,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-25T13:48:27+00:00"
+ },
+ {
+  "key": "study:10.1177/10430342261519378",
+  "type": "disease",
+  "input_hash": "141a1c3a8be4",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1177/10507256261506754",
@@ -106144,6 +107264,14 @@
   "classified_at": "2026-12-18T12:45:52+00:00"
  },
  {
+  "key": "study:10.1371/journal.pcbi.1015026",
+  "type": "technique",
+  "input_hash": "27c77f1434b7",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1371/journal.pcbi.1015030",
   "type": "healthy_brain",
   "input_hash": "a24c44d1573d",
@@ -106232,6 +107360,14 @@
   "classified_at": "2026-12-02T02:28:31+00:00"
  },
  {
+  "key": "study:10.1371/journal.pgph.0007193",
+  "type": "disease",
+  "input_hash": "6a23afb77355",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1371/journal.pgph.0007624",
   "type": "noise",
   "input_hash": "c411f3c1f454",
@@ -106294,6 +107430,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-10T22:46:45+00:00"
+ },
+ {
+  "key": "study:10.1371/journal.pntd.0014946",
+  "type": "noise",
+  "input_hash": "56f4cfce8625",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1371/journal.pone.0332782",
@@ -107808,6 +108952,14 @@
   "classified_at": "2026-12-05T15:38:30+00:00"
  },
  {
+  "key": "study:10.1371/journal.pone.0364293",
+  "type": "disease",
+  "input_hash": "4aba6fe920bb",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1371/journal.pone.0364312",
   "type": "noise",
   "input_hash": "56fd940c1653",
@@ -107830,6 +108982,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-09T21:02:06+00:00"
+ },
+ {
+  "key": "study:10.1371/journal.pone.0364320",
+  "type": "healthy_brain",
+  "input_hash": "295b80d3c014",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1371/journal.pone.0364330",
@@ -107920,6 +109080,14 @@
   "classified_at": "2026-12-22T14:02:10+00:00"
  },
  {
+  "key": "study:10.1371/journal.pone.0364607",
+  "type": "technique",
+  "input_hash": "7cea191ae9ab",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1371/journal.pone.0364622",
   "type": "noise",
   "input_hash": "b12e991022bb",
@@ -107968,6 +109136,14 @@
   "classified_at": "2026-12-19T12:12:27+00:00"
  },
  {
+  "key": "study:10.1371/journal.pone.0364693",
+  "type": "disease",
+  "input_hash": "5ea3c266473e",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1371/journal.pone.0364702",
   "type": "disease",
   "input_hash": "1e19c826d9e0",
@@ -108006,6 +109182,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-23T13:49:32+00:00"
+ },
+ {
+  "key": "study:10.1371/journal.pone.0364828",
+  "type": "noise",
+  "input_hash": "3a9c5fc86e42",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1371/journal.pone.0364832",
@@ -108584,6 +109768,14 @@
   "classified_at": "2026-12-30T14:23:49+00:00"
  },
  {
+  "key": "study:10.1523/jneurosci.0401-26.2026",
+  "type": "disease",
+  "input_hash": "572f4e54d5ce",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1523/jneurosci.0462-26.2026",
   "type": "healthy_brain",
   "input_hash": "80c86e842037",
@@ -108662,6 +109854,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-11-17T16:03:24+00:00"
+ },
+ {
+  "key": "study:10.1523/jneurosci.0677-26.2026",
+  "type": "healthy_brain",
+  "input_hash": "c3618e3f521d",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1523/jneurosci.0685-26.2026",
@@ -108798,6 +109998,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-04T14:54:44+00:00"
+ },
+ {
+  "key": "study:10.1523/jneurosci.0970-26.2026",
+  "type": "healthy_brain",
+  "input_hash": "9109e4a4271e",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1523/jneurosci.0972-26.2026",
@@ -109104,6 +110312,14 @@
   "classified_at": "2026-12-02T02:28:31+00:00"
  },
  {
+  "key": "study:10.1523/jneurosci.1594-26.2026",
+  "type": "healthy_brain",
+  "input_hash": "54f3170f76bf",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.1523/jneurosci.1670-26.2026",
   "type": "healthy_brain",
   "input_hash": "8d7c0f3f97bf",
@@ -109142,6 +110358,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-30T14:23:49+00:00"
+ },
+ {
+  "key": "study:10.1523/jneurosci.2088-25.2026",
+  "type": "healthy_brain",
+  "input_hash": "6616a51592eb",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.1523/jneurosci.2139-25.2026",
@@ -111714,10 +112938,10 @@
  {
   "key": "study:10.2147/jir.s650964",
   "type": "disease",
-  "input_hash": "959976ac2334",
+  "input_hash": "0c426fe9657c",
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
-  "classified_at": "2026-12-29T18:20:09+00:00"
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.2147/jir.s653270",
@@ -112880,6 +114104,14 @@
   "classified_at": "2026-12-14T02:14:17+00:00"
  },
  {
+  "key": "study:10.2196/104655",
+  "type": "clinical_trial",
+  "input_hash": "98079e86b1a0",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.2196/104737",
   "type": "clinical_trial",
   "input_hash": "43ba1e6854a8",
@@ -112968,6 +114200,14 @@
   "classified_at": "2026-12-18T12:45:52+00:00"
  },
  {
+  "key": "study:10.2196/107323",
+  "type": "noise",
+  "input_hash": "be68a3f0c05c",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.2196/107517",
   "type": "noise",
   "input_hash": "f6578163685c",
@@ -113022,6 +114262,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-19T12:12:27+00:00"
+ },
+ {
+  "key": "study:10.2196/109606",
+  "type": "noise",
+  "input_hash": "4034ca780565",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.2196/110023",
@@ -113118,6 +114366,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-14T02:14:17+00:00"
+ },
+ {
+  "key": "study:10.2196/84941",
+  "type": "technique",
+  "input_hash": "4a4d5bd7401b",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.2196/86271",
@@ -113288,6 +114544,14 @@
   "classified_at": "2026-12-30T14:23:49+00:00"
  },
  {
+  "key": "study:10.2196/93684",
+  "type": "noise",
+  "input_hash": "1c5437d521ae",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.2196/93749",
   "type": "noise",
   "input_hash": "5db4c5bb2e34",
@@ -113318,6 +114582,14 @@
   "prompt_version": "types-v1",
   "generator": "ollama/paleo-qwen3.5-9b",
   "classified_at": "2026-11-13T12:13:03+00:00"
+ },
+ {
+  "key": "study:10.2196/94523",
+  "type": "technique",
+  "input_hash": "c3e8bd15d8a1",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.2196/94581",
@@ -113814,6 +115086,14 @@
   "prompt_version": "types-v1",
   "generator": "ollama/paleo-qwen3.5-9b",
   "classified_at": "2026-11-13T12:13:03+00:00"
+ },
+ {
+  "key": "study:10.26508/lsa.202603951",
+  "type": "healthy_brain",
+  "input_hash": "b5d1c16936d4",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.26508/lsa.202603977",
@@ -115114,10 +116394,10 @@
  {
   "key": "study:10.3389/fbinf.2026.1953627",
   "type": "noise",
-  "input_hash": "a6be5f371e72",
+  "input_hash": "a5f21e9971af",
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
-  "classified_at": "2026-12-29T18:20:09+00:00"
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.3389/fbinf.2026.1954308",
@@ -115546,10 +116826,10 @@
  {
   "key": "study:10.3389/fcvm.2026.1933726",
   "type": "noise",
-  "input_hash": "ce16200ce9f1",
+  "input_hash": "4cb6fbee3ade",
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
-  "classified_at": "2026-12-29T18:20:09+00:00"
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.3389/fcvm.2026.1940309",
@@ -116006,6 +117286,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-11-27T16:41:26+00:00"
+ },
+ {
+  "key": "study:10.3389/fendo.2026.2014307",
+  "type": "healthy_brain",
+  "input_hash": "6f0a2e72ac69",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.3389/fendo.2026.2015510",
@@ -118066,10 +119354,10 @@
  {
   "key": "study:10.3389/fncel.2026.1984547",
   "type": "healthy_brain",
-  "input_hash": "3dae80703671",
+  "input_hash": "e5801f98e255",
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
-  "classified_at": "2026-12-29T18:20:09+00:00"
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.3389/fncel.2026.1988654",
@@ -118186,10 +119474,10 @@
  {
   "key": "study:10.3389/fncom.2026.1975699",
   "type": "technique",
-  "input_hash": "0a0ed0ac1b78",
+  "input_hash": "38b386cb5a1d",
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
-  "classified_at": "2026-12-29T18:20:09+00:00"
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.3389/fncom.2026.1979172",
@@ -133320,6 +134608,22 @@
   "classified_at": "2026-11-30T19:13:25+00:00"
  },
  {
+  "key": "study:10.37190/abb/242193",
+  "type": "noise",
+  "input_hash": "a1dfd156090b",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:10.37190/abb/242308",
+  "type": "noise",
+  "input_hash": "b8cb8a9ecead",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.3724/abbs.2026008",
   "type": "disease",
   "input_hash": "df2e49ee235e",
@@ -133840,6 +135144,14 @@
   "classified_at": "2026-11-24T17:44:56+00:00"
  },
  {
+  "key": "study:10.3791/74247",
+  "type": "noise",
+  "input_hash": "99885f79d122",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.3791/74294",
   "type": "disease",
   "input_hash": "3d4a2104be5a",
@@ -133992,6 +135304,14 @@
   "classified_at": "2026-11-24T17:44:56+00:00"
  },
  {
+  "key": "study:10.3791/74655",
+  "type": "noise",
+  "input_hash": "f2e729cf5f5e",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.3791/74681",
   "type": "noise",
   "input_hash": "e55e30ba1502",
@@ -134040,6 +135360,14 @@
   "classified_at": "2026-11-24T17:44:56+00:00"
  },
  {
+  "key": "study:10.3791/75070",
+  "type": "disease",
+  "input_hash": "6ff48d377fda",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.3791/75146",
   "type": "technique",
   "input_hash": "4497a2516f42",
@@ -134078,6 +135406,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-30T18:03:53+00:00"
+ },
+ {
+  "key": "study:10.3791/75430",
+  "type": "noise",
+  "input_hash": "252379ab0645",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.3791/75685",
@@ -135248,6 +136584,14 @@
   "classified_at": "2026-12-30T14:23:49+00:00"
  },
  {
+  "key": "study:10.47936/encephalitis.2026.00185",
+  "type": "disease",
+  "input_hash": "398de328c7a2",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.5114/ppn.2026.167020",
   "type": "disease",
   "input_hash": "ce3a903e32de",
@@ -136126,6 +137470,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-25T13:48:27+00:00"
+ },
+ {
+  "key": "study:10.64898/2026.01.25.701504",
+  "type": "healthy_brain",
+  "input_hash": "769729f2acca",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.64898/2026.01.26.701556",
@@ -137352,6 +138704,14 @@
   "classified_at": "2026-11-14T16:43:35+00:00"
  },
  {
+  "key": "study:10.64898/2026.05.20.726720",
+  "type": "healthy_brain",
+  "input_hash": "79ed49b8a0a7",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.64898/2026.05.21.726913",
   "type": "healthy_brain",
   "input_hash": "851572f0150a",
@@ -138160,12 +139520,28 @@
   "classified_at": "2026-12-17T13:13:03+00:00"
  },
  {
+  "key": "study:10.64898/2026.07.16.733837",
+  "type": "healthy_brain",
+  "input_hash": "ac68881b1b87",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.64898/2026.07.16.738569",
   "type": "noise",
   "input_hash": "612a819ff4c9",
   "prompt_version": "types-v1",
   "generator": "ollama/paleo-qwen3.5-9b",
   "classified_at": "2026-11-13T12:13:03+00:00"
+ },
+ {
+  "key": "study:10.64898/2026.07.17.739163",
+  "type": "healthy_brain",
+  "input_hash": "8041f1ab95cd",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.64898/2026.07.17.739228",
@@ -138414,6 +139790,14 @@
   "prompt_version": "types-v1",
   "generator": "ollama/paleo-qwen3.5-9b",
   "classified_at": "2026-11-13T12:13:03+00:00"
+ },
+ {
+  "key": "study:10.64898/2026.08.07.743469",
+  "type": "disease",
+  "input_hash": "889140e1ab75",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.64898/2026.08.08.743640",
@@ -140550,6 +141934,14 @@
   "prompt_version": "types-v1",
   "generator": "ollama/paleo-qwen3.5-9b",
   "classified_at": "2026-11-13T12:13:03+00:00"
+ },
+ {
+  "key": "study:10.64898/2026.10.19.760199",
+  "type": "disease",
+  "input_hash": "34013f3c998c",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.64898/2026.10.19.760247",
@@ -149456,6 +150848,14 @@
   "classified_at": "2026-11-28T15:32:02+00:00"
  },
  {
+  "key": "study:10.64898/2026.11.23.768599",
+  "type": "disease",
+  "input_hash": "a614a8690526",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.64898/2026.11.23.768600",
   "type": "disease",
   "input_hash": "6c9cb4d6c83f",
@@ -153552,6 +154952,14 @@
   "classified_at": "2026-12-09T21:02:06+00:00"
  },
  {
+  "key": "study:10.64898/2026.12.07.771875",
+  "type": "healthy_brain",
+  "input_hash": "cf17efb54e4a",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.64898/2026.12.07.771879",
   "type": "disease",
   "input_hash": "852adb4819ad",
@@ -156424,6 +157832,14 @@
   "classified_at": "2026-12-30T18:03:53+00:00"
  },
  {
+  "key": "study:10.64898/2026.12.15.774116",
+  "type": "technique",
+  "input_hash": "0526e0246f4e",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.64898/2026.12.15.774118",
   "type": "healthy_brain",
   "input_hash": "8350577cf242",
@@ -156920,6 +158336,14 @@
   "classified_at": "2026-12-19T12:12:27+00:00"
  },
  {
+  "key": "study:10.64898/2026.12.16.774613",
+  "type": "disease",
+  "input_hash": "aa950de7025b",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.64898/2026.12.16.774643",
   "type": "healthy_brain",
   "input_hash": "437f4f90a01e",
@@ -156966,6 +158390,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-18T12:45:52+00:00"
+ },
+ {
+  "key": "study:10.64898/2026.12.16.774729",
+  "type": "technique",
+  "input_hash": "2a0343aac362",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.64898/2026.12.17.26370047",
@@ -157294,6 +158726,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-19T12:12:27+00:00"
+ },
+ {
+  "key": "study:10.64898/2026.12.17.774939",
+  "type": "healthy_brain",
+  "input_hash": "09a39b81f0fc",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.64898/2026.12.17.774948",
@@ -157824,6 +159264,14 @@
   "classified_at": "2026-12-23T13:49:32+00:00"
  },
  {
+  "key": "study:10.64898/2026.12.19.775303",
+  "type": "healthy_brain",
+  "input_hash": "3c7b4f0df378",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.64898/2026.12.19.775413",
   "type": "healthy_brain",
   "input_hash": "74cba417dc6c",
@@ -157894,6 +159342,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-23T13:49:32+00:00"
+ },
+ {
+  "key": "study:10.64898/2026.12.19.775509",
+  "type": "healthy_brain",
+  "input_hash": "1fc225b675af",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.64898/2026.12.19.775512",
@@ -158006,6 +159462,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-23T13:49:32+00:00"
+ },
+ {
+  "key": "study:10.64898/2026.12.20.775600",
+  "type": "technique",
+  "input_hash": "d94370996a94",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.64898/2026.12.20.775601",
@@ -158360,6 +159824,30 @@
   "classified_at": "2026-12-30T18:03:53+00:00"
  },
  {
+  "key": "study:10.64898/2026.12.21.775938",
+  "type": "healthy_brain",
+  "input_hash": "7da6880b6759",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:10.64898/2026.12.21.775943",
+  "type": "disease",
+  "input_hash": "b83dbb50d61c",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:10.64898/2026.12.21.775954",
+  "type": "healthy_brain",
+  "input_hash": "ef79ab9c4ab3",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.64898/2026.12.22.26371160",
   "type": "clinical_trial",
   "input_hash": "65500f457734",
@@ -158470,6 +159958,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-28T16:43:37+00:00"
+ },
+ {
+  "key": "study:10.64898/2026.12.22.775245",
+  "type": "healthy_brain",
+  "input_hash": "95035be9395a",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.64898/2026.12.22.775802",
@@ -158630,6 +160126,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-23T13:49:32+00:00"
+ },
+ {
+  "key": "study:10.64898/2026.12.22.776082",
+  "type": "healthy_brain",
+  "input_hash": "ae3359b83556",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.64898/2026.12.22.776090",
@@ -158928,6 +160432,14 @@
   "classified_at": "2026-12-28T21:11:25+00:00"
  },
  {
+  "key": "study:10.64898/2026.12.23.776318",
+  "type": "disease",
+  "input_hash": "a5c89ed05840",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.64898/2026.12.23.776340",
   "type": "healthy_brain",
   "input_hash": "d35cb49a2f0d",
@@ -159062,6 +160574,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-29T15:03:12+00:00"
+ },
+ {
+  "key": "study:10.64898/2026.12.23.776529",
+  "type": "healthy_brain",
+  "input_hash": "15d0ba1c523e",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.64898/2026.12.23.776555",
@@ -159200,6 +160720,14 @@
   "classified_at": "2026-12-28T16:43:37+00:00"
  },
  {
+  "key": "study:10.64898/2026.12.24.776705",
+  "type": "healthy_brain",
+  "input_hash": "ca50b35b95fd",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.64898/2026.12.25.26371474",
   "type": "disease",
   "input_hash": "c693992e8f66",
@@ -159288,6 +160816,14 @@
   "classified_at": "2026-12-30T14:23:49+00:00"
  },
  {
+  "key": "study:10.64898/2026.12.25.776791",
+  "type": "healthy_brain",
+  "input_hash": "f4020490ce7d",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.64898/2026.12.25.776810",
   "type": "disease",
   "input_hash": "e5f01df53bc5",
@@ -159320,6 +160856,14 @@
   "classified_at": "2026-12-28T21:11:25+00:00"
  },
  {
+  "key": "study:10.64898/2026.12.26.776799",
+  "type": "technique",
+  "input_hash": "eb506b9e766c",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.64898/2026.12.26.776828",
   "type": "healthy_brain",
   "input_hash": "d8fa5ad948ac",
@@ -159342,6 +160886,14 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-30T18:03:53+00:00"
+ },
+ {
+  "key": "study:10.64898/2026.12.26.776872",
+  "type": "technique",
+  "input_hash": "eb138e5019b0",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.64898/2026.12.26.776886",
@@ -159376,12 +160928,60 @@
   "classified_at": "2026-12-29T15:03:12+00:00"
  },
  {
+  "key": "study:10.64898/2026.12.27.26371562",
+  "type": "noise",
+  "input_hash": "9703344edd8b",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:10.64898/2026.12.27.776283",
+  "type": "healthy_brain",
+  "input_hash": "b9dafa90a20a",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:10.64898/2026.12.27.776887",
+  "type": "healthy_brain",
+  "input_hash": "baf5868df1c3",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:10.64898/2026.12.27.776931",
+  "type": "healthy_brain",
+  "input_hash": "0b1192003b67",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:10.64898/2026.12.27.776933",
+  "type": "disease",
+  "input_hash": "ea43073849fb",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.64898/2026.12.27.776937",
   "type": "technique",
   "input_hash": "48189ed41c3a",
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-30T14:23:49+00:00"
+ },
+ {
+  "key": "study:10.64898/2026.12.27.776948",
+  "type": "healthy_brain",
+  "input_hash": "82eb7f018886",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.64898/2026.12.27.776954",
@@ -159472,6 +161072,14 @@
   "classified_at": "2026-12-30T18:03:53+00:00"
  },
  {
+  "key": "study:10.64898/2026.12.28.777033",
+  "type": "technique",
+  "input_hash": "63514dfe64da",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.64898/2026.12.28.777079",
   "type": "disease",
   "input_hash": "6c558865d56e",
@@ -159488,12 +161096,28 @@
   "classified_at": "2026-12-28T21:11:25+00:00"
  },
  {
+  "key": "study:10.64898/2026.12.28.777088",
+  "type": "healthy_brain",
+  "input_hash": "fa90042826c5",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.64898/2026.12.28.777090",
   "type": "technique",
   "input_hash": "c3b9cfbae18c",
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-28T21:11:25+00:00"
+ },
+ {
+  "key": "study:10.64898/2026.12.28.777126",
+  "type": "healthy_brain",
+  "input_hash": "aa1b8211af1d",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.64898/2026.12.28.777137",
@@ -159504,12 +161128,44 @@
   "classified_at": "2026-12-30T18:03:53+00:00"
  },
  {
+  "key": "study:10.64898/2026.12.28.777141",
+  "type": "healthy_brain",
+  "input_hash": "805f16aaf936",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.64898/2026.12.28.777177",
   "type": "healthy_brain",
   "input_hash": "62b78b820ac9",
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-30T18:03:53+00:00"
+ },
+ {
+  "key": "study:10.64898/2026.12.28.777179",
+  "type": "technique",
+  "input_hash": "edbab7c254a3",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:10.64898/2026.12.28.777196",
+  "type": "healthy_brain",
+  "input_hash": "8badfed1d3a0",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:10.64898/2026.12.28.777197",
+  "type": "healthy_brain",
+  "input_hash": "57d71dfaa306",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.64898/2026.12.28.777206",
@@ -159552,6 +161208,14 @@
   "classified_at": "2026-12-30T18:03:53+00:00"
  },
  {
+  "key": "study:10.64898/2026.12.29.26371470",
+  "type": "disease",
+  "input_hash": "4c59b9f8e07d",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.64898/2026.12.29.26371592",
   "type": "disease",
   "input_hash": "3ccce3403cd7",
@@ -159584,6 +161248,78 @@
   "classified_at": "2026-12-30T14:23:49+00:00"
  },
  {
+  "key": "study:10.64898/2026.12.29.26371682",
+  "type": "technique",
+  "input_hash": "1839cb9c311a",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:10.64898/2026.12.29.26371689",
+  "type": "disease",
+  "input_hash": "fff183c5ef6b",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:10.64898/2026.12.29.26371715",
+  "type": "disease",
+  "input_hash": "0fe5b9360894",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:10.64898/2026.12.29.26371730",
+  "type": "disease",
+  "input_hash": "5c05b83091ae",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:10.64898/2026.12.29.775115",
+  "type": "healthy_brain",
+  "input_hash": "ed0b1cea134c",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:10.64898/2026.12.29.777068",
+  "type": "healthy_brain",
+  "input_hash": "01f1b1d5e216",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:10.64898/2026.12.29.777093",
+  "type": "healthy_brain",
+  "input_hash": "b393dd499f5b",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:10.64898/2026.12.29.777096",
+  "type": "healthy_brain",
+  "input_hash": "7bffec57ffa1",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:10.64898/2026.12.29.777216",
+  "type": "disease",
+  "input_hash": "018eddde686d",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.64898/2026.12.29.777236",
   "type": "technique",
   "input_hash": "41c90b3095d2",
@@ -159600,12 +161336,36 @@
   "classified_at": "2026-12-30T18:03:53+00:00"
  },
  {
+  "key": "study:10.64898/2026.12.29.777293",
+  "type": "healthy_brain",
+  "input_hash": "c14eed27c7a1",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:10.64898/2026.12.29.777313",
+  "type": "healthy_brain",
+  "input_hash": "b3072cc9b0be",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:10.64898/2026.12.29.777322",
   "type": "disease",
   "input_hash": "cffbcd51cef7",
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-30T18:03:53+00:00"
+ },
+ {
+  "key": "study:10.64898/2026.12.29.777328",
+  "type": "healthy_brain",
+  "input_hash": "5e6a4084e0d9",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.64898/2026.12.29.777337",
@@ -159630,6 +161390,102 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-30T18:03:53+00:00"
+ },
+ {
+  "key": "study:10.64898/2026.12.29.777352",
+  "type": "technique",
+  "input_hash": "efcb216445fb",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:10.64898/2026.12.29.777354",
+  "type": "disease",
+  "input_hash": "aaeb3235d8c7",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:10.64898/2026.12.29.777369",
+  "type": "technique",
+  "input_hash": "920a1ea0b808",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:10.64898/2026.12.29.777378",
+  "type": "disease",
+  "input_hash": "9fe0b78c9ffb",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:10.64898/2026.12.29.777379",
+  "type": "healthy_brain",
+  "input_hash": "7b896d3184a8",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:10.64898/2026.12.29.777383",
+  "type": "disease",
+  "input_hash": "20dc0f0ab195",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:10.64898/2026.12.29.777408",
+  "type": "disease",
+  "input_hash": "be0168c82d1c",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:10.64898/2026.12.29.777411",
+  "type": "healthy_brain",
+  "input_hash": "dbfc2bf0327c",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:10.64898/2026.12.30.26371761",
+  "type": "disease",
+  "input_hash": "2025ad85863d",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:10.64898/2026.12.30.777524",
+  "type": "healthy_brain",
+  "input_hash": "caee2f2c4220",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:10.64898/2026.12.30.777531",
+  "type": "healthy_brain",
+  "input_hash": "9ad0ae09a3e3",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:10.64898/2026.12.30.777654",
+  "type": "healthy_brain",
+  "input_hash": "418cfa176108",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  },
  {
   "key": "study:10.65717/iao.2026.262359",
@@ -169392,6 +171248,790 @@
   "classified_at": "2026-12-30T14:23:49+00:00"
  },
  {
+  "key": "study:epmc:PMC:PMC13919836",
+  "type": "technique",
+  "input_hash": "fb9c0e51ac08",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13919858",
+  "type": "disease",
+  "input_hash": "96913fb5ff70",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13920005",
+  "type": "disease",
+  "input_hash": "7d607529fbb3",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13920013",
+  "type": "noise",
+  "input_hash": "723a9ff7fac9",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13920180",
+  "type": "noise",
+  "input_hash": "253b78087e3f",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13920216",
+  "type": "noise",
+  "input_hash": "831def430073",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13920225",
+  "type": "healthy_brain",
+  "input_hash": "f553b0316358",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13920249",
+  "type": "noise",
+  "input_hash": "77aa6149dd53",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13920307",
+  "type": "disease",
+  "input_hash": "b720d75ec40a",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13920367",
+  "type": "disease",
+  "input_hash": "304f9dca1353",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13920411",
+  "type": "disease",
+  "input_hash": "45214f7c9d79",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13920727",
+  "type": "healthy_brain",
+  "input_hash": "aa934bf74afa",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13920820",
+  "type": "noise",
+  "input_hash": "e2143fded6b0",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13920942",
+  "type": "healthy_brain",
+  "input_hash": "105e805f9ad0",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13920950",
+  "type": "healthy_brain",
+  "input_hash": "b862d8f38e80",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13920994",
+  "type": "noise",
+  "input_hash": "af44449a7607",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13921053",
+  "type": "noise",
+  "input_hash": "4d49eaaa1fb4",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13921091",
+  "type": "healthy_brain",
+  "input_hash": "21021d32f3ac",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13921121",
+  "type": "healthy_brain",
+  "input_hash": "0d1a26a77023",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13921126",
+  "type": "healthy_brain",
+  "input_hash": "ee1d535d670c",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13921195",
+  "type": "disease",
+  "input_hash": "42f2bd07d5c2",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13921327",
+  "type": "healthy_brain",
+  "input_hash": "365f69e2bd28",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13921369",
+  "type": "healthy_brain",
+  "input_hash": "e11287693b8e",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13921402",
+  "type": "disease",
+  "input_hash": "e635c053ce42",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13921420",
+  "type": "healthy_brain",
+  "input_hash": "09bd289f0b5b",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13921514",
+  "type": "noise",
+  "input_hash": "7b610bc60acf",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13921543",
+  "type": "healthy_brain",
+  "input_hash": "1d5508779c40",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13921584",
+  "type": "healthy_brain",
+  "input_hash": "04b9a53d0d74",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13921797",
+  "type": "disease",
+  "input_hash": "f079d198439b",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13921816",
+  "type": "healthy_brain",
+  "input_hash": "1e04e4974ee6",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13921840",
+  "type": "disease",
+  "input_hash": "ae208ee8a1c0",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13921906",
+  "type": "disease",
+  "input_hash": "b5c2ae210581",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13921923",
+  "type": "healthy_brain",
+  "input_hash": "df83bbcd0e54",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13922032",
+  "type": "disease",
+  "input_hash": "ebed8a2fbb2f",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13922066",
+  "type": "disease",
+  "input_hash": "539fe771b879",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13922120",
+  "type": "healthy_brain",
+  "input_hash": "f8b7e88d19b1",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13922128",
+  "type": "healthy_brain",
+  "input_hash": "a4c3ca00ca00",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13922138",
+  "type": "noise",
+  "input_hash": "b7804b38140f",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13922185",
+  "type": "healthy_brain",
+  "input_hash": "14a74e8a6c8d",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13922221",
+  "type": "disease",
+  "input_hash": "95ccd5412bc0",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13922277",
+  "type": "healthy_brain",
+  "input_hash": "c51e3fefb883",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13922355",
+  "type": "disease",
+  "input_hash": "82a254f3c44a",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13922462",
+  "type": "noise",
+  "input_hash": "cfb9a1010e70",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13922479",
+  "type": "healthy_brain",
+  "input_hash": "14af10754b20",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13922490",
+  "type": "clinical_trial",
+  "input_hash": "17baa6a9b2cf",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13922557",
+  "type": "healthy_brain",
+  "input_hash": "45449c2862a8",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13922634",
+  "type": "noise",
+  "input_hash": "8bde710eb810",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13922640",
+  "type": "technique",
+  "input_hash": "f6753158766a",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13922691",
+  "type": "noise",
+  "input_hash": "e91e4b95489c",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13922705",
+  "type": "healthy_brain",
+  "input_hash": "f7dc33ea9db4",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13922712",
+  "type": "disease",
+  "input_hash": "bfd7a1ce2935",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13922714",
+  "type": "technique",
+  "input_hash": "0a218055f574",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13922773",
+  "type": "noise",
+  "input_hash": "97f92a1dd537",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13922883",
+  "type": "healthy_brain",
+  "input_hash": "50cefc5fcb83",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13922885",
+  "type": "healthy_brain",
+  "input_hash": "59c94b88fa8e",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13922943",
+  "type": "disease",
+  "input_hash": "61b39863aaf9",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13922985",
+  "type": "noise",
+  "input_hash": "c8b09d7401c7",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13923106",
+  "type": "disease",
+  "input_hash": "5f86bff40720",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13923121",
+  "type": "healthy_brain",
+  "input_hash": "0f6c480288d4",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13923152",
+  "type": "noise",
+  "input_hash": "c6453714a686",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13923326",
+  "type": "noise",
+  "input_hash": "d94b59f690e2",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13923360",
+  "type": "noise",
+  "input_hash": "a734e88a3cf1",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13923575",
+  "type": "healthy_brain",
+  "input_hash": "e625ede80784",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13923576",
+  "type": "disease",
+  "input_hash": "25d5ccaaecc8",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13923590",
+  "type": "healthy_brain",
+  "input_hash": "c5dd38e112a4",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13923766",
+  "type": "clinical_trial",
+  "input_hash": "bba1c113bf27",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13923770",
+  "type": "technique",
+  "input_hash": "6f1beb6d76f4",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13923774",
+  "type": "healthy_brain",
+  "input_hash": "276d806af10b",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13923781",
+  "type": "healthy_brain",
+  "input_hash": "96c6c65a62c8",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13923894",
+  "type": "noise",
+  "input_hash": "76fb118858b9",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13923904",
+  "type": "noise",
+  "input_hash": "aa9ff0619ba1",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13923925",
+  "type": "healthy_brain",
+  "input_hash": "3abf1d65aa4f",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13923928",
+  "type": "disease",
+  "input_hash": "7037ce1aafe6",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13923937",
+  "type": "disease",
+  "input_hash": "8d23e86fb5d9",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13924019",
+  "type": "healthy_brain",
+  "input_hash": "f51c005ae5ad",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13924028",
+  "type": "noise",
+  "input_hash": "e2c9aa877415",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13924031",
+  "type": "disease",
+  "input_hash": "04c8e1f33b03",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13924042",
+  "type": "healthy_brain",
+  "input_hash": "2fdd97c12bee",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13924063",
+  "type": "disease",
+  "input_hash": "1cab7a0d441e",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13924112",
+  "type": "noise",
+  "input_hash": "655cf463e67d",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13924289",
+  "type": "disease",
+  "input_hash": "7037ce1aafe6",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13924370",
+  "type": "noise",
+  "input_hash": "655cf463e67d",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13924407",
+  "type": "healthy_brain",
+  "input_hash": "492651e2ab7d",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13924490",
+  "type": "disease",
+  "input_hash": "487519bb00f7",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13924523",
+  "type": "disease",
+  "input_hash": "d7e8b13e4408",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13924551",
+  "type": "healthy_brain",
+  "input_hash": "121cf8bde39f",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13924636",
+  "type": "disease",
+  "input_hash": "888ad61a83e1",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13924696",
+  "type": "healthy_brain",
+  "input_hash": "786ed5cae8c7",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13924837",
+  "type": "noise",
+  "input_hash": "07878fe57f5b",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13924866",
+  "type": "noise",
+  "input_hash": "1f73a350a6ab",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13924992",
+  "type": "noise",
+  "input_hash": "f63c085de254",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13925191",
+  "type": "healthy_brain",
+  "input_hash": "41921b2b7039",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13925345",
+  "type": "healthy_brain",
+  "input_hash": "53219beff2ec",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13925350",
+  "type": "healthy_brain",
+  "input_hash": "59c94b88fa8e",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13925781",
+  "type": "disease",
+  "input_hash": "ab2d89eea8f7",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13926157",
+  "type": "noise",
+  "input_hash": "e610d7bcc7fd",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13926569",
+  "type": "disease",
+  "input_hash": "4cf9ea408653",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:epmc:PMC:PMC13926937",
+  "type": "disease",
+  "input_hash": "52df3495a369",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
   "key": "study:pmid:31194412",
   "type": "noise",
   "input_hash": "380dfb8b3186",
@@ -170158,5 +172798,21 @@
   "prompt_version": "types-v1",
   "generator": "groq/qwen/qwen3.8-27b",
   "classified_at": "2026-12-30T18:03:53+00:00"
+ },
+ {
+  "key": "study:pmid:43259168",
+  "type": "noise",
+  "input_hash": "9c7940942e0b",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
+ },
+ {
+  "key": "study:pmid:43259170",
+  "type": "noise",
+  "input_hash": "3a589a14d9ac",
+  "prompt_version": "types-v1",
+  "generator": "groq/qwen/qwen3.8-27b",
+  "classified_at": "2026-12-31T14:35:18+00:00"
  }
 ]
