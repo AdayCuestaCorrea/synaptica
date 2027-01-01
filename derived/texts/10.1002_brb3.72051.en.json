@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1002/brb3.72051",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "85b75494d4527209",
+ "generated_at": "2027-01-01T15:38:24+00:00",
+ "word_count": 144,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers investigated whether the brain performs logical deduction, a process of deriving a conclusion from a premise and a conditional statement, separate from simple prediction, by recording brain electrical activity while participants were exposed to hidden logical premises in different reasoning scenarios.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Only the direct form of the valid inference produced a stronger late negative electrical signal in the frontocentral brain area compared to the invalid inference, and participants made speed judgments faster after this direct valid inference than after the invalid one.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Although no significant difference was found in late brain signals between direct and inverse forms of the reasoning task, this absence of difference limits how specific the observed brain effect is, even though it does not prove the process is direction-independent.",
+   "fact_ids": [
+    "f3",
+    "f6"
+   ]
+  },
+  {
+   "text": "The results suggest that this type of reasoning is a possible but incomplete example of a slow, logical deduction process.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2027-01-01T15:53:46+00:00"
+ }
+}

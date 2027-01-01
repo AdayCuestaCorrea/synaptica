@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1002/cbdv.72089",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "d37e8f4aca1c4942",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2027-01-01T15:27:06+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The research examined whether a specific natural compound called asacoumarin B could stop the spread of glioblastoma cells.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "Scientists isolated the compound from the plant Ferula szowitsiana and tested its effects on human brain tumor cells, measuring how well the cells survived, moved, stuck together, and broke down surrounding tissue.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "Computer simulations suggested that asacoumarin B was the strongest candidate because it interacted with eight specific enzymes, more than any other compound tested.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "Analysis of tumor samples showed that four specific enzymes (MMP2, MMP7, MMP9, and MMP14) were present at higher levels in glioblastoma.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "Computational models indicated that the compound binds stably to its target enzymes and has properties that allow it to cross the blood-brain barrier.",
+   "subject": "computational"
+  },
+  {
+   "id": "f6",
+   "statement": "When U-87 tumor cells were treated with the compound, their ability to move, invade tissue, stick to surfaces, and degrade gelatin was significantly reduced.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": []
+}

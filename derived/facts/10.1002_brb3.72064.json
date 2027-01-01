@@ -1,0 +1,41 @@
+{
+ "study_id": "10.1002/brb3.72064",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "05f5e2813ee884e4",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2027-01-01T15:25:03+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "This study is a secondary analysis of a clinical trial that looked for factors linked to functional recovery 90 days after a mild-to-moderate stroke in patients treated with either two or one antiplatelet drug.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The analysis included 2756 stroke patients, with 1431 receiving dual antiplatelet therapy and 1325 receiving single antiplatelet therapy.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Age and the initial stroke severity score were the only factors that consistently predicted the 90-day outcome for both treatment groups.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "While the models hinted at different factors for each group, the authors note these results were exploratory and formal tests did not confirm that the treatment type changed which factors were significant.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The prediction models developed in the study showed a moderate ability to distinguish between good and poor outcomes and performed well in internal checks.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote",
+  "quote not found verbatim in the source",
+  "quote not found verbatim in the source"
+ ]
+}

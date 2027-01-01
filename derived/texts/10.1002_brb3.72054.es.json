@@ -1,0 +1,55 @@
+{
+ "study_id": "10.1002/brb3.72054",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "450f5d067a3cef91",
+ "generated_at": "2027-01-01T15:40:27+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores midieron la actividad cerebral en humanos mediante una técnica óptica no invasiva que rastrea los cambios en los niveles de oxígeno en la sangre.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Ambos estilos de lectura modificados mostraron una conectividad funcional más débil, es decir, menor coordinación en la actividad entre dos regiones, en distintas áreas cerebrales en comparación con la lectura estándar.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Además, los participantes exhibieron menos expresiones faciales neutras y más rostros con aspecto de sorpresa al leer con errores ortográficos o resaltados, en contraste con la lectura normal.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "Sin embargo, los cambios en la forma en que las regiones cerebrales colaboraban no coincidían con la capacidad de los participantes para recordar el texto.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "Los autores señalan que los cambios observados en la conectividad cerebral no fueron lo suficientemente robustos estadísticamente como para considerarse resultados definitivos.",
+   "fact_ids": [
+    "f3"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2027-01-01T15:54:46+00:00"
+ }
+}

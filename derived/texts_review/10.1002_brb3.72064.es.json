@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1002/brb3.72064",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "67d9894e9a49db52",
+ "generated_at": "2027-01-01T15:44:31+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 1: words not in the Spanish dictionary ['antiplaquetario']",
+  "sentence 2: words not in the Spanish dictionary ['antiplaquetaria', 'antiplaquetaria']"
+ ],
+ "sentences": [
+  {
+   "text": "Este análisis secundario de un ensayo clínico examinó los factores asociados con la recuperación funcional 90 días después de un ictus leve a moderado en pacientes que recibían dos o un solo fármaco antiplaquetario.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "La cohorte estaba compuesta por 2756 pacientes con ictus, de los cuales 1431 fueron asignados a terapia antiplaquetaria dual y 1325 a terapia antiplaquetaria simple.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "La edad y la puntuación inicial de gravedad del ictus fueron los únicos factores que predijeron de forma consistente el resultado a los 90 días en ambos grupos de tratamiento.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Aunque los modelos sugerían factores diferentes para cada grupo, los autores señalaron que estos resultados eran exploratorios y que las pruebas formales no confirmaron que el tipo de tratamiento cambiara qué factores eran significativos.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "Los modelos de predicción demostraron una capacidad moderada para distinguir entre resultados buenos y malos, y rindieron bien en las comprobaciones internas.",
+   "fact_ids": [
+    "f5"
+   ]
+  }
+ ],
+ "rechecked_at": "2027-01-01T15:53:43+00:00"
+}

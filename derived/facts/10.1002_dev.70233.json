@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1002/dev.70233",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "474d448d15fd5342",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2027-01-01T15:31:14+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study investigated how a combination of maternal sleep issues and depression during pregnancy relates to cortisol levels in newborns.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The research included 105 pregnant women who reported on their sleep and mood at three points during their pregnancy.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Hair samples were taken from the babies about two days after they were born to measure their hormone levels.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Neither sleep problems nor depression alone were linked to the babies' cortisol levels, but the two factors together showed a connection.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "Mothers who had higher depression symptoms and went to bed and woke up later in the first half of pregnancy had babies with lower cortisol levels.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "The link between maternal symptoms and baby cortisol was not found when looking at the later stages of pregnancy.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "Low levels of cortisol in newborns are associated with negative birth results such as being born too early or having a low weight.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

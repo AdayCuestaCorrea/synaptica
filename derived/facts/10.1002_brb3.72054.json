@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1002/brb3.72054",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "f7abd1cb1c3d1c48",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2027-01-01T15:22:56+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Brain activity was measured using a non-invasive optical technique that tracks changes in blood oxygen levels.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Both modified reading styles showed weaker connections between different brain regions than standard reading did.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The authors note that the observed changes in brain connectivity were not statistically robust enough to be considered definitive results.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The changes in how brain regions worked together did not match up with how well participants remembered the text.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "Participants showed fewer neutral facial expressions and more surprised-looking faces when reading with misspellings or highlighting compared to normal reading.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote",
+  "quote not found verbatim in the source",
+  "quote not found verbatim in the source",
+  "quote not found verbatim in the source"
+ ]
+}

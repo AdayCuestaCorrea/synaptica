@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1002/brb3.72071",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "718c10ea5d8c84e3",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2027-01-01T15:26:05+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study validated gene expression findings using blood samples from eight patients with ischemic stroke and eight healthy controls.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Researchers used a PC12 cell model subjected to oxygen-glucose deprivation and reoxygenation, applying lentivirus to reduce LDHA levels.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "In the human blood samples, the mRNA levels of both LDHA and ACSL4 were significantly higher in ischemic stroke patients than in controls.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Reducing LDHA in the injured cells improved their survival, boosted antioxidant markers, and lowered signs of ferroptosis such as iron accumulation.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "The injury treatment increased lactylation and ACSL4 protein levels, effects that were amplified by lactate and blocked by the glycolysis inhibitor 2-DG.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "Knocking down LDHA lowered ACSL4 protein expression and reduced cell death caused by the injury model.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f7",
+   "statement": "The study suggests the LDHA/lactate axis may control ACSL4 lactylation, but this specific link was not directly tested when LDHA was knocked down.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": [
+  "statement copies the source wording"
+ ]
+}

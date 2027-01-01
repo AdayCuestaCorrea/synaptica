@@ -1,0 +1,57 @@
+{
+ "study_id": "10.1002/acm2.70958",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "2f051adb52182545",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2027-01-01T15:19:39+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study aimed to create a web-based tool that turns raw MRI data into clinical reports and to test its AI interpretation feature using expert feedback.",
+   "subject": "computational"
+  },
+  {
+   "id": "f2",
+   "statement": "The researchers analyzed diffusion-weighted MRI scans from nine patients with glioblastoma, who were each imaged four or five times on a 1.5-tesla MRI-guided radiation machine.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The software uses deep learning to fix image distortions and noise, calculates specific diffusion metrics, and includes an AI agent that searches a library of scientific papers to write the report.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "A medical physicist and a doctor separately scored the generated reports on a 1-to-5 scale based on the logic of the reasoning, the quality of the citations, and the overall usefulness for clinical care.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "Out of 54 total scores given, the average rating was 4.65, and 93% of the individual scores were 4 or higher.",
+   "subject": "computational"
+  },
+  {
+   "id": "f6",
+   "statement": "The average scores were 4.6 for reasoning, 4.5 for citations, and 4.8 for utility, with the two experts agreeing within one point on 85% of the comparisons.",
+   "subject": "computational"
+  },
+  {
+   "id": "f7",
+   "statement": "The physician gave a score of 3 or lower to at least one aspect of three out of the nine patient reports.",
+   "subject": "humans"
+  },
+  {
+   "id": "f8",
+   "statement": "Specific errors included the AI guessing treatment timelines from general literature rather than the patient's own records, misreading technical labels, and making suggestions without citing sources.",
+   "subject": "computational"
+  },
+  {
+   "id": "f9",
+   "statement": "The authors note that this pilot study only measures how good the reports seem to experts and does not prove the system is diagnostically accurate.",
+   "subject": "computational"
+  }
+ ],
+ "rejected": []
+}

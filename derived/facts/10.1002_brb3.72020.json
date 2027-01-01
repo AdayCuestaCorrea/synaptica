@@ -1,0 +1,44 @@
+{
+ "study_id": "10.1002/brb3.72020",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "7350cf5e35d9bfcd",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2027-01-01T15:20:51+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study was a randomized controlled trial that included 60 people with Bell's facial palsy.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The main measure of success was the House-Brackmann Grading Scale score recorded after 4 weeks.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The group receiving both acupuncture and magnetic stimulation showed significantly larger improvements on all three clinical scales than the group receiving acupuncture alone.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "The overall response rate was 96.67% in the combined treatment group and 90.0% in the acupuncture-only group.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "The authors suggest that adding magnetic stimulation to acupuncture may enhance facial nerve recovery and improve symptoms compared to acupuncture plus medication.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "No significant adverse events were observed, which suggests the magnetic stimulation may be a safe and potentially effective addition to treatment.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "statement copies the source wording"
+ ]
+}

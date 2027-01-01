@@ -1,0 +1,55 @@
+{
+ "study_id": "10.1002/brb3.72063",
+ "lang": "es",
+ "status": "rejected_by_judge",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "6469f46ae683e911",
+ "generated_at": "2027-01-01T15:42:28+00:00",
+ "word_count": null,
+ "problems": [
+  "judge: Misdescribes delayed cerebral ischemia as a type of brain swelling"
+ ],
+ "sentences": [
+  {
+   "text": "Los investigadores desarrollaron una herramienta clínica para estimar la recuperación tras una hemorragia cerebral específica, analizando los registros de 311 pacientes tratados en un hospital durante cuatro años.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Mediante métodos estadísticos para identificar los factores asociados a una recuperación deficiente, el modelo final incorporó la gravedad de la hemorragia, la hipertensión, un tipo específico de edema cerebral y una medida de la glucosa en el líquido cefalorraquídeo.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "La herramienta demostró una buena precisión tanto en el grupo de desarrollo como en el de prueba, con probabilidades de recuperación previstas que coincidían razonablemente bien con los resultados reales.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "Si bien los autores sugieren que la herramienta podría ayudar a identificar a los pacientes con mayor riesgo de resultados adversos, señalan que requiere pruebas en grupos de pacientes más grandes y diversos, en distintos hospitales, antes de su uso generalizado.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": false,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": false,
+  "reason": "Misdescribes delayed cerebral ischemia as a type of brain swelling",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2027-01-01T15:54:46+00:00"
+ }
+}

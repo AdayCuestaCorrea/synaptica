@@ -1,0 +1,44 @@
+{
+ "study_id": "10.1002/cns.71374",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "969a435145da8f48",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2027-01-01T15:30:12+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used a mouse model of depression created by restraining the animals for 21 days.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Chronic stress caused the mice to show signs of behavioral despair and lowered the natural firing rate of neurons in the ventral premammillary nucleus.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Turning on specific dopamine transporter-expressing neurons with light reversed the stress-induced despair, while turning them off with a chemical tool made the despair worse under mild stress.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "Activating the connection between these two brain areas reduced despair-like behavior, while destroying this connection made the stress-induced despair worse.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "Tests of movement in an open field showed that the changes in behavior were not caused by differences in how much the mice moved around.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "The study concludes that this specific brain circuit controls stress-induced despair-like behaviors in both directions.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": [
+  "statement copies the source wording"
+ ]
+}

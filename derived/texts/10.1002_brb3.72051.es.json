@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1002/brb3.72051",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "85b75494d4527209",
+ "generated_at": "2027-01-01T15:38:24+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores exploraron si el cerebro realiza deducción lógica, un proceso que consiste en derivar una conclusión a partir de una premisa y una afirmación condicional, de forma independiente a la simple predicción, registrando la actividad eléctrica cerebral mientras los participantes se exponían a premisas lógicas ocultas en distintos escenarios de razonamiento.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Solo la forma directa de la inferencia válida generó una señal eléctrica negativa tardía más intensa en la región frontocentral del cerebro en comparación con la inferencia inválida, y los participantes realizaron los juicios de velocidad más rápido tras esta inferencia válida directa que tras la inválida.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Aunque no se encontraron diferencias significativas en las señales cerebrales tardías entre las formas directa e inversa de la tarea de razonamiento, esta ausencia de diferencia limita la especificidad del efecto cerebral observado, aunque no demuestra que el proceso sea independiente de la dirección.",
+   "fact_ids": [
+    "f3",
+    "f6"
+   ]
+  },
+  {
+   "text": "Los resultados sugieren que este tipo de razonamiento constituye un ejemplo posible, pero incompleto, de un proceso de deducción lógica lenta.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2027-01-01T15:53:46+00:00"
+ }
+}

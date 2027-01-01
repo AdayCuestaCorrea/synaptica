@@ -1,0 +1,48 @@
+{
+ "study_id": "10.1002/cbdv.72089",
+ "lang": "en",
+ "status": "rejected_by_judge",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "304fc65f5590b627",
+ "generated_at": "2027-01-01T15:50:39+00:00",
+ "word_count": 109,
+ "problems": [
+  "judge: Summary claims inhibition of cell survival, which is not reported in the abstract."
+ ],
+ "sentences": [
+  {
+   "text": "Researchers isolated asacoumarin B from the plant Ferula szowitsiana to test whether this natural compound could inhibit the survival, movement, and tissue degradation of human glioblastoma cells.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Computer simulations identified asacoumarin B as the strongest candidate because it interacted with eight specific enzymes, a finding supported by tumor sample analysis showing elevated levels of four of those enzymes, including MMP2, MMP7, MMP9, and MMP14.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "While computational models indicated the compound binds stably to its targets and can cross the blood-brain barrier, treatment of U-87 tumor cells resulted in a significant reduction in their ability to move, invade tissue, stick to surfaces, and degrade gelatin.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": false,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": false,
+  "reason": "Summary claims inhibition of cell survival, which is not reported in the abstract.",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2027-01-01T15:55:47+00:00"
+ }
+}

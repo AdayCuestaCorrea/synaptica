@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1002/brb3.72071",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "627eae92f7cd67ac",
+ "generated_at": "2027-01-01T15:48:36+00:00",
+ "word_count": 134,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "In a study validating gene expression using blood samples from eight ischemic stroke patients and eight healthy controls, researchers found that mRNA levels of both LDHA and ACSL4 were significantly higher in the patient group.",
+   "fact_ids": [
+    "f1",
+    "f3"
+   ]
+  },
+  {
+   "text": "Using a PC12 cell model subjected to oxygen-glucose deprivation and reoxygenation, the team observed that the injury treatment increased lactylation and ACSL4 protein levels, effects that were amplified by lactate and blocked by the glycolysis inhibitor 2-DG.",
+   "fact_ids": [
+    "f2",
+    "f5"
+   ]
+  },
+  {
+   "text": "When lentivirus was applied to reduce LDHA levels in these injured cells, ACSL4 protein expression lowered, which improved cell survival, boosted antioxidant markers, and reduced signs of ferroptosis such as iron accumulation.",
+   "fact_ids": [
+    "f4",
+    "f6"
+   ]
+  },
+  {
+   "text": "The authors suggest the LDHA/lactate axis may control ACSL4 lactylation, although this specific link was not directly tested when LDHA was knocked down.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2027-01-01T15:55:46+00:00"
+ }
+}

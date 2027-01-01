@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1002/brb3.72071",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "627eae92f7cd67ac",
+ "generated_at": "2027-01-01T15:48:36+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "En un estudio que validó la expresión génica mediante muestras de sangre de ocho pacientes con ictus isquémico y ocho controles sanos, los investigadores observaron que los niveles de ARNm de LDHA y ACSL4 eran significativamente más altos en el grupo de pacientes.",
+   "fact_ids": [
+    "f1",
+    "f3"
+   ]
+  },
+  {
+   "text": "Utilizando un modelo de células PC12 sometidas a privación de oxígeno-glucosa y reoxigenación, el equipo constató que el tratamiento de lesión aumentaba la lactilación y los niveles de proteína ACSL4, efectos que se amplificaban con el lactato y se bloqueaban con el inhibidor de la glucólisis 2-DG.",
+   "fact_ids": [
+    "f2",
+    "f5"
+   ]
+  },
+  {
+   "text": "Al aplicar un lentivirus para reducir los niveles de LDHA en estas células lesionadas, la expresión de la proteína ACSL4 disminuyó, lo que mejoró la supervivencia celular, potenció los marcadores antioxidantes y redujo las señales de ferroptosis, como la acumulación de hierro.",
+   "fact_ids": [
+    "f4",
+    "f6"
+   ]
+  },
+  {
+   "text": "Los autores sugieren que el eje LDHA/lactato podría regular la lactilación de ACSL4, aunque este vínculo específico no se probó directamente al silenciar LDHA.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2027-01-01T15:55:46+00:00"
+ }
+}

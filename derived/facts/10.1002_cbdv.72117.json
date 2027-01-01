@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1002/cbdv.72117",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "a916ca0d64e1df72",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2027-01-01T15:28:09+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used computational methods, specifically network pharmacology and molecular docking, to analyze the potential mechanisms of Typhonium trilobatum tuber extract in Alzheimer's disease.",
+   "subject": "computational"
+  },
+  {
+   "id": "f2",
+   "statement": "Researchers identified bioactive compounds in the plant extract using gas chromatography-mass spectrometry and liquid chromatography-mass spectrometry after extracting them with ethanol.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "Computer databases were used to predict which genes the plant compounds might interact with and to compile a list of genes associated with Alzheimer's disease.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "Molecular docking simulations were performed to visualize how the key chemical compounds fit into specific protein structures associated with the disease.",
+   "subject": "computational"
+  },
+  {
+   "id": "f5",
+   "statement": "The analysis found that the extract contains bioactive components such as sespendole and leuconicine.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f6",
+   "statement": "The network analysis identified 25 key genes, including AKT1 and APP, which are linked to pathways involved in neuroprotection, signaling, metabolism, and cell death.",
+   "subject": "computational"
+  },
+  {
+   "id": "f7",
+   "statement": "The study suggests that several compounds in the extract may interact with Alzheimer's-related targets, but the authors state that these findings require further experimental validation.",
+   "subject": "computational"
+  }
+ ],
+ "rejected": []
+}

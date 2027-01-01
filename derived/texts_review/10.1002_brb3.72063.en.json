@@ -1,0 +1,55 @@
+{
+ "study_id": "10.1002/brb3.72063",
+ "lang": "en",
+ "status": "rejected_by_judge",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "6469f46ae683e911",
+ "generated_at": "2027-01-01T15:42:28+00:00",
+ "word_count": 112,
+ "problems": [
+  "judge: Misdescribes delayed cerebral ischemia as a type of brain swelling"
+ ],
+ "sentences": [
+  {
+   "text": "Researchers developed a clinical tool to estimate recovery after a specific brain bleed by analyzing records from 311 patients treated at one hospital over four years.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Using statistical methods to identify factors linked to poor recovery, the final model incorporated bleed severity, high blood pressure, a specific type of brain swelling, and a spinal fluid blood sugar measure.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "The tool demonstrated good accuracy in both the development and testing groups, with predicted recovery chances matching actual outcomes reasonably well.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  },
+  {
+   "text": "While the authors suggest the tool could help identify patients at higher risk of bad outcomes, they note it requires testing in larger, more diverse patient groups at different hospitals before wide use.",
+   "fact_ids": [
+    "f7",
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": false,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": false,
+  "reason": "Misdescribes delayed cerebral ischemia as a type of brain swelling",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2027-01-01T15:54:46+00:00"
+ }
+}

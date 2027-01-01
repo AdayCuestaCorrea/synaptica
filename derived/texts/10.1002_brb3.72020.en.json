@@ -1,0 +1,51 @@
+{
+ "study_id": "10.1002/brb3.72020",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "f6f88677216e22b0",
+ "generated_at": "2027-01-01T15:36:22+00:00",
+ "word_count": 92,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "A randomized controlled trial evaluated the effects of combining acupuncture with magnetic stimulation in 60 people diagnosed with Bell's facial palsy.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "The primary outcome was the House-Brackmann Grading Scale score, a standardized measure of facial nerve function, recorded after four weeks.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Participants receiving both treatments showed significantly larger improvements on all three clinical scales than those receiving acupuncture alone, with an overall response rate of 96.67% compared to 90.0%.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "The authors suggest that adding magnetic stimulation may enhance facial nerve recovery and improve symptoms, noting that no significant adverse events were observed.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2027-01-01T15:53:45+00:00"
+ }
+}

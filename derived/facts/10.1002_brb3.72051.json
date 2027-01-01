@@ -1,0 +1,47 @@
+{
+ "study_id": "10.1002/brb3.72051",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "50fd0acffdab2838",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2027-01-01T15:21:53+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The researchers investigated if the brain performs logical deduction of a conclusion from a premise and a conditional statement, separate from simple prediction.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "The study recorded brain electrical activity while participants were exposed to hidden logical premises in different reasoning scenarios.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "No significant difference was found in late brain signals between direct and inverse forms of the reasoning task, though this does not prove the process is direction-independent.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Only the direct form of the valid inference produced a stronger late negative electrical signal in the frontocentral brain area compared to the invalid inference.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "Participants made speed judgments faster after the direct valid inference than after the invalid inference.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "The lack of difference between the inverse valid and invalid forms in the late time window limits how specific the observed brain effect is.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "The results suggest that this type of reasoning is a possible but incomplete example of a slow, logical deduction process.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

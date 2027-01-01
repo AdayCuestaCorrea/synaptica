@@ -1,0 +1,50 @@
+{
+ "study_id": "10.1002/acm2.70958",
+ "lang": "en",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "2a5a3848c13b9844",
+ "generated_at": "2027-01-01T15:34:20+00:00",
+ "word_count": 158,
+ "problems": [
+  "sentence 3: says 'causal' but no cited fact does",
+  "sentence 5: drops the caution of its facts (may, suggests, possibly…)"
+ ],
+ "sentences": [
+  {
+   "text": "Researchers developed a web-based tool to convert diffusion-weighted MRI data from nine glioblastoma patients into clinical reports, testing its AI interpretation feature with expert feedback.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "The software employs deep learning to correct image distortions and noise, calculates specific diffusion metrics, and utilizes an AI agent that searches a scientific paper library to draft the report.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "A medical physicist and a doctor independently rated the generated reports on a 1-to-5 scale, resulting in an average score of 4.65 across 54 total evaluations, with 93% of individual scores reaching 4 or higher.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Average ratings were 4.6 for reasoning, 4.5 for citations, and 4.8 for utility, while the physician assigned a score of 3 or lower to at least one aspect of three out of the nine patient reports.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "Specific errors included the AI guessing treatment timelines from general literature rather than patient records, and the authors note this pilot study does not prove the system is diagnostically accurate.",
+   "fact_ids": [
+    "f8",
+    "f9"
+   ]
+  }
+ ]
+}

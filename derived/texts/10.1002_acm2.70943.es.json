@@ -1,0 +1,52 @@
+{
+ "study_id": "10.1002/acm2.70943",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "f5a6585ca7695d2f",
+ "generated_at": "2027-01-01T15:33:17+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores desarrollaron un modelo de aprendizaje profundo de dos pasos para sintetizar mapas de materiales de TC de conteo de fotones a partir de imágenes de TC estándar, utilizando 2500 cortes abdominales de TC de 30 pacientes y 2500 cortes de TC de conteo de fotones de 8 pacientes.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "La primera etapa empleó un modelo de difusión para generar imágenes de TC estándar a partir de imágenes de TC de conteo de fotones, creando así un conjunto de entrenamiento.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "El análisis mostró que las imágenes monoenergéticas virtuales predichas coincidían con las imágenes de referencia en densidad general y estructura anatómica, mientras que las pruebas con imágenes reales de TC estándar indicaron que las imágenes generadas conservaban los detalles anatómicos y mejoraban la nitidez de los bordes.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Este método ofrece una vía para sintetizar imágenes de materiales de TC de conteo de fotones a partir de TC estándar sin necesidad de pares de imágenes emparejadas, lo que podría proporcionar grandes cantidades de datos sintéticos para el desarrollo de algoritmos en contextos donde los datos reales son escasos.",
+   "fact_ids": [
+    "f6",
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2027-01-01T15:53:45+00:00"
+ }
+}

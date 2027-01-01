@@ -1,0 +1,32 @@
+{
+ "study_id": "10.1002/cne.70231",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "82919b56926c3a8f",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2027-01-01T15:29:11+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used a new method that combines two types of transsynaptic tracing to map two-step connections between the cerebellar nuclei and the ventral tegmental area.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "The tracing revealed that nearly 30 different brain regions contain cells that serve as intermediaries between the cerebellar nuclei and the ventral tegmental area.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "The researchers made specific intermediate cells in the periaqueductal gray glow with a calcium sensor and recorded their activity in awake, moving mice using a portable microscope.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "The results show that this tracing technique can identify intermediate brain hubs by looking at both their physical connections and their activity.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

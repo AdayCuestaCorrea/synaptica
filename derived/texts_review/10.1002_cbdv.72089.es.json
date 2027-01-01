@@ -1,0 +1,48 @@
+{
+ "study_id": "10.1002/cbdv.72089",
+ "lang": "es",
+ "status": "rejected_by_judge",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "304fc65f5590b627",
+ "generated_at": "2027-01-01T15:50:39+00:00",
+ "word_count": null,
+ "problems": [
+  "judge: Summary claims inhibition of cell survival, which is not reported in the abstract."
+ ],
+ "sentences": [
+  {
+   "text": "Los investigadores aislaron asacoumarina B de la planta Ferula szowitsiana para comprobar si este compuesto natural podía inhibir la supervivencia, el movimiento y la degradación del tejido de las células de glioblastoma humano.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Las simulaciones por ordenador identificaron la asacoumarina B como la candidata más prometedora, ya que interactuaba con ocho enzimas específicas, un hallazgo respaldado por el análisis de muestras tumorales que mostraba niveles elevados de cuatro de esas enzimas, entre ellas MMP2, MMP7, MMP9 y MMP14.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Si bien los modelos computacionales indicaban que el compuesto se une de forma estable a sus dianas y puede cruzar la barrera hematoencefálica, el tratamiento de las células tumorales U-87 provocó una reducción significativa en su capacidad para moverse, invadir tejido, adherirse a superficies y degradar gelatina.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": false,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": false,
+  "reason": "Summary claims inhibition of cell survival, which is not reported in the abstract.",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2027-01-01T15:55:47+00:00"
+ }
+}

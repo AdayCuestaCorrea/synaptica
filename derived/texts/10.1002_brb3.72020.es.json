@@ -1,0 +1,51 @@
+{
+ "study_id": "10.1002/brb3.72020",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "f6f88677216e22b0",
+ "generated_at": "2027-01-01T15:36:22+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Un ensayo clínico aleatorizado y controlado evaluó los efectos de combinar acupuntura con estimulación magnética en 60 personas diagnosticadas con parálisis facial de Bell.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "El resultado primario fue la puntuación en la Escala de Clasificación de House-Brackmann, una medida estandarizada de la función del nervio facial, registrada tras cuatro semanas.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Los participantes que recibieron ambos tratamientos mostraron mejoras significativamente mayores en las tres escalas clínicas que quienes solo recibieron acupuntura, con una tasa de respuesta global del 96,67 % frente al 90,0 %.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Los autores sugieren que añadir la estimulación magnética podría mejorar la recuperación del nervio facial y aliviar los síntomas, señalando que no se observaron eventos adversos significativos.",
+   "fact_ids": [
+    "f5",
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2027-01-01T15:53:45+00:00"
+ }
+}

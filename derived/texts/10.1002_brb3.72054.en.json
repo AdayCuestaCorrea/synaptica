@@ -1,0 +1,55 @@
+{
+ "study_id": "10.1002/brb3.72054",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "450f5d067a3cef91",
+ "generated_at": "2027-01-01T15:40:27+00:00",
+ "word_count": 104,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers measured brain activity in humans using a non-invasive optical technique that tracks changes in blood oxygen levels.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Both modified reading styles showed weaker functional connectivity, how much the activity of two regions moves together, between different brain regions than standard reading did.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Participants also displayed fewer neutral facial expressions and more surprised-looking faces when reading with misspellings or highlighting compared to normal reading.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "However, the changes in how brain regions worked together did not match up with how well participants remembered the text.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "The authors note that the observed changes in brain connectivity were not statistically robust enough to be considered definitive results.",
+   "fact_ids": [
+    "f3"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2027-01-01T15:54:46+00:00"
+ }
+}
