@@ -1,0 +1,32 @@
+{
+ "study_id": "10.1016/j.intimp.2026.117843",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "63af1082fb53ce1e",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2027-01-02T14:06:10+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "In a cell line of mouse microglia, short-term exposure to a lab-made version of the ApoE4 protein raised the levels of genes for inflammatory signals and increased the amount of fluorescent particles the cells held onto.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "A version of the protein missing its tail end caused a weaker inflammatory gene response than the full protein, though it still partly increased particle retention.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "In mice, injecting the protein into the hippocampus was linked to shorter microglial branches, more retained cell debris, fewer neurons in specific brain areas, and changes in behavior.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "The authors note that the role of the protein's tail needs more testing and that because other ApoE types were not used as comparisons, they cannot say if the effects are unique to ApoE4.",
+   "subject": "other"
+  }
+ ],
+ "rejected": []
+}

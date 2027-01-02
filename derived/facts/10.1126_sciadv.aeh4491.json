@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1126/sciadv.aeh4491",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "1d762bbe3f02f3b5",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2027-01-02T13:55:51+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study examined how different groups of corticotropin-releasing hormone neurons behave during varying levels of threat.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "Neurons in the central amygdala that release corticotropin-releasing hormone were found to promote freezing behavior when the threat is severe.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Neurons in the anterodorsal bed nucleus of the stria terminalis that release corticotropin-releasing hormone reduce freezing by sending signals to serotonin-producing cells in the dorsal raphe nucleus.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "The reduction in freezing is carried out by a specific pathway connecting the bed nucleus of the stria terminalis, the dorsal raphe nucleus, and the anterior ventral periaqueductal gray.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "Short bursts of serotonin released in the anterior ventral periaqueductal gray act as a timed cue that helps end the freezing response.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "The results point to a dedicated neural system that uses patterned serotonin signals to switch between different defensive behaviors.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

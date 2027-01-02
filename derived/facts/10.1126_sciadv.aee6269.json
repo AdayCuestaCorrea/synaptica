@@ -1,0 +1,37 @@
+{
+ "study_id": "10.1126/sciadv.aee6269",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "368a936036c56d08",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2027-01-02T13:51:44+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study found that amyloid-beta peptides activate a specific type of adrenaline receptor that is physically linked to a calcium channel called CaV1.2.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f2",
+   "statement": "In laboratory cultures of brain tissue, the presence of amyloid-beta caused these calcium channels to become more active within minutes, leading to the movement of specific glutamate receptors.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "This rapid change in receptor activity was shown to weaken a form of long-term memory strengthening in thin slices of the hippocampus.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "Over a longer period, this process resulted in the physical breakdown of connections between neurons and the death of nerve cells.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "When researchers used specific tools to block this chain of events, they were able to stop the damage to the synapses and the death of the neurons.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": []
+}

@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1126/sciadv.aef8487",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "e84fb4a44f6eb199",
+ "generated_at": "2027-01-02T14:13:18+00:00",
+ "word_count": 108,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers used computer simulations to model how developing nerve fibers react to the physical stress caused by the brain's folded surface.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "The study found that physical forces are a key factor in creating short nerve links, specifically the U-shaped fibers that connect nearby areas of the brain's outer layer.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "These findings indicate that the growth and direction of these nerve fibers are likely guided by local physical signals, which helps organize the short-distance pathways.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "The simulation results were backed up by brain scans and tissue samples from living subjects, which explain why nerve connections are more common between the brain's ridges than in the valleys or across them.",
+   "fact_ids": [
+    "f4"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2027-01-02T14:27:40+00:00"
+ }
+}

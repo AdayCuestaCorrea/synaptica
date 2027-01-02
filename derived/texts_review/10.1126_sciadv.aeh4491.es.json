@@ -1,0 +1,48 @@
+{
+ "study_id": "10.1126/sciadv.aeh4491",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "286f32f783eb487c",
+ "generated_at": "2027-01-02T14:15:21+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 3: words not in the Spanish dictionary ['periacueductal']",
+  "sentence 4: words not in the Spanish dictionary ['periacueductal']"
+ ],
+ "sentences": [
+  {
+   "text": "Los investigadores estudiaron cómo funcionan distintas poblaciones de neuronas de la hormona liberadora de corticotropina, un neuropéptido implicado en las respuestas al estrés, ante diferentes niveles de amenaza en animales.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Concretamente, se observó que las neuronas de la amígdala central que liberan esta hormona promueven el comportamiento de inmovilidad cuando la amenaza es grave.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "En cambio, las neuronas del núcleo del lecho estriado terminal anterodorsal reducen la inmovilidad enviando señales a las células productoras de serotonina en el núcleo del rafe dorsal, un proceso mediado por una vía que conecta esta región con la sustancia gris periacueductal ventral anterior.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Las ráfagas breves de serotonina liberadas en la sustancia gris periacueductal ventral anterior actúan como una señal temporalizada que ayuda a poner fin a la respuesta de inmovilidad.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "Estos resultados apuntan a un sistema neural dedicado que utiliza señales de serotonina con patrones específicos para alternar entre diferentes comportamientos defensivos.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "rechecked_at": "2027-01-02T14:27:37+00:00"
+}

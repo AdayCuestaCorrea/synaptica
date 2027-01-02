@@ -1,0 +1,56 @@
+{
+ "study_id": "10.1126/sciadv.aeh4491",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "286f32f783eb487c",
+ "generated_at": "2027-01-02T14:15:21+00:00",
+ "word_count": 126,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers investigated how distinct populations of corticotropin-releasing hormone neurons, a neuropeptide involved in stress responses, function during varying levels of threat in animals.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Specifically, neurons in the central amygdala that release this hormone were found to promote freezing behavior when the threat is severe.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "In contrast, neurons in the anterodorsal bed nucleus of the stria terminalis reduce freezing by sending signals to serotonin-producing cells in the dorsal raphe nucleus, a process carried out by a pathway connecting this region to the anterior ventral periaqueductal gray.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "Short bursts of serotonin released in the anterior ventral periaqueductal gray act as a timed cue that helps end the freezing response.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "These results point to a dedicated neural system that uses patterned serotonin signals to switch between different defensive behaviors.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2027-01-02T14:28:39+00:00"
+ }
+}

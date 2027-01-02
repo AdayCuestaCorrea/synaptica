@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1126/sciadv.aef0968",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "d5701fe5c0170603",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2027-01-02T13:52:46+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study examined the role of brainstem neurons that produce the peptide enkephalin in controlling breathing.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "These neurons fire in a regular pattern during normal breathing and become more active during fast breathing caused by behavior or pain.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Different groups of these neurons, some releasing glutamate and others GABA, adjust the breathing rhythm in opposite directions.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "The same neurons that make enkephalin also contain high levels of the mu opioid receptor, often within the same cell.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "Blocking the production of enkephalin or the opioid receptors did not significantly change how these neurons control breathing.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "The study suggests that the glutamate and GABA signals from these neurons are key to breathing, while the opioid system may be a backup pathway used only in specific situations.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

@@ -1,0 +1,58 @@
+{
+ "study_id": "epmc:PMC:PMC13932427",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "1be3b61aae6d6738",
+ "generated_at": "2027-01-02T14:23:32+00:00",
+ "word_count": 134,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Building on prior work linking the Ptchd1 gene to autism spectrum disorder in people, researchers tagged this gene in male and female mice to locate its protein.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "They found the protein concentrated at membrane contact sites, which are specific junctions between the endoplasmic reticulum and the cell membrane that control local calcium and lipid signals.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "In living animals, Ptchd1 co-localized with known components of these sites, including Kv2.1, ryanodine receptors, VAPs, and SK channels, which are potassium channels activated by calcium.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "When the gene was removed, thalamic reticular and cholinergic neurons, both of which normally express high levels of the protein, exhibited a shared defect in their after-hyperpolarization response.",
+   "fact_ids": [
+    "f6"
+   ]
+  },
+  {
+   "text": "The authors suggest that these membrane contact points are a key area where the Ptchd1 protein works to regulate neuron activity.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2027-01-02T14:28:41+00:00"
+ }
+}

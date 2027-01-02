@@ -1,0 +1,50 @@
+{
+ "study_id": "10.1126/sciadv.aej8632",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "560f5ae33a00d6d9",
+ "generated_at": "2027-01-02T14:18:25+00:00",
+ "word_count": 99,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers investigated the function of specific glutamate receptors in a defined brain region using rodent models equipped with drug blockers and a genetic knockout.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "The study indicated that these receptors are likely constantly active, situated primarily outside main synaptic sites, and assist cells in transmitting electrical signals.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Particular neural activity patterns triggered a persistent strengthening of signal transmission in the hippocampus, a process the authors suggest is driven by receptors moving laterally within the membrane.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "When the specific receptor subunit was eliminated, the animals exhibited difficulties with spatial memory while their capacity to identify new objects stayed the same.",
+   "fact_ids": [
+    "f5"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2027-01-02T14:28:40+00:00"
+ }
+}

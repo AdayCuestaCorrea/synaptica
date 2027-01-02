@@ -1,0 +1,57 @@
+{
+ "study_id": "epmc:PMC:PMC13932463",
+ "status": "ok",
+ "abstract_from": "europepmc",
+ "abstract_hash": "b9b66e94790770d8",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2027-01-02T14:00:59+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used a longitudinal design to compare 40 healthy controls with 80 patients before surgery and 35 patients after surgery, including 30 pairs who were scanned at both time points.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Researchers combined resting-state fMRI and diffusion MRI data using specific mathematical models to measure how brain structure and function were disconnected.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "Before surgery, patients showed significant structural differences compared to healthy controls in 68 out of 200 brain regions, spread across all seven major brain networks.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "Among the 23 patients who had valid data for both time points, only one brain region showed a significant change in structure after the surgery.",
+   "subject": "humans"
+  },
+  {
+   "id": "f5",
+   "statement": "In 46 preoperative patients, a higher level of structural disconnection during a specific brain state was associated with a shorter time to return to that state.",
+   "subject": "humans"
+  },
+  {
+   "id": "f6",
+   "statement": "In 30 patients, neurological scores improved and memory scores increased after surgery, but performance on a specific attention test did not change significantly.",
+   "subject": "humans"
+  },
+  {
+   "id": "f7",
+   "statement": "None of the eight links found between brain imaging changes and cognitive test results remained statistically significant after adjusting for multiple comparisons.",
+   "subject": "humans"
+  },
+  {
+   "id": "f8",
+   "statement": "Abnormalities in the relationship between brain structure and function were still detectable about three months after the skull repair surgery.",
+   "subject": "humans"
+  },
+  {
+   "id": "f9",
+   "statement": "The authors note that the practical importance of the link between structural disconnection and state re-entry time has not yet been determined.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": []
+}

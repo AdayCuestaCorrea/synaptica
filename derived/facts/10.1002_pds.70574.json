@@ -1,0 +1,36 @@
+{
+ "study_id": "10.1002/pds.70574",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "9e3ec6ba4c69008c",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2027-01-02T14:04:08+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used a target trial emulation design to examine the link between starting antidepressants and the risk of dementia in people with depression.",
+   "subject": "humans"
+  },
+  {
+   "id": "f2",
+   "statement": "Over a median follow-up period of 3.0 years, 1,177 new cases of dementia were recorded among the participants.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The association between antidepressant use and dementia was stronger for Alzheimer's disease than for vascular dementia.",
+   "subject": "humans"
+  },
+  {
+   "id": "f4",
+   "statement": "An increased risk of vascular dementia was observed only for people using SSRIs.",
+   "subject": "humans"
+  }
+ ],
+ "rejected": [
+  "statement copies the source wording",
+  "statement copies the source wording",
+  "statement copies the source wording"
+ ]
+}

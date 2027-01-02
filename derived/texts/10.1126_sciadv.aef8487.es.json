@@ -1,0 +1,49 @@
+{
+ "study_id": "10.1126/sciadv.aef8487",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "e84fb4a44f6eb199",
+ "generated_at": "2027-01-02T14:13:18+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores emplearon simulaciones por ordenador para modelar cómo reaccionan las fibras nerviosas en desarrollo al estrés físico provocado por la superficie plegada del cerebro.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "El estudio reveló que las fuerzas físicas son un factor clave en la creación de enlaces nerviosos cortos, concretamente de las fibras en forma de U que conectan zonas cercanas de la capa externa del cerebro.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "Estos hallazgos indican que el crecimiento y la dirección de estas fibras nerviosas probablemente están guiados por señales físicas locales, lo que ayuda a organizar las vías de corta distancia.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "Los resultados de la simulación se vieron respaldados por escaneos cerebrales y muestras de tejido de sujetos vivos, lo que explica por qué las conexiones nerviosas son más frecuentes entre las crestas del cerebro que en los valles o atravesándolos.",
+   "fact_ids": [
+    "f4"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2027-01-02T14:27:40+00:00"
+ }
+}

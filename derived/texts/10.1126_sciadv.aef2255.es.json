@@ -1,0 +1,50 @@
+{
+ "study_id": "10.1126/sciadv.aef2255",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "8409deba30ea3887",
+ "generated_at": "2027-01-02T14:10:15+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores estudiaron el desarrollo de las meninges del pez cebra mediante una combinación de trazado de linajes, secuenciación de accesibilidad de la cromatina, descubrimiento de potenciadores y análisis de la expresión génica.",
+   "fact_ids": [
+    "f1"
+   ]
+  },
+  {
+   "text": "Al utilizar herramientas genéticas para rastrear las células de la cresta neural y alterar su función, el equipo observó que las meninges que recubren el cerebro anterior del pez cebra se desarrollan a partir de estas células.",
+   "fact_ids": [
+    "f2"
+   ]
+  },
+  {
+   "text": "El análisis de grupos celulares específicos reveló regiones de ADN accesible que contienen sitios de unión para las proteínas TWIST1 y FOXC1, mientras que el perfilado de la expresión génica de células marcadas por un potenciador específico mostró actividad en vías relacionadas con la estructura celular, la secreción, la matriz extracelular y la señalización del ácido retinoico.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "La alteración de los genes twist1 y foxc1 interfirió con la función de potenciadores de ADN específicos e impidió la formación adecuada de las meninges.",
+   "fact_ids": [
+    "f5"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2027-01-02T14:27:39+00:00"
+ }
+}

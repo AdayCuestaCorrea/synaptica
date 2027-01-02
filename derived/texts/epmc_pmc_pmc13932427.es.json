@@ -1,0 +1,58 @@
+{
+ "study_id": "epmc:PMC:PMC13932427",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "1be3b61aae6d6738",
+ "generated_at": "2027-01-02T14:23:32+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Partiendo de trabajos previos que vinculaban el gen Ptchd1 con el trastorno del espectro autista en humanos, los investigadores marcaron este gen en ratones machos y hembras para localizar su proteína.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Observaron que la proteína se concentraba en los sitios de contacto de membrana, unas uniones específicas entre el retículo endoplásmico y la membrana celular que controlan las señales locales de calcio y lípidos.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "En animales vivos, Ptchd1 se localizaba junto a componentes conocidos de estos sitios, entre ellos Kv2.1, receptores de rianodina, VAP y canales SK, que son canales de potasio activados por calcio.",
+   "fact_ids": [
+    "f4",
+    "f5"
+   ]
+  },
+  {
+   "text": "Al eliminar el gen, las neuronas reticulares talámicas y colinérgicas, ambas con niveles elevados de la proteína en condiciones normales, mostraron un defecto común en su respuesta de hiperpolarización posterior.",
+   "fact_ids": [
+    "f6"
+   ]
+  },
+  {
+   "text": "Los autores sugieren que estos puntos de contacto de membrana son un área clave donde la proteína Ptchd1 actúa para regular la actividad neuronal.",
+   "fact_ids": [
+    "f7"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2027-01-02T14:28:41+00:00"
+ }
+}

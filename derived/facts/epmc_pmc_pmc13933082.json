@@ -1,0 +1,42 @@
+{
+ "study_id": "epmc:PMC:PMC13933082",
+ "status": "ok",
+ "abstract_from": "europepmc",
+ "abstract_hash": "f7a6f409c99e6c13",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2027-01-02T14:02:00+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study uses a computational model that modifies the standard Tsodyks-Markram framework by adding a nonlinear link between synaptic facilitation and depression.",
+   "subject": "computational"
+  },
+  {
+   "id": "f2",
+   "statement": "The model was calibrated using existing intracellular recording data from fruit fly olfactory circuits where the Unc13A protein is the main isoform present.",
+   "subject": "computational"
+  },
+  {
+   "id": "f3",
+   "statement": "The model assumes that the Unc13A protein drives a fast, depressing release component while Unc13B drives a slow, facilitating one.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "The modified model matched the recorded postsynaptic responses of individual neurons better than the original Tsodyks-Markram model did.",
+   "subject": "computational"
+  },
+  {
+   "id": "f5",
+   "statement": "When applied to data from experiments that reduced the levels of the two proteins, the model captured the large impact of reducing Unc13A, with parameters pointing to changes in facilitation.",
+   "subject": "computational"
+  },
+  {
+   "id": "f6",
+   "statement": "The new model adds just one parameter to the original framework, keeping the computational cost low enough for use in large spiking neural network simulations.",
+   "subject": "computational"
+  }
+ ],
+ "rejected": []
+}

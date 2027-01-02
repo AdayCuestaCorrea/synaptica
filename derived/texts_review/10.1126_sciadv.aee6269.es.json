@@ -1,0 +1,42 @@
+{
+ "study_id": "10.1126/sciadv.aee6269",
+ "lang": "es",
+ "status": "failed",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "bf3ed635020983b4",
+ "generated_at": "2027-01-02T14:06:10+00:00",
+ "word_count": null,
+ "problems": [
+  "sentence 2: 'proves' is not in the English sentence"
+ ],
+ "sentences": [
+  {
+   "text": "En cultivos de laboratorio de tejido cerebral, los investigadores observaron que los péptidos de beta-amiloide activan los receptores de adrenalina vinculados a los canales de calcio CaV1.2, lo que provoca que estos canales se vuelvan más activos en cuestión de minutos.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Esta activación rápida provocó el desplazamiento de receptores específicos de glutamato, lo que se demostró que debilita una forma de potenciación de la memoria a largo plazo en finas láminas del hipocampo.",
+   "fact_ids": [
+    "f2",
+    "f3"
+   ]
+  },
+  {
+   "text": "A más largo plazo, este proceso provocó la descomposición física de las conexiones entre neuronas y la muerte de las células nerviosas.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "Cuando los investigadores utilizaron herramientas específicas para bloquear esta cadena de eventos, lograron detener el daño en las sinapsis y la muerte de las neuronas.",
+   "fact_ids": [
+    "f5"
+   ]
+  }
+ ],
+ "rechecked_at": "2027-01-02T14:27:37+00:00"
+}

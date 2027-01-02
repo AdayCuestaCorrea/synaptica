@@ -1,0 +1,39 @@
+{
+ "study_id": "10.1002/smmd.70069",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "d9fcb9127081cf02",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2027-01-02T14:05:09+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The researchers developed a machine learning method that was trained using images from fluorescent microscopy to recognize specific cell parts.",
+   "subject": "computational"
+  },
+  {
+   "id": "f2",
+   "statement": "The system was tested on living brain cells grown from human stem cells to detect changes in their mitochondria.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f3",
+   "statement": "The deep learning model correctly identified mitochondrial issues 93.1% of the time, while a simpler statistical model reached 97.1% accuracy using just one image.",
+   "subject": "computational"
+  },
+  {
+   "id": "f4",
+   "statement": "The simpler model detected known signs of cell stress, such as mitochondria breaking into smaller pieces and interacting with lysosomes.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f5",
+   "statement": "The new method performed consistently on a separate batch of cells, whereas a standard self-supervised approach did not maintain its accuracy.",
+   "subject": "computational"
+  }
+ ],
+ "rejected": [
+  "numbers not in the quote"
+ ]
+}

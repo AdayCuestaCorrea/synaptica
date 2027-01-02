@@ -1,0 +1,56 @@
+{
+ "study_id": "10.1126/sciadv.aef0968",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "77c8b3d9f06a716f",
+ "generated_at": "2027-01-02T14:08:13+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores examinaron neuronas del tronco encefálico que producen el péptido encefalina, observando que estas células disparan con un patrón regular durante la respiración normal y se vuelven más activas durante la respiración rápida provocada por el comportamiento o el dolor.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Dentro de esta población, grupos distintos de neuronas que liberan glutamato o GABA ajustan el ritmo respiratorio en direcciones opuestas.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "El estudio señaló que las mismas neuronas que producen encefalina también contienen altos niveles del receptor opioide mu, a menudo dentro de la misma célula.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "Sin embargo, bloquear la producción de encefalina o los receptores opioides no modificó significativamente cómo estas neuronas controlan la respiración.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "Los autores sugieren que las señales de glutamato y GABA son clave para la respiración, mientras que el sistema opioide podría servir como una vía de respaldo utilizada solo en situaciones específicas.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2027-01-02T14:27:39+00:00"
+ }
+}

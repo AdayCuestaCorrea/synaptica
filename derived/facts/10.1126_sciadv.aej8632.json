@@ -1,0 +1,37 @@
+{
+ "study_id": "10.1126/sciadv.aej8632",
+ "status": "ok",
+ "abstract_from": "pubmed",
+ "abstract_hash": "bb3ebc48ae1c41cf",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2027-01-02T13:56:52+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "The study used rodent models with specific drug blockers and a genetic knockout to examine how a specific type of glutamate receptor works in a specific brain region.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "The researchers found that these receptors are constantly active, located mostly outside the main connection points between neurons, and help the cells send electrical signals.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "Specific patterns of neural activity caused a long-lasting strengthening of signal transmission at certain connections in the hippocampus.",
+   "subject": "animals"
+  },
+  {
+   "id": "f4",
+   "statement": "The authors suggest that this strengthening of connections is likely caused by the receptors moving sideways within the cell membrane.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "When the specific receptor subunit was removed from the brain, the animals had trouble with spatial memory but their ability to recognize new objects remained unchanged.",
+   "subject": "animals"
+  }
+ ],
+ "rejected": []
+}

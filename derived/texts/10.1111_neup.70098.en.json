@@ -1,0 +1,53 @@
+{
+ "study_id": "10.1111/neup.70098",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "7749259708c278da",
+ "generated_at": "2027-01-02T14:21:28+00:00",
+ "word_count": 116,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers analyzed tissue from 16 autopsy-confirmed cases of progressive supranuclear palsy and five control cases using digital image analysis to measure microglial markers.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "The total area occupied by microglia marked by Iba1 was significantly larger in the PSP group, whereas areas marked by CD68 and P2Y12 did not show a significant difference between the groups.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "In PSP patients, the total microglial burden was not linked to disease duration, but the area of microglia expressing the CD68 marker was positively associated with how long the disease had lasted.",
+   "fact_ids": [
+    "f5",
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "These findings suggest that specific types of microglial changes, rather than the total number of microglia, may be more influential on disease duration.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2027-01-02T14:28:40+00:00"
+ }
+}

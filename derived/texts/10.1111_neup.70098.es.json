@@ -1,0 +1,53 @@
+{
+ "study_id": "10.1111/neup.70098",
+ "lang": "es",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-adapt-es-v2 (adapted from Paleo Atlas adapt-es-v5; v2 after Sofía's S5 review)",
+ "facts_hash": "7749259708c278da",
+ "generated_at": "2027-01-02T14:21:28+00:00",
+ "word_count": null,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Los investigadores analizaron tejido de 16 casos confirmados por autopsia de parálisis supranuclear progresiva y cinco casos de control, utilizando análisis de imagen digital para medir marcadores de microglía.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "El área total ocupada por la microglía marcada con Iba1 fue significativamente mayor en el grupo de PSP, mientras que las áreas marcadas con CD68 y P2Y12 no mostraron diferencias significativas entre los grupos.",
+   "fact_ids": [
+    "f3",
+    "f4"
+   ]
+  },
+  {
+   "text": "En los pacientes con PSP, la carga total de microglía no se vinculó con la duración de la enfermedad, pero el área de microglía que expresa el marcador CD68 se asoció positivamente con el tiempo que había durado la patología.",
+   "fact_ids": [
+    "f5",
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "text": "Estos hallazgos sugieren que tipos específicos de cambios en la microglía, en lugar del número total de células, podrían tener una influencia mayor en la duración de la enfermedad.",
+   "fact_ids": [
+    "f8"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 5,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2027-01-02T14:28:40+00:00"
+ }
+}

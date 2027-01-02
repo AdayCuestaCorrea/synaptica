@@ -1,0 +1,37 @@
+{
+ "study_id": "epmc:PMC:PMC13932430",
+ "status": "ok",
+ "abstract_from": "europepmc",
+ "abstract_hash": "84a4af5988f511ff",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2027-01-02T13:59:57+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Nerve growth factor was discovered by Rita Levi-Montalcini and is known to help neurons survive and develop.",
+   "subject": "other"
+  },
+  {
+   "id": "f2",
+   "statement": "Although research has shown nerve growth factor protects neurons, it has not been widely used in treating children.",
+   "subject": "humans"
+  },
+  {
+   "id": "f3",
+   "statement": "The authors suggest that nerve growth factor might influence how the brain develops after early injury, rather than just preventing cell death.",
+   "subject": "other"
+  },
+  {
+   "id": "f4",
+   "statement": "This perspective paper reviews how nerve growth factor affects brain connections, immune responses, and recovery in children with conditions like lack of oxygen, head trauma, and cerebral palsy.",
+   "subject": "other"
+  },
+  {
+   "id": "f5",
+   "statement": "The authors propose that nerve growth factor could serve as a tool to guide brain changes in children, not just to protect them from damage.",
+   "subject": "other"
+  }
+ ],
+ "rejected": []
+}

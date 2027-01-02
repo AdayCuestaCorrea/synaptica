@@ -1,0 +1,47 @@
+{
+ "study_id": "epmc:PMC:PMC13932427",
+ "status": "ok",
+ "abstract_from": "europepmc",
+ "abstract_hash": "edfcb978e9847282",
+ "prompt_version": "s5-extract-facts-v2 (adapted from Paleo Atlas extract-facts-v3; v2 after Sofía's S5 review)",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "generated_at": "2027-01-02T13:58:56+00:00",
+ "facts": [
+  {
+   "id": "f1",
+   "statement": "Earlier research showed that deleting the Ptchd1 gene in mice causes problems with brain cells and behavior, and this gene is linked to autism spectrum disorder in people.",
+   "subject": "animals"
+  },
+  {
+   "id": "f2",
+   "statement": "The researchers tagged the Ptchd1 gene in male and female mice to find that the protein is concentrated at specific contact points between the endoplasmic reticulum and the cell membrane.",
+   "subject": "animals"
+  },
+  {
+   "id": "f3",
+   "statement": "These contact points between the endoplasmic reticulum and the cell membrane control local signals involving calcium, lipids, and receptors.",
+   "subject": "cells_or_tissue"
+  },
+  {
+   "id": "f4",
+   "statement": "In living animals, the Ptchd1 protein was found in the same locations as other known parts of these membrane contact points, including Kv2.1, ryanodine receptors, and VAPs.",
+   "subject": "animals"
+  },
+  {
+   "id": "f5",
+   "statement": "The study also showed that Ptchd1 is located at these junctions alongside SK channels, which are potassium channels activated by calcium.",
+   "subject": "animals"
+  },
+  {
+   "id": "f6",
+   "statement": "When the Ptchd1 gene was removed, two types of neurons that normally have high levels of this protein, thalamic reticular neurons and cholinergic neurons, both showed a shared problem with their after-hyperpolarization response.",
+   "subject": "animals"
+  },
+  {
+   "id": "f7",
+   "statement": "The findings suggest that these membrane contact points are a key area where the Ptchd1 protein works to regulate neuron activity.",
+   "subject": "cells_or_tissue"
+  }
+ ],
+ "rejected": []
+}

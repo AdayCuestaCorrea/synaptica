@@ -1,0 +1,56 @@
+{
+ "study_id": "10.1126/sciadv.aef0968",
+ "lang": "en",
+ "status": "verified",
+ "generator": "groq/qwen/qwen3.8-27b",
+ "prompt_version": "s5-write-en-v2 (adapted from Paleo Atlas write-en-v8; v2 after Sofía's S5 review)",
+ "facts_hash": "77c8b3d9f06a716f",
+ "generated_at": "2027-01-02T14:08:13+00:00",
+ "word_count": 120,
+ "problems": [],
+ "sentences": [
+  {
+   "text": "Researchers examined brainstem neurons that produce the peptide enkephalin, observing that these cells fire in a regular pattern during normal breathing and become more active during fast breathing caused by behavior or pain.",
+   "fact_ids": [
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "text": "Within this population, distinct groups of neurons releasing glutamate or GABA adjust the breathing rhythm in opposite directions.",
+   "fact_ids": [
+    "f3"
+   ]
+  },
+  {
+   "text": "The study noted that the same neurons producing enkephalin also contain high levels of the mu opioid receptor, often within the same cell.",
+   "fact_ids": [
+    "f4"
+   ]
+  },
+  {
+   "text": "However, blocking the production of enkephalin or the opioid receptors did not significantly change how these neurons control breathing.",
+   "fact_ids": [
+    "f5"
+   ]
+  },
+  {
+   "text": "The authors suggest that glutamate and GABA signals are key to breathing, while the opioid system may serve as a backup pathway used only in specific situations.",
+   "fact_ids": [
+    "f6"
+   ]
+  }
+ ],
+ "judge": {
+  "faithful": true,
+  "no_overclaim": true,
+  "no_medical_advice": true,
+  "spanish_matches": true,
+  "passed": true,
+  "reason": "",
+  "spanish_natural": 4,
+  "generator": "groq/openai/gpt-oss-120b",
+  "prompt_version": "s5-judge-v2 (v2 after Sofía's S5 review)",
+  "judged_at": "2027-01-02T14:27:39+00:00"
+ }
+}
